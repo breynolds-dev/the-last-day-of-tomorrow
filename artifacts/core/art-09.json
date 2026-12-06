@@ -1,0 +1,38 @@
+{
+  "id": "ART-09",
+  "name": "Quill of Divine Revision",
+  "type": "Wondrous item",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action write one amendment of at most25 words on actual divine document",
+  "range": "Touch",
+  "targets": "One designated authenticated divine mandate/charter or anchor mandate plate",
+  "duration": "Until reset (or permanent victory preserves amendment)",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Activation requires legal Magic action; completed divine document revision persists through antimagic.",
+  "effect": "Rewrites one specific authenticated provision within existing document jurisdiction. Permitted explicit scopes: Executioner original/amended pursuit order (stand down, protect named eligible persons, investigate actual violation); Executioner restoration charter (revoke return); Malachar Rule mandate (revoke authority), Life charter (revoke restoration), or Power feed authorization (disable anchor healing link) at actual corresponding labelled housing plate. May narrow/remove target class, not invent unrelated authority. Amendment itself authentic by artifact; no separate signature required. Track old/new text, scope, affected entities; I-08 if actual execution order changed. Valid revocation remains until reset, ordinary lever cannot repair it.",
+  "limits": "Cannot rewrite foundational laws DL-01–06/TL-02, add arbitrary godhood, dictate creature HP, create infinite energy, declare victory, override physical possibility, erase stored energy or amend all documents at once. Cannot sever Form via Quill (use Bell/Shears/physical controls). Power revocation not source shutdown unless actual source isolated. Read scope before expenditure; invalid amendment refused without charge.",
+  "acquisition": "LOC-AR-03: restricted access and separate signed loan ENC-07, 5 min request, 1 min actual retrieval. Document must be genuine and physically reached. Clerk explains limits (5 min, optional known).",
+  "clues": [
+    "CL-30",
+    "CL-76",
+    "CL-17",
+    "CL-84"
+  ],
+  "encounters": [
+    "ENC-06",
+    "ENC-08"
+  ],
+  "flavor": "A quill with an endless supply of red ink and a habit of crossing out pompous titles.",
+  "tests": [
+    "Valid stand-down edits actual order; copied paper fails.",
+    "Revoking restoration cancels pending return.",
+    "Rule revoked does not automatically cancel previously authenticated Executioner orders.",
+    "Cannot rewrite reset or declare energy safe.",
+    "One provision only; charge spent on accepted amendment."
+  ],
+  "reset": "TL-01 restores one original instance, initial location, unused charge/consumable and morning character state; no duplicate or refresh via rest, copy or transfer.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

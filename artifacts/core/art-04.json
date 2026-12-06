@@ -1,0 +1,44 @@
+{
+  "id": "ART-04",
+  "name": "Sword of Absolutely Not",
+  "type": "Weapon (longsword, +3)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "Required, standard attunement",
+  "activation": "No action: declare after actual melee hit with sword, before damage",
+  "range": "Melee reach",
+  "targets": "Creature hit",
+  "duration": "Instantaneous",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary +3 weapon properties suppressed in antimagic; designated divine execution property persists on an actual hit if attuned.",
+  "effect": "Standard longsword damage (1d8 Slashing, Versatile 1d10) +3 to attack and damage, Sap mastery only if wielder eligible. Once per loop replace entire hit damage with actual death. No save; Legendary Resistance cannot apply. Death Ward prevents death per its applicable effect; active designated divine execution protection prevents it. Charge spent when declared even if prevented. No damage on replaced hit; no extra damage dice or Sap effect requiring damage; ordinary hit-triggered effects otherwise adjudicated by their wording.",
+  "limits": "Does not erase soul, stop independent restoration, kill objects, end ritual or consume stored energy. Malachar Form protects instant execution even from divine attacker until suppressed/severed. Executioner/Mortimer can restore; Kevin lacks such immunity. No second strike from transfer.",
+  "acquisition": "LOC-OL-02: Gerald tells sword warning (CL-51 10 min); request loan (10 min, no check if genuine heroic need and safe handling agreement); retrieve from fireplace (1 min). If known, warning need not repeat. Standard attunement separate; theft consequences actual.",
+  "clues": [
+    "CL-08",
+    "CL-51",
+    "CL-52",
+    "CL-53",
+    "CL-95"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-03",
+    "ENC-04",
+    "ENC-05",
+    "ENC-06",
+    "ENC-07",
+    "ENC-08"
+  ],
+  "flavor": "The blade has no maker's mark, only the words 'Absolutely Not.'",
+  "tests": [
+    "Actual hit required; miss does not spend charge.",
+    "Death Ward prevents execution and charge spent.",
+    "Legendary Resistance cannot substitute without save.",
+    "Bell suppresses Form, Sword kills Malachar, Life may still restore.",
+    "Mortimer network triggers on execution; no gear refresh."
+  ],
+  "reset": "TL-01 restores one original instance, initial location, unused charge/consumable and morning character state; no duplicate or refresh via rest, copy or transfer.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

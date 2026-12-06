@@ -1,0 +1,36 @@
+{
+  "id": "ART-08",
+  "name": "Bell of Final Judgment",
+  "type": "Wondrous item",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action ring while holding",
+  "range": "30-ft emanation centered on bell",
+  "targets": "Designated divine Life/Form/immortality protections of creatures in range",
+  "duration": "1 minute",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Activation requires legal Magic action; already active designated suppression persists in antimagic.",
+  "effect": "Suppress Malachar Life restoration and Form non-divine damage/instant-execution protection while Malachar in emanation; suppress Executioner local restoration while its body in range. No effect on Power regeneration, Rule, general deity tag, Larry luck, Mortimer's non-divine devices or ordinary Legendary Resistance. Suppression follows bell location. If affected creature dies while suppressed, mark pending return per encounter: if Life/charter still connected, revive when suppression ceases (including leaving range before death; for dead body record death point, expiry or bell movement out of range triggers return). Malachar returns at next scheduled turn in gallery; Executioner returns at alcove immediately when suppression ceases. Sever relevant link before return cancels pending.",
+  "limits": "No retroactive death reversal; no permanent severance; does not suppress Death Ward or ordinary spell effects. Range measured from bell to creature/death point, not all anchor housings. If death point/body disappears, retain last death coordinate for emanation. Actual ordinary resurrection cancels pending. No charge refresh.",
+  "acquisition": "LOC-AR-03: restricted authorization and signed loan ENC-07 C1/C2 (5 min each loan); actual retrieval 1 min at display; separate from Quill. Illegal access physically possible with consequences. Show inscription before activation.",
+  "clues": [
+    "CL-30",
+    "CL-76"
+  ],
+  "encounters": [
+    "ENC-06",
+    "ENC-08"
+  ],
+  "flavor": "A tiny brass desk bell with the inscription 'FINAL NOTICE — NO APPEALS.'",
+  "tests": [
+    "Bell suppresses Form and Life, not Power or Rule.",
+    "Sword kills during suppression; linked Life returns after expiry.",
+    "Sever Life before expiry prevents return.",
+    "Moving bell away can end suppression early.",
+    "No effect on Mortimer's physical restoration devices or Death Ward."
+  ],
+  "reset": "TL-01 restores one original instance, initial location, unused charge/consumable and morning character state; no duplicate or refresh via rest, copy or transfer.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

@@ -25,3 +25,6 @@ EX-14 (ENC-03): Magical Appetite replaces Reflective Carapace for Magic Missile/
 
 
 EX-17 (ENC-06): authenticated mandate and local divine restoration charter, individual title/immunity eligibility; ordinary antimagic does not erase law. EX-18 (ENC-07): scoped library jurisdiction, custom Counterspell and Parchment. EX-19 (ENC-08): independent Life/Form/Power/Rule anchors; explicit damage/instant execution distinctions, pending return and actual physical repair. Source and energy remain separate; Phase6 ledger pending. See celestial acceptance cases.
+
+
+EX-20 (ART-06): temporary divine status, fixed HP/AC/flight, explicit Crown precedence, no jurisdiction. EX-21 (ART-07/08/09): discrete severance, range-limited suppression and authentic scoped amendment; no temporal/energy bypass. EX-22 (ART-10/11): damage-only immunity; once-per-loop party HP/resurrection with Echo-anchor eligibility but no resource refill. EX-23 (ART-02/06): transformation expiry at victory, no free recovery. See core item records and Phase4B.1 tests.

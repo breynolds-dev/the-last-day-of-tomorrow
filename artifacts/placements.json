@@ -4,88 +4,88 @@
     "name": "Coin of Catastrophic Misfortune",
     "location": "LOC-IN-01",
     "window": "06:00 onward",
-    "method": "Replace coin under table",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "CL-45 5-min discovery; replace shim with mundane coin (1 cp, 5 min) with Brenda's consent. If known, skip discovery, not acquisition. Actual theft possible, track wobbling table and holder.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-02",
     "name": "Crown of Temporary Competence",
     "location": "LOC-CR-03",
     "window": "after authorized access",
-    "method": "Defective item shelf",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "lawful audit resolution ENC-04 A1/A2/A3 or actual equivalent, inspect defective shelf (5 min), request release (5 min, no check with signed clearance); theft possible, not automatic lawful clearance. Activation costs action separately.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-03",
     "name": "Elixir of Arcane Bankruptcy",
     "location": "LOC-AC-02",
     "window": "before 07:15 or lab safe",
-    "method": "Prevent accident or collect earlier",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "obtain permission/access, retrieve bottle 5 min per ENC-05 before07:15 or after completed cutoff I-01. EVT-03 destroys unclaimed bottle at bench only; physical custody matters. Known cutoff and acquisition separate. One bottle consumed.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-04",
     "name": "Sword of Absolutely Not",
     "location": "LOC-OL-02",
     "window": "06:00 onward",
-    "method": "Gerald's fireplace",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "Gerald tells sword warning (CL-51 10 min); request loan (10 min, no check if genuine heroic need and safe handling agreement); retrieve from fireplace (1 min). If known, warning need not repeat. Standard attunement separate; theft consequences actual.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-05",
     "name": "Duck of Unreasonable Authority",
     "location": "LOC-MK-03",
     "window": "07:00 onward",
-    "method": "Win, buy or trade prize",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "from07:00 choose carnival ring-toss (5 min, three DC12 Dex checks, two successes win; 1 sp attempt), purchase outright 10 gp (5 min), or trade equivalent prize with owner's consent (5 min). No mandatory check; actual item one instance, no duplicate after claimed. If known purchase path deterministic.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-06",
     "name": "Chair of Unwarranted Importance",
     "location": "LOC-AR-04",
     "window": "after archive visitor access",
-    "method": "Waiting room seat",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "visitor permit via ENC-07, travel to waiting room, ask clerk for authorized seating (5 min, routine); read title placard (1 min), sit and activate. No restricted collection requirement. Wait for desired timing, hour begins at activation, not permit.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-07",
     "name": "Shears of Destiny",
     "location": "LOC-TR-03",
     "window": "06:00 onward",
-    "method": "Tailor negotiation",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "Mabel offers loan after explaining need and returning mundane tailoring tools or paying 5 gp (10 min negotiation, 5 min handoff); CL-59 demonstration at10:20 optional, item available06:00. No successful check for agreed terms. Demonstration uses tailor's mundane practice shears with temporary sample curse, not expenditure of unique artifact charge; show actual ART-07 separately.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-08",
     "name": "Bell of Final Judgment",
     "location": "LOC-AR-03",
     "window": "restricted access",
-    "method": "Collection display",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "restricted authorization and signed loan ENC-07 C1/C2 (5 min each loan); actual retrieval 1 min at display; separate from Quill. Illegal access physically possible with consequences. Show inscription before activation.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-09",
     "name": "Quill of Divine Revision",
     "location": "LOC-AR-03",
     "window": "restricted access",
-    "method": "Legal manuscripts",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "restricted access and separate signed loan ENC-07, 5 min request, 1 min actual retrieval. Document must be genuine and physically reached. Clerk explains limits (5 min, optional known).",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-10",
     "name": "Sandwich of Absolute Invulnerability",
     "location": "LOC-MK-05",
     "window": "07:05–12:00 unless acquired",
-    "method": "Nana Crumb",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Before12:00 unless actual acquisition; EVT-48 consumes unclaimed sandwich. One actual item; mundane sandwich for Larry separate (1 sp).",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "ART-11",
     "name": "Emergency Phoenix",
     "location": "LOC-TE-03",
     "window": "shrine negotiation; easiest after 15:15",
-    "method": "Mortis",
-    "status": "established item; mechanics per Phase 1/4"
+    "method": "read public death contract CL-42, request emergency aid from Mortis shrine voice (15 min, genuine party safety purpose; no check); after15:15 manifested Mortis grants in10 min. Sign acknowledgment of single-use purpose, handoff5 min. One feather; no payment required. Mortis can issue before manifestation; not gated behind actual death.",
+    "status": "defined homebrew; tabletop balance pending"
   },
   {
     "id": "PLACE-12",
