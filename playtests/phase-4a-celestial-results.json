@@ -1,0 +1,12 @@
+{
+  "status": "static reference checks executed; tabletop and official trait audit pending",
+  "errors": [],
+  "encounters": 3,
+  "acceptanceScenarios": 32,
+  "checked": [
+    "clue IDs",
+    "location IDs",
+    "event guard/set/clear flags",
+    "intervention event IDs"
+  ]
+}

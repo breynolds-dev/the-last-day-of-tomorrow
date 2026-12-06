@@ -912,7 +912,7 @@
       "none": []
     },
     "onTrue": {
-      "outcome": "Executioner activates; if orders rewritten obey new target, otherwise patrol title holders; no auto-hit.",
+      "outcome": "Executioner activates at embassy if alive/available; original mandate targets individually accepted titles excluding valid named immunity/resignation, or actual amended scope. Travel to stage by12:25 if unchanged; warning, no automatic hit. ENC-06.",
       "set": [],
       "clear": []
     },
@@ -1100,7 +1100,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Ritual destabilizes; order seal remains legible, can still edit with authorization.",
+      "outcome": "Seal fractures but remains legible/authentic for authorized amendment; ENC-06.",
       "set": [],
       "clear": [
         "seal-intact"
@@ -1359,7 +1359,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Observe independent protections; no mandatory battle.",
+      "outcome": "Actual connected anchors flare; observe functions per ENC-08; severed links do not reactivate.",
       "set": [],
       "clear": []
     },
@@ -1384,7 +1384,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "He boasts of mathematical calculations; records show design error.",
+      "outcome": "Speech rehearsal only if Malachar alive and present; evidence of overload remains independently.",
       "set": [],
       "clear": []
     },
@@ -1409,7 +1409,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Malachar attempts completion; stored energy still must be handled.",
+      "outcome": "Ascension stage if source still connected; actual operator status governs actions, automatic apparatus may continue without operator. Stored energy independent; Phase6 ledger pending.",
       "set": [],
       "clear": []
     },

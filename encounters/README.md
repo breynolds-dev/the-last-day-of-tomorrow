@@ -6,11 +6,13 @@
 |ENC-03|[Kevin](kevin.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
 |ENC-04|[Aurelius](aurelius.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
 |ENC-05|[Mortimer](mortimer.md)|Archmage|chess, security contract, disable six resurrection systems|
-|ENC-06|Executioner|Solar|change orders, resign title, diplomatic immunity, containment|
-|ENC-07|Archivist|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
-|ENC-08|Malachar|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
+|ENC-06|[Executioner](celestial-executioner.md)|Solar|change orders, resign title, diplomatic immunity, containment|
+|ENC-07|[Archivist](celestial-archivist.md)|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
+|ENC-08|[Malachar](malachar.md)|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
 All custom CRs unvalidated. Ordinary encounters: animated laundry armor, cheese oozes, fire elementals, mimics, amateur necromancer, failed summoning. Verify XP against SRD before publication.
 
-Phase 4A benchmark batch: ENC-01 and ENC-02 playable design, no verified custom CR; six remaining major encounters still pending. [Template](benchmark-template.md), [acceptance cases](../playtests/phase-4a-benchmarks.md).
+Phase 4A benchmark batch: ENC-01 and ENC-02 playable design, no verified custom CR; historical first batch. [Template](benchmark-template.md), [acceptance cases](../playtests/phase-4a-benchmarks.md).
 
-Phase 4A batch 2: ENC-03/04/05 playable design; 5/8 major encounters designed. [Acceptance cases](../playtests/phase-4a-batch2.md). Remaining Executioner, Archivist, Malachar.
+Phase 4A batch 2: ENC-03/04/05 playable design; 5/8 major encounters designed. [Acceptance cases](../playtests/phase-4a-batch2.md). Historical second batch.
+
+Phase 4A celestial batch: ENC-06/07/08 designed; 8/8 major encounters at design level. [Acceptance cases](../playtests/phase-4a-celestial.md). Final catastrophe ledger and endings Phase6; item mechanics Phase4B; conventional combats Phase4C.

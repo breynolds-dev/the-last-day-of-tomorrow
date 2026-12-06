@@ -93,7 +93,7 @@
     "affects": [
       "EVT-08"
     ],
-    "method": "Signed credentials; alternative via Hall of Divine Law."
+    "method": "Named signed immunity from Pell or Hall of Divine Law; record individual eligibility, not blanket party protection. ENC-06."
   },
   {
     "id": "I-08",
@@ -107,7 +107,7 @@
       "EVT-08",
       "EVT-10"
     ],
-    "method": "Authenticated lawful order or divine artifact; record exact new target."
+    "method": "Authorized signed amendment applied to actual seal, intact or fractured, or finalized artifact exception. Record named targets/scope."
   },
   {
     "id": "I-09",
@@ -120,7 +120,7 @@
     "affects": [
       "EVT-08"
     ],
-    "method": "Optional acceptance, later resignation clears flag; no title means no title-targeting."
+    "method": "Individual optional title acceptance; record each holder and actual resignation; global flag summarizes any accepted titles only."
   },
   {
     "id": "I-10",
@@ -208,7 +208,7 @@
     "affects": [
       "EVT-45"
     ],
-    "method": "Public visitor application; normal research access, not restricted collection."
+    "method": "15-min public visitor application at embassy; alternative overdue-book return in Archives per ENC-07. Restricted access and loan separate."
   },
   {
     "id": "I-16",

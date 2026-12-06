@@ -29,3 +29,6 @@ See [benchmark overrides](benchmark-overrides.md).
 
 
 Phase 4A batch 2: [overrides](batch2-overrides.md) supersede older toy-returned automatic prevention wording; actual calm and fireworks state govern. Treasury permission is separate from audit release.
+
+
+Phase 4A celestial batch: [overrides](celestial-overrides.md) govern individual title/immunity, actual mandate and anchor states. I-12/I-13 remain separate objectives.

@@ -1,2 +1,5 @@
 # Finale (draft)
 Malachar's four anchors: Life (resurrection), Form (mortal damage immunity), Power (regeneration), Rule (construct authority). Remove or bypass relevant protections, stop his ritual, and safely resolve accumulated divine energy. Killing him alone fails. Possible routes: conventional combat, Bell + Sword, divine lawsuit, audit, temporary godhood, negotiation, Kevin consumes energy, engineered trap, redirect to original gods. Define anchor locations, physical interactions, telegraphs, and independent energy resolution rules. Preliminary boss AC 24 HP 450, custom deity; no validated CR. His 47-minute speech and excessive statues contrast with genuine catastrophe.
+
+
+Phase4A boss mechanics now in [ENC-08](../encounters/malachar.md): independent physical anchor controls, suppress/sever/repair state, custom stat block and alternate neutralization. Phase6 must define numerical energy accumulation, capacity, transfer rates, source controls, fallback, safeguard and ending scripts. Do not run complete finale based on boss alone.
