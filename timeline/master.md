@@ -74,3 +74,6 @@ See [conditional-events.md](conditional-events.md) for intervention rules and de
 
 
 Phase 4A: [benchmark overrides](benchmark-overrides.md) govern I-03/I-10 and EVT-29/35/47/49; baseline summaries above remain conditional.
+
+
+Phase 4A batch 2: [overrides](batch2-overrides.md) clarify EVT-03/07/28/34 and actual state.

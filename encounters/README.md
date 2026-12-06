@@ -3,12 +3,14 @@
 |---|---|---|---|
 |ENC-01|[Sir Reginald](sir-reginald.md)|Iron Golem / Knight|authorization, inspection regulation 472-B, lunch, transfer, remove armor|
 |ENC-02|[Lucky Larry](lucky-larry.md)|Commoner|coin, perfect trap, prize contest, voluntary departure, revoke blessing|
-|ENC-03|Kevin|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
-|ENC-04|Aurelius|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
-|ENC-05|Mortimer|Archmage|chess, security contract, disable six resurrection systems|
+|ENC-03|[Kevin](kevin.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
+|ENC-04|[Aurelius](aurelius.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
+|ENC-05|[Mortimer](mortimer.md)|Archmage|chess, security contract, disable six resurrection systems|
 |ENC-06|Executioner|Solar|change orders, resign title, diplomatic immunity, containment|
 |ENC-07|Archivist|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
 |ENC-08|Malachar|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
 All custom CRs unvalidated. Ordinary encounters: animated laundry armor, cheese oozes, fire elementals, mimics, amateur necromancer, failed summoning. Verify XP against SRD before publication.
 
 Phase 4A benchmark batch: ENC-01 and ENC-02 playable design, no verified custom CR; six remaining major encounters still pending. [Template](benchmark-template.md), [acceptance cases](../playtests/phase-4a-benchmarks.md).
+
+Phase 4A batch 2: ENC-03/04/05 playable design; 5/8 major encounters designed. [Acceptance cases](../playtests/phase-4a-batch2.md). Remaining Executioner, Archivist, Malachar.

@@ -26,3 +26,6 @@ utility-map from pump attendant or map at IN-05; retired-guard-route from Della 
 Completed action at exact time before ordinary event; deadline exception TL-02. Guards evaluate current flags. If Larry diverted, EVT-29/35 do not magically relocate him or assassin; skip ambush unless attacker actually catches up. If artifact already acquired, scheduled destruction/eating does not remove it from holder unless physically affected. If actor dead or relocated, cancel personal component and preserve independent environmental effect. If hero title resigned, clear flag. If both ritual-stopped and energy-safe and safeguard disengages, set victory immediately and end loop. For failed interventions no success flag; normal scene outcomes apply.
 
 See [benchmark overrides](benchmark-overrides.md).
+
+
+Phase 4A batch 2: [overrides](batch2-overrides.md) supersede older toy-returned automatic prevention wording; actual calm and fireworks state govern. Treasury permission is separate from audit release.

@@ -246,7 +246,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Explosion ruins unclaimed elixir; if acquired it remains with holder.",
+      "outcome": "Regulator explosion per ENC-05: local 10-ft radius DC15 Dex 4d6 Fire half; unclaimed elixir at bench destroyed; actual custody and damage govern.",
       "set": [],
       "clear": []
     },
@@ -506,7 +506,7 @@
       "none": []
     },
     "onTrue": {
-      "outcome": "Reward accounting discrepancy available; tax exemption documents in records.",
+      "outcome": "If Aurelius alive/present, audit appointments open; lawful correction/exemption per ENC-04.",
       "set": [],
       "clear": []
     },
@@ -771,7 +771,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Fireworks trigger escape unless Kevin is calm or toy returned; resolve EVT-28.",
+      "outcome": "Actual fireworks trigger panic if Kevin alive, present and not calm; resolve EVT-28 per ENC-03.",
       "set": [],
       "clear": []
     },
@@ -793,17 +793,16 @@
       "all": [],
       "none": [
         "fireworks-cancelled",
-        "toy-returned",
         "kevin-calm"
       ]
     },
     "onTrue": {
-      "outcome": "Kevin escapes to SA-01, then heads toward MK-01 at 11:20; follow conditional route, no automatic death.",
+      "outcome": "If Kevin alive and actual fireworks occur, panic per ENC-03; baseline escape SA-02 to SA-01 then MK-01, update real location. Historical toy receipt alone does not prevent panic if calm lost.",
       "set": [],
       "clear": []
     },
     "onFalse": {
-      "outcome": "Kevin remains contained; Margaret can recruit him.",
+      "outcome": "No baseline escape; actual current behavior governs.",
       "set": [],
       "clear": []
     }
