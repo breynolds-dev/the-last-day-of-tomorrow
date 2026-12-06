@@ -1,0 +1,335 @@
+[
+  {
+    "id": "FL-01",
+    "name": "Missing Sock Brotherhood",
+    "truth": "Illegal delivery cooperative, not cult",
+    "sceneIds": [
+      "CL-15",
+      "CL-77"
+    ],
+    "knowledge": [
+      "O02",
+      "O29"
+    ],
+    "sequence": "Compare dispatch log and sock demo; negotiate workshop tour.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-02",
+    "name": "King Is a Mimic",
+    "truth": "Enchanted dentures",
+    "sceneIds": [
+      "CL-67",
+      "CL-39"
+    ],
+    "knowledge": [
+      "O45",
+      "K19"
+    ],
+    "sequence": "Observe noises, consult dentist, show service card.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-03",
+    "name": "End Is Nigh",
+    "truth": "Bernard's predictions nonsense; old manuscript genuine",
+    "sceneIds": [
+      "CL-22",
+      "CL-85"
+    ],
+    "knowledge": [
+      "O49",
+      "K11",
+      "K12"
+    ],
+    "sequence": "Date manuscript and separate author from salesman.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-04",
+    "name": "Cheese Conspiracy",
+    "truth": "Commercial rivalry",
+    "sceneIds": [
+      "CL-70",
+      "CL-27"
+    ],
+    "knowledge": [
+      "O48",
+      "K13"
+    ],
+    "sequence": "Compare menus and watch absorption test.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-05",
+    "name": "Invisible Assassin",
+    "truth": "Servant stuck invisible; separate from actual attack",
+    "sceneIds": [
+      "CL-29",
+      "CL-23"
+    ],
+    "knowledge": [
+      "O07",
+      "K09"
+    ],
+    "sequence": "Ask reception about missing servant, inspect appointment and public dossier.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-06",
+    "name": "Haunted Outhouse",
+    "truth": "Planar plumbing malfunction",
+    "sceneIds": [
+      "CL-16",
+      "CL-43",
+      "CL-49"
+    ],
+    "knowledge": [
+      "O05",
+      "O06",
+      "O08"
+    ],
+    "sequence": "Inspect tiles, test tied object, read landing map.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-07",
+    "name": "Twelve Dead Wizards",
+    "truth": "One wizard repeatedly restored",
+    "sceneIds": [
+      "CL-40",
+      "CL-41",
+      "CL-42"
+    ],
+    "knowledge": [
+      "K20",
+      "O51"
+    ],
+    "sequence": "Compare challenge policy, invoices, contract.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-08",
+    "name": "Missing Left Shoes",
+    "truth": "Fey fashion collector",
+    "sceneIds": [
+      "CL-62",
+      "CL-47"
+    ],
+    "knowledge": [
+      "O28",
+      "K24"
+    ],
+    "sequence": "Return stray shoe; fey points to relic receipt.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-09",
+    "name": "Golden Chicken Cult",
+    "truth": "Disgraced wizards lost duel",
+    "sceneIds": [
+      "CL-18",
+      "CL-63"
+    ],
+    "knowledge": [
+      "O56",
+      "K14",
+      "O10"
+    ],
+    "sequence": "Read certificate, congratulate chicken, request invitation.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-10",
+    "name": "Impossible Lottery",
+    "truth": "Larry blessed, not rigged tickets",
+    "sceneIds": [
+      "CL-07",
+      "CL-09"
+    ],
+    "knowledge": [
+      "K03",
+      "K04",
+      "O23"
+    ],
+    "sequence": "Compare records and public blessing.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-11",
+    "name": "Dragon's Secret",
+    "truth": "Auditor's personal tax embarrassment",
+    "sceneIds": [
+      "CL-37",
+      "CL-38",
+      "CL-60"
+    ],
+    "knowledge": [
+      "K19",
+      "O35"
+    ],
+    "sequence": "Compare ledgers and correction form; leverage mechanics Phase 4.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-12",
+    "name": "Cursed Portrait",
+    "truth": "Conditional prophetic pigment",
+    "sceneIds": [
+      "CL-26",
+      "CL-03"
+    ],
+    "knowledge": [
+      "K12",
+      "O55"
+    ],
+    "sequence": "Compare hypothetical plates and later image.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-13",
+    "name": "Mayor's Evil Twin",
+    "truth": "Voluntary duplicate attends meetings",
+    "sceneIds": [
+      "CL-68",
+      "CL-17"
+    ],
+    "knowledge": [
+      "O46",
+      "K14"
+    ],
+    "sequence": "Read minutes and authority charter.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-14",
+    "name": "Mysterious Sandwich",
+    "truth": "Unusual cooking recipe",
+    "sceneIds": [
+      "CL-58",
+      "CL-90"
+    ],
+    "knowledge": [
+      "O15",
+      "O32"
+    ],
+    "sequence": "Read schedule, inspect utensils, negotiate for prize.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-15",
+    "name": "Broken Clockmaker",
+    "truth": "Clocks measure dimensions",
+    "sceneIds": [
+      "CL-02",
+      "CL-50"
+    ],
+    "knowledge": [
+      "K15",
+      "K27",
+      "O22"
+    ],
+    "sequence": "Compare instruments and safeguards.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-16",
+    "name": "Suspicious Merchant",
+    "truth": "Legal discarded divine junk sale",
+    "sceneIds": [
+      "CL-46",
+      "CL-75"
+    ],
+    "knowledge": [
+      "K24",
+      "O25",
+      "O38"
+    ],
+    "sequence": "Review disposal ledger and catalog.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-17",
+    "name": "Library Murder",
+    "truth": "Staged mystery competition",
+    "sceneIds": [
+      "CL-69",
+      "CL-43"
+    ],
+    "knowledge": [
+      "O47",
+      "O52"
+    ],
+    "sequence": "Read poster and overdue return procedure.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-18",
+    "name": "World's Worst Assassin",
+    "truth": "Nils targets wrong diplomat",
+    "sceneIds": [
+      "CL-10",
+      "CL-66",
+      "CL-36"
+    ],
+    "knowledge": [
+      "O44",
+      "K04",
+      "K18"
+    ],
+    "sequence": "Inspect failure, sketch and prize rules.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-19",
+    "name": "Empty Temple",
+    "truth": "Trapped deity being drained",
+    "sceneIds": [
+      "CL-21",
+      "CL-81"
+    ],
+    "knowledge": [
+      "K09",
+      "K13"
+    ],
+    "sequence": "Listen to shrine and inspect gold tears.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  },
+  {
+    "id": "FL-20",
+    "name": "Festival Fireworks",
+    "truth": "Caretaker wants to protect Kevin",
+    "sceneIds": [
+      "CL-44",
+      "CL-12",
+      "CL-13"
+    ],
+    "knowledge": [
+      "K23",
+      "K05",
+      "O04"
+    ],
+    "sequence": "Read permit, care board and toy receipt.",
+    "status": "optional investigation outline; full quest scenes Phase 5",
+    "mandatory": false
+  }
+]

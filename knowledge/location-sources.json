@@ -4,162 +4,1084 @@
     "locations": [
       "LOC-IN-01",
       "LOC-OL-03",
-      "LOC-OL-04"
+      "LOC-OL-04",
+      "LOC-TE-06"
     ],
-    "notes": "Tock after first reset; clock demonstration; projected collapse",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-01",
+      "CL-02",
+      "CL-03",
+      "CL-83"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K02",
     "locations": [
       "LOC-CR-04",
       "LOC-OL-02",
-      "LOC-CR-05"
+      "LOC-CR-01"
     ],
-    "notes": "Public handbook; retired guard; chef",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-04",
+      "CL-05",
+      "CL-06",
+      "CL-73"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K03",
     "locations": [
       "LOC-MK-06",
       "LOC-OL-02",
-      "LOC-TE-02"
+      "LOC-TE-02",
+      "LOC-TR-03"
     ],
-    "notes": "Lottery records; former companion; temple",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-07",
+      "CL-08",
+      "CL-09",
+      "CL-91",
+      "CL-96"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K04",
     "locations": [
-      "LOC-AC-03",
-      "LOC-MK-02",
+      "LOC-MK-06",
       "LOC-TE-02",
-      "LOC-MK-06"
+      "LOC-MK-02",
+      "LOC-AC-01",
+      "LOC-OL-02"
     ],
-    "notes": "Research; observe ambush; Fortuna; bookmaker records",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-07",
+      "CL-09",
+      "CL-10",
+      "CL-11",
+      "CL-66"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K05",
     "locations": [
-      "LOC-SA-02",
+      "LOC-SA-01",
       "LOC-AC-07",
-      "LOC-SA-03"
+      "LOC-SA-02"
     ],
-    "notes": "Margaret; misplaced toy; feed records",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-12",
+      "CL-13",
+      "CL-14",
+      "CL-31"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K06",
     "locations": [
+      "LOC-AC-01",
       "LOC-TR-02",
-      "LOC-AC-03",
-      "LOC-OL-03"
+      "LOC-TR-06"
     ],
-    "notes": "Laundry accident; research; experiment",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-11",
+      "CL-15",
+      "CL-16"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K07",
     "locations": [
       "LOC-TE-02",
-      "LOC-OL-05",
-      "LOC-TE-04"
+      "LOC-AC-01",
+      "LOC-TE-04",
+      "LOC-MK-04",
+      "LOC-TR-03"
     ],
-    "notes": "Fortuna contract; chicken contract; charter",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-09",
+      "CL-11",
+      "CL-17",
+      "CL-18",
+      "CL-47",
+      "CL-59"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K08",
     "locations": [
+      "LOC-TE-04",
       "LOC-TE-07",
-      "LOC-AR-01",
-      "LOC-MK-08"
+      "LOC-MK-08",
+      "LOC-CR-04"
     ],
-    "notes": "Orders; clerk; observe Executioner",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-17",
+      "CL-19",
+      "CL-20",
+      "CL-84",
+      "CL-100"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K09",
     "locations": [
       "LOC-TE-05",
+      "LOC-OL-07",
       "LOC-TE-07",
-      "LOC-OL-07"
+      "LOC-TE-01"
     ],
-    "notes": "Trapped god; documents; prophecy",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-21",
+      "CL-22",
+      "CL-23",
+      "CL-81"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K10",
     "locations": [
-      "LOC-AR-02",
+      "LOC-TE-07",
       "LOC-TE-06",
-      "LOC-CI-03"
+      "LOC-AR-02",
+      "LOC-TE-04",
+      "LOC-AC-01",
+      "LOC-OL-04"
     ],
-    "notes": "Anchor plans; deity; observation",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-23",
+      "CL-24",
+      "CL-25",
+      "CL-28",
+      "CL-92",
+      "CL-98"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K11",
     "locations": [
-      "LOC-AC-04",
-      "LOC-TE-04",
-      "LOC-OL-07"
+      "LOC-TE-05",
+      "LOC-OL-07",
+      "LOC-TE-07",
+      "LOC-AR-02",
+      "LOC-TE-04"
     ],
-    "notes": "Mortimer sketches; temple records; manuscript",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-21",
+      "CL-22",
+      "CL-23",
+      "CL-25",
+      "CL-28"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K12",
     "locations": [
-      "LOC-AC-04",
-      "LOC-OL-04",
+      "LOC-OL-07",
       "LOC-TE-06",
-      "LOC-CI-05"
+      "LOC-AR-02",
+      "LOC-OL-04",
+      "LOC-AC-01"
     ],
-    "notes": "Blueprints; portrait; Vesper; failed finale",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-22",
+      "CL-24",
+      "CL-25",
+      "CL-26",
+      "CL-92",
+      "CL-99"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K13",
     "locations": [
-      "LOC-AC-03",
-      "LOC-TE-04",
       "LOC-TE-05",
-      "LOC-TR-05"
+      "LOC-TE-07",
+      "LOC-AR-02",
+      "LOC-TR-05",
+      "LOC-TE-04",
+      "LOC-OL-07"
     ],
-    "notes": "Experiments; records; god; cheese test",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-21",
+      "CL-23",
+      "CL-25",
+      "CL-27",
+      "CL-28",
+      "CL-85"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K14",
     "locations": [
+      "LOC-TE-04",
+      "LOC-MK-04",
+      "LOC-TE-07",
       "LOC-AR-01",
-      "LOC-OL-05",
-      "LOC-TE-04"
+      "LOC-OL-05"
     ],
-    "notes": "Clerk; chicken; appointment charter",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-17",
+      "CL-18",
+      "CL-29",
+      "CL-30",
+      "CL-63",
+      "CL-78"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K15",
     "locations": [
+      "LOC-IN-01",
       "LOC-OL-03",
-      "LOC-TR-06",
-      "LOC-IN-01"
+      "LOC-TR-02",
+      "LOC-TR-06"
     ],
-    "notes": "Clockmaker; planar boundary experiment; Tock",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-01",
+      "CL-02",
+      "CL-15",
+      "CL-16"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   },
   {
     "id": "K16",
     "locations": [
-      "LOC-SA-03",
+      "LOC-SA-02",
       "LOC-TE-04",
-      "LOC-SA-02"
+      "LOC-SA-01",
+      "LOC-SA-05"
     ],
-    "notes": "Caretaker history; ancient records; observation",
-    "status": "located sources; independent scene access proof Phase 3"
+    "sceneIds": [
+      "CL-14",
+      "CL-28",
+      "CL-31",
+      "CL-32",
+      "CL-86"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K17",
+    "locations": [
+      "LOC-AC-01",
+      "LOC-AC-02",
+      "LOC-AC-07",
+      "LOC-CR-04"
+    ],
+    "sceneIds": [
+      "CL-33",
+      "CL-34",
+      "CL-35",
+      "CL-93"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K18",
+    "locations": [
+      "LOC-OL-02",
+      "LOC-TE-02",
+      "LOC-MK-02",
+      "LOC-TR-03",
+      "LOC-MK-07"
+    ],
+    "sceneIds": [
+      "CL-08",
+      "CL-09",
+      "CL-10",
+      "CL-36",
+      "CL-91",
+      "CL-97"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K19",
+    "locations": [
+      "LOC-CR-04",
+      "LOC-CR-01",
+      "LOC-MK-08"
+    ],
+    "sceneIds": [
+      "CL-37",
+      "CL-38",
+      "CL-39"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K20",
+    "locations": [
+      "LOC-AC-01",
+      "LOC-AC-07",
+      "LOC-TE-03"
+    ],
+    "sceneIds": [
+      "CL-40",
+      "CL-41",
+      "CL-42"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K21",
+    "locations": [
+      "LOC-TE-04",
+      "LOC-TE-07",
+      "LOC-MK-08"
+    ],
+    "sceneIds": [
+      "CL-17",
+      "CL-19",
+      "CL-20",
+      "CL-39",
+      "CL-82",
+      "CL-84"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K22",
+    "locations": [
+      "LOC-TE-07",
+      "LOC-AR-01",
+      "LOC-TR-06"
+    ],
+    "sceneIds": [
+      "CL-29",
+      "CL-30",
+      "CL-43",
+      "CL-78"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K23",
+    "locations": [
+      "LOC-SA-01",
+      "LOC-SA-02",
+      "LOC-SA-05",
+      "LOC-SA-04",
+      "LOC-MK-01"
+    ],
+    "sceneIds": [
+      "CL-12",
+      "CL-14",
+      "CL-32",
+      "CL-44",
+      "CL-87",
+      "CL-94"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K24",
+    "locations": [
+      "LOC-IN-01",
+      "LOC-MK-07",
+      "LOC-TE-02"
+    ],
+    "sceneIds": [
+      "CL-45",
+      "CL-46",
+      "CL-47",
+      "CL-80"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K25",
+    "locations": [
+      "LOC-TE-07",
+      "LOC-TE-06",
+      "LOC-AR-05",
+      "LOC-OL-03"
+    ],
+    "sceneIds": [
+      "CL-29",
+      "CL-48",
+      "CL-49",
+      "CL-79"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K26",
+    "locations": [
+      "LOC-TE-05",
+      "LOC-TE-06",
+      "LOC-AR-02",
+      "LOC-OL-04",
+      "LOC-TE-04",
+      "LOC-OL-03",
+      "LOC-OL-07"
+    ],
+    "sceneIds": [
+      "CL-21",
+      "CL-24",
+      "CL-25",
+      "CL-26",
+      "CL-28",
+      "CL-50",
+      "CL-85"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K27",
+    "locations": [
+      "LOC-IN-01",
+      "LOC-OL-04",
+      "LOC-TE-06",
+      "LOC-TE-04",
+      "LOC-OL-03"
+    ],
+    "sceneIds": [
+      "CL-01",
+      "CL-03",
+      "CL-24",
+      "CL-28",
+      "CL-50",
+      "CL-83"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "K28",
+    "locations": [
+      "LOC-OL-02",
+      "LOC-TE-03",
+      "LOC-TE-04",
+      "LOC-TR-03"
+    ],
+    "sceneIds": [
+      "CL-51",
+      "CL-52",
+      "CL-53",
+      "CL-95"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O01",
+    "locations": [
+      "LOC-IN-05"
+    ],
+    "sceneIds": [
+      "CL-54"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O02",
+    "locations": [
+      "LOC-TR-02"
+    ],
+    "sceneIds": [
+      "CL-15",
+      "CL-77"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O03",
+    "locations": [
+      "LOC-OL-02"
+    ],
+    "sceneIds": [
+      "CL-05",
+      "CL-88"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O04",
+    "locations": [
+      "LOC-AC-07",
+      "LOC-SA-01"
+    ],
+    "sceneIds": [
+      "CL-13",
+      "CL-31",
+      "CL-74"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O05",
+    "locations": [
+      "LOC-TR-06"
+    ],
+    "sceneIds": [
+      "CL-16",
+      "CL-43"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O06",
+    "locations": [
+      "LOC-AR-05"
+    ],
+    "sceneIds": [
+      "CL-49"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O07",
+    "locations": [
+      "LOC-TE-07"
+    ],
+    "sceneIds": [
+      "CL-19",
+      "CL-29",
+      "CL-78"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O08",
+    "locations": [
+      "LOC-AR-05"
+    ],
+    "sceneIds": [
+      "CL-49"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O09",
+    "locations": [
+      "LOC-CR-04",
+      "LOC-CR-01",
+      "LOC-OL-02"
+    ],
+    "sceneIds": [
+      "CL-37",
+      "CL-38",
+      "CL-88"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O10",
+    "locations": [
+      "LOC-OL-05"
+    ],
+    "sceneIds": [
+      "CL-63"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O11",
+    "locations": [
+      "LOC-IN-04"
+    ],
+    "sceneIds": [
+      "CL-55"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O12",
+    "locations": [
+      "LOC-IN-01"
+    ],
+    "sceneIds": [
+      "CL-45",
+      "CL-80"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O13",
+    "locations": [
+      "LOC-IN-03"
+    ],
+    "sceneIds": [
+      "CL-56"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O14",
+    "locations": [
+      "LOC-MK-03"
+    ],
+    "sceneIds": [
+      "CL-57"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O15",
+    "locations": [
+      "LOC-MK-05"
+    ],
+    "sceneIds": [
+      "CL-58"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O16",
+    "locations": [
+      "LOC-TR-03"
+    ],
+    "sceneIds": [
+      "CL-59"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O17",
+    "locations": [
+      "LOC-CR-04"
+    ],
+    "sceneIds": [
+      "CL-60"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O18",
+    "locations": [
+      "LOC-OL-02"
+    ],
+    "sceneIds": [
+      "CL-08",
+      "CL-51"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O19",
+    "locations": [
+      "LOC-AR-01"
+    ],
+    "sceneIds": [
+      "CL-30"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O20",
+    "locations": [
+      "LOC-AR-01"
+    ],
+    "sceneIds": [
+      "CL-30",
+      "CL-76"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O21",
+    "locations": [
+      "LOC-TE-03"
+    ],
+    "sceneIds": [
+      "CL-42",
+      "CL-71"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O22",
+    "locations": [
+      "LOC-OL-03"
+    ],
+    "sceneIds": [
+      "CL-02",
+      "CL-50",
+      "CL-72"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O23",
+    "locations": [
+      "LOC-MK-06"
+    ],
+    "sceneIds": [
+      "CL-07"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O24",
+    "locations": [
+      "LOC-MK-04"
+    ],
+    "sceneIds": [
+      "CL-61"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O25",
+    "locations": [
+      "LOC-MK-07"
+    ],
+    "sceneIds": [
+      "CL-46",
+      "CL-75"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O26",
+    "locations": [
+      "LOC-AC-07"
+    ],
+    "sceneIds": [
+      "CL-13",
+      "CL-35",
+      "CL-89"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O27",
+    "locations": [
+      "LOC-TR-04"
+    ],
+    "sceneIds": [
+      "CL-62"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O28",
+    "locations": [
+      "LOC-TR-04"
+    ],
+    "sceneIds": [
+      "CL-62"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O29",
+    "locations": [
+      "LOC-TR-02"
+    ],
+    "sceneIds": [
+      "CL-15",
+      "CL-77"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O30",
+    "locations": [
+      "LOC-AR-05"
+    ],
+    "sceneIds": [
+      "CL-49"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O31",
+    "locations": [
+      "LOC-AC-07"
+    ],
+    "sceneIds": [
+      "CL-13",
+      "CL-35",
+      "CL-89"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O32",
+    "locations": [
+      "LOC-MK-05"
+    ],
+    "sceneIds": [
+      "CL-58",
+      "CL-90"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O33",
+    "locations": [
+      "LOC-OL-05"
+    ],
+    "sceneIds": [
+      "CL-63"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O34",
+    "locations": [
+      "LOC-CR-04"
+    ],
+    "sceneIds": [
+      "CL-04",
+      "CL-37"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O35",
+    "locations": [
+      "LOC-CR-04"
+    ],
+    "sceneIds": [
+      "CL-60"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O36",
+    "locations": [
+      "LOC-OL-02"
+    ],
+    "sceneIds": [
+      "CL-08"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O37",
+    "locations": [
+      "LOC-AC-01"
+    ],
+    "sceneIds": [
+      "CL-64"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O38",
+    "locations": [
+      "LOC-MK-07"
+    ],
+    "sceneIds": [
+      "CL-46",
+      "CL-75"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O39",
+    "locations": [
+      "LOC-MK-04"
+    ],
+    "sceneIds": [
+      "CL-61"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O40",
+    "locations": [
+      "LOC-AC-01",
+      "LOC-AC-07"
+    ],
+    "sceneIds": [
+      "CL-64",
+      "CL-89"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O41",
+    "locations": [
+      "LOC-MK-05"
+    ],
+    "sceneIds": [
+      "CL-58",
+      "CL-90"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O42",
+    "locations": [
+      "LOC-TR-02"
+    ],
+    "sceneIds": [
+      "CL-15",
+      "CL-77"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O43",
+    "locations": [
+      "LOC-MK-06"
+    ],
+    "sceneIds": [
+      "CL-65"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O44",
+    "locations": [
+      "LOC-MK-02",
+      "LOC-OL-02"
+    ],
+    "sceneIds": [
+      "CL-10",
+      "CL-66"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O45",
+    "locations": [
+      "LOC-CR-01"
+    ],
+    "sceneIds": [
+      "CL-67"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O46",
+    "locations": [
+      "LOC-CR-04"
+    ],
+    "sceneIds": [
+      "CL-68"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O47",
+    "locations": [
+      "LOC-AR-01"
+    ],
+    "sceneIds": [
+      "CL-69"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O48",
+    "locations": [
+      "LOC-TR-05",
+      "LOC-MK-05"
+    ],
+    "sceneIds": [
+      "CL-27",
+      "CL-70",
+      "CL-90"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O49",
+    "locations": [
+      "LOC-OL-07"
+    ],
+    "sceneIds": [
+      "CL-22"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O50",
+    "locations": [
+      "LOC-AC-07"
+    ],
+    "sceneIds": [
+      "CL-13",
+      "CL-74"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O51",
+    "locations": [
+      "LOC-AC-07"
+    ],
+    "sceneIds": [
+      "CL-41"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O52",
+    "locations": [
+      "LOC-AR-01",
+      "LOC-TR-06"
+    ],
+    "sceneIds": [
+      "CL-30",
+      "CL-43",
+      "CL-69"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O53",
+    "locations": [
+      "LOC-CR-04",
+      "LOC-CR-01"
+    ],
+    "sceneIds": [
+      "CL-04",
+      "CL-06",
+      "CL-73"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O54",
+    "locations": [
+      "LOC-AC-01"
+    ],
+    "sceneIds": [
+      "CL-11",
+      "CL-33"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O55",
+    "locations": [
+      "LOC-OL-04"
+    ],
+    "sceneIds": [
+      "CL-03",
+      "CL-26"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
+  },
+  {
+    "id": "O56",
+    "locations": [
+      "LOC-MK-04",
+      "LOC-OL-05"
+    ],
+    "sceneIds": [
+      "CL-18",
+      "CL-63"
+    ],
+    "status": "baseline static checks; dynamic playtest pending"
   }
 ]
