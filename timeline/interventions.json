@@ -38,7 +38,7 @@
       "EVT-29",
       "EVT-35"
     ],
-    "method": "Guard prize until valid contest or duty, suppression or containment; update location/guard state."
+    "method": "Actual reassignment or objective access; track prize holder and Larry location, clear on restored guard duty. Coin suppression alone does not set diversion. See ENC-02."
   },
   {
     "id": "I-04",
@@ -134,7 +134,7 @@
       "EVT-47",
       "EVT-49"
     ],
-    "method": "Authenticated order; Reginald moves to CR-05 for 30 minutes, deputy covers."
+    "method": "Authenticated 472-B order; deputy handoff 10 min unless already present; travel 15 min to CR-05, inspection 30 min, return 15 min; clear flag on actual return. Service pass does not authorize treasury. See ENC-01."
   },
   {
     "id": "I-11",

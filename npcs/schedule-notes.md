@@ -8,3 +8,5 @@ Travel departure is calculated backward from next arrival by shortest legal rout
 - Executioner activation at 12:00 means departure from embassy then arrival at MK-08 by 12:25, not teleportation. If no accepted hero title or immunity applies, it does not target protected PCs. Rewritten orders take precedence.
 - A scheduled event listing an NPC at another place is a cue to check actual presence, not forced relocation. If absent, leave environmental/document clues or reschedule a personal interaction. 
 Detailed dialogue, creature statistics, alternate NPC paths and exact scene costs remain encounter/quest development.
+
+Phase 4A: actual inspection overrides Reginald's baseline lunch; deputy maintains coverage through his return. Larry's diversion suppresses baseline ambush, not ordinary movement. See ../timeline/benchmark-overrides.md.
