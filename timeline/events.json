@@ -361,15 +361,17 @@
     "description": "First failed ambush",
     "guard": {
       "all": [],
-      "none": []
+      "none": [
+        "larry-diverted"
+      ]
     },
     "onTrue": {
-      "outcome": "Larry drops sword; existing sign deflects projectile; witnesses can inspect scene.",
+      "outcome": "If Larry and Nils actually present, apply ENC-02 H1 if available, otherwise real eligible branch or ordinary outcome; record damaged sign.",
       "set": [],
       "clear": []
     },
     "onFalse": {
-      "outcome": "Skip; retain current state.",
+      "outcome": "Skip baseline ambush; resolve only if Nils actually catches Larry elsewhere.",
       "set": [],
       "clear": []
     }
@@ -525,15 +527,17 @@
     "description": "Second failed ambush",
     "guard": {
       "all": [],
-      "none": []
+      "none": [
+        "larry-diverted"
+      ]
     },
     "onTrue": {
-      "outcome": "Poisoned drink exchange narrowly misses Larry; observation reveals bounded causes.",
+      "outcome": "If both actually present, apply ENC-02 H8 only with real cups/poison; otherwise ordinary outcome. Record actual traces.",
       "set": [],
       "clear": []
     },
     "onFalse": {
-      "outcome": "Skip; retain current state.",
+      "outcome": "Skip baseline ambush; resolve only if Nils actually catches Larry elsewhere.",
       "set": [],
       "clear": []
     }
@@ -930,7 +934,9 @@
     "description": "Lunch handover",
     "guard": {
       "all": [],
-      "none": []
+      "none": [
+        "reginald-inspection"
+      ]
     },
     "onTrue": {
       "outcome": "Deputy replaces Reginald; normal authorization still required.",
@@ -938,7 +944,7 @@
       "clear": []
     },
     "onFalse": {
-      "outcome": "Skip; retain current state.",
+      "outcome": "Inspection overrides personal lunch schedule; maintain deputy coverage until actual return.",
       "set": [],
       "clear": []
     }
@@ -977,7 +983,9 @@
     "description": "Guard returns",
     "guard": {
       "all": [],
-      "none": []
+      "none": [
+        "reginald-inspection"
+      ]
     },
     "onTrue": {
       "outcome": "Reginald resumes unless inspection or transfer supersedes schedule.",
@@ -985,7 +993,7 @@
       "clear": []
     },
     "onFalse": {
-      "outcome": "Skip; retain current state.",
+      "outcome": "Inspection overrides personal lunch schedule; maintain deputy coverage until actual return.",
       "set": [],
       "clear": []
     }

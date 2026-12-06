@@ -15,3 +15,7 @@ Normative design decisions; not playtested. All standard rules not listed remain
 | EX-11 | Item-specific action/attunement/slot exceptions | artifact interactions |
 | EX-12 | Time Stop consumes campaign deadline | spell interactions |
 No legacy rules fallback. New exception requires ID, triggering rule, effect, scope, known counters, discovery/telegraph, reset behavior, tests and cross-references. Resolve conflicting drafts in favor of these normative Phase 1 rules; encounter-specific numbers remain provisional.
+
+## Benchmark encounter clarifications
+EX-13 (ENC-01): custom armor AC30 and immunity to forced movement/Prone while active; ordinary antimagic suppresses enchanted traits, leaves physical plate AC18. Personal Magic Resistance/LR remain; voluntary separate duel is not a mid-fight HP reset. Discovery via K02 and direct inspection; reset restores morning harness. See R01–R08.
+EX-05 implementation (ENC-02): predeclared causal inventory and actual availability govern divine probability; once-per-turn Failing Upward, no double incident, no damage without plausible cause. See L01–L15.

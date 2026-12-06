@@ -1,0 +1,13 @@
+{
+  "status": "static cross-reference validation executed; tabletop pending",
+  "errors": [],
+  "checked": [
+    "clue IDs",
+    "location IDs",
+    "event guard flags",
+    "intervention event IDs"
+  ],
+  "encounters": 2,
+  "incidentRows": 10,
+  "solutionFamilies": 13
+}

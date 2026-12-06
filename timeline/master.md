@@ -71,3 +71,6 @@ Canonical event data: [events.json](events.json), [interventions.json](intervent
 | 18:30 | EVT-67 | LOC-CI-05 | Extended deadline | Reset under TL-02 unless victory completed. |
 ## Conditional events
 See [conditional-events.md](conditional-events.md) for intervention rules and dependencies. Do not assume all guards model every physical consequence; actor presence, acquired items and actual player actions also matter. Full event simulation and scene playtest pending.
+
+
+Phase 4A: [benchmark overrides](benchmark-overrides.md) govern I-03/I-10 and EVT-29/35/47/49; baseline summaries above remain conditional.
