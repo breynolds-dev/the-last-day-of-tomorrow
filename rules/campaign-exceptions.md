@@ -22,3 +22,6 @@ EX-05 implementation (ENC-02): predeclared causal inventory and actual availabil
 
 
 EX-14 (ENC-03): Magical Appetite replaces Reflective Carapace for Magic Missile/ranged attack spells only, heals once per casting; trained cue and fireworks are behavior, not condition overrides. EX-15 (ENC-04): custom treasury audit lair actions, ordinary antimagic, exemption ends audit not normal attacks. EX-16 (ENC-05): six external restoration contingencies, no resource or gear refresh; actual death triggers, actual device state governs. See batch 2 acceptance cases.
+
+
+EX-17 (ENC-06): authenticated mandate and local divine restoration charter, individual title/immunity eligibility; ordinary antimagic does not erase law. EX-18 (ENC-07): scoped library jurisdiction, custom Counterspell and Parchment. EX-19 (ENC-08): independent Life/Form/Power/Rule anchors; explicit damage/instant execution distinctions, pending return and actual physical repair. Source and energy remain separate; Phase6 ledger pending. See celestial acceptance cases.

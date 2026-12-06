@@ -12,3 +12,5 @@ Detailed dialogue, creature statistics, alternate NPC paths and exact scene cost
 Phase 4A: actual inspection overrides Reginald's baseline lunch; deputy maintains coverage through his return. Larry's diversion suppresses baseline ambush, not ordinary movement. See ../timeline/benchmark-overrides.md.
 
 Phase 4A batch 2: Kevin actual calm/death/location overrides escape; Mortimer restored at actual device, not scheduled office; Aurelius appointments require presence. See ../timeline/batch2-overrides.md.
+
+Phase 4A celestial batch: Executioner local restoration returns to embassy alcove, actual travel resumes; Archivist respects scoped permissions; Malachar death/absence cancels personal speech but not independent apparatus. See ../timeline/celestial-overrides.md.

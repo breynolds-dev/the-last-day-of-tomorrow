@@ -77,3 +77,6 @@ Phase 4A: [benchmark overrides](benchmark-overrides.md) govern I-03/I-10 and EVT
 
 
 Phase 4A batch 2: [overrides](batch2-overrides.md) clarify EVT-03/07/28/34 and actual state.
+
+
+Phase 4A celestial batch: [overrides](celestial-overrides.md) clarify EVT-08/10/13/61/62 and individual eligibility.

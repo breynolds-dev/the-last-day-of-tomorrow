@@ -1,5 +1,5 @@
 # Development roadmap
-Status: Phase 3 investigation network designed; static references and individual route windows checked; not playtested.
+Status: Phase 4A major encounter design complete; static references checked; not playtested.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
@@ -8,7 +8,7 @@ Status: Phase 3 investigation network designed; static references and individual
 | F04 Knowledge matrix | F02,F03 | every critical fact has 3+ independent reachable sources | design complete; static checks passed; dynamic playtest pending |
 | F05 SRD validation | none | verify 2024 endpoints, creature XP, spells, item rules, attribution | partial: pinned data and indexes available; official record audit pending |
 | F06 Districts | F03,F04 | travel times, locations, NPC schedules and entrances | design complete; scene feasibility pending |
-| F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 5/8 major encounters designed; playtest pending |
+| F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8/8 major encounters designed; conventional combat and playtest pending |
 | F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | pending |
 | F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | pending |
 | F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | pending |
@@ -38,3 +38,6 @@ ENC-01 Reginald and ENC-02 Larry complete at playable design level; remaining si
 
 ## Phase 4A — batch 2
 ENC-03 Kevin, ENC-04 Aurelius, ENC-05 Mortimer designed; custom CR and playtest pending. Pinned upstream records retrieved for all three; official trait audit still pending. Timeline guards and intervention semantics clarified. Next: Executioner, Archivist, Malachar. Finale energy capacity intentionally deferred to Phase 6.
+
+## Phase 4A — celestial batch
+ENC-06 Executioner, ENC-07 Archivist, ENC-08 Malachar designed. All eight major encounters have custom mechanics, alternative solutions and mastery. Official Solar/Sphinx trait audit and balance pending. Anchor mechanics specified; Phase6 numeric catastrophe ledger and ending scripts remain open. Next Phase4B artifacts (36 existing placements), then Phase4C conventional combat.
