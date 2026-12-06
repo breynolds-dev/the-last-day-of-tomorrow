@@ -1,0 +1,7 @@
+# Divine laws (draft homebrew)
+- Temporal Supremacy: ordinary magic cannot leave the reset boundary or cancel its foundational mechanism. Planar destinations involved in the campaign are inside it. Teleportation otherwise works normally.
+- Conservation of Possibility: Larry's luck can select plausible physical or magical outcomes, never create an object or cause from nothing, change history, or bypass a truly closed set of outcomes. Protects his survival and immediate intentions, not his employer's objectives.
+- Divine Independence: explicit divine blessings and laws are campaign exceptions to ordinary antimagic. Do not assume every magical effect is divine. Standard spells and items follow 2024 rules.
+- Conservation of Divinity: stored divine energy must be redirected, dispersed, contained or consumed; killing the operator does not erase it.
+- Unique Artifacts: no duplication of temporal artifacts or their active benefits, no recursive charge/duration refresh. Wish cannot directly cancel the loop; other legitimate uses retain normal costs and consequences.
+Declare relevant limitations before a player spends resources. Document every exception; reward unexpected consistent solutions. Divine status is a custom designation, not synonymous with Celestial creature type.

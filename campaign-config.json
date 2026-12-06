@@ -1,0 +1,37 @@
+{
+  "id": "the-last-day-of-tomorrow",
+  "status": "draft",
+  "ruleset": {
+    "edition": "dnd-2024",
+    "srdVersion": "5.2.1",
+    "apiBaseUrl": "https://www.dnd5eapi.co/api/2024",
+    "allowLegacyContent": false,
+    "apiVerified": false
+  },
+  "party": {
+    "recommendedSize": 4,
+    "minimumSize": 3,
+    "maximumSize": 6,
+    "startingLevel": 11,
+    "maximumPermanentLevel": 13,
+    "temporaryLevel": 20
+  },
+  "loop": {
+    "start": "06:00",
+    "end": "18:00",
+    "durationMinutes": 720,
+    "resetOnPartyDeath": true,
+    "voluntaryReset": true,
+    "retain": [
+      "knowledge",
+      "mastery",
+      "temporalGifts",
+      "permanentLevels",
+      "checkpointRecipes"
+    ]
+  },
+  "sessions": {
+    "min": 6,
+    "max": 8
+  }
+}

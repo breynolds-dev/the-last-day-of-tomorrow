@@ -1,0 +1,2 @@
+# Festival (draft)
+Hero ceremony and feast, Grand Melee, archery (Larry), cooking (sandwich), fortune teller, familiar competition (Cluckington), exotic pet exhibition (Kevin), lottery, wizard demonstrations (elixir), antiquities auction, strength contest, puzzle box, amateur adventuring league, temple bazaar, children's carnival (duck). Each needs a time window, mundane reward, optional useful discovery, and replay cost.

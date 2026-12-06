@@ -1,0 +1,2 @@
+# NPC roster (draft)
+Tock (second chances), Malachar (ambition), Brenda (innkeeper), Reginald (guardian), Lucky Larry (fortunate fool), Margaret (Kevin's caretaker), Aurelius (dragon auditor), Mortimer (wizard), Gerald (retired adventurer), Sir Cluckington (actual chicken, legally Grand Archmage), Bernard (false prophet), Fortuna (luck), Mortis (death), Justicar (law), Aletheia (knowledge), Vesper (twilight), celestial clerk 47. Expand into individual records with schedule, motivations, knowledge, dialogue and stat reference.

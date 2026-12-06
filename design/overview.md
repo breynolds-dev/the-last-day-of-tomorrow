@@ -1,0 +1,12 @@
+# Campaign design (draft)
+Everwick's Festival of Divine Appreciation honors the party with medals, a statue and breakfast. Malachar, minor God of Ambition, intends to concentrate the pantheon's power in the Hourglass of Eternity, originally designed to redistribute it. He mistakenly believes reality can withstand his ascension. Tock, God of Second Chances, activates an emergency reset and chooses the heroes because their names are on a banner. He is sarcastic but genuinely cares. The city dies at sunset; the heroes remember.
+## Tone
+Morning: burnt toast, wizard chicken, falling cabbages, festivities. Afternoon: independent shadows, weeping statues, fallen gods. Sunset: real catastrophe. Comedy never makes victims disposable. Tock occasionally drops the jokes. Victory morning: perfectly cooked toast, then Sir Cluckington steals it.
+## Arc
+1. A Wonderful Day to Die: festival, impossible danger, first reset.
+2. The Unluckiest Heroes Alive: Larry, Reginald, early artifacts and false leads.
+3. Everything Is Probably Fine: academy, Kevin, treasury, hidden routes.
+4. The Gods Must Be Incompetent: fallen gods, contracts and divine energy.
+5. How Not to Kill a God: celestial fortress; killing Malachar is insufficient.
+6. The Perfectly Normal Apocalypse: optimized heist, save the city, see tomorrow.
+Flexible pacing across 6–8 sessions. No mandatory linear quest sequence. Ordinary encounters show the heroes are competent; puzzle encounters reward observation over force. Final victory requires stopping energy accumulation and safely handling stored energy, not necessarily killing Malachar.

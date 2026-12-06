@@ -1,0 +1,2 @@
+# Creature records
+Use edition-pinned SRD base references and explicit overrides, not copied proprietary stat blocks. Kevin: Tarrasque, replace Reflective Carapace with magical appetite; add Good Boy, fireworks behavior, cosmic appetite. Mortimer: Archmage plus six external once-per-loop resurrection mechanisms. Executioner: Solar with authenticated orders. Reginald: custom armored humanoid, provisional AC 30/HP 285. Malachar: custom deity, provisional AC 24/HP 450. All numerical values require verification/playtest. See encounters.

@@ -1,0 +1,2 @@
+# Playtest plan
+Pending: verify 2024 baseline records; test four level 11 characters and different party compositions; individual death/echo/resurrection; checkpoint resource conservation; Larry with Graze, rerolls, Wall of Force and impossible outcomes; artifact attunement, Wish/Simulacrum duplication, Bell+Sword, energy resolution; reachability of every critical clue without mandatory checks; final optimized route within 720 minutes. Record expected and actual results and revision decisions.

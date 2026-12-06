@@ -1,0 +1,2 @@
+# Attribution and licensing
+This scaffold is original campaign design, not a redistribution of the supplied commercial adventure. The intended standard rules source is SRD 5.2.1 (CC BY 4.0). Before importing SRD text, include the exact required attribution notice from the official SRD and identify modifications. No license for original campaign material has been selected by the owner; do not assume one. Do not commit third-party PDFs or proprietary sourcebook content.
