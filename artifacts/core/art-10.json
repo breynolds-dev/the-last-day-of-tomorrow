@@ -1,0 +1,41 @@
+{
+  "id": "ART-10",
+  "name": "Sandwich of Absolute Invulnerability",
+  "type": "Potion-equivalent consumable",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Bonus Action eat entire sandwich",
+  "range": "Self",
+  "targets": "Eater",
+  "duration": "1 minute",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magical benefit suppressed in antimagic; timer continues.",
+  "effect": "Immune to all damage types for duration. Damage becomes zero; no damage-triggered Concentration save from zero damage. Conditions, forced movement, grapples, restraint, exhaustion, non-damage effects and actual death effects without damage still function. Damage immunity is not divine status or designated execution protection; Sword and Slaying Bow death effects may still apply, Death Ward if present.",
+  "limits": "Cannot share partial bites, preserve multiple doses, stack duration, avoid starvation indefinitely or negate temporal collapse. No recovery of HP or resources. Actual damage immunity does not protect possessions/others unless effect explicitly targets wearer only. When expires no retroactive damage.",
+  "acquisition": "LOC-MK-05: Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Before12:00 unless actual acquisition; EVT-48 consumes unclaimed sandwich. One actual item; mundane sandwich for Larry separate (1 sp).",
+  "clues": [
+    "CL-58"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-02",
+    "ENC-03",
+    "ENC-04",
+    "ENC-05",
+    "ENC-06",
+    "ENC-07",
+    "ENC-08"
+  ],
+  "flavor": "A surprisingly ordinary sandwich. The toothpick reads 'Best before the end of the universe.'",
+  "tests": [
+    "All damage zero; conditions still apply.",
+    "Instant death from Sword or failed Slaying Bow at≤100 HP still possible.",
+    "No mandatory save for zero damage concentration.",
+    "No duplication by dividing sandwich.",
+    "No immunity to foundational reset."
+  ],
+  "reset": "TL-01 restores one original instance, initial location, unused charge/consumable and morning character state; no duplicate or refresh via rest, copy or transfer.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

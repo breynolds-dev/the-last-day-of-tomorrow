@@ -1,0 +1,34 @@
+{
+  "id": "ART-06",
+  "name": "Chair of Unwarranted Importance",
+  "type": "Wondrous item (Large chair, fixed installation)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action while seated; declare one absurd official title",
+  "range": "Self",
+  "targets": "One time-bound PC seated in chair",
+  "duration": "1 hour from activation",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Activation requires legal Magic action; divine status and transformation persist in antimagic.",
+  "effect": "Grants deity tag, AC28 (base AC, no additive armor stacking; shield and ordinary situational modifiers allowed), 400 maximum HP and sets current HP400 once. Fly speed60 hover; retain class statistics and normal actions. Can leave chair; status persists for hour, no remote control of chair. Divine attacker bypasses Malachar Form damage immunity, not instant execution protection; Duck cannot target recipient. Divine status grants no automatic legal jurisdiction, spell list or energy capacity.",
+  "limits": "One recipient per loop. No slot/feature refill or condition removal. Record preactivation max/current HP; when duration ends or permanent victory completes, restore underlying max HP (including actual Crown state), current HP capped at underlying max, no additional healing. If already dead, expiration does not revive. Crown during Chair can refresh ordinary class resources but does not replace Chair max HP or reset Chair HP400; use underlying level20 sheet, AC28 remains. No reactivation, transfer or copy. Chair cannot be moved by ordinary lifting; bolted to floor, physically removable with actual tools/time but activation only at original installed location, a telegraphed artifact constraint.",
+  "acquisition": "LOC-AR-04: visitor permit via ENC-07, travel to waiting room, ask clerk for authorized seating (5 min, routine); read title placard (1 min), sit and activate. No restricted collection requirement. Wait for desired timing, hour begins at activation, not permit.",
+  "clues": [
+    "CL-30"
+  ],
+  "encounters": [
+    "ENC-08"
+  ],
+  "flavor": "A disproportionately ornate office chair with a plaque: 'Acting Deputy Interim Supreme Authority.'",
+  "tests": [
+    "Status persists after standing up for remainder of hour.",
+    "Deity tag bypasses Form damage immunity but not Sword execution protection.",
+    "Duck cannot target seated recipient during hour.",
+    "Crown cannot refill Chair HP; expiration caps current HP.",
+    "Second PC cannot activate."
+  ],
+  "reset": "TL-01 restores one original instance, initial location, unused charge/consumable and morning character state; no duplicate or refresh via rest, copy or transfer.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

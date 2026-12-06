@@ -1,0 +1,35 @@
+{
+  "id": "ART-02",
+  "name": "Crown of Temporary Competence",
+  "type": "Wondrous item",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "Immediate special attunement; one free slot required; reserved until reset",
+  "activation": "Magic action while wearing; sincerely admit ignorance",
+  "range": "Self",
+  "targets": "One eligible time-bound PC per loop",
+  "duration": "Until reset or permanent victory expiration rule below",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Transformation explicitly divine and persists in antimagic; activation requires legal Magic action.",
+  "effect": "Activate approved level20 version of same PC. Before play prepare sheet preserving species, background, existing levels and permanent choices; add class levels and eligible features/feats through20 using 2024 rules, no retroactive rebuild. Set HP, Hit Point Dice, spell slots and class uses to maxima on first activation only; existing conditions, exhaustion, ongoing spells, spent Gifts, artifact uses and item charges remain. Character may prepare legal spells on approved sheet at activation; no later free re-preparation. No equipment granted.",
+  "limits": "One recipient ever per loop, removal/transfer does not end or repeat transformation, attunement slot stays reserved, no copy inherits benefits. New permanent levels apply next reset; no temporary level converted to permanent. At permanent victory transformation expires after safe completion of current action (provisional new ruling): return to permanent sheet, current HP capped at permanent max, retain spent ordinary resources by subtracting actual uses from baseline pools to minimum0; no healing, new long rest or free recharge. If still concentrating on legal ongoing spell, ordinary duration continues.",
+  "acquisition": "LOC-CR-03: lawful audit resolution ENC-04 A1/A2/A3 or actual equivalent, inspect defective shelf (5 min), request release (5 min, no check with signed clearance); theft possible, not automatic lawful clearance. Activation costs action separately.",
+  "clues": [
+    "CL-60"
+  ],
+  "encounters": [
+    "ENC-04",
+    "ENC-08"
+  ],
+  "flavor": "An impressive golden crown engraved with 'Management Experience Not Required.'",
+  "tests": [
+    "Full slots at first activation; second recipient cannot activate.",
+    "Removing crown preserves transformation and reserved slot.",
+    "Simulacrum uses underlying permanent statistics; no copied temporary benefit.",
+    "Existing exhaustion and spent artifact charges remain.",
+    "Victory ends transformation without granting recovery."
+  ],
+  "reset": "TL-01 restores one original instance, initial location, unused charge/consumable and morning character state; no duplicate or refresh via rest, copy or transfer.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

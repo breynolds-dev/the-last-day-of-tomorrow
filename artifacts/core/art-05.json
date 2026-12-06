@@ -1,0 +1,39 @@
+{
+  "id": "ART-05",
+  "name": "Duck of Unreasonable Authority",
+  "type": "Wondrous item",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action squeeze and speak command of at most25 words",
+  "range": "60 ft from user",
+  "targets": "One creature that hears user and lacks deity tag",
+  "duration": "Up to1 minute; ends on completion or impossibility",
+  "charges": 1,
+  "concentration": false,
+  "save": "None; not Charmed",
+  "antimagic": "Activation requires legal Magic action; existing divine command persists in antimagic.",
+  "effect": "Target understands intent regardless of shared language and voluntarily performs physically possible command using its normal movement/actions/reactions only when available. No extra turns or action grants. It may choose method consistent with command. No mandatory save or repeat save. Can order stand aside, open accessible lock, hand over item, sit, release prey, or stop pursuing temporarily.",
+  "limits": "Cannot compel impossible task, invent credentials, override foundational laws, create permanent authority, force a deity, transfer artifact benefit or create extra action. An actual action must still occur; target's incapacitation may prevent completion. Command scope assessed before activation; invalid target or clearly impossible command does not consume charge, accepted activation consumes even if later interrupted. Ordinary self-defense consequences apply after completion.",
+  "acquisition": "LOC-MK-03: from07:00 choose carnival ring-toss (5 min, three DC12 Dex checks, two successes win; 1 sp attempt), purchase outright 10 gp (5 min), or trade equivalent prize with owner's consent (5 min). No mandatory check; actual item one instance, no duplicate after claimed. If known purchase path deterministic.",
+  "clues": [
+    "CL-57"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-03",
+    "ENC-04",
+    "ENC-05",
+    "ENC-06",
+    "ENC-07"
+  ],
+  "flavor": "An ordinary yellow rubber duck. Its squeak sounds suspiciously like a royal proclamation.",
+  "tests": [
+    "Command ≤25 words, hearing non-deity, no save.",
+    "Celestial creature is not automatically deity.",
+    "Reginald steps aside but door/deputy still exist.",
+    "Kevin sits without permanent recruitment.",
+    "Executioner resumes eligible pursuit when temporary order ends."
+  ],
+  "reset": "TL-01 restores one original instance, initial location, unused charge/consumable and morning character state; no duplicate or refresh via rest, copy or transfer.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

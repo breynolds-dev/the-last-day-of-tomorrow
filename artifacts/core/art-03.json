@@ -1,0 +1,38 @@
+{
+  "id": "ART-03",
+  "name": "Elixir of Arcane Bankruptcy",
+  "type": "Potion",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None; Spellcasting or Pact Magic feature required",
+  "activation": "Bonus Action drink; choose one class spell list for which drinker has Spellcasting/Pact Magic",
+  "range": "Self",
+  "targets": "Drinker",
+  "duration": "20 minutes (200 rounds)",
+  "charges": 1,
+  "concentration": false,
+  "save": "None for activation; spells retain own saves",
+  "antimagic": "Ordinary magical effect; suppressed in antimagic, timer continues. Already active spell effects follow their own rules.",
+  "effect": "During duration cast level1–9 spells on chosen class list without prepared/known requirement, slots or Material components; choose legal spell level up to9, normal casting time, Verbal/Somatic components, range, targets, attack/save using chosen class spellcasting ability. No access to other class lists merely via multiclass. May maintain two Concentration spells; separate Constitution saves for each on damage, failure ends respective spell, Incapacitated/death ends both. Starting third choose one existing concentration to end before casting; at expiry choose one remaining to retain. Slotless casting does not spend spell slots; normal action economy and spell restrictions remain.",
+  "limits": "Cantrips not granted by elixir; existing cantrips normal. Spell must complete before expiry to receive benefit; longer casting follows normal concentration and component rules, no partial free spell if expires. Wish stress/restrictions normal, no bypass of foundational rules; expensive components waived as explicit exception, actual created effects/resources reset. No copied benefit, duration extension or recursive recharge.",
+  "acquisition": "LOC-AC-02: obtain permission/access, retrieve bottle 5 min per ENC-05 before07:15 or after completed cutoff I-01. EVT-03 destroys unclaimed bottle at bench only; physical custody matters. Known cutoff and acquisition separate. One bottle consumed.",
+  "clues": [
+    "CL-33",
+    "CL-34",
+    "CL-35",
+    "CL-93"
+  ],
+  "encounters": [
+    "ENC-05",
+    "ENC-08"
+  ],
+  "flavor": "A bubbling purple liquid with a label: 'Unlimited magic. Limited liability.'",
+  "tests": [
+    "Chosen class list only; level9 permitted even at level11.",
+    "Two concentration saves resolve separately; third requires ending one.",
+    "Expiry retains one concentration, not both.",
+    "Counterspell and Wish restrictions remain; no material costs during eligible cast.",
+    "Accident destroys unclaimed bottle, not automatically held bottle."
+  ],
+  "reset": "TL-01 restores one original instance, initial location, unused charge/consumable and morning character state; no duplicate or refresh via rest, copy or transfer.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "static reference and required-field checks executed; no tabletop tests executed",
+  "errors": [],
+  "items": 11,
+  "itemTests": 54,
+  "crossItemCases": 6,
+  "checks": [
+    "unique IDs",
+    "placement names and locations",
+    "clue IDs",
+    "encounter IDs",
+    "single use and tests present"
+  ]
+}

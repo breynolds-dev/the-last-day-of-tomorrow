@@ -1,0 +1,184 @@
+[
+  {
+    "id": "ART-01",
+    "name": "Coin of Catastrophic Misfortune",
+    "type": "Wondrous item",
+    "attunement": "None",
+    "activation": "Magic action while holding coin",
+    "duration": "1 minute",
+    "charges": 1,
+    "encounters": [
+      "ENC-02"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-01.json"
+  },
+  {
+    "id": "ART-02",
+    "name": "Crown of Temporary Competence",
+    "type": "Wondrous item",
+    "attunement": "Immediate special attunement; one free slot required; reserved until reset",
+    "activation": "Magic action while wearing; sincerely admit ignorance",
+    "duration": "Until reset or permanent victory expiration rule below",
+    "charges": 1,
+    "encounters": [
+      "ENC-04",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-02.json"
+  },
+  {
+    "id": "ART-03",
+    "name": "Elixir of Arcane Bankruptcy",
+    "type": "Potion",
+    "attunement": "None; Spellcasting or Pact Magic feature required",
+    "activation": "Bonus Action drink; choose one class spell list for which drinker has Spellcasting/Pact Magic",
+    "duration": "20 minutes (200 rounds)",
+    "charges": 1,
+    "encounters": [
+      "ENC-05",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-03.json"
+  },
+  {
+    "id": "ART-04",
+    "name": "Sword of Absolutely Not",
+    "type": "Weapon (longsword, +3)",
+    "attunement": "Required, standard attunement",
+    "activation": "No action: declare after actual melee hit with sword, before damage",
+    "duration": "Instantaneous",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-03",
+      "ENC-04",
+      "ENC-05",
+      "ENC-06",
+      "ENC-07",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-04.json"
+  },
+  {
+    "id": "ART-05",
+    "name": "Duck of Unreasonable Authority",
+    "type": "Wondrous item",
+    "attunement": "None",
+    "activation": "Magic action squeeze and speak command of at most25 words",
+    "duration": "Up to1 minute; ends on completion or impossibility",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-03",
+      "ENC-04",
+      "ENC-05",
+      "ENC-06",
+      "ENC-07"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-05.json"
+  },
+  {
+    "id": "ART-06",
+    "name": "Chair of Unwarranted Importance",
+    "type": "Wondrous item (Large chair, fixed installation)",
+    "attunement": "None",
+    "activation": "Magic action while seated; declare one absurd official title",
+    "duration": "1 hour from activation",
+    "charges": 1,
+    "encounters": [
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-06.json"
+  },
+  {
+    "id": "ART-07",
+    "name": "Shears of Destiny",
+    "type": "Wondrous item",
+    "attunement": "None",
+    "activation": "Magic action while holding; identify visible/accessible link to cut",
+    "duration": "Until reset (or permanent victory preserves severance)",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-05",
+      "ENC-06",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-07.json"
+  },
+  {
+    "id": "ART-08",
+    "name": "Bell of Final Judgment",
+    "type": "Wondrous item",
+    "attunement": "None",
+    "activation": "Magic action ring while holding",
+    "duration": "1 minute",
+    "charges": 1,
+    "encounters": [
+      "ENC-06",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-08.json"
+  },
+  {
+    "id": "ART-09",
+    "name": "Quill of Divine Revision",
+    "type": "Wondrous item",
+    "attunement": "None",
+    "activation": "Magic action write one amendment of at most25 words on actual divine document",
+    "duration": "Until reset (or permanent victory preserves amendment)",
+    "charges": 1,
+    "encounters": [
+      "ENC-06",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-09.json"
+  },
+  {
+    "id": "ART-10",
+    "name": "Sandwich of Absolute Invulnerability",
+    "type": "Potion-equivalent consumable",
+    "attunement": "None",
+    "activation": "Bonus Action eat entire sandwich",
+    "duration": "1 minute",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-03",
+      "ENC-04",
+      "ENC-05",
+      "ENC-06",
+      "ENC-07",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-10.json"
+  },
+  {
+    "id": "ART-11",
+    "name": "Emergency Phoenix",
+    "type": "Wondrous item (single-use feather reliquary)",
+    "attunement": "None",
+    "activation": "Magic action open reliquary while alive",
+    "duration": "Instantaneous",
+    "charges": 1,
+    "encounters": [
+      "ENC-03",
+      "ENC-05",
+      "ENC-06",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-11.json"
+  }
+]

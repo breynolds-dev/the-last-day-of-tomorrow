@@ -8,3 +8,5 @@ World canon: world/districts.json, world/locations.json, world/travel.json; time
 Investigation canon: knowledge/facts.json, scenes.json and source-index.json; K01–K28/O01–O56, CL-01–CL-100, FL-01–FL-20. Core clues require no successful check, unique artifact or mandatory combat. Update indices and validation when changing scenes. Public copies intentional, restricted access separate. Do not expose undiscovered knowledge to players.
 
 Major encounter convention: encounters/benchmark-template.md; ENC-01/02 are benchmarks. Use explicit physical inventory, real NPC travel and item/authorization distinction. No custom CR assertion until balance validation. If changing timeline guards, update master summary and scene dependencies.
+
+Core item canon: artifacts/core/art-XX.json, matching Markdown, compact index. Read only relevant item records; update both forms and placements when changing mechanics. Player cards are DM distribution copies, never reveal unacquired item powers. Preserve one instance/charge, actual custody and timers. Do not infer mechanics for PLACE candidates.
