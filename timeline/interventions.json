@@ -1,0 +1,250 @@
+[
+  {
+    "id": "I-01",
+    "name": "Prevent lab accident",
+    "location": "LOC-AC-02",
+    "window": "before 07:15",
+    "set": [
+      "lab-safe"
+    ],
+    "affects": [
+      "EVT-03"
+    ],
+    "method": "Disable exposed regulator with staff assistance; known correct switch automatic after discovery."
+  },
+  {
+    "id": "I-02",
+    "name": "Recover elixir",
+    "location": "LOC-AC-02",
+    "window": "before 07:15 or any time after safe demonstration",
+    "set": [
+      "elixir-acquired"
+    ],
+    "affects": [
+      "EVT-03"
+    ],
+    "method": "Obtain permission or remove unclaimed bottle; record holder."
+  },
+  {
+    "id": "I-03",
+    "name": "Redirect Larry",
+    "location": "LOC-MK-02",
+    "window": "06:00–18:00",
+    "set": [
+      "larry-diverted"
+    ],
+    "affects": [
+      "EVT-04",
+      "EVT-29",
+      "EVT-35"
+    ],
+    "method": "Guard prize until valid contest or duty, suppression or containment; update location/guard state."
+  },
+  {
+    "id": "I-04",
+    "name": "Return Kevin's toy",
+    "location": "LOC-SA-02",
+    "window": "before or after 11:00",
+    "set": [
+      "toy-returned",
+      "kevin-calm"
+    ],
+    "affects": [
+      "EVT-07",
+      "EVT-28"
+    ],
+    "method": "Retrieve from AC-07 after 07:30; trained cue; after escape locate Kevin and use cue."
+  },
+  {
+    "id": "I-05",
+    "name": "Cancel fireworks",
+    "location": "LOC-SA-04",
+    "window": "before 11:00",
+    "set": [
+      "fireworks-cancelled"
+    ],
+    "affects": [
+      "EVT-07",
+      "EVT-28"
+    ],
+    "method": "Technician or royal authorization; no forced combat."
+  },
+  {
+    "id": "I-06",
+    "name": "Save ambassador",
+    "location": "LOC-TE-07",
+    "window": "before 10:00",
+    "set": [
+      "ambassador-safe"
+    ],
+    "affects": [
+      "EVT-06"
+    ],
+    "method": "Warn, relocate or stop assailant; update route; papers survive attack even if not saved."
+  },
+  {
+    "id": "I-07",
+    "name": "Obtain immunity",
+    "location": "LOC-TE-07",
+    "window": "09:45–10:00 or later if ambassador saved",
+    "set": [
+      "diplomatic-immunity"
+    ],
+    "affects": [
+      "EVT-08"
+    ],
+    "method": "Signed credentials; alternative via Hall of Divine Law."
+  },
+  {
+    "id": "I-08",
+    "name": "Rewrite orders",
+    "location": "LOC-TE-07",
+    "window": "from 09:50",
+    "set": [
+      "orders-rewritten"
+    ],
+    "affects": [
+      "EVT-08",
+      "EVT-10"
+    ],
+    "method": "Authenticated lawful order or divine artifact; record exact new target."
+  },
+  {
+    "id": "I-09",
+    "name": "Accept hero title",
+    "location": "LOC-MK-08",
+    "window": "09:00–09:30",
+    "set": [
+      "hero-title"
+    ],
+    "affects": [
+      "EVT-08"
+    ],
+    "method": "Optional acceptance, later resignation clears flag; no title means no title-targeting."
+  },
+  {
+    "id": "I-10",
+    "name": "Invoke inspection",
+    "location": "LOC-CR-02",
+    "window": "any time Reginald present",
+    "set": [
+      "reginald-inspection"
+    ],
+    "affects": [
+      "EVT-47",
+      "EVT-49"
+    ],
+    "method": "Authenticated order; Reginald moves to CR-05 for 30 minutes, deputy covers."
+  },
+  {
+    "id": "I-11",
+    "name": "Authorize treasury",
+    "location": "LOC-CR-04",
+    "window": "06:00–18:00; appointments from 09:20",
+    "set": [
+      "treasury-authorized"
+    ],
+    "affects": [
+      "EVT-34"
+    ],
+    "method": "Legitimate permission or corrected contract; access and dragon audit distinct."
+  },
+  {
+    "id": "I-12",
+    "name": "Stop accumulation",
+    "location": "LOC-CI-04",
+    "window": "once accessible, or proven remote mechanism",
+    "set": [
+      "ritual-stopped"
+    ],
+    "affects": [
+      "EVT-09",
+      "EVT-10",
+      "EVT-11",
+      "EVT-13"
+    ],
+    "method": "Finale method TBD; no new energy; stored energy remains."
+  },
+  {
+    "id": "I-13",
+    "name": "Resolve stored energy",
+    "location": "LOC-CI-05",
+    "window": "once compatible sink or distribution established",
+    "set": [
+      "energy-safe"
+    ],
+    "affects": [
+      "EVT-14",
+      "EVT-15",
+      "EVT-66",
+      "EVT-67"
+    ],
+    "method": "Finale method TBD; if both ritual-stopped and energy-safe and safeguard disengages set victory."
+  },
+  {
+    "id": "I-14",
+    "name": "Extend deadline",
+    "location": "LOC-IN-01",
+    "window": "before current deadline, wherever artifact held",
+    "set": [
+      "deadline-extended"
+    ],
+    "affects": [
+      "EVT-14",
+      "EVT-15",
+      "EVT-66",
+      "EVT-67"
+    ],
+    "method": "Procrastination Hourglass once per loop, deadline becomes 18:30; location is initial clue only."
+  },
+  {
+    "id": "I-15",
+    "name": "Archive permit",
+    "location": "LOC-TE-07",
+    "window": "06:00–18:00",
+    "set": [
+      "archive-permit"
+    ],
+    "affects": [
+      "EVT-45"
+    ],
+    "method": "Public visitor application; normal research access, not restricted collection."
+  },
+  {
+    "id": "I-16",
+    "name": "Discover laundry map",
+    "location": "LOC-TR-02",
+    "window": "any time workshop accessible",
+    "set": [
+      "laundry-map"
+    ],
+    "affects": [
+      "EVT-19"
+    ],
+    "method": "Resolve missing sock quest or negotiate access."
+  },
+  {
+    "id": "I-17",
+    "name": "Discover outhouse portal",
+    "location": "LOC-TR-06",
+    "window": "any time",
+    "set": [
+      "outhouse-portal"
+    ],
+    "affects": [],
+    "method": "Inspect planar plumbing; no divine status."
+  },
+  {
+    "id": "I-18",
+    "name": "Discover service bridge",
+    "location": "LOC-AR-05",
+    "window": "any time map accessible",
+    "set": [
+      "citadel-service-route"
+    ],
+    "affects": [
+      "EVT-59"
+    ],
+    "method": "Bridge only opens at 16:00."
+  }
+]

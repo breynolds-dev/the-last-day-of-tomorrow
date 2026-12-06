@@ -1,0 +1,121 @@
+{
+  "status": "static cross-reference and route checks executed in authoring environment; not tabletop playtest",
+  "errors": [],
+  "routeChecks": [
+    {
+      "from": "LOC-IN-01",
+      "to": "LOC-AC-02",
+      "flags": [],
+      "minutes": 45,
+      "route": [
+        "LOC-IN-01",
+        "LOC-MK-01",
+        "LOC-AC-01",
+        "LOC-AC-02"
+      ]
+    },
+    {
+      "from": "LOC-IN-01",
+      "to": "LOC-MK-03",
+      "flags": [],
+      "minutes": 25,
+      "route": [
+        "LOC-IN-01",
+        "LOC-MK-01",
+        "LOC-MK-03"
+      ]
+    },
+    {
+      "from": "LOC-AC-07",
+      "to": "LOC-SA-02",
+      "flags": [],
+      "minutes": 35,
+      "route": [
+        "LOC-AC-07",
+        "LOC-AC-01",
+        "LOC-SA-01",
+        "LOC-SA-02"
+      ]
+    },
+    {
+      "from": "LOC-AC-07",
+      "to": "LOC-SA-02",
+      "flags": [
+        "delivery-route"
+      ],
+      "minutes": 20,
+      "route": [
+        "LOC-AC-07",
+        "LOC-SA-03",
+        "LOC-SA-02"
+      ]
+    },
+    {
+      "from": "LOC-IN-01",
+      "to": "LOC-CR-04",
+      "flags": [],
+      "minutes": 40,
+      "route": [
+        "LOC-IN-01",
+        "LOC-MK-01",
+        "LOC-CR-01",
+        "LOC-CR-04"
+      ]
+    },
+    {
+      "from": "LOC-TE-07",
+      "to": "LOC-AR-02",
+      "flags": [
+        "archive-permit"
+      ],
+      "minutes": 15,
+      "route": [
+        "LOC-TE-07",
+        "LOC-AR-01",
+        "LOC-AR-02"
+      ]
+    },
+    {
+      "from": "LOC-TE-07",
+      "to": "LOC-CI-04",
+      "flags": [],
+      "minutes": null,
+      "route": []
+    },
+    {
+      "from": "LOC-TE-07",
+      "to": "LOC-CI-04",
+      "flags": [
+        "citadel-open"
+      ],
+      "minutes": 15,
+      "route": [
+        "LOC-TE-07",
+        "LOC-CI-01",
+        "LOC-CI-04"
+      ]
+    },
+    {
+      "from": "LOC-TR-06",
+      "to": "LOC-AR-03",
+      "flags": [
+        "outhouse-portal"
+      ],
+      "minutes": 20,
+      "route": [
+        "LOC-TR-06",
+        "LOC-AR-05",
+        "LOC-AR-03"
+      ]
+    }
+  ],
+  "counts": {
+    "districts": 10,
+    "locations": 61,
+    "npcs": 57,
+    "events": 67,
+    "shortcuts": 12,
+    "interventions": 18,
+    "placements": 36
+  }
+}

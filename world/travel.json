@@ -1,0 +1,300 @@
+{
+  "localMinutes": 10,
+  "localRule": "Between hub and any other location in same district, 10 minutes each way; between two non-hub locations, 15 minutes direct unless listed shortcut. Same location 0. Interdistrict edges join hubs only. Exact edges override local defaults. Access restrictions still apply at destinations. Walking durations are campaign abstractions; spells use actual rules.",
+  "edges": [
+    {
+      "from": "LOC-IN-01",
+      "to": "LOC-MK-01",
+      "minutes": 15,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-IN-01",
+      "to": "LOC-OL-01",
+      "minutes": 20,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-IN-01",
+      "to": "LOC-TR-01",
+      "minutes": 20,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-MK-01",
+      "to": "LOC-CR-01",
+      "minutes": 15,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-MK-01",
+      "to": "LOC-AC-01",
+      "minutes": 20,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-MK-01",
+      "to": "LOC-SA-01",
+      "minutes": 20,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-MK-01",
+      "to": "LOC-TE-01",
+      "minutes": 15,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-MK-01",
+      "to": "LOC-OL-01",
+      "minutes": 15,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-CR-01",
+      "to": "LOC-TE-01",
+      "minutes": 15,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-CR-01",
+      "to": "LOC-AC-01",
+      "minutes": 20,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-AC-01",
+      "to": "LOC-SA-01",
+      "minutes": 15,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-AC-01",
+      "to": "LOC-TR-01",
+      "minutes": 20,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-SA-01",
+      "to": "LOC-TR-01",
+      "minutes": 20,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-TR-01",
+      "to": "LOC-OL-01",
+      "minutes": 15,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "from": "LOC-TE-01",
+      "to": "LOC-OL-01",
+      "minutes": 20,
+      "bidirectional": true,
+      "requires": [],
+      "mode": "public"
+    },
+    {
+      "id": "SC-01",
+      "from": "LOC-IN-05",
+      "to": "LOC-TR-02",
+      "minutes": 10,
+      "bidirectional": true,
+      "requires": [
+        "utility-map"
+      ],
+      "description": "Maintenance tunnel",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-02",
+      "from": "LOC-TR-02",
+      "to": "LOC-CR-05",
+      "minutes": 10,
+      "bidirectional": true,
+      "requires": [
+        "laundry-map"
+      ],
+      "description": "Laundry delivery passage; kitchen access not treasury authorization",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-03",
+      "from": "LOC-TR-02",
+      "to": "LOC-AC-05",
+      "minutes": 10,
+      "bidirectional": true,
+      "requires": [
+        "laundry-map"
+      ],
+      "description": "Sock conduit, walking passage",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-04",
+      "from": "LOC-OL-02",
+      "to": "LOC-CR-04",
+      "minutes": 10,
+      "bidirectional": true,
+      "requires": [
+        "retired-guard-route"
+      ],
+      "description": "Old guard postern; enters public records room",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-05",
+      "from": "LOC-AC-07",
+      "to": "LOC-SA-03",
+      "minutes": 5,
+      "bidirectional": true,
+      "requires": [
+        "delivery-route"
+      ],
+      "description": "Service gate; feed store permission still applies",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-06",
+      "from": "LOC-TR-06",
+      "to": "LOC-AR-05",
+      "minutes": 5,
+      "bidirectional": true,
+      "requires": [
+        "outhouse-portal"
+      ],
+      "description": "Planar plumbing; no staff credentials conferred",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-07",
+      "from": "LOC-TE-07",
+      "to": "LOC-AR-01",
+      "minutes": 5,
+      "bidirectional": true,
+      "requires": [
+        "archive-permit"
+      ],
+      "description": "Embassy portal; available 06:00–18:00",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-08",
+      "from": "LOC-AR-05",
+      "to": "LOC-AR-02",
+      "minutes": 5,
+      "bidirectional": true,
+      "requires": [
+        "stack-map"
+      ],
+      "description": "Service stair, access checks still apply",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-09",
+      "from": "LOC-TE-07",
+      "to": "LOC-CI-01",
+      "minutes": 5,
+      "bidirectional": true,
+      "requires": [
+        "citadel-open"
+      ],
+      "description": "Publicly visible celestial gateway opens 16:00",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-10",
+      "from": "LOC-AR-05",
+      "to": "LOC-CI-01",
+      "minutes": 10,
+      "bidirectional": true,
+      "requires": [
+        "citadel-open",
+        "citadel-service-route"
+      ],
+      "description": "Archive service bridge after 16:00",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-11",
+      "from": "LOC-CR-05",
+      "to": "LOC-CR-03",
+      "minutes": 5,
+      "bidirectional": true,
+      "requires": [
+        "treasury-authorized"
+      ],
+      "description": "Kitchen service corridor, guarded",
+      "mode": "shortcut"
+    },
+    {
+      "id": "SC-12",
+      "from": "LOC-OL-05",
+      "to": "LOC-TE-04",
+      "minutes": 10,
+      "bidirectional": true,
+      "requires": [
+        "wizard-contract-route"
+      ],
+      "description": "Retired wizards' passage into public law hall",
+      "mode": "shortcut"
+    }
+  ],
+  "flags": [
+    "utility-map",
+    "laundry-map",
+    "retired-guard-route",
+    "delivery-route",
+    "outhouse-portal",
+    "archive-permit",
+    "stack-map",
+    "citadel-open",
+    "citadel-service-route",
+    "treasury-authorized",
+    "wizard-contract-route",
+    "lab-safe",
+    "elixir-acquired",
+    "larry-diverted",
+    "toy-returned",
+    "fireworks-cancelled",
+    "kevin-calm",
+    "ambassador-safe",
+    "diplomatic-immunity",
+    "orders-rewritten",
+    "hero-title",
+    "reginald-inspection",
+    "ritual-stopped",
+    "energy-safe",
+    "victory",
+    "deadline-extended",
+    "seal-intact"
+  ]
+}

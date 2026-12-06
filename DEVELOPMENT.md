@@ -1,13 +1,13 @@
 # Development roadmap
-Status: Phase 1 mechanics designed; SRD record validation partial; Phase 1B indexes available; not playtested.
+Status: Phase 2 world atlas and baseline schedule designed; static checks passed; not playtested.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
 | F02 Divine laws | F01 | luck, antimagic, energy, duplication, artifact and spell interactions defined | design complete; tests pending |
-| F03 Timeline | F01 | every event has time, trigger, alternate outcome, affected entities | draft |
+| F03 Timeline | F01 | every event has time, trigger, alternate outcome, affected entities | design complete; scenario playtest pending |
 | F04 Knowledge matrix | F02,F03 | every critical fact has 3+ independent reachable sources | draft |
 | F05 SRD validation | none | verify 2024 endpoints, creature XP, spells, item rules, attribution | partial: pinned data and indexes available; official record audit pending |
-| F06 Districts | F03,F04 | travel times, locations, NPC schedules and entrances | pending |
+| F06 Districts | F03,F04 | travel times, locations, NPC schedules and entrances | design complete; scene feasibility pending |
 | F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | pending |
 | F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | pending |
 | F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | pending |
@@ -15,9 +15,15 @@ Status: Phase 1 mechanics designed; SRD record validation partial; Phase 1B inde
 | F11 DM/player aids | F01–F10 | runnable session guide, trackers, spoiler-free handouts | pending |
 | F12 Playtest | F11 | test route timing, party death, artifact exploits, Larry, alternate endings | pending |
 Phase 1 references: [loop](rules/time-loop.md), [death](rules/death-and-resurrection.md), [divine laws](rules/divine-laws.md), [artifacts](rules/artifact-interactions.md), [spells](rules/spell-interactions.md), [exceptions](rules/campaign-exceptions.md), [mastery](progression/mastery.md), [gifts](progression/temporal-gifts.md), [checkpoints](checkpoints/mechanics.md), [validation](srd/validation.md), [acceptance cases](playtests/phase-1.md).
-Next: F03/F06 city and conditional timeline, F04 clue reachability, and F05 record validation when accessible. Scope remains 6–8 sessions, 8–10 districts, 7–9 major encounters, 30–40 artifacts, 45–65 NPCs.
+Next: F04 independent clue scene reachability, then encounter and artifact design; F05 official record audit continues incrementally. Scope remains 6–8 sessions, 8–10 districts, 7–9 major encounters, 30–40 artifacts, 45–65 NPCs.
 
 ## Phase 1B — SRD data integration
 - Pinned source, factual indexes, local sync and lookup tooling: implemented.
 - Official record audit: partial (Tarrasque and Archmage baseline fields).
 - Full-text redistribution and live REST parity: pending. See [SRD integration](srd/README.md) and [validation](srd/validation.md).
+
+
+## Phase 2 — Everwick
+- 10 districts, 61 named locations, 57 NPC schedules, 67 events, 12 shortcuts/gateways, 18 conditional interventions, 36 artifact placements/candidates.
+- Static reference and travel checks passed. Scene timing, access, combat and final route remain pending playtest.
+- See [world atlas](world/README.md), [timeline](timeline/master.md), [NPC schedules](npcs/README.md), [clue locations](knowledge/phase-2.md), [placement registry](artifacts/placements.md), [validation](playtests/phase-2.md).

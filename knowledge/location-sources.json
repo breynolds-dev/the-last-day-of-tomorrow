@@ -1,0 +1,165 @@
+[
+  {
+    "id": "K01",
+    "locations": [
+      "LOC-IN-01",
+      "LOC-OL-03",
+      "LOC-OL-04"
+    ],
+    "notes": "Tock after first reset; clock demonstration; projected collapse",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K02",
+    "locations": [
+      "LOC-CR-04",
+      "LOC-OL-02",
+      "LOC-CR-05"
+    ],
+    "notes": "Public handbook; retired guard; chef",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K03",
+    "locations": [
+      "LOC-MK-06",
+      "LOC-OL-02",
+      "LOC-TE-02"
+    ],
+    "notes": "Lottery records; former companion; temple",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K04",
+    "locations": [
+      "LOC-AC-03",
+      "LOC-MK-02",
+      "LOC-TE-02",
+      "LOC-MK-06"
+    ],
+    "notes": "Research; observe ambush; Fortuna; bookmaker records",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K05",
+    "locations": [
+      "LOC-SA-02",
+      "LOC-AC-07",
+      "LOC-SA-03"
+    ],
+    "notes": "Margaret; misplaced toy; feed records",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K06",
+    "locations": [
+      "LOC-TR-02",
+      "LOC-AC-03",
+      "LOC-OL-03"
+    ],
+    "notes": "Laundry accident; research; experiment",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K07",
+    "locations": [
+      "LOC-TE-02",
+      "LOC-OL-05",
+      "LOC-TE-04"
+    ],
+    "notes": "Fortuna contract; chicken contract; charter",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K08",
+    "locations": [
+      "LOC-TE-07",
+      "LOC-AR-01",
+      "LOC-MK-08"
+    ],
+    "notes": "Orders; clerk; observe Executioner",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K09",
+    "locations": [
+      "LOC-TE-05",
+      "LOC-TE-07",
+      "LOC-OL-07"
+    ],
+    "notes": "Trapped god; documents; prophecy",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K10",
+    "locations": [
+      "LOC-AR-02",
+      "LOC-TE-06",
+      "LOC-CI-03"
+    ],
+    "notes": "Anchor plans; deity; observation",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K11",
+    "locations": [
+      "LOC-AC-04",
+      "LOC-TE-04",
+      "LOC-OL-07"
+    ],
+    "notes": "Mortimer sketches; temple records; manuscript",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K12",
+    "locations": [
+      "LOC-AC-04",
+      "LOC-OL-04",
+      "LOC-TE-06",
+      "LOC-CI-05"
+    ],
+    "notes": "Blueprints; portrait; Vesper; failed finale",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K13",
+    "locations": [
+      "LOC-AC-03",
+      "LOC-TE-04",
+      "LOC-TE-05",
+      "LOC-TR-05"
+    ],
+    "notes": "Experiments; records; god; cheese test",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K14",
+    "locations": [
+      "LOC-AR-01",
+      "LOC-OL-05",
+      "LOC-TE-04"
+    ],
+    "notes": "Clerk; chicken; appointment charter",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K15",
+    "locations": [
+      "LOC-OL-03",
+      "LOC-TR-06",
+      "LOC-IN-01"
+    ],
+    "notes": "Clockmaker; planar boundary experiment; Tock",
+    "status": "located sources; independent scene access proof Phase 3"
+  },
+  {
+    "id": "K16",
+    "locations": [
+      "LOC-SA-03",
+      "LOC-TE-04",
+      "LOC-SA-02"
+    ],
+    "notes": "Caretaker history; ancient records; observation",
+    "status": "located sources; independent scene access proof Phase 3"
+  }
+]
