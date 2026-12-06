@@ -1,0 +1,44 @@
+# Menagerie Ward — Investigation scenes
+Core facts automatic upon meaningful interaction; travel separate. Optional relevant check DC 15 reduces handling by five minutes (minimum one) or supplies descriptive detail. No failure gates core facts.
+
+## CL-12: Care notice
+Location LOC-SA-01; 06:00–18:00; 10 min.
+
+Public board gives toy, trained cue and fireworks warning.
+
+Reveals K05, K23. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
+
+## CL-14: Margaret demonstration
+Location LOC-SA-02; 08:00–10:15; 10 min.
+
+From viewing rail watch cue and hear energy-eating and noise fear account.
+
+Reveals K05, K16, K23. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Special: actor. Events: none. Actors: NPC-margaret.
+
+## CL-31: Feed history copy
+Location LOC-SA-01; 06:00–18:00; 15 min.
+
+Independent feeding history records divine residue consumption and toy cue; no capacity promise.
+
+Reveals K16, K05, O04. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
+
+## CL-32: Pet exhibit placard
+Location LOC-SA-05; 08:00–18:00; 10 min.
+
+Handler account of prior residue feeding and loud-noise warning.
+
+Reveals K16, K23. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
+
+## CL-44: Fireworks permit
+Location LOC-SA-04; 06:00–18:00; 10 min.
+
+Public warning lists 11:00 display and cancellation authority.
+
+Reveals K23. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-fireworks.
+
+## CL-87: Municipal noise poster
+Location LOC-SA-01; 06:00–18:00; 5 min.
+
+Firework schedule and panic warning.
+
+Reveals K23. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.

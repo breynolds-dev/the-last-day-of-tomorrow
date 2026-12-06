@@ -21,3 +21,7 @@ D&D 2024 / SRD 5.2.1 time-loop mini-campaign for level 11 heroes. **Public repos
 - [Conditional timeline](timeline/conditional-events.md)
 - [Artifact placements](artifacts/placements.md)
 - [Phase 2 checks](playtests/phase-2.md)
+
+- [Investigation guide](knowledge/README.md)
+- [False leads](quests/false-leads/README.md)
+- [Phase 3 validation](playtests/phase-3.md)

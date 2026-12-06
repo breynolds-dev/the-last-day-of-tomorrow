@@ -1,0 +1,3162 @@
+[
+  {
+    "id": "CL-01",
+    "location": "LOC-IN-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Tock's account",
+    "evidence": "Ask why breakfast repeats. After first reset Tock explains dawn restoration, boundary and final-state permanence.",
+    "reveals": [
+      "K01",
+      "K15",
+      "K27"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-tock"
+    ],
+    "special": "reset",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-02",
+    "location": "LOC-OL-03",
+    "window": {
+      "start": "10:15",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Dimensional clock",
+    "evidence": "Compare repeated 18:00 readings and restored dawn; shelf hourglass candidate.",
+    "reveals": [
+      "K01",
+      "K15",
+      "O22"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-39"
+    ],
+    "actors": [
+      "NPC-clockmaker"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-03",
+    "location": "LOC-OL-04",
+    "window": {
+      "start": "13:15",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Portrait cycle layers",
+    "evidence": "Ruined skyline followed by restored dawn; stable ending preserves surviving world.",
+    "reveals": [
+      "K01",
+      "K27",
+      "O55"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-51"
+    ],
+    "actors": [
+      "NPC-painter"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-04",
+    "location": "LOC-CR-04",
+    "window": {
+      "start": "08:40",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Regulation handbook",
+    "evidence": "Certified public 472-B copy mandates authentic inspection and lunch handover.",
+    "reveals": [
+      "K02",
+      "O34",
+      "O53"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-31"
+    ],
+    "actors": [
+      "NPC-clerk"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-05",
+    "location": "LOC-OL-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Della's service notes",
+    "evidence": "Retired guard roster pinned behind bar recounts enforced orders and maps postern.",
+    "reveals": [
+      "K02",
+      "O03"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-gerald"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-06",
+    "location": "LOC-CR-01",
+    "window": {
+      "start": "08:50",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Forecourt notice",
+    "evidence": "Reginald's duplicate notice lists signatories and mandatory lunch.",
+    "reveals": [
+      "K02",
+      "O53"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-32"
+    ],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-07",
+    "location": "LOC-MK-06",
+    "window": {
+      "start": "08:10",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Lottery ledger",
+    "evidence": "Larry's signatures, blessing anniversary and real collateral accidents.",
+    "reveals": [
+      "K03",
+      "K04",
+      "O23"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-26"
+    ],
+    "actors": [
+      "NPC-bookmaker"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-08",
+    "location": "LOC-OL-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Gerald's luck memoir",
+    "evidence": "Written memoir describes Larry accidentally rescuing Fortuna and losing employer property.",
+    "reveals": [
+      "K03",
+      "K18",
+      "O18",
+      "O36"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-gerald"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-09",
+    "location": "LOC-TE-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Fortuna docket",
+    "evidence": "Public blessing docket names Larry, finite causal outcomes, immediate intent, suppression and revocation.",
+    "reveals": [
+      "K03",
+      "K04",
+      "K07",
+      "K18"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-priest"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-10",
+    "location": "LOC-MK-02",
+    "window": {
+      "start": "08:20",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Ambush traces",
+    "evidence": "Broken sign and witnesses show real causes and mistaken diplomat target.",
+    "reveals": [
+      "K04",
+      "K18",
+      "O44"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-29",
+      "EVT-35"
+    ],
+    "actors": [
+      "NPC-larry",
+      "NPC-assassin"
+    ],
+    "special": "ambush",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-11",
+    "location": "LOC-AC-01",
+    "window": {
+      "start": "06:40",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Probability poster",
+    "evidence": "Sealed-box experiment demonstrates finite outcomes, internal jumps and contract suppression.",
+    "reveals": [
+      "K04",
+      "K06",
+      "K07",
+      "O54"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-20"
+    ],
+    "actors": [
+      "NPC-scribe"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-12",
+    "location": "LOC-SA-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Care notice",
+    "evidence": "Public board gives toy, trained cue and fireworks warning.",
+    "reveals": [
+      "K05",
+      "K23"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-13",
+    "location": "LOC-AC-07",
+    "window": {
+      "start": "07:30",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Toy receipt",
+    "evidence": "Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked.",
+    "reveals": [
+      "K05",
+      "O04",
+      "O50",
+      "O26",
+      "O31"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-24"
+    ],
+    "actors": [
+      "NPC-mechanic"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-14",
+    "location": "LOC-SA-02",
+    "window": {
+      "start": "08:00",
+      "end": "10:15"
+    },
+    "minutes": 10,
+    "sourceKey": "Margaret demonstration",
+    "evidence": "From viewing rail watch cue and hear energy-eating and noise fear account.",
+    "reveals": [
+      "K05",
+      "K16",
+      "K23"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-margaret"
+    ],
+    "special": "actor",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-15",
+    "location": "LOC-TR-02",
+    "window": {
+      "start": "06:30",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Laundry log",
+    "evidence": "Dispatch records internal jumps, failed outer destinations and tunnel map.",
+    "reveals": [
+      "K06",
+      "K15",
+      "O02",
+      "O29",
+      "O42"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-19"
+    ],
+    "actors": [
+      "NPC-launderer"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-16",
+    "location": "LOC-TR-06",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Plumbing test",
+    "evidence": "Tied mundane object reaches archive landing and returns; outer branch folds back.",
+    "reveals": [
+      "K06",
+      "K15",
+      "O05"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-17",
+    "location": "LOC-TE-04",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Divine charter",
+    "evidence": "Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity.",
+    "reveals": [
+      "K07",
+      "K08",
+      "K14",
+      "K21"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-lawyer"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-18",
+    "location": "LOC-MK-04",
+    "window": {
+      "start": "07:45",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Chicken certificate",
+    "evidence": "Exhibition certificate proves chicken won duel and legal appointment confers authority.",
+    "reveals": [
+      "K07",
+      "K14",
+      "O56"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-25"
+    ],
+    "actors": [
+      "NPC-archer"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-19",
+    "location": "LOC-TE-07",
+    "window": {
+      "start": "09:50",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Order abstract",
+    "evidence": "Public abstract names accepted Protectors, amendment and immunity; actual seal stays locked.",
+    "reveals": [
+      "K08",
+      "K21",
+      "O07"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-37"
+    ],
+    "actors": [
+      "NPC-embassy"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-20",
+    "location": "LOC-MK-08",
+    "window": {
+      "start": "12:25",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Proclamation transcript",
+    "evidence": "Hear or read herald transcript of original target and legal authority.",
+    "reveals": [
+      "K08",
+      "K21"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-08"
+    ],
+    "actors": [
+      "NPC-executioner",
+      "NPC-herald"
+    ],
+    "special": "orders",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-21",
+    "location": "LOC-TE-05",
+    "window": {
+      "start": "11:20",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Shrine voice or illuminated inscription",
+    "evidence": "Aletheia identifies siphon, original distribution design and dual victory conditions.",
+    "reveals": [
+      "K09",
+      "K11",
+      "K13",
+      "K26"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-44"
+    ],
+    "actors": [
+      "NPC-aletheia"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-22",
+    "location": "LOC-OL-07",
+    "window": {
+      "start": "07:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Ancient manuscript",
+    "evidence": "Free reading copy by old priest names Ambition, vessel and danger after operator's death.",
+    "reveals": [
+      "K09",
+      "K11",
+      "K12",
+      "O49"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-bernard"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-23",
+    "location": "LOC-TE-07",
+    "window": {
+      "start": "10:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Pell public dossier",
+    "evidence": "Duplicate deposited 09:45 describes siphon, four systems and distribution; survives attack.",
+    "reveals": [
+      "K09",
+      "K10",
+      "K11",
+      "K13"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-06"
+    ],
+    "actors": [
+      "NPC-embassy"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-24",
+    "location": "LOC-TE-06",
+    "window": {
+      "start": "15:20",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Vesper warning",
+    "evidence": "Deity names anchors, stored energy and permanence after safeguard disengages.",
+    "reveals": [
+      "K10",
+      "K12",
+      "K26",
+      "K27"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-57"
+    ],
+    "actors": [
+      "NPC-vesper"
+    ],
+    "special": "actor",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-25",
+    "location": "LOC-AR-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 20,
+    "sourceKey": "Archive plans",
+    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure.",
+    "reveals": [
+      "K10",
+      "K11",
+      "K12",
+      "K13",
+      "K26"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [
+      "archive-permit"
+    ],
+    "events": [],
+    "actors": [
+      "NPC-librarian"
+    ],
+    "special": "",
+    "access": "Visitor permit; public reception/research only.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-26",
+    "location": "LOC-OL-04",
+    "window": {
+      "start": "10:10",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Operator-death portrait plates",
+    "evidence": "Compare artist's two hypothetical plates: dead operator and full vessel still cause collapse.",
+    "reveals": [
+      "K12",
+      "K26",
+      "O55"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-38"
+    ],
+    "actors": [
+      "NPC-painter"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-27",
+    "location": "LOC-TR-05",
+    "window": {
+      "start": "11:10",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Cheese test",
+    "evidence": "Cheesemaker demonstrates absorption at cellar threshold; finite capacity matters; rivalry commercial.",
+    "reveals": [
+      "K13",
+      "O48"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-43"
+    ],
+    "actors": [
+      "NPC-cheese"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-28",
+    "location": "LOC-TE-04",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Historic distribution register",
+    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state.",
+    "reveals": [
+      "K10",
+      "K11",
+      "K13",
+      "K16",
+      "K26",
+      "K27"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-lawyer"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-29",
+    "location": "LOC-TE-07",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Visitor guide",
+    "evidence": "Public instructions distinguish appointments, visitor permits and restricted access; gateway timetable.",
+    "reveals": [
+      "K14",
+      "K22",
+      "K25",
+      "O07"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-embassy"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-30",
+    "location": "LOC-AR-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Clerk desk instructions",
+    "evidence": "Overdue return, chair and collection catalog; appointment law.",
+    "reveals": [
+      "K14",
+      "K22",
+      "O19",
+      "O20",
+      "O52"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [
+      "archive-permit"
+    ],
+    "events": [],
+    "actors": [
+      "NPC-clerk47"
+    ],
+    "special": "",
+    "access": "Visitor permit; public reception/research only.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-31",
+    "location": "LOC-SA-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Feed history copy",
+    "evidence": "Independent feeding history records divine residue consumption and toy cue; no capacity promise.",
+    "reveals": [
+      "K16",
+      "K05",
+      "O04"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-32",
+    "location": "LOC-SA-05",
+    "window": {
+      "start": "08:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Pet exhibit placard",
+    "evidence": "Handler account of prior residue feeding and loud-noise warning.",
+    "reveals": [
+      "K16",
+      "K23"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-33",
+    "location": "LOC-AC-01",
+    "window": {
+      "start": "06:40",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Safety pamphlet",
+    "evidence": "Diagram shows 07:15 overload and service cutoff.",
+    "reveals": [
+      "K17",
+      "O54"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-20"
+    ],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-34",
+    "location": "LOC-AC-02",
+    "window": {
+      "start": "07:00",
+      "end": "07:15"
+    },
+    "minutes": 5,
+    "sourceKey": "Regulator label",
+    "evidence": "Visible cutoff label from viewing area; sparks confirm fault.",
+    "reveals": [
+      "K17"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-02"
+    ],
+    "actors": [
+      "NPC-fizzlewick"
+    ],
+    "special": "preaccident",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-35",
+    "location": "LOC-AC-07",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Repair schematic",
+    "evidence": "Mechanic's duplicate identifies faulty regulator and cutoff.",
+    "reveals": [
+      "K17",
+      "O26",
+      "O31"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-mechanic"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-36",
+    "location": "LOC-MK-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Contest rules",
+    "evidence": "Winner receives prize; steward may reassign Larry; blessing is personal.",
+    "reveals": [
+      "K18"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-37",
+    "location": "LOC-CR-04",
+    "window": {
+      "start": "08:40",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Reward contract",
+    "evidence": "Public ledger shows wrong beneficiary and correction/exemption forms.",
+    "reveals": [
+      "K19",
+      "O09",
+      "O34"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-31"
+    ],
+    "actors": [
+      "NPC-clerk"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-38",
+    "location": "LOC-CR-01",
+    "window": {
+      "start": "09:20",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Audit notice",
+    "evidence": "Posted amount conflicts with payment class; appeal route.",
+    "reveals": [
+      "K19",
+      "O09"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-34"
+    ],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-39",
+    "location": "LOC-MK-08",
+    "window": {
+      "start": "09:10",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Herald reward proclamation",
+    "evidence": "Signed reward notice lists exempt class, mistaken beneficiary and resignation.",
+    "reveals": [
+      "K19",
+      "K21"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-33"
+    ],
+    "actors": [
+      "NPC-herald"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-40",
+    "location": "LOC-AC-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Challenge policy",
+    "evidence": "Any genuine challenge including chess qualifies; external restoration categories disclosed.",
+    "reveals": [
+      "K20"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-scribe"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-41",
+    "location": "LOC-AC-07",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Restoration invoices",
+    "evidence": "Six invoices: clone, soul repository, beacon, restoration device, death contract, spare body.",
+    "reveals": [
+      "K20",
+      "O51"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-mechanic"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-42",
+    "location": "LOC-TE-03",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Death contract copy",
+    "evidence": "Mortimer's external contingencies registered; Phoenix negotiation possible.",
+    "reveals": [
+      "K20",
+      "O21"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-mortis"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-43",
+    "location": "LOC-TR-06",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Portal return sign",
+    "evidence": "City-side sign gives visitor application and overdue-book route; staff areas restricted.",
+    "reveals": [
+      "K22",
+      "O05",
+      "O52"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-44",
+    "location": "LOC-SA-04",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Fireworks permit",
+    "evidence": "Public warning lists 11:00 display and cancellation authority.",
+    "reveals": [
+      "K23"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-fireworks"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-45",
+    "location": "LOC-IN-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Wobbling table",
+    "evidence": "Marked tarnished coin under table; replacement acceptable.",
+    "reveals": [
+      "K24",
+      "O12"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-brenda"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-46",
+    "location": "LOC-MK-07",
+    "window": {
+      "start": "08:30",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Merchant disposal ledger",
+    "evidence": "Coin sold to Brenda as shim; shield and key candidates listed.",
+    "reveals": [
+      "K24",
+      "O25",
+      "O38"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-30"
+    ],
+    "actors": [
+      "NPC-merchant"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-47",
+    "location": "LOC-TE-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Relic receipt",
+    "evidence": "Independent temple receipt identifies coin suppression purpose and inn destination.",
+    "reveals": [
+      "K24",
+      "K07"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-priest"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-48",
+    "location": "LOC-TE-06",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Gateway chart",
+    "evidence": "Alignment opens ordinary gateway and service bridge at 16:00.",
+    "reveals": [
+      "K25"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-vesper"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-49",
+    "location": "LOC-AR-05",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Service map",
+    "evidence": "Posted landing map gives bridge timing, stair and exit sign.",
+    "reveals": [
+      "K25",
+      "O06",
+      "O08",
+      "O30"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [
+      "outhouse-portal"
+    ],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Map visible from portal landing, no staff entry.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-50",
+    "location": "LOC-OL-03",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Safeguard notes",
+    "evidence": "Both objectives and final-state permanence specified; hourglass candidate.",
+    "reveals": [
+      "K27",
+      "K26",
+      "O22"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-clockmaker"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-51",
+    "location": "LOC-OL-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Gerald sword account",
+    "evidence": "Written warning: execution on hit, divine protection and Death Ward counter; external restoration independent.",
+    "reveals": [
+      "K28",
+      "O18"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-gerald"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-52",
+    "location": "LOC-TE-03",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Execution exception docket",
+    "evidence": "Death Ward and divine execution protection apply; restoration contract independent.",
+    "reveals": [
+      "K28"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-mortis"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-53",
+    "location": "LOC-TE-04",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Execution relic precedent",
+    "evidence": "Case study: suppression permits execution but restoration may remain active.",
+    "reveals": [
+      "K28"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-lawyer"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-54",
+    "location": "LOC-IN-05",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Pump exterior notice",
+    "evidence": "Public utility map at attendant's door marks maintenance tunnel.",
+    "reveals": [
+      "O01"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-pump"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-55",
+    "location": "LOC-IN-04",
+    "window": {
+      "start": "06:20",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Bakery doorstop",
+    "evidence": "Baker shows fixed rod; identity not yet verified.",
+    "reveals": [
+      "O11"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-18"
+    ],
+    "actors": [
+      "NPC-baker"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-56",
+    "location": "LOC-IN-03",
+    "window": {
+      "start": "06:05",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Cabbage bag",
+    "evidence": "Help collect produce; merchant demonstrates seemingly endless bag.",
+    "reveals": [
+      "O13"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-16"
+    ],
+    "actors": [
+      "NPC-cabbage"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-57",
+    "location": "LOC-MK-03",
+    "window": {
+      "start": "07:00",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Duck prize board",
+    "evidence": "Prize, buy and trade options posted.",
+    "reveals": [
+      "O14"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-21"
+    ],
+    "actors": [
+      "NPC-carnival"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-58",
+    "location": "LOC-MK-05",
+    "window": {
+      "start": "07:05",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Recipe card",
+    "evidence": "Sandwich made 07:05, eaten noon if unclaimed; spoon and decanter listed.",
+    "reveals": [
+      "O15",
+      "O32",
+      "O41"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-22",
+      "EVT-48"
+    ],
+    "actors": [
+      "NPC-cook"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-59",
+    "location": "LOC-TR-03",
+    "window": {
+      "start": "10:20",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Trouser curse demo",
+    "evidence": "Shears sever customer's supernatural curse; armor measurements visible.",
+    "reveals": [
+      "O16",
+      "K07"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-40"
+    ],
+    "actors": [
+      "NPC-tailor"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-60",
+    "location": "LOC-CR-04",
+    "window": {
+      "start": "08:40",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Defective inventory",
+    "evidence": "Crown labelled defective; refund receipt in audit inventory.",
+    "reveals": [
+      "O17",
+      "O35"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-31"
+    ],
+    "actors": [
+      "NPC-clerk"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-61",
+    "location": "LOC-MK-04",
+    "window": {
+      "start": "08:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Competition prizes",
+    "evidence": "Gloves and brick listed; mechanics unknown.",
+    "reveals": [
+      "O24",
+      "O39"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-archer"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-62",
+    "location": "LOC-TR-04",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Fey collection",
+    "evidence": "Stable stick and mismatched sock; fey collects shoes rather than souls.",
+    "reveals": [
+      "O27",
+      "O28"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-cobbler",
+      "NPC-fey"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-63",
+    "location": "LOC-OL-05",
+    "window": {
+      "start": "10:30",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Wizard contract meeting",
+    "evidence": "Ordinary invitation by congratulating chicken; passage, hat and appointment contract.",
+    "reveals": [
+      "O10",
+      "O33",
+      "O56",
+      "K14"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-42"
+    ],
+    "actors": [
+      "NPC-wizard"
+    ],
+    "special": "invitation",
+    "access": "Ordinary invitation by congratulating chicken; no contest victory required.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-64",
+    "location": "LOC-AC-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Lab inventory notice",
+    "evidence": "Duplication potion and staff curtain rod candidates; lab remains restricted.",
+    "reveals": [
+      "O37",
+      "O40"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-scribe"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-65",
+    "location": "LOC-MK-06",
+    "window": {
+      "start": "08:10",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Fortune spectacles",
+    "evidence": "Fortune teller detects hidden markings; candidate magic item.",
+    "reveals": [
+      "O43"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-fortune"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-66",
+    "location": "LOC-OL-02",
+    "window": {
+      "start": "10:30",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Assassin target sketch",
+    "evidence": "Nils's discarded target sketch and confession identify wrong diplomat; no link to Pell.",
+    "reveals": [
+      "O44",
+      "K04"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-assassin"
+    ],
+    "special": "ambush",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-67",
+    "location": "LOC-CR-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Dentist service card",
+    "evidence": "Enchanted dentures explain jaw noises, not shapeshifter.",
+    "reveals": [
+      "O45"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-dentist"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-68",
+    "location": "LOC-CR-04",
+    "window": {
+      "start": "08:40",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Council minutes",
+    "evidence": "Duplicate mayor attends by agreement; civic secret unrelated.",
+    "reveals": [
+      "O46"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-31"
+    ],
+    "actors": [
+      "NPC-clerk"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-69",
+    "location": "LOC-AR-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Mystery game poster",
+    "evidence": "Staged murder contest; overdue book prize location.",
+    "reveals": [
+      "O47",
+      "O52"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [
+      "archive-permit"
+    ],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Visitor permit; public reception/research only.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-70",
+    "location": "LOC-MK-05",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Cheese rivalry flyer",
+    "evidence": "Competing menus and invoices; commercial rivalry, cellar test invitation.",
+    "reveals": [
+      "O48"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-71",
+    "location": "LOC-TE-03",
+    "window": {
+      "start": "15:15",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Mortis offer",
+    "evidence": "Ask deity about Phoenix negotiation; precise mechanics Phase 4.",
+    "reveals": [
+      "O21"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-56"
+    ],
+    "actors": [
+      "NPC-mortis"
+    ],
+    "special": "actor",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-72",
+    "location": "LOC-OL-03",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Extension shelf",
+    "evidence": "Hourglass marked thirty-minute delay; candidate.",
+    "reveals": [
+      "O22"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-clockmaker"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-73",
+    "location": "LOC-CR-01",
+    "window": {
+      "start": "08:50",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Deputy duty card",
+    "evidence": "Lunch does not remove ordinary gate access requirements.",
+    "reveals": [
+      "O53",
+      "K02"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-deputy"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-74",
+    "location": "LOC-AC-07",
+    "window": {
+      "start": "07:30",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Shipping label",
+    "evidence": "Original label identifies Kevin toy and service route.",
+    "reveals": [
+      "O50",
+      "O04"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-24"
+    ],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-75",
+    "location": "LOC-MK-07",
+    "window": {
+      "start": "08:30",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Auction catalog",
+    "evidence": "Shield and key candidates.",
+    "reveals": [
+      "O25",
+      "O38"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-30"
+    ],
+    "actors": [
+      "NPC-auction"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-76",
+    "location": "LOC-AR-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Restricted catalog",
+    "evidence": "Bell and quill listed; separate authorization necessary.",
+    "reveals": [
+      "O20"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [
+      "archive-permit"
+    ],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Visitor permit; public reception/research only.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-77",
+    "location": "LOC-TR-02",
+    "window": {
+      "start": "06:30",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Sock demonstration",
+    "evidence": "Returning sock and disposal container; not cult; map shown.",
+    "reveals": [
+      "O29",
+      "O42",
+      "O02"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-launderer"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-78",
+    "location": "LOC-TE-07",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Appointment docket",
+    "evidence": "Visitor permit, overdue return and temporary appointment rules.",
+    "reveals": [
+      "K22",
+      "K14",
+      "O07"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-79",
+    "location": "LOC-OL-03",
+    "window": {
+      "start": "10:15",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Alignment instrument",
+    "evidence": "Independent chart predicts 16:00 doorway opening.",
+    "reveals": [
+      "K25"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-39"
+    ],
+    "actors": [
+      "NPC-clockmaker"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-80",
+    "location": "LOC-IN-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Broom warning",
+    "evidence": "Brenda's odd eviction broom; coin under table.",
+    "reveals": [
+      "O12",
+      "K24"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-brenda"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-81",
+    "location": "LOC-TE-01",
+    "window": {
+      "start": "13:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Golden statue flux",
+    "evidence": "Gold tears flow toward Ambition seal.",
+    "reveals": [
+      "K09"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-09"
+    ],
+    "actors": [],
+    "special": "drain",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-82",
+    "location": "LOC-MK-08",
+    "window": {
+      "start": "09:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Title registry",
+    "evidence": "Signed acceptance/withdrawal proves original target eligibility.",
+    "reveals": [
+      "K21"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-05"
+    ],
+    "actors": [
+      "NPC-herald"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-83",
+    "location": "LOC-TE-06",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Observatory cycle record",
+    "evidence": "Historic safeguard diagram: failed day returns to dawn; successful end stops resets.",
+    "reveals": [
+      "K01",
+      "K27"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-84",
+    "location": "LOC-TE-07",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Seal policy manual",
+    "evidence": "Authenticated commands and target removal rules separate from physical seal.",
+    "reveals": [
+      "K08",
+      "K21"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-85",
+    "location": "LOC-OL-07",
+    "window": {
+      "start": "07:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Priest appendix",
+    "evidence": "Stop dangerous flow and safely discharge energy; capacity not assumed.",
+    "reveals": [
+      "K26",
+      "K13"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [
+      "NPC-bernard"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-86",
+    "location": "LOC-TE-04",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Historical sink case",
+    "evidence": "Cosmic animal eats exposed energy; dose must be established.",
+    "reveals": [
+      "K16"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-87",
+    "location": "LOC-SA-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Municipal noise poster",
+    "evidence": "Firework schedule and panic warning.",
+    "reveals": [
+      "K23"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-88",
+    "location": "LOC-OL-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Retired guard registry",
+    "evidence": "Signed permission/corrected contract permits access; deputy remains.",
+    "reveals": [
+      "O09",
+      "O03"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-89",
+    "location": "LOC-AC-07",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Lab surplus listing",
+    "evidence": "Hammer, manual and staff candidates.",
+    "reveals": [
+      "O26",
+      "O31",
+      "O40"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-90",
+    "location": "LOC-MK-05",
+    "window": {
+      "start": "07:00",
+      "end": "18:00"
+    },
+    "minutes": 5,
+    "sourceKey": "Cooking equipment list",
+    "evidence": "Spoon and decanter candidates; commercial cheese rivalry.",
+    "reveals": [
+      "O32",
+      "O41",
+      "O48"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-91",
+    "location": "LOC-TR-03",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Tailor's blessing repair order",
+    "evidence": "Larry's old cloak repair order cites Fortuna blessing and collateral protection of wearer, not his employer's prize.",
+    "reveals": [
+      "K03",
+      "K18"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-92",
+    "location": "LOC-AC-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 15,
+    "sourceKey": "Public engineering lecture diagram",
+    "evidence": "Four external anchor systems labelled Life, Form, Power, Rule; vessel remains charged when operator removed.",
+    "reveals": [
+      "K10",
+      "K12"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-93",
+    "location": "LOC-CR-04",
+    "window": {
+      "start": "08:40",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Municipal safety inspection copy",
+    "evidence": "Royal safety inspector's independent laboratory report identifies 07:15 regulator overload and service cutoff.",
+    "reveals": [
+      "K17"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-31"
+    ],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-94",
+    "location": "LOC-MK-01",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Festival safety circular",
+    "evidence": "City safety circular lists 11:00 fireworks and Kevin's documented escape response to loud noise.",
+    "reveals": [
+      "K23"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-95",
+    "location": "LOC-TR-03",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Tailor's relic caution card",
+    "evidence": "Independent repair note: execution sword needs hit; Death Ward/divine protection stop effect; severing and suppression differ.",
+    "reveals": [
+      "K28"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-96",
+    "location": "LOC-TE-02",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Former pilgrim donation record",
+    "evidence": "Witness account documents Larry rescuing Fortuna and her blessing.",
+    "reveals": [
+      "K03"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-97",
+    "location": "LOC-MK-07",
+    "window": {
+      "start": "08:30",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Prize merchant service contract",
+    "evidence": "Guard assignment is ordinary employment; winner receives prize; blessing protects Larry, not property.",
+    "reveals": [
+      "K18"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-30"
+    ],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-98",
+    "location": "LOC-OL-04",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Artist anchor preparatory sketch",
+    "evidence": "Artist's copied public temple diagram labels Life, Form, Power and Rule.",
+    "reveals": [
+      "K10"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-99",
+    "location": "LOC-TE-06",
+    "window": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Observatory energy failsafe card",
+    "evidence": "Full vessel remains dangerous after operator death; discharge before sunset.",
+    "reveals": [
+      "K12"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [],
+    "actors": [],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  },
+  {
+    "id": "CL-100",
+    "location": "LOC-CR-04",
+    "window": {
+      "start": "08:40",
+      "end": "18:00"
+    },
+    "minutes": 10,
+    "sourceKey": "Royal defense precedent",
+    "evidence": "Public court ruling documents an Executioner ceasing pursuit after its authenticated orders were legally amended; personal persuasion was irrelevant.",
+    "reveals": [
+      "K08"
+    ],
+    "requiresFacts": [],
+    "requiresFlags": [],
+    "events": [
+      "EVT-31"
+    ],
+    "actors": [
+      "NPC-clerk"
+    ],
+    "special": "",
+    "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.",
+    "coreCheck": "None; meaningful interaction reveals core facts at listed time.",
+    "optionalCheck": {
+      "skill": "Investigation or relevant Search/Study/Influence skill",
+      "dc": 15,
+      "success": "Reduce handling time by 5 minutes (minimum 1) or gain descriptive detail.",
+      "failure": "Core facts still granted at listed time."
+    },
+    "fallback": "If evidence destroyed, actor absent where required, or event prevented, use independent source or later loop. No forced NPC relocation."
+  }
+]

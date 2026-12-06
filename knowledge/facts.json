@@ -1,0 +1,674 @@
+[
+  {
+    "id": "K01",
+    "statement": "The bounded day resets at sunset if catastrophe is not prevented.",
+    "use": "Repeated runs",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K02",
+    "statement": "Reginald's armor compels obedience to authenticated royal regulations, including inspection and lunch.",
+    "use": "Legal bypass",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K03",
+    "statement": "Fortuna granted Larry divine probability protection; failed rolls can have fortunate consequences.",
+    "use": "Investigate luck",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K04",
+    "statement": "Larry's luck requires existing causal possibilities; no available branch means ordinary resolution.",
+    "use": "Perfect trap or win-win objective",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K05",
+    "statement": "Kevin responds to Margaret's trained cue and missing squeaky toy.",
+    "use": "Calm Kevin",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K06",
+    "statement": "Teleportation and planar shortcuts work within the bounded world.",
+    "use": "Optimize routes",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K07",
+    "statement": "Designated artifacts suppress divine blessings and valid contract authority can revoke them; ordinary dispelling cannot.",
+    "use": "Counter protections",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K08",
+    "statement": "Executioner obeys authenticated orders, not personal judgment.",
+    "use": "Change orders",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K09",
+    "statement": "Malachar is draining the pantheon.",
+    "use": "Identify cause",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K10",
+    "statement": "Four external anchors sustain Malachar: Life, Form, Power, Rule.",
+    "use": "Disable protections",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K11",
+    "statement": "Hourglass was designed to redistribute power and now stores energy.",
+    "use": "Understand ritual",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K12",
+    "statement": "Killing Malachar leaves dangerous stored energy.",
+    "use": "Avoid false victory",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K13",
+    "statement": "Energy can be redirected into compatible sinks with sufficient capacity.",
+    "use": "Alternate endings",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K14",
+    "statement": "Valid appointment or designated artifact confers divine status; Celestial type is insufficient.",
+    "use": "Temporary godhood",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K15",
+    "statement": "Temporal boundary prevents ordinary planar escape from reset.",
+    "use": "Avoid wasted escape",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K16",
+    "statement": "Kevin can consume exposed divine energy; safe capacity must be proven.",
+    "use": "Optional Kevin ending",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K17",
+    "statement": "Faulty regulator causes 07:15 explosion; service cutoff prevents it.",
+    "use": "Preserve elixir",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K18",
+    "statement": "Larry protects himself and immediate intent, not prize; legitimate contest or duty can redirect him.",
+    "use": "Nonviolent bypass",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K19",
+    "statement": "Reward contract assigns arrears to wrong party; lawful correction or exemption resolves audit.",
+    "use": "Aurelius bypass",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K20",
+    "statement": "Mortimer uses multiple external restoration contingencies; killing one body is insufficient.",
+    "use": "Challenge or disconnect network",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K21",
+    "statement": "Executioner targets accepted Protector titles; resignation or immunity removes eligibility.",
+    "use": "Avoid confrontation",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K22",
+    "statement": "Archive research requires visitor permission, employment or equivalent authorization; restricted collection needs separate access.",
+    "use": "Archive access",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K23",
+    "statement": "11:00 fireworks cause Kevin's baseline escape, not deliberate hostility.",
+    "use": "Prevent escape",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K24",
+    "statement": "Coin of Catastrophic Misfortune is the tarnished shim beneath inn table.",
+    "use": "Acquire luck counter",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K25",
+    "statement": "Ordinary Citadel gateway and service bridge open at 16:00.",
+    "use": "Finale timing",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K26",
+    "statement": "Victory requires stopping dangerous accumulation AND safely resolving stored energy, then disengaging safeguard.",
+    "use": "Both objectives",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K27",
+    "statement": "Successful final timeline persists including damage and deaths; no cleanup reset.",
+    "use": "Heroic final run",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "K28",
+    "statement": "Sword executes on hit; Death Ward or designated divine protection can prevent death; temporary suppression need not sever restoration.",
+    "use": "Artifact combinations",
+    "category": "critical",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O01",
+    "statement": "Pump maintenance map marks utility tunnel",
+    "use": "utility-map",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O02",
+    "statement": "Laundry route map links kitchen and basement",
+    "use": "laundry-map",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O03",
+    "statement": "Guard postern links tavern and records",
+    "use": "retired-guard-route",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O04",
+    "statement": "Workshop delivery gate reaches feed store",
+    "use": "delivery-route",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O05",
+    "statement": "Haunted outhouse portals to archive landing",
+    "use": "outhouse-portal",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O06",
+    "statement": "Service stair links stacks and research hall",
+    "use": "stack-map",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O07",
+    "statement": "Embassy issues visitor permits",
+    "use": "reacquire permission each loop",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O08",
+    "statement": "Archive bridge opens with gateway",
+    "use": "citadel-service-route",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O09",
+    "statement": "Signed permission or corrected contract authorizes treasury",
+    "use": "reacquire permission each loop",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O10",
+    "statement": "Wizard cellar passage reaches law hall",
+    "use": "wizard-contract-route",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O11",
+    "statement": "Bakery doorstop may be Immovable Rod",
+    "use": "PLACE-32",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O12",
+    "statement": "Brenda owns unusual broom",
+    "use": "PLACE-12",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O13",
+    "statement": "Cabbage bag seems inexhaustible",
+    "use": "PLACE-13",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O14",
+    "statement": "Carnival prize is authoritative duck",
+    "use": "ART-05",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O15",
+    "statement": "Invulnerability sandwich made 07:05, eaten noon if unclaimed",
+    "use": "ART-10",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O16",
+    "statement": "Tailor's shears sever supernatural connections",
+    "use": "ART-07",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O17",
+    "statement": "Defective treasury shelf holds humility crown",
+    "use": "ART-02",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O18",
+    "statement": "Gerald's fireplace sword is dangerous",
+    "use": "ART-04",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O19",
+    "statement": "Archive waiting room holds divine chair",
+    "use": "ART-06",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O20",
+    "statement": "Restricted archive holds bell and legal quill",
+    "use": "ART-08/09",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O21",
+    "statement": "Mortis may negotiate Phoenix",
+    "use": "ART-11",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O22",
+    "statement": "Clockmaker has possible deadline extension hourglass",
+    "use": "PLACE-22",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O23",
+    "statement": "Lottery has possible outcome-altering ring",
+    "use": "PLACE-23",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O24",
+    "statement": "Strength contest features powerful gloves",
+    "use": "PLACE-17",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O25",
+    "statement": "Auction catalog lists suspicious shield",
+    "use": "PLACE-18",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O26",
+    "statement": "Workshop has questionable engineering manual",
+    "use": "PLACE-30",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O27",
+    "statement": "Cobbler has unusually stable stick",
+    "use": "PLACE-25",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O28",
+    "statement": "Fey collects left shoes and mismatched sock",
+    "use": "PLACE-31",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O29",
+    "statement": "Laundry has possible returning sock",
+    "use": "PLACE-15",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O30",
+    "statement": "Archive stacks have unusual exit sign",
+    "use": "PLACE-27",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O31",
+    "statement": "Workshop hammer may be magical",
+    "use": "PLACE-20",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O32",
+    "statement": "Cooking tent has unusual spoon",
+    "use": "PLACE-29",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O33",
+    "statement": "Disgraced wizards have attention-deflecting hat",
+    "use": "PLACE-28",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O34",
+    "statement": "Records desk has unusually official clipboard",
+    "use": "PLACE-14",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O35",
+    "statement": "Audit desk has strange refund receipt",
+    "use": "PLACE-21",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O36",
+    "statement": "Gerald has boots linked to improbable travel",
+    "use": "PLACE-19",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O37",
+    "statement": "Probability lab has duplication potion candidate",
+    "use": "PLACE-24",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O38",
+    "statement": "Auction puzzle box displays possible universal key",
+    "use": "PLACE-26",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O39",
+    "statement": "Melee prize includes suspiciously accurate brick",
+    "use": "PLACE-16",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O40",
+    "statement": "Mortimer's curtain rod may be magic staff",
+    "use": "PLACE-33",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O41",
+    "statement": "Lemonade stand uses inexhaustible decanter",
+    "use": "PLACE-34",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O42",
+    "statement": "Laundry disposal may be Portable Hole",
+    "use": "PLACE-35",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O43",
+    "statement": "Fortune teller wears unusual spectacles",
+    "use": "PLACE-36",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O44",
+    "statement": "Nils mistakes Larry for diplomat; Pell attack is unrelated",
+    "use": "close false lead",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O45",
+    "statement": "King's noises are enchanted dentures, not mimic",
+    "use": "benign introduction",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O46",
+    "statement": "Mayor's duplicate attends boring meetings; unrelated to apocalypse",
+    "use": "identity experiment",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O47",
+    "statement": "Library murder is staged mystery game",
+    "use": "overdue book lead",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O48",
+    "statement": "Cheese rivalry is commercial, not cult",
+    "use": "research access",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O49",
+    "statement": "Bernard's manuscript is genuine; personal predictions are not",
+    "use": "distinguish evidence",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O50",
+    "statement": "Kevin's toy receipt is at workshop after 07:30",
+    "use": "recovery",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O51",
+    "statement": "Mortimer residence houses spare body",
+    "use": "restoration lead",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O52",
+    "statement": "Overdue book return can qualify for archive access",
+    "use": "alternate entry",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O53",
+    "statement": "Deputy covers Reginald lunch, gate not empty",
+    "use": "plan access",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O54",
+    "statement": "Public pamphlet announces demonstration",
+    "use": "morning planning",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O55",
+    "statement": "Portrait shows conditional futures, not fixed prophecy",
+    "use": "evaluate interventions",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  },
+  {
+    "id": "O56",
+    "statement": "Cluckington won duel; cult is social dispute",
+    "use": "appointment loophole",
+    "category": "optional",
+    "requiresFacts": [],
+    "retention": "persistent knowledge"
+  }
+]

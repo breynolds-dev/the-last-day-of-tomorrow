@@ -1,0 +1,1905 @@
+{
+  "status": "executed static authoring checks; not dynamic simulation",
+  "counts": {
+    "critical": 28,
+    "optional": 56,
+    "scenes": 100,
+    "falseLeads": 20
+  },
+  "errors": [],
+  "sourceCounts": [
+    {
+      "id": "K01",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-01",
+        "CL-02",
+        "CL-03",
+        "CL-83"
+      ]
+    },
+    {
+      "id": "K02",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 4,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-04",
+        "CL-05",
+        "CL-06",
+        "CL-73"
+      ]
+    },
+    {
+      "id": "K03",
+      "category": "critical",
+      "totalSources": 5,
+      "publicSourceKeys": 5,
+      "publicDistricts": 4,
+      "sceneIds": [
+        "CL-07",
+        "CL-08",
+        "CL-09",
+        "CL-91",
+        "CL-96"
+      ]
+    },
+    {
+      "id": "K04",
+      "category": "critical",
+      "totalSources": 5,
+      "publicSourceKeys": 3,
+      "publicDistricts": 3,
+      "sceneIds": [
+        "CL-07",
+        "CL-09",
+        "CL-10",
+        "CL-11",
+        "CL-66"
+      ]
+    },
+    {
+      "id": "K05",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-12",
+        "CL-13",
+        "CL-14",
+        "CL-31"
+      ]
+    },
+    {
+      "id": "K06",
+      "category": "critical",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-11",
+        "CL-15",
+        "CL-16"
+      ]
+    },
+    {
+      "id": "K07",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 6,
+      "publicDistricts": 4,
+      "sceneIds": [
+        "CL-09",
+        "CL-11",
+        "CL-17",
+        "CL-18",
+        "CL-47",
+        "CL-59"
+      ]
+    },
+    {
+      "id": "K08",
+      "category": "critical",
+      "totalSources": 5,
+      "publicSourceKeys": 4,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-17",
+        "CL-19",
+        "CL-20",
+        "CL-84",
+        "CL-100"
+      ]
+    },
+    {
+      "id": "K09",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-21",
+        "CL-22",
+        "CL-23",
+        "CL-81"
+      ]
+    },
+    {
+      "id": "K10",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 4,
+      "publicDistricts": 3,
+      "sceneIds": [
+        "CL-23",
+        "CL-24",
+        "CL-25",
+        "CL-28",
+        "CL-92",
+        "CL-98"
+      ]
+    },
+    {
+      "id": "K11",
+      "category": "critical",
+      "totalSources": 5,
+      "publicSourceKeys": 4,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-21",
+        "CL-22",
+        "CL-23",
+        "CL-25",
+        "CL-28"
+      ]
+    },
+    {
+      "id": "K12",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 4,
+      "publicDistricts": 3,
+      "sceneIds": [
+        "CL-22",
+        "CL-24",
+        "CL-25",
+        "CL-26",
+        "CL-92",
+        "CL-99"
+      ]
+    },
+    {
+      "id": "K13",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 5,
+      "publicDistricts": 3,
+      "sceneIds": [
+        "CL-21",
+        "CL-23",
+        "CL-25",
+        "CL-27",
+        "CL-28",
+        "CL-85"
+      ]
+    },
+    {
+      "id": "K14",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 4,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-17",
+        "CL-18",
+        "CL-29",
+        "CL-30",
+        "CL-63",
+        "CL-78"
+      ]
+    },
+    {
+      "id": "K15",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-01",
+        "CL-02",
+        "CL-15",
+        "CL-16"
+      ]
+    },
+    {
+      "id": "K16",
+      "category": "critical",
+      "totalSources": 5,
+      "publicSourceKeys": 4,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-14",
+        "CL-28",
+        "CL-31",
+        "CL-32",
+        "CL-86"
+      ]
+    },
+    {
+      "id": "K17",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-33",
+        "CL-34",
+        "CL-35",
+        "CL-93"
+      ]
+    },
+    {
+      "id": "K18",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 5,
+      "publicDistricts": 4,
+      "sceneIds": [
+        "CL-08",
+        "CL-09",
+        "CL-10",
+        "CL-36",
+        "CL-91",
+        "CL-97"
+      ]
+    },
+    {
+      "id": "K19",
+      "category": "critical",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-37",
+        "CL-38",
+        "CL-39"
+      ]
+    },
+    {
+      "id": "K20",
+      "category": "critical",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-40",
+        "CL-41",
+        "CL-42"
+      ]
+    },
+    {
+      "id": "K21",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 5,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-17",
+        "CL-19",
+        "CL-20",
+        "CL-39",
+        "CL-82",
+        "CL-84"
+      ]
+    },
+    {
+      "id": "K22",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-29",
+        "CL-30",
+        "CL-43",
+        "CL-78"
+      ]
+    },
+    {
+      "id": "K23",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 5,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-12",
+        "CL-14",
+        "CL-32",
+        "CL-44",
+        "CL-87",
+        "CL-94"
+      ]
+    },
+    {
+      "id": "K24",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 4,
+      "publicDistricts": 3,
+      "sceneIds": [
+        "CL-45",
+        "CL-46",
+        "CL-47",
+        "CL-80"
+      ]
+    },
+    {
+      "id": "K25",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-29",
+        "CL-48",
+        "CL-49",
+        "CL-79"
+      ]
+    },
+    {
+      "id": "K26",
+      "category": "critical",
+      "totalSources": 7,
+      "publicSourceKeys": 5,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-21",
+        "CL-24",
+        "CL-25",
+        "CL-26",
+        "CL-28",
+        "CL-50",
+        "CL-85"
+      ]
+    },
+    {
+      "id": "K27",
+      "category": "critical",
+      "totalSources": 6,
+      "publicSourceKeys": 4,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-01",
+        "CL-03",
+        "CL-24",
+        "CL-28",
+        "CL-50",
+        "CL-83"
+      ]
+    },
+    {
+      "id": "K28",
+      "category": "critical",
+      "totalSources": 4,
+      "publicSourceKeys": 4,
+      "publicDistricts": 3,
+      "sceneIds": [
+        "CL-51",
+        "CL-52",
+        "CL-53",
+        "CL-95"
+      ]
+    },
+    {
+      "id": "O01",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-54"
+      ]
+    },
+    {
+      "id": "O02",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-15",
+        "CL-77"
+      ]
+    },
+    {
+      "id": "O03",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-05",
+        "CL-88"
+      ]
+    },
+    {
+      "id": "O04",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-13",
+        "CL-31",
+        "CL-74"
+      ]
+    },
+    {
+      "id": "O05",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-16",
+        "CL-43"
+      ]
+    },
+    {
+      "id": "O06",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-49"
+      ]
+    },
+    {
+      "id": "O07",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-19",
+        "CL-29",
+        "CL-78"
+      ]
+    },
+    {
+      "id": "O08",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-49"
+      ]
+    },
+    {
+      "id": "O09",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-37",
+        "CL-38",
+        "CL-88"
+      ]
+    },
+    {
+      "id": "O10",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-63"
+      ]
+    },
+    {
+      "id": "O11",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-55"
+      ]
+    },
+    {
+      "id": "O12",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-45",
+        "CL-80"
+      ]
+    },
+    {
+      "id": "O13",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-56"
+      ]
+    },
+    {
+      "id": "O14",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-57"
+      ]
+    },
+    {
+      "id": "O15",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-58"
+      ]
+    },
+    {
+      "id": "O16",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-59"
+      ]
+    },
+    {
+      "id": "O17",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-60"
+      ]
+    },
+    {
+      "id": "O18",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-08",
+        "CL-51"
+      ]
+    },
+    {
+      "id": "O19",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-30"
+      ]
+    },
+    {
+      "id": "O20",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-30",
+        "CL-76"
+      ]
+    },
+    {
+      "id": "O21",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-42",
+        "CL-71"
+      ]
+    },
+    {
+      "id": "O22",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-02",
+        "CL-50",
+        "CL-72"
+      ]
+    },
+    {
+      "id": "O23",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-07"
+      ]
+    },
+    {
+      "id": "O24",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-61"
+      ]
+    },
+    {
+      "id": "O25",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-46",
+        "CL-75"
+      ]
+    },
+    {
+      "id": "O26",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-13",
+        "CL-35",
+        "CL-89"
+      ]
+    },
+    {
+      "id": "O27",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-62"
+      ]
+    },
+    {
+      "id": "O28",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-62"
+      ]
+    },
+    {
+      "id": "O29",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-15",
+        "CL-77"
+      ]
+    },
+    {
+      "id": "O30",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-49"
+      ]
+    },
+    {
+      "id": "O31",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-13",
+        "CL-35",
+        "CL-89"
+      ]
+    },
+    {
+      "id": "O32",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-58",
+        "CL-90"
+      ]
+    },
+    {
+      "id": "O33",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-63"
+      ]
+    },
+    {
+      "id": "O34",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-04",
+        "CL-37"
+      ]
+    },
+    {
+      "id": "O35",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-60"
+      ]
+    },
+    {
+      "id": "O36",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-08"
+      ]
+    },
+    {
+      "id": "O37",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-64"
+      ]
+    },
+    {
+      "id": "O38",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-46",
+        "CL-75"
+      ]
+    },
+    {
+      "id": "O39",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-61"
+      ]
+    },
+    {
+      "id": "O40",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-64",
+        "CL-89"
+      ]
+    },
+    {
+      "id": "O41",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-58",
+        "CL-90"
+      ]
+    },
+    {
+      "id": "O42",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-15",
+        "CL-77"
+      ]
+    },
+    {
+      "id": "O43",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-65"
+      ]
+    },
+    {
+      "id": "O44",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-10",
+        "CL-66"
+      ]
+    },
+    {
+      "id": "O45",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-67"
+      ]
+    },
+    {
+      "id": "O46",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-68"
+      ]
+    },
+    {
+      "id": "O47",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 0,
+      "publicDistricts": 0,
+      "sceneIds": [
+        "CL-69"
+      ]
+    },
+    {
+      "id": "O48",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 2,
+      "sceneIds": [
+        "CL-27",
+        "CL-70",
+        "CL-90"
+      ]
+    },
+    {
+      "id": "O49",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-22"
+      ]
+    },
+    {
+      "id": "O50",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-13",
+        "CL-74"
+      ]
+    },
+    {
+      "id": "O51",
+      "category": "optional",
+      "totalSources": 1,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-41"
+      ]
+    },
+    {
+      "id": "O52",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-30",
+        "CL-43",
+        "CL-69"
+      ]
+    },
+    {
+      "id": "O53",
+      "category": "optional",
+      "totalSources": 3,
+      "publicSourceKeys": 3,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-04",
+        "CL-06",
+        "CL-73"
+      ]
+    },
+    {
+      "id": "O54",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-11",
+        "CL-33"
+      ]
+    },
+    {
+      "id": "O55",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 2,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-03",
+        "CL-26"
+      ]
+    },
+    {
+      "id": "O56",
+      "category": "optional",
+      "totalSources": 2,
+      "publicSourceKeys": 1,
+      "publicDistricts": 1,
+      "sceneIds": [
+        "CL-18",
+        "CL-63"
+      ]
+    }
+  ],
+  "routeChecks": [
+    {
+      "id": "CL-01",
+      "travelMinutes": 10,
+      "preparationMinutes": 0,
+      "startMinute": 370,
+      "finishMinute": 380,
+      "baselineWindowFeasible": true,
+      "conditional": "reset"
+    },
+    {
+      "id": "CL-02",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 615,
+      "finishMinute": 630,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-03",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 795,
+      "finishMinute": 810,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-04",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 520,
+      "finishMinute": 530,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-05",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-06",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 530,
+      "finishMinute": 540,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-07",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 490,
+      "finishMinute": 500,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-08",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-09",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-10",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 500,
+      "finishMinute": 510,
+      "baselineWindowFeasible": true,
+      "conditional": "ambush"
+    },
+    {
+      "id": "CL-11",
+      "travelMinutes": 45,
+      "preparationMinutes": 0,
+      "startMinute": 405,
+      "finishMinute": 415,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-12",
+      "travelMinutes": 45,
+      "preparationMinutes": 0,
+      "startMinute": 405,
+      "finishMinute": 415,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-13",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 450,
+      "finishMinute": 460,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-14",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 480,
+      "finishMinute": 490,
+      "baselineWindowFeasible": true,
+      "conditional": "actor"
+    },
+    {
+      "id": "CL-15",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 415,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-16",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-17",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-18",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 465,
+      "finishMinute": 475,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-19",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 590,
+      "finishMinute": 600,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-20",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 745,
+      "finishMinute": 755,
+      "baselineWindowFeasible": true,
+      "conditional": "orders"
+    },
+    {
+      "id": "CL-21",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 680,
+      "finishMinute": 690,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-22",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 420,
+      "finishMinute": 435,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-23",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 600,
+      "finishMinute": 615,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-24",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 920,
+      "finishMinute": 930,
+      "baselineWindowFeasible": true,
+      "conditional": "actor"
+    },
+    {
+      "id": "CL-25",
+      "travelMinutes": 65,
+      "preparationMinutes": 15,
+      "startMinute": 440,
+      "finishMinute": 460,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-26",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 610,
+      "finishMinute": 625,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-27",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 670,
+      "finishMinute": 680,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-28",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-29",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-30",
+      "travelMinutes": 55,
+      "preparationMinutes": 15,
+      "startMinute": 430,
+      "finishMinute": 440,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-31",
+      "travelMinutes": 45,
+      "preparationMinutes": 0,
+      "startMinute": 405,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-32",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 480,
+      "finishMinute": 490,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-33",
+      "travelMinutes": 45,
+      "preparationMinutes": 0,
+      "startMinute": 405,
+      "finishMinute": 415,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-34",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 420,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": "preaccident"
+    },
+    {
+      "id": "CL-35",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 415,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-36",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 395,
+      "finishMinute": 405,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-37",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 520,
+      "finishMinute": 530,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-38",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 560,
+      "finishMinute": 570,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-39",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 550,
+      "finishMinute": 560,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-40",
+      "travelMinutes": 45,
+      "preparationMinutes": 0,
+      "startMinute": 405,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-41",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 415,
+      "finishMinute": 430,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-42",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-43",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-44",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 415,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-45",
+      "travelMinutes": 10,
+      "preparationMinutes": 0,
+      "startMinute": 370,
+      "finishMinute": 375,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-46",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 510,
+      "finishMinute": 520,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-47",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-48",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-49",
+      "travelMinutes": 45,
+      "preparationMinutes": 10,
+      "startMinute": 415,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-50",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-51",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-52",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-53",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-54",
+      "travelMinutes": 15,
+      "preparationMinutes": 0,
+      "startMinute": 375,
+      "finishMinute": 385,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-55",
+      "travelMinutes": 15,
+      "preparationMinutes": 0,
+      "startMinute": 380,
+      "finishMinute": 385,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-56",
+      "travelMinutes": 15,
+      "preparationMinutes": 0,
+      "startMinute": 375,
+      "finishMinute": 380,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-57",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 420,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-58",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 425,
+      "finishMinute": 435,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-59",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 620,
+      "finishMinute": 630,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-60",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 520,
+      "finishMinute": 530,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-61",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 480,
+      "finishMinute": 490,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-62",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-63",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 630,
+      "finishMinute": 645,
+      "baselineWindowFeasible": true,
+      "conditional": "invitation"
+    },
+    {
+      "id": "CL-64",
+      "travelMinutes": 45,
+      "preparationMinutes": 0,
+      "startMinute": 405,
+      "finishMinute": 415,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-65",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 490,
+      "finishMinute": 495,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-66",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 630,
+      "finishMinute": 640,
+      "baselineWindowFeasible": true,
+      "conditional": "ambush"
+    },
+    {
+      "id": "CL-67",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-68",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 520,
+      "finishMinute": 530,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-69",
+      "travelMinutes": 55,
+      "preparationMinutes": 15,
+      "startMinute": 430,
+      "finishMinute": 440,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-70",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 395,
+      "finishMinute": 405,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-71",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 915,
+      "finishMinute": 925,
+      "baselineWindowFeasible": true,
+      "conditional": "actor"
+    },
+    {
+      "id": "CL-72",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 405,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-73",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 530,
+      "finishMinute": 540,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-74",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 450,
+      "finishMinute": 455,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-75",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 510,
+      "finishMinute": 520,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-76",
+      "travelMinutes": 55,
+      "preparationMinutes": 15,
+      "startMinute": 430,
+      "finishMinute": 440,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-77",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-78",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-79",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 615,
+      "finishMinute": 625,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-80",
+      "travelMinutes": 10,
+      "preparationMinutes": 0,
+      "startMinute": 370,
+      "finishMinute": 375,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-81",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 780,
+      "finishMinute": 790,
+      "baselineWindowFeasible": true,
+      "conditional": "drain"
+    },
+    {
+      "id": "CL-82",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 540,
+      "finishMinute": 550,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-83",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-84",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-85",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 420,
+      "finishMinute": 430,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-86",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-87",
+      "travelMinutes": 45,
+      "preparationMinutes": 0,
+      "startMinute": 405,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-88",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-89",
+      "travelMinutes": 55,
+      "preparationMinutes": 0,
+      "startMinute": 415,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-90",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 420,
+      "finishMinute": 425,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-91",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-92",
+      "travelMinutes": 45,
+      "preparationMinutes": 0,
+      "startMinute": 405,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-93",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 520,
+      "finishMinute": 530,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-94",
+      "travelMinutes": 25,
+      "preparationMinutes": 0,
+      "startMinute": 385,
+      "finishMinute": 395,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-95",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-96",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-97",
+      "travelMinutes": 35,
+      "preparationMinutes": 0,
+      "startMinute": 510,
+      "finishMinute": 520,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-98",
+      "travelMinutes": 40,
+      "preparationMinutes": 0,
+      "startMinute": 400,
+      "finishMinute": 410,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-99",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 410,
+      "finishMinute": 420,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    },
+    {
+      "id": "CL-100",
+      "travelMinutes": 50,
+      "preparationMinutes": 0,
+      "startMinute": 520,
+      "finishMinute": 530,
+      "baselineWindowFeasible": true,
+      "conditional": null
+    }
+  ],
+  "assumptions": [
+    "Independent visits from LOC-IN-02 at 06:00; not simultaneous route.",
+    "Permit preparation estimated 15 minutes; portal discovery 10.",
+    "Public-facing copies intentional additions; verify actual evidence and actor state at table.",
+    "No combat or dynamic actor movement simulated."
+  ]
+}
