@@ -1,0 +1,26 @@
+[
+ {
+  "id": "cha",
+  "name": "CHA"
+ },
+ {
+  "id": "con",
+  "name": "CON"
+ },
+ {
+  "id": "dex",
+  "name": "DEX"
+ },
+ {
+  "id": "int",
+  "name": "INT"
+ },
+ {
+  "id": "str",
+  "name": "STR"
+ },
+ {
+  "id": "wis",
+  "name": "WIS"
+ }
+]

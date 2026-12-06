@@ -1,0 +1,3412 @@
+[
+ {
+  "id": "aboleth",
+  "name": "Aboleth",
+  "ac": [
+   17
+  ],
+  "hp": 150,
+  "cr": 10,
+  "xp": 5900
+ },
+ {
+  "id": "adult-black-dragon",
+  "name": "Adult Black Dragon",
+  "ac": [
+   19
+  ],
+  "hp": 195,
+  "cr": 14,
+  "xp": 11500
+ },
+ {
+  "id": "adult-blue-dragon",
+  "name": "Adult Blue Dragon",
+  "ac": [
+   19
+  ],
+  "hp": 212,
+  "cr": 16,
+  "xp": 15000
+ },
+ {
+  "id": "adult-brass-dragon",
+  "name": "Adult Brass Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 172,
+  "cr": 13,
+  "xp": 10000
+ },
+ {
+  "id": "adult-bronze-dragon",
+  "name": "Adult Bronze Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 212,
+  "cr": 15,
+  "xp": 13000
+ },
+ {
+  "id": "adult-copper-dragon",
+  "name": "Adult Copper Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 184,
+  "cr": 14,
+  "xp": 11500
+ },
+ {
+  "id": "adult-gold-dragon",
+  "name": "Adult Gold Dragon",
+  "ac": [
+   19
+  ],
+  "hp": 243,
+  "cr": 17,
+  "xp": 18000
+ },
+ {
+  "id": "adult-green-dragon",
+  "name": "Adult Green Dragon",
+  "ac": [
+   19
+  ],
+  "hp": 207,
+  "cr": 15,
+  "xp": 13000
+ },
+ {
+  "id": "adult-red-dragon",
+  "name": "Adult Red Dragon",
+  "ac": [
+   19
+  ],
+  "hp": 256,
+  "cr": 17,
+  "xp": 18000
+ },
+ {
+  "id": "adult-silver-dragon",
+  "name": "Adult Silver Dragon",
+  "ac": [
+   19
+  ],
+  "hp": 216,
+  "cr": 16,
+  "xp": 15000
+ },
+ {
+  "id": "adult-white-dragon",
+  "name": "Adult White Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 200,
+  "cr": 13,
+  "xp": 10000
+ },
+ {
+  "id": "air-elemental",
+  "name": "Air Elemental",
+  "ac": [
+   15
+  ],
+  "hp": 90,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "allosaurus",
+  "name": "Allosaurus",
+  "ac": [
+   13
+  ],
+  "hp": 51,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "ancient-black-dragon",
+  "name": "Ancient Black Dragon",
+  "ac": [
+   22
+  ],
+  "hp": 367,
+  "cr": 21,
+  "xp": 33000
+ },
+ {
+  "id": "ancient-blue-dragon",
+  "name": "Ancient Blue Dragon",
+  "ac": [
+   22
+  ],
+  "hp": 481,
+  "cr": 23,
+  "xp": 50000
+ },
+ {
+  "id": "ancient-brass-dragon",
+  "name": "Ancient Brass Dragon",
+  "ac": [
+   20
+  ],
+  "hp": 332,
+  "cr": 20,
+  "xp": 25000
+ },
+ {
+  "id": "ancient-bronze-dragon",
+  "name": "Ancient Bronze Dragon",
+  "ac": [
+   22
+  ],
+  "hp": 444,
+  "cr": 22,
+  "xp": 41000
+ },
+ {
+  "id": "ancient-copper-dragon",
+  "name": "Ancient Copper Dragon",
+  "ac": [
+   21
+  ],
+  "hp": 367,
+  "cr": 21,
+  "xp": 33000
+ },
+ {
+  "id": "ancient-gold-dragon",
+  "name": "Ancient Gold Dragon",
+  "ac": [
+   22
+  ],
+  "hp": 546,
+  "cr": 24,
+  "xp": 62000
+ },
+ {
+  "id": "ancient-green-dragon",
+  "name": "Ancient Green Dragon",
+  "ac": [
+   21
+  ],
+  "hp": 402,
+  "cr": 22,
+  "xp": 41000
+ },
+ {
+  "id": "ancient-red-dragon",
+  "name": "Ancient Red Dragon",
+  "ac": [
+   22
+  ],
+  "hp": 507,
+  "cr": 24,
+  "xp": 62000
+ },
+ {
+  "id": "ancient-silver-dragon",
+  "name": "Ancient Silver Dragon",
+  "ac": [
+   22
+  ],
+  "hp": 468,
+  "cr": 23,
+  "xp": 50000
+ },
+ {
+  "id": "ancient-white-dragon",
+  "name": "Ancient White Dragon",
+  "ac": [
+   20
+  ],
+  "hp": 333,
+  "cr": 20,
+  "xp": 25000
+ },
+ {
+  "id": "animated-armor",
+  "name": "Animated Armor",
+  "ac": [
+   18
+  ],
+  "hp": 33,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "animated-flying-sword",
+  "name": "Animated Flying Sword",
+  "ac": [
+   17
+  ],
+  "hp": 14,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "animated-rug-of-smothering",
+  "name": "Animated Rug of Smothering",
+  "ac": [
+   12
+  ],
+  "hp": 27,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "ankheg",
+  "name": "Ankheg",
+  "ac": [
+   14
+  ],
+  "hp": 45,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "ankylosaurus",
+  "name": "Ankylosaurus",
+  "ac": [
+   15
+  ],
+  "hp": 68,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "ape",
+  "name": "Ape",
+  "ac": [
+   12
+  ],
+  "hp": 19,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "archelon",
+  "name": "Archelon",
+  "ac": [
+   17
+  ],
+  "hp": 90,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "archmage",
+  "name": "Archmage",
+  "ac": [
+   17
+  ],
+  "hp": 170,
+  "cr": 12,
+  "xp": 8000
+ },
+ {
+  "id": "assassin",
+  "name": "Assassin",
+  "ac": [
+   16
+  ],
+  "hp": 97,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "awakened-shrub",
+  "name": "Awakened Shrub",
+  "ac": [
+   9
+  ],
+  "hp": 10,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "awakened-tree",
+  "name": "Awakened Tree",
+  "ac": [
+   13
+  ],
+  "hp": 59,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "axe-beak",
+  "name": "Axe Beak",
+  "ac": [
+   11
+  ],
+  "hp": 19,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "azer-sentinel",
+  "name": "Azer Sentinel",
+  "ac": [
+   17
+  ],
+  "hp": 39,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "baboon",
+  "name": "Baboon",
+  "ac": [
+   12
+  ],
+  "hp": 3,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "badger",
+  "name": "Badger",
+  "ac": [
+   11
+  ],
+  "hp": 5,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "balor",
+  "name": "Balor",
+  "ac": [
+   19
+  ],
+  "hp": 287,
+  "cr": 19,
+  "xp": 22000
+ },
+ {
+  "id": "bandit",
+  "name": "Bandit",
+  "ac": [
+   12
+  ],
+  "hp": 11,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "bandit-captain",
+  "name": "Bandit Captain",
+  "ac": [
+   15
+  ],
+  "hp": 52,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "barbed-devil",
+  "name": "Barbed Devil",
+  "ac": [
+   15
+  ],
+  "hp": 110,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "basilisk",
+  "name": "Basilisk",
+  "ac": [
+   15
+  ],
+  "hp": 52,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "bat",
+  "name": "Bat",
+  "ac": [
+   12
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "bearded-devil",
+  "name": "Bearded Devil",
+  "ac": [
+   13
+  ],
+  "hp": 58,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "behir",
+  "name": "Behir",
+  "ac": [
+   17
+  ],
+  "hp": 168,
+  "cr": 11,
+  "xp": 7200
+ },
+ {
+  "id": "berserker",
+  "name": "Berserker",
+  "ac": [
+   13
+  ],
+  "hp": 67,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "black-bear",
+  "name": "Black Bear",
+  "ac": [
+   11
+  ],
+  "hp": 19,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "black-dragon-wyrmling",
+  "name": "Black Dragon Wyrmling",
+  "ac": [
+   17
+  ],
+  "hp": 33,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "black-pudding",
+  "name": "Black Pudding",
+  "ac": [
+   7
+  ],
+  "hp": 68,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "blink-dog",
+  "name": "Blink Dog",
+  "ac": [
+   13
+  ],
+  "hp": 22,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "blood-hawk",
+  "name": "Blood Hawk",
+  "ac": [
+   12
+  ],
+  "hp": 7,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "blue-dragon-wyrmling",
+  "name": "Blue Dragon Wyrmling",
+  "ac": [
+   17
+  ],
+  "hp": 65,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "boar",
+  "name": "Boar",
+  "ac": [
+   11
+  ],
+  "hp": 13,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "bone-devil",
+  "name": "Bone Devil",
+  "ac": [
+   16
+  ],
+  "hp": 161,
+  "cr": 9,
+  "xp": 5000
+ },
+ {
+  "id": "brass-dragon-wyrmling",
+  "name": "Brass Dragon Wyrmling",
+  "ac": [
+   15
+  ],
+  "hp": 22,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "bronze-dragon-wyrmling",
+  "name": "Bronze Dragon Wyrmling",
+  "ac": [
+   15
+  ],
+  "hp": 39,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "brown-bear",
+  "name": "Brown Bear",
+  "ac": [
+   11
+  ],
+  "hp": 22,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "bugbear-stalker",
+  "name": "Bugbear Stalker",
+  "ac": [
+   15
+  ],
+  "hp": 65,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "bugbear-warrior",
+  "name": "Bugbear Warrior",
+  "ac": [
+   14
+  ],
+  "hp": 33,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "bulette",
+  "name": "Bulette",
+  "ac": [
+   17
+  ],
+  "hp": 94,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "camel",
+  "name": "Camel",
+  "ac": [
+   10
+  ],
+  "hp": 17,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "cat",
+  "name": "Cat",
+  "ac": [
+   12
+  ],
+  "hp": 2,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "centaur-trooper",
+  "name": "Centaur Trooper",
+  "ac": [
+   16
+  ],
+  "hp": 45,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "chain-devil",
+  "name": "Chain Devil",
+  "ac": [
+   15
+  ],
+  "hp": 85,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "chimera",
+  "name": "Chimera",
+  "ac": [
+   14
+  ],
+  "hp": 114,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "chuul",
+  "name": "Chuul",
+  "ac": [
+   16
+  ],
+  "hp": 76,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "clay-golem",
+  "name": "Clay Golem",
+  "ac": [
+   14
+  ],
+  "hp": 123,
+  "cr": 9,
+  "xp": 5000
+ },
+ {
+  "id": "cloaker",
+  "name": "Cloaker",
+  "ac": [
+   14
+  ],
+  "hp": 91,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "cloud-giant",
+  "name": "Cloud Giant",
+  "ac": [
+   14
+  ],
+  "hp": 200,
+  "cr": 9,
+  "xp": 5000
+ },
+ {
+  "id": "cockatrice",
+  "name": "Cockatrice",
+  "ac": [
+   11
+  ],
+  "hp": 22,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "commoner",
+  "name": "Commoner",
+  "ac": [
+   10
+  ],
+  "hp": 4,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "constrictor-snake",
+  "name": "Constrictor Snake",
+  "ac": [
+   13
+  ],
+  "hp": 13,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "copper-dragon-wyrmling",
+  "name": "Copper Dragon Wyrmling",
+  "ac": [
+   16
+  ],
+  "hp": 22,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "couatl",
+  "name": "Couatl",
+  "ac": [
+   19
+  ],
+  "hp": 60,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "crab",
+  "name": "Crab",
+  "ac": [
+   11
+  ],
+  "hp": 3,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "crocodile",
+  "name": "Crocodile",
+  "ac": [
+   12
+  ],
+  "hp": 13,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "cultist",
+  "name": "Cultist",
+  "ac": [
+   12
+  ],
+  "hp": 9,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "cultist-fanatic",
+  "name": "Cultist Fanatic",
+  "ac": [
+   13
+  ],
+  "hp": 44,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "darkmantle",
+  "name": "Darkmantle",
+  "ac": [
+   11
+  ],
+  "hp": 22,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "death-dog",
+  "name": "Death Dog",
+  "ac": [
+   12
+  ],
+  "hp": 39,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "deer",
+  "name": "Deer",
+  "ac": [
+   13
+  ],
+  "hp": 4,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "deva",
+  "name": "Deva",
+  "ac": [
+   17
+  ],
+  "hp": 229,
+  "cr": 10,
+  "xp": 5900
+ },
+ {
+  "id": "dire-wolf",
+  "name": "Dire Wolf",
+  "ac": [
+   14
+  ],
+  "hp": 22,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "djinni",
+  "name": "Djinni",
+  "ac": [
+   17
+  ],
+  "hp": 218,
+  "cr": 11,
+  "xp": 7200
+ },
+ {
+  "id": "doppelganger",
+  "name": "Doppelganger",
+  "ac": [
+   14
+  ],
+  "hp": 52,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "draft-horse",
+  "name": "Draft Horse",
+  "ac": [
+   10
+  ],
+  "hp": 15,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "dragon-turtle",
+  "name": "Dragon Turtle",
+  "ac": [
+   20
+  ],
+  "hp": 356,
+  "cr": 17,
+  "xp": 18000
+ },
+ {
+  "id": "dretch",
+  "name": "Dretch",
+  "ac": [
+   11
+  ],
+  "hp": 18,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "drider",
+  "name": "Drider",
+  "ac": [
+   19
+  ],
+  "hp": 123,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "druid",
+  "name": "Druid",
+  "ac": [
+   13
+  ],
+  "hp": 44,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "dryad",
+  "name": "Dryad",
+  "ac": [
+   16
+  ],
+  "hp": 22,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "dust-mephit",
+  "name": "Dust Mephit",
+  "ac": [
+   12
+  ],
+  "hp": 17,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "eagle",
+  "name": "Eagle",
+  "ac": [
+   12
+  ],
+  "hp": 4,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "earth-elemental",
+  "name": "Earth Elemental",
+  "ac": [
+   17
+  ],
+  "hp": 147,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "efreeti",
+  "name": "Efreeti",
+  "ac": [
+   17
+  ],
+  "hp": 212,
+  "cr": 11,
+  "xp": 7200
+ },
+ {
+  "id": "elephant",
+  "name": "Elephant",
+  "ac": [
+   12
+  ],
+  "hp": 76,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "elk",
+  "name": "Elk",
+  "ac": [
+   10
+  ],
+  "hp": 11,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "erinyes",
+  "name": "Erinyes",
+  "ac": [
+   18
+  ],
+  "hp": 178,
+  "cr": 12,
+  "xp": 8400
+ },
+ {
+  "id": "ettercap",
+  "name": "Ettercap",
+  "ac": [
+   13
+  ],
+  "hp": 44,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "ettin",
+  "name": "Ettin",
+  "ac": [
+   12
+  ],
+  "hp": 85,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "fire-elemental",
+  "name": "Fire Elemental",
+  "ac": [
+   13
+  ],
+  "hp": 93,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "fire-giant",
+  "name": "Fire Giant",
+  "ac": [
+   18
+  ],
+  "hp": 162,
+  "cr": 9,
+  "xp": 5000
+ },
+ {
+  "id": "flesh-golem",
+  "name": "Flesh Golem",
+  "ac": [
+   9
+  ],
+  "hp": 127,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "flying-snake",
+  "name": "Flying Snake",
+  "ac": [
+   14
+  ],
+  "hp": 5,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "frog",
+  "name": "Frog",
+  "ac": [
+   11
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "frost-giant",
+  "name": "Frost Giant",
+  "ac": [
+   15
+  ],
+  "hp": 149,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "gargoyle",
+  "name": "Gargoyle",
+  "ac": [
+   15
+  ],
+  "hp": 67,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "gelatinous-cube",
+  "name": "Gelatinous Cube",
+  "ac": [
+   6
+  ],
+  "hp": 63,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "ghast",
+  "name": "Ghast",
+  "ac": [
+   13
+  ],
+  "hp": 36,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "ghost",
+  "name": "Ghost",
+  "ac": [
+   11
+  ],
+  "hp": 45,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "ghoul",
+  "name": "Ghoul",
+  "ac": [
+   12
+  ],
+  "hp": 22,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "giant-ape",
+  "name": "Giant Ape",
+  "ac": [
+   12
+  ],
+  "hp": 168,
+  "cr": 7,
+  "xp": 2900
+ },
+ {
+  "id": "giant-badger",
+  "name": "Giant Badger",
+  "ac": [
+   13
+  ],
+  "hp": 15,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "giant-bat",
+  "name": "Giant Bat",
+  "ac": [
+   13
+  ],
+  "hp": 22,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "giant-boar",
+  "name": "Giant Boar",
+  "ac": [
+   13
+  ],
+  "hp": 42,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "giant-centipede",
+  "name": "Giant Centipede",
+  "ac": [
+   14
+  ],
+  "hp": 9,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "giant-constrictor-snake",
+  "name": "Giant Constrictor Snake",
+  "ac": [
+   12
+  ],
+  "hp": 60,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "giant-crab",
+  "name": "Giant Crab",
+  "ac": [
+   15
+  ],
+  "hp": 13,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "giant-crocodile",
+  "name": "Giant Crocodile",
+  "ac": [
+   14
+  ],
+  "hp": 85,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "giant-eagle",
+  "name": "Giant Eagle",
+  "ac": [
+   13
+  ],
+  "hp": 26,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "giant-elk",
+  "name": "Giant Elk",
+  "ac": [
+   14
+  ],
+  "hp": 42,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "giant-fire-beetle",
+  "name": "Giant Fire Beetle",
+  "ac": [
+   13
+  ],
+  "hp": 4,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "giant-frog",
+  "name": "Giant Frog",
+  "ac": [
+   11
+  ],
+  "hp": 18,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "giant-goat",
+  "name": "Giant Goat",
+  "ac": [
+   11
+  ],
+  "hp": 19,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "giant-hyena",
+  "name": "Giant Hyena",
+  "ac": [
+   12
+  ],
+  "hp": 45,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "giant-lizard",
+  "name": "Giant Lizard",
+  "ac": [
+   12
+  ],
+  "hp": 19,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "giant-octopus",
+  "name": "Giant Octopus",
+  "ac": [
+   11
+  ],
+  "hp": 45,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "giant-owl",
+  "name": "Giant Owl",
+  "ac": [
+   12
+  ],
+  "hp": 19,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "giant-rat",
+  "name": "Giant Rat",
+  "ac": [
+   13
+  ],
+  "hp": 7,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "giant-scorpion",
+  "name": "Giant Scorpion",
+  "ac": [
+   15
+  ],
+  "hp": 52,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "giant-seahorse",
+  "name": "Giant Seahorse",
+  "ac": [
+   14
+  ],
+  "hp": 16,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "giant-shark",
+  "name": "Giant Shark",
+  "ac": [
+   13
+  ],
+  "hp": 92,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "giant-spider",
+  "name": "Giant Spider",
+  "ac": [
+   14
+  ],
+  "hp": 26,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "giant-toad",
+  "name": "Giant Toad",
+  "ac": [
+   11
+  ],
+  "hp": 39,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "giant-venomous-snake",
+  "name": "Giant Venomous Snake",
+  "ac": [
+   14
+  ],
+  "hp": 11,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "giant-vulture",
+  "name": "Giant Vulture",
+  "ac": [
+   10
+  ],
+  "hp": 25,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "giant-wasp",
+  "name": "Giant Wasp",
+  "ac": [
+   13
+  ],
+  "hp": 22,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "giant-weasel",
+  "name": "Giant Weasel",
+  "ac": [
+   13
+  ],
+  "hp": 9,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "giant-wolf-spider",
+  "name": "Giant Wolf Spider",
+  "ac": [
+   13
+  ],
+  "hp": 11,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "gibbering-mouther",
+  "name": "Gibbering Mouther",
+  "ac": [
+   9
+  ],
+  "hp": 52,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "glabrezu",
+  "name": "Glabrezu",
+  "ac": [
+   17
+  ],
+  "hp": 189,
+  "cr": 9,
+  "xp": 5000
+ },
+ {
+  "id": "gladiator",
+  "name": "Gladiator",
+  "ac": [
+   16
+  ],
+  "hp": 112,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "gnoll-warrior",
+  "name": "Gnoll Warrior",
+  "ac": [
+   15
+  ],
+  "hp": 27,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "goat",
+  "name": "Goat",
+  "ac": [
+   10
+  ],
+  "hp": 4,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "goblin-boss",
+  "name": "Goblin Boss",
+  "ac": [
+   17
+  ],
+  "hp": 21,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "goblin-minion",
+  "name": "Goblin Minion",
+  "ac": [
+   12
+  ],
+  "hp": 7,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "goblin-warrior",
+  "name": "Goblin Warrior",
+  "ac": [
+   15
+  ],
+  "hp": 10,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "gold-dragon-wyrmling",
+  "name": "Gold Dragon Wyrmling",
+  "ac": [
+   17
+  ],
+  "hp": 60,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "gorgon",
+  "name": "Gorgon",
+  "ac": [
+   19
+  ],
+  "hp": 114,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "gray-ooze",
+  "name": "Gray Ooze",
+  "ac": [
+   9
+  ],
+  "hp": 22,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "green-dragon-wyrmling",
+  "name": "Green Dragon Wyrmling",
+  "ac": [
+   17
+  ],
+  "hp": 38,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "green-hag",
+  "name": "Green Hag",
+  "ac": [
+   17
+  ],
+  "hp": 82,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "grick",
+  "name": "Grick",
+  "ac": [
+   14
+  ],
+  "hp": 54,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "griffon",
+  "name": "Griffon",
+  "ac": [
+   12
+  ],
+  "hp": 59,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "grimlock",
+  "name": "Grimlock",
+  "ac": [
+   11
+  ],
+  "hp": 11,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "guard",
+  "name": "Guard",
+  "ac": [
+   16
+  ],
+  "hp": 11,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "guard-captain",
+  "name": "Guard Captain",
+  "ac": [
+   18
+  ],
+  "hp": 75,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "guardian-naga",
+  "name": "Guardian Naga",
+  "ac": [
+   18
+  ],
+  "hp": 136,
+  "cr": 10,
+  "xp": 5900
+ },
+ {
+  "id": "half-dragon",
+  "name": "Half-Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 105,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "harpy",
+  "name": "Harpy",
+  "ac": [
+   11
+  ],
+  "hp": 38,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "hawk",
+  "name": "Hawk",
+  "ac": [
+   13
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "hell-hound",
+  "name": "Hell Hound",
+  "ac": [
+   15
+  ],
+  "hp": 58,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "hezrou",
+  "name": "Hezrou",
+  "ac": [
+   18
+  ],
+  "hp": 157,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "hill-giant",
+  "name": "Hill Giant",
+  "ac": [
+   13
+  ],
+  "hp": 105,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "hippogriff",
+  "name": "Hippogriff",
+  "ac": [
+   11
+  ],
+  "hp": 26,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "hippopotamus",
+  "name": "Hippopotamus",
+  "ac": [
+   14
+  ],
+  "hp": 82,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "hobgoblin-captain",
+  "name": "Hobgoblin Captain",
+  "ac": [
+   17
+  ],
+  "hp": 58,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "hobgoblin-warrior",
+  "name": "Hobgoblin Warrior",
+  "ac": [
+   18
+  ],
+  "hp": 11,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "homunculus",
+  "name": "Homunculus",
+  "ac": [
+   13
+  ],
+  "hp": 4,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "horned-devil",
+  "name": "Horned Devil",
+  "ac": [
+   18
+  ],
+  "hp": 199,
+  "cr": 11,
+  "xp": 7200
+ },
+ {
+  "id": "hunter-shark",
+  "name": "Hunter Shark",
+  "ac": [
+   12
+  ],
+  "hp": 45,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "hydra",
+  "name": "Hydra",
+  "ac": [
+   15
+  ],
+  "hp": 184,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "hyena",
+  "name": "Hyena",
+  "ac": [
+   11
+  ],
+  "hp": 5,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "ice-devil",
+  "name": "Ice Devil",
+  "ac": [
+   18
+  ],
+  "hp": 228,
+  "cr": 14,
+  "xp": 11500
+ },
+ {
+  "id": "ice-mephit",
+  "name": "Ice Mephit",
+  "ac": [
+   11
+  ],
+  "hp": 21,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "imp",
+  "name": "Imp",
+  "ac": [
+   13
+  ],
+  "hp": 21,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "incubus",
+  "name": "Incubus",
+  "ac": [
+   15
+  ],
+  "hp": 66,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "invisible-stalker",
+  "name": "Invisible Stalker",
+  "ac": [
+   14
+  ],
+  "hp": 97,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "iron-golem",
+  "name": "Iron Golem",
+  "ac": [
+   20
+  ],
+  "hp": 252,
+  "cr": 16,
+  "xp": 15000
+ },
+ {
+  "id": "jackal",
+  "name": "Jackal",
+  "ac": [
+   12
+  ],
+  "hp": 3,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "killer-whale",
+  "name": "Killer Whale",
+  "ac": [
+   12
+  ],
+  "hp": 90,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "knight",
+  "name": "Knight",
+  "ac": [
+   18
+  ],
+  "hp": 52,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "kobold-warrior",
+  "name": "Kobold Warrior",
+  "ac": [
+   14
+  ],
+  "hp": 7,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "kraken",
+  "name": "Kraken",
+  "ac": [
+   18
+  ],
+  "hp": 481,
+  "cr": 23,
+  "xp": 50000
+ },
+ {
+  "id": "lamia",
+  "name": "Lamia",
+  "ac": [
+   13
+  ],
+  "hp": 97,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "lemure",
+  "name": "Lemure",
+  "ac": [
+   9
+  ],
+  "hp": 9,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "lich",
+  "name": "Lich",
+  "ac": [
+   20
+  ],
+  "hp": 315,
+  "cr": 21,
+  "xp": 33000
+ },
+ {
+  "id": "lion",
+  "name": "Lion",
+  "ac": [
+   12
+  ],
+  "hp": 22,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "lizard",
+  "name": "Lizard",
+  "ac": [
+   10
+  ],
+  "hp": 2,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "mage",
+  "name": "Mage",
+  "ac": [
+   15
+  ],
+  "hp": 81,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "magma-mephit",
+  "name": "Magma Mephit",
+  "ac": [
+   11
+  ],
+  "hp": 18,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "magmin",
+  "name": "Magmin",
+  "ac": [
+   14
+  ],
+  "hp": 13,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "mammoth",
+  "name": "Mammoth",
+  "ac": [
+   13
+  ],
+  "hp": 126,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "manticore",
+  "name": "Manticore",
+  "ac": [
+   14
+  ],
+  "hp": 68,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "marilith",
+  "name": "Marilith",
+  "ac": [
+   16
+  ],
+  "hp": 220,
+  "cr": 16,
+  "xp": 15000
+ },
+ {
+  "id": "mastiff",
+  "name": "Mastiff",
+  "ac": [
+   12
+  ],
+  "hp": 5,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "medusa",
+  "name": "Medusa",
+  "ac": [
+   15
+  ],
+  "hp": 127,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "merfolk-skirmisher",
+  "name": "Merfolk Skirmisher",
+  "ac": [
+   11
+  ],
+  "hp": 11,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "merrow",
+  "name": "Merrow",
+  "ac": [
+   13
+  ],
+  "hp": 45,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "mimic",
+  "name": "Mimic",
+  "ac": [
+   12
+  ],
+  "hp": 58,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "minotaur-of-baphomet",
+  "name": "Minotaur of Baphomet",
+  "ac": [
+   14
+  ],
+  "hp": 85,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "minotaur-skeleton",
+  "name": "Minotaur Skeleton",
+  "ac": [
+   12
+  ],
+  "hp": 45,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "mule",
+  "name": "Mule",
+  "ac": [
+   10
+  ],
+  "hp": 11,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "mummy",
+  "name": "Mummy",
+  "ac": [
+   11
+  ],
+  "hp": 58,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "mummy-lord",
+  "name": "Mummy Lord",
+  "ac": [
+   17
+  ],
+  "hp": 187,
+  "cr": 15,
+  "xp": 13000
+ },
+ {
+  "id": "nalfeshnee",
+  "name": "Nalfeshnee",
+  "ac": [
+   18
+  ],
+  "hp": 184,
+  "cr": 13,
+  "xp": 10000
+ },
+ {
+  "id": "night-hag",
+  "name": "Night Hag",
+  "ac": [
+   17
+  ],
+  "hp": 112,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "nightmare",
+  "name": "Nightmare",
+  "ac": [
+   13
+  ],
+  "hp": 68,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "noble",
+  "name": "Noble",
+  "ac": [
+   15
+  ],
+  "hp": 9,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "ochre-jelly",
+  "name": "Ochre Jelly",
+  "ac": [
+   8
+  ],
+  "hp": 52,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "ogre",
+  "name": "Ogre",
+  "ac": [
+   11
+  ],
+  "hp": 68,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "ogre-zombie",
+  "name": "Ogre Zombie",
+  "ac": [
+   8
+  ],
+  "hp": 85,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "oni",
+  "name": "Oni",
+  "ac": [
+   17
+  ],
+  "hp": 119,
+  "cr": 7,
+  "xp": 2900
+ },
+ {
+  "id": "otyugh",
+  "name": "Otyugh",
+  "ac": [
+   14
+  ],
+  "hp": 104,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "owl",
+  "name": "Owl",
+  "ac": [
+   11
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "owlbear",
+  "name": "Owlbear",
+  "ac": [
+   13
+  ],
+  "hp": 59,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "panther",
+  "name": "Panther",
+  "ac": [
+   13
+  ],
+  "hp": 13,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "pegasus",
+  "name": "Pegasus",
+  "ac": [
+   12
+  ],
+  "hp": 59,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "phase-spider",
+  "name": "Phase Spider",
+  "ac": [
+   14
+  ],
+  "hp": 45,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "piranha",
+  "name": "Piranha",
+  "ac": [
+   13
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "pirate",
+  "name": "Pirate",
+  "ac": [
+   14
+  ],
+  "hp": 33,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "pirate-captain",
+  "name": "Pirate Captain",
+  "ac": [
+   17
+  ],
+  "hp": 84,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "pit-fiend",
+  "name": "Pit Fiend",
+  "ac": [
+   21
+  ],
+  "hp": 337,
+  "cr": 20,
+  "xp": 25000
+ },
+ {
+  "id": "planetar",
+  "name": "Planetar",
+  "ac": [
+   19
+  ],
+  "hp": 262,
+  "cr": 16,
+  "xp": 15000
+ },
+ {
+  "id": "plesiosaurus",
+  "name": "Plesiosaurus",
+  "ac": [
+   13
+  ],
+  "hp": 68,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "polar-bear",
+  "name": "Polar Bear",
+  "ac": [
+   12
+  ],
+  "hp": 42,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "pony",
+  "name": "Pony",
+  "ac": [
+   10
+  ],
+  "hp": 11,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "priest",
+  "name": "Priest",
+  "ac": [
+   13
+  ],
+  "hp": 38,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "priest-acolyte",
+  "name": "Priest Acolyte",
+  "ac": [
+   13
+  ],
+  "hp": 11,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "pseudodragon",
+  "name": "Pseudodragon",
+  "ac": [
+   14
+  ],
+  "hp": 10,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "pteranodon",
+  "name": "Pteranodon",
+  "ac": [
+   13
+  ],
+  "hp": 13,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "purple-worm",
+  "name": "Purple Worm",
+  "ac": [
+   18
+  ],
+  "hp": 247,
+  "cr": 15,
+  "xp": 13000
+ },
+ {
+  "id": "quasit",
+  "name": "Quasit",
+  "ac": [
+   13
+  ],
+  "hp": 25,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "rakshasa",
+  "name": "Rakshasa",
+  "ac": [
+   17
+  ],
+  "hp": 221,
+  "cr": 13,
+  "xp": 10000
+ },
+ {
+  "id": "rat",
+  "name": "Rat",
+  "ac": [
+   10
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "raven",
+  "name": "Raven",
+  "ac": [
+   12
+  ],
+  "hp": 2,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "red-dragon-wyrmling",
+  "name": "Red Dragon Wyrmling",
+  "ac": [
+   17
+  ],
+  "hp": 75,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "reef-shark",
+  "name": "Reef Shark",
+  "ac": [
+   12
+  ],
+  "hp": 22,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "remorhaz",
+  "name": "Remorhaz",
+  "ac": [
+   17
+  ],
+  "hp": 195,
+  "cr": 11,
+  "xp": 7200
+ },
+ {
+  "id": "rhinoceros",
+  "name": "Rhinoceros",
+  "ac": [
+   13
+  ],
+  "hp": 45,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "riding-horse",
+  "name": "Riding Horse",
+  "ac": [
+   11
+  ],
+  "hp": 13,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "roc",
+  "name": "Roc",
+  "ac": [
+   15
+  ],
+  "hp": 248,
+  "cr": 11,
+  "xp": 7200
+ },
+ {
+  "id": "roper",
+  "name": "Roper",
+  "ac": [
+   20
+  ],
+  "hp": 93,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "rust-monster",
+  "name": "Rust Monster",
+  "ac": [
+   14
+  ],
+  "hp": 33,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "saber-toothed-tiger",
+  "name": "Saber-Toothed Tiger",
+  "ac": [
+   13
+  ],
+  "hp": 52,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "sahuagin-warrior",
+  "name": "Sahuagin Warrior",
+  "ac": [
+   12
+  ],
+  "hp": 22,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "salamander",
+  "name": "Salamander",
+  "ac": [
+   15
+  ],
+  "hp": 90,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "satyr",
+  "name": "Satyr",
+  "ac": [
+   13
+  ],
+  "hp": 31,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "scorpion",
+  "name": "Scorpion",
+  "ac": [
+   11
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "scout",
+  "name": "Scout",
+  "ac": [
+   13
+  ],
+  "hp": 16,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "sea-hag",
+  "name": "Sea Hag",
+  "ac": [
+   14
+  ],
+  "hp": 52,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "seahorse",
+  "name": "Seahorse",
+  "ac": [
+   12
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 0
+ },
+ {
+  "id": "shadow",
+  "name": "Shadow",
+  "ac": [
+   12
+  ],
+  "hp": 27,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "shambling-mound",
+  "name": "Shambling Mound",
+  "ac": [
+   15
+  ],
+  "hp": 110,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "shield-guardian",
+  "name": "Shield Guardian",
+  "ac": [
+   17
+  ],
+  "hp": 142,
+  "cr": 7,
+  "xp": 2900
+ },
+ {
+  "id": "shrieker-fungus",
+  "name": "Shrieker Fungus",
+  "ac": [
+   5
+  ],
+  "hp": 13,
+  "cr": 0,
+  "xp": 0
+ },
+ {
+  "id": "silver-dragon-wyrmling",
+  "name": "Silver Dragon Wyrmling",
+  "ac": [
+   17
+  ],
+  "hp": 45,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "skeleton",
+  "name": "Skeleton",
+  "ac": [
+   14
+  ],
+  "hp": 13,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "solar",
+  "name": "Solar",
+  "ac": [
+   21
+  ],
+  "hp": 297,
+  "cr": 21,
+  "xp": 33000
+ },
+ {
+  "id": "specter",
+  "name": "Specter",
+  "ac": [
+   12
+  ],
+  "hp": 22,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "sphinx-of-lore",
+  "name": "Sphinx of Lore",
+  "ac": [
+   17
+  ],
+  "hp": 170,
+  "cr": 11,
+  "xp": 7200
+ },
+ {
+  "id": "sphinx-of-valor",
+  "name": "Sphinx of Valor",
+  "ac": [
+   17
+  ],
+  "hp": 199,
+  "cr": 17,
+  "xp": 18000
+ },
+ {
+  "id": "sphinx-of-wonder",
+  "name": "Sphinx of Wonder",
+  "ac": [
+   13
+  ],
+  "hp": 24,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "spider",
+  "name": "Spider",
+  "ac": [
+   12
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "spirit-naga",
+  "name": "Spirit Naga",
+  "ac": [
+   17
+  ],
+  "hp": 135,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "sprite",
+  "name": "Sprite",
+  "ac": [
+   15
+  ],
+  "hp": 10,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "spy",
+  "name": "Spy",
+  "ac": [
+   12
+  ],
+  "hp": 27,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "steam-mephit",
+  "name": "Steam Mephit",
+  "ac": [
+   10
+  ],
+  "hp": 17,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "stirge",
+  "name": "Stirge",
+  "ac": [
+   13
+  ],
+  "hp": 5,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "stone-giant",
+  "name": "Stone Giant",
+  "ac": [
+   17
+  ],
+  "hp": 126,
+  "cr": 7,
+  "xp": 2900
+ },
+ {
+  "id": "stone-golem",
+  "name": "Stone Golem",
+  "ac": [
+   18
+  ],
+  "hp": 220,
+  "cr": 10,
+  "xp": 5900
+ },
+ {
+  "id": "storm-giant",
+  "name": "Storm Giant",
+  "ac": [
+   16
+  ],
+  "hp": 230,
+  "cr": 13,
+  "xp": 10000
+ },
+ {
+  "id": "succubus",
+  "name": "Succubus",
+  "ac": [
+   15
+  ],
+  "hp": 71,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "swarm-of-bats",
+  "name": "Swarm of Bats",
+  "ac": [
+   12
+  ],
+  "hp": 11,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "swarm-of-crawling-claws",
+  "name": "Swarm of Crawling Claws",
+  "ac": [
+   12
+  ],
+  "hp": 49,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "swarm-of-insects",
+  "name": "Swarm of Insects",
+  "ac": [
+   11
+  ],
+  "hp": 19,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "swarm-of-piranhas",
+  "name": "Swarm of Piranhas",
+  "ac": [
+   13
+  ],
+  "hp": 28,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "swarm-of-rats",
+  "name": "Swarm of Rats",
+  "ac": [
+   10
+  ],
+  "hp": 14,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "swarm-of-ravens",
+  "name": "Swarm of Ravens",
+  "ac": [
+   12
+  ],
+  "hp": 11,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "swarm-of-venomous-snakes",
+  "name": "Swarm of Venomous Snakes",
+  "ac": [
+   14
+  ],
+  "hp": 36,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "tarrasque",
+  "name": "Tarrasque",
+  "ac": [
+   25
+  ],
+  "hp": 697,
+  "cr": 30,
+  "xp": 155000
+ },
+ {
+  "id": "tiger",
+  "name": "Tiger",
+  "ac": [
+   13
+  ],
+  "hp": 30,
+  "cr": 1,
+  "xp": 200
+ },
+ {
+  "id": "tough",
+  "name": "Tough",
+  "ac": [
+   12
+  ],
+  "hp": 32,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "tough-boss",
+  "name": "Tough Boss",
+  "ac": [
+   16
+  ],
+  "hp": 82,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "treant",
+  "name": "Treant",
+  "ac": [
+   16
+  ],
+  "hp": 138,
+  "cr": 9,
+  "xp": 5000
+ },
+ {
+  "id": "triceratops",
+  "name": "Triceratops",
+  "ac": [
+   14
+  ],
+  "hp": 114,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "troll",
+  "name": "Troll",
+  "ac": [
+   15
+  ],
+  "hp": 94,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "troll-limb",
+  "name": "Troll Limb",
+  "ac": [
+   13
+  ],
+  "hp": 14,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "tyrannosaurus-rex",
+  "name": "Tyrannosaurus Rex",
+  "ac": [
+   13
+  ],
+  "hp": 136,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "unicorn",
+  "name": "Unicorn",
+  "ac": [
+   12
+  ],
+  "hp": 97,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "vampire-bat",
+  "name": "Vampire, Bat Form",
+  "ac": [
+   16
+  ],
+  "hp": 195,
+  "cr": 13,
+  "xp": 10000
+ },
+ {
+  "id": "vampire-familiar",
+  "name": "Vampire Familiar",
+  "ac": [
+   15
+  ],
+  "hp": 65,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "vampire-mist",
+  "name": "Vampire, Mist Form",
+  "ac": [
+   16
+  ],
+  "hp": 195,
+  "cr": 13,
+  "xp": 10000
+ },
+ {
+  "id": "vampire-spawn",
+  "name": "Vampire Spawn",
+  "ac": [
+   16
+  ],
+  "hp": 90,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "vampire-vampire",
+  "name": "Vampire, Vampire Form",
+  "ac": [
+   16
+  ],
+  "hp": 195,
+  "cr": 13,
+  "xp": 10000
+ },
+ {
+  "id": "venomous-snake",
+  "name": "Venomous Snake",
+  "ac": [
+   12
+  ],
+  "hp": 5,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "violet-fungus",
+  "name": "Violet Fungus",
+  "ac": [
+   5
+  ],
+  "hp": 18,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "vrock",
+  "name": "Vrock",
+  "ac": [
+   15
+  ],
+  "hp": 152,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "vulture",
+  "name": "Vulture",
+  "ac": [
+   10
+  ],
+  "hp": 5,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "warhorse",
+  "name": "Warhorse",
+  "ac": [
+   11
+  ],
+  "hp": 19,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "warhorse-skeleton",
+  "name": "Warhorse Skeleton",
+  "ac": [
+   13
+  ],
+  "hp": 22,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "warrior-infantry",
+  "name": "Warrior Infantry",
+  "ac": [
+   13
+  ],
+  "hp": 9,
+  "cr": 0.125,
+  "xp": 25
+ },
+ {
+  "id": "warrior-veteran",
+  "name": "Warrior Veteran",
+  "ac": [
+   17
+  ],
+  "hp": 65,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "water-elemental",
+  "name": "Water Elemental",
+  "ac": [
+   14
+  ],
+  "hp": 114,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "weasel",
+  "name": "Weasel",
+  "ac": [
+   13
+  ],
+  "hp": 1,
+  "cr": 0,
+  "xp": 10
+ },
+ {
+  "id": "werebear-bear",
+  "name": "Werebear, Bear Form",
+  "ac": [
+   15
+  ],
+  "hp": 135,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "werebear-human",
+  "name": "Werebear, Human Form",
+  "ac": [
+   15
+  ],
+  "hp": 135,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "werebear-hybrid",
+  "name": "Werebear, Hybrid Form",
+  "ac": [
+   15
+  ],
+  "hp": 135,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "wereboar-boar",
+  "name": "Wereboar, Boar Form",
+  "ac": [
+   15
+  ],
+  "hp": 97,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "wereboar-human",
+  "name": "Wereboar, Human Form",
+  "ac": [
+   15
+  ],
+  "hp": 97,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "wereboar-hybrid",
+  "name": "Wereboar, Hybrid Form",
+  "ac": [
+   15
+  ],
+  "hp": 97,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "wererat-human",
+  "name": "Wererat, Human Form",
+  "ac": [
+   13
+  ],
+  "hp": 60,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "wererat-hybrid",
+  "name": "Wererat, Hybrid Form",
+  "ac": [
+   13
+  ],
+  "hp": 60,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "wererat-rat",
+  "name": "Wererat, Rat Form",
+  "ac": [
+   13
+  ],
+  "hp": 60,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "weretiger-human",
+  "name": "Weretiger, Human Form",
+  "ac": [
+   12
+  ],
+  "hp": 120,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "weretiger-hybrid",
+  "name": "Weretiger, Hybrid Form",
+  "ac": [
+   12
+  ],
+  "hp": 120,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "weretiger-tiger",
+  "name": "Weretiger, Tiger Form",
+  "ac": [
+   12
+  ],
+  "hp": 120,
+  "cr": 4,
+  "xp": 1100
+ },
+ {
+  "id": "werewolf-human",
+  "name": "Werewolf, Human Form",
+  "ac": [
+   15
+  ],
+  "hp": 71,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "werewolf-hybrid",
+  "name": "Werewolf, Hybrid Form",
+  "ac": [
+   15
+  ],
+  "hp": 71,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "werewolf-wolf",
+  "name": "Werewolf, Wolf Form",
+  "ac": [
+   15
+  ],
+  "hp": 71,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "white-dragon-wyrmling",
+  "name": "White Dragon Wyrmling",
+  "ac": [
+   16
+  ],
+  "hp": 32,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "wight",
+  "name": "Wight",
+  "ac": [
+   14
+  ],
+  "hp": 82,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "will-o-wisp",
+  "name": "Will-o’-Wisp",
+  "ac": [
+   19
+  ],
+  "hp": 27,
+  "cr": 2,
+  "xp": 450
+ },
+ {
+  "id": "winter-wolf",
+  "name": "Winter Wolf",
+  "ac": [
+   13
+  ],
+  "hp": 75,
+  "cr": 3,
+  "xp": 700
+ },
+ {
+  "id": "wolf",
+  "name": "Wolf",
+  "ac": [
+   12
+  ],
+  "hp": 11,
+  "cr": 0.25,
+  "xp": 50
+ },
+ {
+  "id": "worg",
+  "name": "Worg",
+  "ac": [
+   13
+  ],
+  "hp": 26,
+  "cr": 0.5,
+  "xp": 100
+ },
+ {
+  "id": "wraith",
+  "name": "Wraith",
+  "ac": [
+   13
+  ],
+  "hp": 67,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "wyvern",
+  "name": "Wyvern",
+  "ac": [
+   14
+  ],
+  "hp": 127,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "xorn",
+  "name": "Xorn",
+  "ac": [
+   19
+  ],
+  "hp": 84,
+  "cr": 5,
+  "xp": 1800
+ },
+ {
+  "id": "young-black-dragon",
+  "name": "Young Black Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 127,
+  "cr": 7,
+  "xp": 2900
+ },
+ {
+  "id": "young-blue-dragon",
+  "name": "Young Blue Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 152,
+  "cr": 9,
+  "xp": 5000
+ },
+ {
+  "id": "young-brass-dragon",
+  "name": "Young Brass Dragon",
+  "ac": [
+   17
+  ],
+  "hp": 110,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "young-bronze-dragon",
+  "name": "Young Bronze Dragon",
+  "ac": [
+   17
+  ],
+  "hp": 142,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "young-copper-dragon",
+  "name": "Young Copper Dragon",
+  "ac": [
+   17
+  ],
+  "hp": 119,
+  "cr": 7,
+  "xp": 2900
+ },
+ {
+  "id": "young-gold-dragon",
+  "name": "Young Gold Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 178,
+  "cr": 10,
+  "xp": 5900
+ },
+ {
+  "id": "young-green-dragon",
+  "name": "Young Green Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 136,
+  "cr": 8,
+  "xp": 3900
+ },
+ {
+  "id": "young-red-dragon",
+  "name": "Young Red Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 178,
+  "cr": 10,
+  "xp": 5900
+ },
+ {
+  "id": "young-silver-dragon",
+  "name": "Young Silver Dragon",
+  "ac": [
+   18
+  ],
+  "hp": 168,
+  "cr": 9,
+  "xp": 5000
+ },
+ {
+  "id": "young-white-dragon",
+  "name": "Young White Dragon",
+  "ac": [
+   17
+  ],
+  "hp": 123,
+  "cr": 6,
+  "xp": 2300
+ },
+ {
+  "id": "zombie",
+  "name": "Zombie",
+  "ac": [
+   8
+  ],
+  "hp": 15,
+  "cr": 0.25,
+  "xp": 50
+ }
+]

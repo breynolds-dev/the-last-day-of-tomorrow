@@ -1,0 +1,730 @@
+[
+ {
+  "id": "acid",
+  "name": "Acid"
+ },
+ {
+  "id": "alchemists-fire",
+  "name": "Alchemist's Fire"
+ },
+ {
+  "id": "alchemists-supplies",
+  "name": "Alchemist's Supplies"
+ },
+ {
+  "id": "amulet",
+  "name": "Amulet"
+ },
+ {
+  "id": "antitoxin",
+  "name": "Antitoxin"
+ },
+ {
+  "id": "arrows",
+  "name": "Arrows"
+ },
+ {
+  "id": "backpack",
+  "name": "Backpack"
+ },
+ {
+  "id": "bagpipes",
+  "name": "Bagpipes"
+ },
+ {
+  "id": "ball-bearings",
+  "name": "Ball Bearings"
+ },
+ {
+  "id": "barrel",
+  "name": "Barrel"
+ },
+ {
+  "id": "basket",
+  "name": "Basket"
+ },
+ {
+  "id": "battleaxe",
+  "name": "Battleaxe"
+ },
+ {
+  "id": "bedroll",
+  "name": "Bedroll"
+ },
+ {
+  "id": "bell",
+  "name": "Bell"
+ },
+ {
+  "id": "blanket",
+  "name": "Blanket"
+ },
+ {
+  "id": "block-and-tackle",
+  "name": "Block and Tackle"
+ },
+ {
+  "id": "blowgun",
+  "name": "Blowgun"
+ },
+ {
+  "id": "bolts",
+  "name": "Bolts"
+ },
+ {
+  "id": "book",
+  "name": "Book"
+ },
+ {
+  "id": "bottle-glass",
+  "name": "Bottle, Glass"
+ },
+ {
+  "id": "breastplate",
+  "name": "Breastplate"
+ },
+ {
+  "id": "brewers-supplies",
+  "name": "Brewer's Supplies"
+ },
+ {
+  "id": "bucket",
+  "name": "Bucket"
+ },
+ {
+  "id": "bullets-firearm",
+  "name": "Bullets, Firearm"
+ },
+ {
+  "id": "bullets-sling",
+  "name": "Bullets, Sling"
+ },
+ {
+  "id": "burglars-pack",
+  "name": "Burglar's Pack"
+ },
+ {
+  "id": "calligraphers-supplies",
+  "name": "Calligrapher's Supplies"
+ },
+ {
+  "id": "caltrops",
+  "name": "Caltrops"
+ },
+ {
+  "id": "candle",
+  "name": "Candle"
+ },
+ {
+  "id": "carpenters-tools",
+  "name": "Carpenter's Tools"
+ },
+ {
+  "id": "cartographer-tools",
+  "name": "Cartographer's Tools"
+ },
+ {
+  "id": "case-crossbow-bolt",
+  "name": "Case, Crossbow Bolt"
+ },
+ {
+  "id": "case-map-or-scroll",
+  "name": "Case, Map or Scroll"
+ },
+ {
+  "id": "chain",
+  "name": "Chain"
+ },
+ {
+  "id": "chain-mail",
+  "name": "Chain Mail"
+ },
+ {
+  "id": "chain-shirt",
+  "name": "Chain Shirt"
+ },
+ {
+  "id": "chest",
+  "name": "Chest"
+ },
+ {
+  "id": "climbers-kit",
+  "name": "Climber's Kit"
+ },
+ {
+  "id": "clothes-fine",
+  "name": "Clothes, Fine"
+ },
+ {
+  "id": "clothes-travelers",
+  "name": "Clothes, Traveler's"
+ },
+ {
+  "id": "club",
+  "name": "Club"
+ },
+ {
+  "id": "cobblers-tools",
+  "name": "Cobbler's Tools"
+ },
+ {
+  "id": "component-pouch",
+  "name": "Component Pouch"
+ },
+ {
+  "id": "cooks-utensils",
+  "name": "Cook's Utensils"
+ },
+ {
+  "id": "costume",
+  "name": "Costume"
+ },
+ {
+  "id": "crowbar",
+  "name": "Crowbar"
+ },
+ {
+  "id": "crystal",
+  "name": "Crystal"
+ },
+ {
+  "id": "dagger",
+  "name": "Dagger"
+ },
+ {
+  "id": "dart",
+  "name": "Dart"
+ },
+ {
+  "id": "dice",
+  "name": "Dice"
+ },
+ {
+  "id": "diplomat-pack",
+  "name": "Diplomat's Pack"
+ },
+ {
+  "id": "disguise-kit",
+  "name": "Disguise Kit"
+ },
+ {
+  "id": "dragonchess",
+  "name": "Dragonchess"
+ },
+ {
+  "id": "drum",
+  "name": "Drum"
+ },
+ {
+  "id": "dulcimer",
+  "name": "Dulcimer"
+ },
+ {
+  "id": "dungeoneer-pack",
+  "name": "Dungeoneer's Pack"
+ },
+ {
+  "id": "emblem",
+  "name": "Emblem"
+ },
+ {
+  "id": "entertainers-pack",
+  "name": "Entertainer's Pack"
+ },
+ {
+  "id": "explorers-pack",
+  "name": "Explorer's Pack"
+ },
+ {
+  "id": "flail",
+  "name": "Flail"
+ },
+ {
+  "id": "flask",
+  "name": "Flask"
+ },
+ {
+  "id": "flute",
+  "name": "Flute"
+ },
+ {
+  "id": "forgery-kit",
+  "name": "Forgery Kit"
+ },
+ {
+  "id": "glaive",
+  "name": "Glaive"
+ },
+ {
+  "id": "glassblowers-tools",
+  "name": "Glassblower's Tools"
+ },
+ {
+  "id": "grappling-hook",
+  "name": "Grappling Hook"
+ },
+ {
+  "id": "greataxe",
+  "name": "Greataxe"
+ },
+ {
+  "id": "greatclub",
+  "name": "Greatclub"
+ },
+ {
+  "id": "greatsword",
+  "name": "Greatsword"
+ },
+ {
+  "id": "halberd",
+  "name": "Halberd"
+ },
+ {
+  "id": "half-plate-armor",
+  "name": "Half Plate Armor"
+ },
+ {
+  "id": "hand-crossbow",
+  "name": "Hand Crossbow"
+ },
+ {
+  "id": "handaxe",
+  "name": "Handaxe"
+ },
+ {
+  "id": "healers-kit",
+  "name": "Healer's Kit"
+ },
+ {
+  "id": "heavy-crossbow",
+  "name": "Heavy Crossbow"
+ },
+ {
+  "id": "herbalism-kit",
+  "name": "Herbalism Kit"
+ },
+ {
+  "id": "hide-armor",
+  "name": "Hide Armor"
+ },
+ {
+  "id": "holy-water",
+  "name": "Holy Water"
+ },
+ {
+  "id": "horn",
+  "name": "Horn"
+ },
+ {
+  "id": "hunting-trap",
+  "name": "Hunting Trap"
+ },
+ {
+  "id": "ink",
+  "name": "Ink"
+ },
+ {
+  "id": "ink-pen",
+  "name": "Ink Pen"
+ },
+ {
+  "id": "javelin",
+  "name": "Javelin"
+ },
+ {
+  "id": "jewelers-tools",
+  "name": "Jeweler's Tools"
+ },
+ {
+  "id": "jug",
+  "name": "Jug"
+ },
+ {
+  "id": "ladder",
+  "name": "Ladder"
+ },
+ {
+  "id": "lamp",
+  "name": "Lamp"
+ },
+ {
+  "id": "lance",
+  "name": "Lance"
+ },
+ {
+  "id": "lantern-bullseye",
+  "name": "Lantern, Bullseye"
+ },
+ {
+  "id": "lantern-hooded",
+  "name": "Lantern, Hooded"
+ },
+ {
+  "id": "leather-armor",
+  "name": "Leather Armor"
+ },
+ {
+  "id": "leatherworkers-tools",
+  "name": "Leatherworker's Tools"
+ },
+ {
+  "id": "light-crossbow",
+  "name": "Light Crossbow"
+ },
+ {
+  "id": "light-hammer",
+  "name": "Light Hammer"
+ },
+ {
+  "id": "lock",
+  "name": "Lock"
+ },
+ {
+  "id": "longbow",
+  "name": "Longbow"
+ },
+ {
+  "id": "longsword",
+  "name": "Longsword"
+ },
+ {
+  "id": "lute",
+  "name": "Lute"
+ },
+ {
+  "id": "lyre",
+  "name": "Lyre"
+ },
+ {
+  "id": "mace",
+  "name": "Mace"
+ },
+ {
+  "id": "magnifying-glass",
+  "name": "Magnifying Glass"
+ },
+ {
+  "id": "manacles",
+  "name": "Manacles"
+ },
+ {
+  "id": "map",
+  "name": "Map"
+ },
+ {
+  "id": "masons-tools",
+  "name": "Mason's Tools"
+ },
+ {
+  "id": "maul",
+  "name": "Maul"
+ },
+ {
+  "id": "mirror",
+  "name": "Mirror"
+ },
+ {
+  "id": "morningstar",
+  "name": "Morningstar"
+ },
+ {
+  "id": "musket",
+  "name": "Musket"
+ },
+ {
+  "id": "navigators-tools",
+  "name": "Navigator's Tools"
+ },
+ {
+  "id": "needles",
+  "name": "Needles"
+ },
+ {
+  "id": "net",
+  "name": "Net"
+ },
+ {
+  "id": "oil",
+  "name": "Oil"
+ },
+ {
+  "id": "orb",
+  "name": "Orb"
+ },
+ {
+  "id": "padded-armor",
+  "name": "Padded Armor"
+ },
+ {
+  "id": "painters-supplies",
+  "name": "Painter's Supplies"
+ },
+ {
+  "id": "pan-flute",
+  "name": "Pan flute"
+ },
+ {
+  "id": "paper",
+  "name": "Paper"
+ },
+ {
+  "id": "parchment",
+  "name": "Parchment"
+ },
+ {
+  "id": "perfume",
+  "name": "Perfume"
+ },
+ {
+  "id": "pike",
+  "name": "Pike"
+ },
+ {
+  "id": "pistol",
+  "name": "Pistol"
+ },
+ {
+  "id": "plate-armor",
+  "name": "Plate Armor"
+ },
+ {
+  "id": "playing-cards",
+  "name": "Playing Cards"
+ },
+ {
+  "id": "poison-basic",
+  "name": "Poison, Basic"
+ },
+ {
+  "id": "poisoners-kit",
+  "name": "Poisoner's Kit"
+ },
+ {
+  "id": "pole",
+  "name": "Pole"
+ },
+ {
+  "id": "pot-iron",
+  "name": "Pot, Iron"
+ },
+ {
+  "id": "potion-of-healing",
+  "name": "Potion of Healing"
+ },
+ {
+  "id": "potters-tools",
+  "name": "Potter's Tools"
+ },
+ {
+  "id": "pouch",
+  "name": "Pouch"
+ },
+ {
+  "id": "priests-pack",
+  "name": "Priest's Pack"
+ },
+ {
+  "id": "quarterstaff",
+  "name": "Quarterstaff"
+ },
+ {
+  "id": "quiver",
+  "name": "Quiver"
+ },
+ {
+  "id": "ram-portable",
+  "name": "Ram, Portable"
+ },
+ {
+  "id": "rapier",
+  "name": "Rapier"
+ },
+ {
+  "id": "rations",
+  "name": "Rations"
+ },
+ {
+  "id": "reliquary",
+  "name": "Reliquary"
+ },
+ {
+  "id": "ring-mail",
+  "name": "Ring Mail"
+ },
+ {
+  "id": "robe",
+  "name": "Robe"
+ },
+ {
+  "id": "rod",
+  "name": "Rod"
+ },
+ {
+  "id": "rope",
+  "name": "Rope"
+ },
+ {
+  "id": "sack",
+  "name": "Sack"
+ },
+ {
+  "id": "scale-mail",
+  "name": "Scale Mail"
+ },
+ {
+  "id": "scholars-pack",
+  "name": "Scholar's Pack"
+ },
+ {
+  "id": "scimitar",
+  "name": "Scimitar"
+ },
+ {
+  "id": "shawm",
+  "name": "Shawm"
+ },
+ {
+  "id": "shield",
+  "name": "Shield"
+ },
+ {
+  "id": "shortbow",
+  "name": "Shortbow"
+ },
+ {
+  "id": "shortsword",
+  "name": "Shortsword"
+ },
+ {
+  "id": "shovel",
+  "name": "Shovel"
+ },
+ {
+  "id": "sickle",
+  "name": "Sickle"
+ },
+ {
+  "id": "signal-whistle",
+  "name": "Signal Whistle"
+ },
+ {
+  "id": "sling",
+  "name": "Sling"
+ },
+ {
+  "id": "smiths-tools",
+  "name": "Smith's Tools"
+ },
+ {
+  "id": "spear",
+  "name": "Spear"
+ },
+ {
+  "id": "spell-scroll-cantrip",
+  "name": "Spell Scroll, Cantrip"
+ },
+ {
+  "id": "spell-scroll-level-1",
+  "name": "Spell Scroll, Level 1"
+ },
+ {
+  "id": "spellbook",
+  "name": "Spellbook"
+ },
+ {
+  "id": "spikes-iron",
+  "name": "Spikes, Iron"
+ },
+ {
+  "id": "splint-armor",
+  "name": "Splint Armor"
+ },
+ {
+  "id": "sprig-of-mistletoe",
+  "name": "Sprig of Mistletoe"
+ },
+ {
+  "id": "spyglass",
+  "name": "Spyglass"
+ },
+ {
+  "id": "staff",
+  "name": "Staff"
+ },
+ {
+  "id": "string",
+  "name": "String"
+ },
+ {
+  "id": "studded-leather-armor",
+  "name": "Studded Leather Armor"
+ },
+ {
+  "id": "tent",
+  "name": "Tent"
+ },
+ {
+  "id": "thieves-tools",
+  "name": "Thieves' Tools"
+ },
+ {
+  "id": "three-dragon-ante",
+  "name": "Three-Dragon Ante"
+ },
+ {
+  "id": "tinderbox",
+  "name": "Tinderbox"
+ },
+ {
+  "id": "tinkers-tools",
+  "name": "Tinker's Tools"
+ },
+ {
+  "id": "torch",
+  "name": "Torch"
+ },
+ {
+  "id": "trident",
+  "name": "Trident"
+ },
+ {
+  "id": "vial",
+  "name": "Vial"
+ },
+ {
+  "id": "viol",
+  "name": "Viol"
+ },
+ {
+  "id": "wand",
+  "name": "Wand"
+ },
+ {
+  "id": "war-pick",
+  "name": "War Pick"
+ },
+ {
+  "id": "warhammer",
+  "name": "Warhammer"
+ },
+ {
+  "id": "waterskin",
+  "name": "Waterskin"
+ },
+ {
+  "id": "weavers-tools",
+  "name": "Weaver's Tools"
+ },
+ {
+  "id": "whip",
+  "name": "Whip"
+ },
+ {
+  "id": "woodcarvers-tools",
+  "name": "Woodcarver's Tools"
+ },
+ {
+  "id": "yew-wand",
+  "name": "Yew Wand"
+ }
+]
