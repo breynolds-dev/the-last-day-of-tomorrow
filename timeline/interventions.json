@@ -10,7 +10,7 @@
     "affects": [
       "EVT-03"
     ],
-    "method": "Disable exposed regulator with staff assistance; known correct switch automatic after discovery."
+    "method": "Obtain staff permission or actual access and complete known service cutoff (ENC-05); set lab-safe only when completed."
   },
   {
     "id": "I-02",
@@ -53,7 +53,7 @@
       "EVT-07",
       "EVT-28"
     ],
-    "method": "Retrieve from AC-07 after 07:30; trained cue; after escape locate Kevin and use cue."
+    "method": "Actual delivery sets toy-returned; successful calm sets kevin-calm; clear calm if renewed panic. Locate Kevin after escape."
   },
   {
     "id": "I-05",
@@ -147,7 +147,7 @@
     "affects": [
       "EVT-34"
     ],
-    "method": "Legitimate permission or corrected contract; access and dragon audit distinct."
+    "method": "Legitimate permission allows treasury appointment/access, not automatic debt correction or item release. ENC-04 audit separate."
   },
   {
     "id": "I-12",

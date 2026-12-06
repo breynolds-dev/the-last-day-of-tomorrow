@@ -19,3 +19,6 @@ No legacy rules fallback. New exception requires ID, triggering rule, effect, sc
 ## Benchmark encounter clarifications
 EX-13 (ENC-01): custom armor AC30 and immunity to forced movement/Prone while active; ordinary antimagic suppresses enchanted traits, leaves physical plate AC18. Personal Magic Resistance/LR remain; voluntary separate duel is not a mid-fight HP reset. Discovery via K02 and direct inspection; reset restores morning harness. See R01–R08.
 EX-05 implementation (ENC-02): predeclared causal inventory and actual availability govern divine probability; once-per-turn Failing Upward, no double incident, no damage without plausible cause. See L01–L15.
+
+
+EX-14 (ENC-03): Magical Appetite replaces Reflective Carapace for Magic Missile/ranged attack spells only, heals once per casting; trained cue and fireworks are behavior, not condition overrides. EX-15 (ENC-04): custom treasury audit lair actions, ordinary antimagic, exemption ends audit not normal attacks. EX-16 (ENC-05): six external restoration contingencies, no resource or gear refresh; actual death triggers, actual device state governs. See batch 2 acceptance cases.

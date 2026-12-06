@@ -10,3 +10,5 @@ Travel departure is calculated backward from next arrival by shortest legal rout
 Detailed dialogue, creature statistics, alternate NPC paths and exact scene costs remain encounter/quest development.
 
 Phase 4A: actual inspection overrides Reginald's baseline lunch; deputy maintains coverage through his return. Larry's diversion suppresses baseline ambush, not ordinary movement. See ../timeline/benchmark-overrides.md.
+
+Phase 4A batch 2: Kevin actual calm/death/location overrides escape; Mortimer restored at actual device, not scheduled office; Aurelius appointments require presence. See ../timeline/batch2-overrides.md.
