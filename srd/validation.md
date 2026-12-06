@@ -1,13 +1,17 @@
-# SRD validation — partial, 2026-12-06
-Canonical source: SRD 5.2.1 https://www.dndbeyond.com/srd (published May 1 2025). API documentation https://docs.dnd5eapi.co/2024/introduction explicitly documents SRD 5.2 and https://www.dnd5eapi.co/api/2024 ; it does not establish exact 5.2.1 data parity. No authentication required for documented GETs. Attempted raw /monsters/tarrasque; browsing tool could not access it. No successful JSON record retrieved, no schema or data cache asserted. F05 remains open.
-## Verified published 2024 references
-- https://www.dndbeyond.com/sources/dnd/br-2024/dms-toolbox : level 11 Low/Moderate/High budgets 1900/2900/4100 per PC; four PCs 7600/11600/16400. Sum monster XP, no legacy multipliers.
-- https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary/ : glossary includes Magic, Short Rest, Heroic Inspiration, conditions and D20 Test terminology.
-- https://www.dndbeyond.com/sources/dnd/br-2024/spells/ : slot expenditure restriction per turn.
-- https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions : spell rules reference.
-- https://www.dndbeyond.com/sources/dnd/br-2024/character-classes : class reference.
-Basic Rules are verification references, not a license to redistribute all their contents. Use only SRD content for imported records.
-## Remaining acceptance checklist
-Retrieve edition-specific resource indexes and individual records; validate status, JSON schema, identifiers, fields and edition; compare each required creature AC/HP/XP/traits, spells, magic items and classes against pinned official SRD; record retrieval date, URL and checksum; reject mismatches and legacy fallback; include attribution before caching SRD text. Do not mark verified based on docs alone. Prior encounter tables remain provisional.
-## Reproducible local smoke test
-From a network-enabled environment: curl --fail --show-error --location 'https://www.dnd5eapi.co/api/2024/monsters/tarrasque' . Confirm JSON object and compare to official SRD; a 200 alone is not validation. Repeat via documented indexes rather than guessing resource names.
+# SRD validation — Phase 1B, 2026-12-06
+Status: pinned GitHub source retrieval and factual index generation complete for 10 datasets. Live REST still unverified. Source commit a2a71c47850b401b1b125c3fddae12aa1e83e4f9. All committed indexes were generated from successfully parsed upstream arrays with unique IDs and no top-level legacy URL. Full dataset parity with SRD 5.2.1 is not certified.
+## Verified against official SRD 5.2.1
+Official PDF: https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf
+| Record | Fields checked | Result |
+|---|---|---|
+| tarrasque | AC 25, HP 697, CR 30, XP 155000 | matches official p.331 |
+| archmage | AC 17, HP 170, CR 12, XP 8000 | matches official p.305 |
+Other records are imported, not independently audited. No creature trait or spell text is certified by numeric agreement. Official Tarrasque Reflective Carapace covers Magic Missile and ranged attack-roll spells (not line spells); Kevin's override must use this updated scope. Archmage uses limited monster spellcasting, not player spell slots.
+## Remaining work
+- Audit all encounter-specific monster traits, item mechanics and spell wording against official SRD, record page and verified fields.
+- Confirm upstream license notices for 2024 database separately from legacy OGL references; do not publish full upstream prose before reconciliation.
+- Rules and Rule-Sections candidate JSON paths returned 404. Use official SRD for rules until a verified source is located.
+- Check API REST parity separately if network access becomes available. No 2014 fallback.
+- Run local sync/validate --full and Python tests in network-enabled environment; not executed in this chat. GitHub JSON parsing and duplicate/count checks were executed during integration.
+## Prior encounter budgeting
+Official 2024 Basic Rules DM toolbox: https://www.dndbeyond.com/sources/dnd/br-2024/dms-toolbox . Level 11 per PC budgets Low 1900, Moderate 2900, High 4100; four PCs 7600/11600/16400. No monster-count multiplier. Verify encounter rosters with index XP before publishing.

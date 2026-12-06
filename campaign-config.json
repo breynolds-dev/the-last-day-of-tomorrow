@@ -6,7 +6,16 @@
     "srdVersion": "5.2.1",
     "apiBaseUrl": "https://www.dnd5eapi.co/api/2024",
     "allowLegacyContent": false,
-    "apiVerified": false
+    "apiVerified": false,
+    "dataSource": {
+      "type": "pinned-github",
+      "repository": "5e-bits/5e-srd-api",
+      "commit": "a2a71c47850b401b1b125c3fddae12aa1e83e4f9",
+      "manifest": "srd/manifest.json",
+      "indexVerified": true,
+      "officialParity": "partial",
+      "liveApiVerified": false
+    }
   },
   "party": {
     "recommendedSize": 4,

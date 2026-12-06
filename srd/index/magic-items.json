@@ -1,0 +1,1387 @@
+[
+ {
+  "id": "adamantine-armor",
+  "name": "Adamantine Armor",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "ammunition",
+  "name": "Ammunition",
+  "rarity": "Uncommon (+1), Rare (+2), or Very Rare (+3)"
+ },
+ {
+  "id": "ammunition-1",
+  "name": "Ammunition, +1",
+  "rarity": "Uncommon (+1)"
+ },
+ {
+  "id": "ammunition-2",
+  "name": "Ammunition, +2",
+  "rarity": "Rare (+2)"
+ },
+ {
+  "id": "ammunition-3",
+  "name": "Ammunition, +3",
+  "rarity": "Very Rare (+3)"
+ },
+ {
+  "id": "ammunition-of-slaying",
+  "name": "Ammunition of Slaying",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "amulet-of-health",
+  "name": "Amulet of Health",
+  "rarity": "Rare"
+ },
+ {
+  "id": "amulet-of-proof-against-detection-and-location",
+  "name": "Amulet of Proof against Detection and Location",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "amulet-of-the-planes",
+  "name": "Amulet of the Planes",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "animated-shield",
+  "name": "Animated Shield",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "apparatus-of-the-crab",
+  "name": "Apparatus of the Crab",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "armor",
+  "name": "Armor",
+  "rarity": "Rare (+1), Very Rare (+2), or Legendary (+3)"
+ },
+ {
+  "id": "armor-1",
+  "name": "Armor +1",
+  "rarity": "Rare"
+ },
+ {
+  "id": "armor-2",
+  "name": "Armor +2",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "armor-3",
+  "name": "Armor +3",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "armor-of-invulnerability",
+  "name": "Armor of Invulnerability",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "armor-of-resistance",
+  "name": "Armor of Resistance",
+  "rarity": "Rare"
+ },
+ {
+  "id": "armor-of-vulnerability",
+  "name": "Armor of Vulnerability",
+  "rarity": "Rare"
+ },
+ {
+  "id": "arrow-catching-shield",
+  "name": "Arrow-Catching Shield",
+  "rarity": "Rare"
+ },
+ {
+  "id": "bag-of-beans",
+  "name": "Bag of Beans",
+  "rarity": "Rare"
+ },
+ {
+  "id": "bag-of-devouring",
+  "name": "Bag of Devouring",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "bag-of-holding",
+  "name": "Bag of Holding",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "bag-of-tricks",
+  "name": "Bag of Tricks",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "bead-of-force",
+  "name": "Bead of Force",
+  "rarity": "Rare"
+ },
+ {
+  "id": "bead-of-nourishment",
+  "name": "Bead of Nourishment",
+  "rarity": "Common"
+ },
+ {
+  "id": "belt-of-dwarvenkind",
+  "name": "Belt of Dwarvenkind",
+  "rarity": "Rare"
+ },
+ {
+  "id": "belt-of-giant-strength",
+  "name": "Belt of Giant Strength",
+  "rarity": "Rarity Varies"
+ },
+ {
+  "id": "berserker-axe",
+  "name": "Berserker Axe",
+  "rarity": "Rare"
+ },
+ {
+  "id": "boots-of-elvenkind",
+  "name": "Boots of Elvenkind",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "boots-of-levitation",
+  "name": "Boots of Levitation",
+  "rarity": "Rare"
+ },
+ {
+  "id": "boots-of-speed",
+  "name": "Boots of Speed",
+  "rarity": "Rare"
+ },
+ {
+  "id": "boots-of-striding-and-springing",
+  "name": "Boots of Striding and Springing",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "boots-of-the-winterlands",
+  "name": "Boots of the Winterlands",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "bowl-of-commanding-water-elementals",
+  "name": "Bowl of Commanding Water Elementals",
+  "rarity": "Rare"
+ },
+ {
+  "id": "bracers-of-archery",
+  "name": "Bracers of Archery",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "bracers-of-defense",
+  "name": "Bracers of Defense",
+  "rarity": "Rare"
+ },
+ {
+  "id": "brazier-of-commanding-fire-elementals",
+  "name": "Brazier of Commanding Fire Elementals",
+  "rarity": "Rare"
+ },
+ {
+  "id": "brooch-of-shielding",
+  "name": "Brooch of Shielding",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "broom-of-flying",
+  "name": "Broom of Flying",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "candle-of-invocation",
+  "name": "Candle of Invocation",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "cape-of-the-mountebank",
+  "name": "Cape of the Mountebank",
+  "rarity": "Rare"
+ },
+ {
+  "id": "carpet-of-flying",
+  "name": "Carpet of Flying",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "censer-of-controlling-air-elementals",
+  "name": "Censer of Controlling Air Elementals",
+  "rarity": "Rare"
+ },
+ {
+  "id": "chime-of-opening",
+  "name": "Chime of Opening",
+  "rarity": "Rare"
+ },
+ {
+  "id": "circlet-of-blasting",
+  "name": "Circlet of Blasting",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "cloak-of-arachnida",
+  "name": "Cloak of Arachnida",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "cloak-of-displacement",
+  "name": "Cloak of Displacement",
+  "rarity": "Rare"
+ },
+ {
+  "id": "cloak-of-elvenkind",
+  "name": "Cloak of Elvenkind",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "cloak-of-invisibility",
+  "name": "Cloak of Invisibility",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "cloak-of-protection",
+  "name": "Cloak of Protection",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "cloak-of-the-bat",
+  "name": "Cloak of the Bat",
+  "rarity": "Rare"
+ },
+ {
+  "id": "cloak-of-the-manta-ray",
+  "name": "Cloak of the Manta Ray",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "crystal-ball",
+  "name": "Crystal Ball",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "crystal-ball-of-mind-reading",
+  "name": "Crystal Ball of Mind Reading",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "crystal-ball-of-telepathy",
+  "name": "Crystal Ball of Telepathy",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "crystal-ball-of-true-seeing",
+  "name": "Crystal Ball of True Seeing",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "cube-of-force",
+  "name": "Cube of Force",
+  "rarity": "Rare"
+ },
+ {
+  "id": "cubic-gate",
+  "name": "Cubic Gate",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "dagger-of-venom",
+  "name": "Dagger of Venom",
+  "rarity": "Rare"
+ },
+ {
+  "id": "dancing-sword",
+  "name": "Dancing Sword",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "decanter-of-endless-water",
+  "name": "Decanter of Endless Water",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "deck-of-illusions",
+  "name": "Deck of Illusions",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "defender",
+  "name": "Defender",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "demon-armor",
+  "name": "Demon Armor",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "dimensional-shackles",
+  "name": "Dimensional Shackles",
+  "rarity": "Rare"
+ },
+ {
+  "id": "dragon-orb",
+  "name": "Dragon Orb",
+  "rarity": "Artifact"
+ },
+ {
+  "id": "dragon-scale-mail",
+  "name": "Dragon Scale Mail",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "dragon-slayer",
+  "name": "Dragon Slayer",
+  "rarity": "Rare"
+ },
+ {
+  "id": "dust-of-disappearance",
+  "name": "Dust of Disappearance",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "dust-of-dryness",
+  "name": "Dust of Dryness",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "dust-of-sneezing-and-choking",
+  "name": "Dust of Sneezing and Choking",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "dwarven-plate",
+  "name": "Dwarven Plate",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "dwarven-thrower",
+  "name": "Dwarven Thrower",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "efficient-quiver",
+  "name": "Efficient Quiver",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "efreeti-bottle",
+  "name": "Efreeti Bottle",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "elemental-gem",
+  "name": "Elemental Gem",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "elixir-of-health",
+  "name": "Elixir of Health",
+  "rarity": "Rare"
+ },
+ {
+  "id": "elven-chain",
+  "name": "Elven Chain",
+  "rarity": "Rare"
+ },
+ {
+  "id": "energy-bow",
+  "name": "Energy Bow",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "eversmoking-bottle",
+  "name": "Eversmoking Bottle",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "eyes-of-charming",
+  "name": "Eyes of Charming",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "eyes-of-minute-seeing",
+  "name": "Eyes of Minute Seeing",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "eyes-of-the-eagle",
+  "name": "Eyes of the Eagle",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "feather-token",
+  "name": "Feather Token",
+  "rarity": "Rarity Varies"
+ },
+ {
+  "id": "figurine-of-wondrous-power",
+  "name": "Figurine of Wondrous Power",
+  "rarity": "Rarity Varies"
+ },
+ {
+  "id": "flame-tongue",
+  "name": "Flame Tongue",
+  "rarity": "Rare"
+ },
+ {
+  "id": "folding-boat",
+  "name": "Folding Boat",
+  "rarity": "Rare"
+ },
+ {
+  "id": "frost-brand",
+  "name": "Frost Brand",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "gauntlets-of-ogre-power",
+  "name": "Gauntlets of Ogre Power",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "gem-of-brightness",
+  "name": "Gem of Brightness",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "gem-of-seeing",
+  "name": "Gem of Seeing",
+  "rarity": "Rare"
+ },
+ {
+  "id": "giant-slayer",
+  "name": "Giant Slayer",
+  "rarity": "Rare"
+ },
+ {
+  "id": "glamoured-studded-leather",
+  "name": "Glamoured Studded Leather",
+  "rarity": "Rare"
+ },
+ {
+  "id": "gloves-of-missile-snaring",
+  "name": "Gloves of Missile Snaring",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "gloves-of-swimming-and-climbing",
+  "name": "Gloves of Swimming and Climbing",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "gloves-of-thievery",
+  "name": "Gloves of Thievery",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "goggles-of-night",
+  "name": "Goggles of Night",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "hammer-of-thunderbolts",
+  "name": "Hammer of Thunderbolts",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "handy-haversack",
+  "name": "Handy Haversack",
+  "rarity": "Rare"
+ },
+ {
+  "id": "hat-of-disguise",
+  "name": "Hat of Disguise",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "hat-of-many-spells",
+  "name": "Hat of Many Spells",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "headband-of-intellect",
+  "name": "Headband of Intellect",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "helm-of-brilliance",
+  "name": "Helm of Brilliance",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "helm-of-comprehending-languages",
+  "name": "Helm of Comprehending Languages",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "helm-of-telepathy",
+  "name": "Helm of Telepathy",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "helm-of-teleportation",
+  "name": "Helm of Teleportation",
+  "rarity": "Rare"
+ },
+ {
+  "id": "holy-avenger",
+  "name": "Holy Avenger",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "horn-of-blasting",
+  "name": "Horn of Blasting",
+  "rarity": "Rare"
+ },
+ {
+  "id": "horn-of-valhalla",
+  "name": "Horn of Valhalla",
+  "rarity": "Rare (Silver or Brass), Very Rare (Bronze), or Legendary (Iron)"
+ },
+ {
+  "id": "horn-of-valhalla-1",
+  "name": "Silver Horn of Valhalla",
+  "rarity": "Rare"
+ },
+ {
+  "id": "horn-of-valhalla-2",
+  "name": "Brass Horn of Valhalla",
+  "rarity": "Rare"
+ },
+ {
+  "id": "horn-of-valhalla-3",
+  "name": "Bronze Horn of Valhalla",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "horn-of-valhalla-4",
+  "name": "Iron Horn of Valhalla",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "horseshoes-of-a-zephyr",
+  "name": "Horseshoes of a Zephyr",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "horseshoes-of-speed",
+  "name": "Horseshoes of Speed",
+  "rarity": "Rare"
+ },
+ {
+  "id": "immovable-rod",
+  "name": "Immovable Rod",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "instant-fortress",
+  "name": "Instant Fortress",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ioun-stone",
+  "name": "Ioun Stone",
+  "rarity": "Rarity Varies"
+ },
+ {
+  "id": "iron-bands",
+  "name": "Iron Bands",
+  "rarity": "Rare"
+ },
+ {
+  "id": "iron-flask",
+  "name": "Iron Flask",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "javelin-of-lightning",
+  "name": "Javelin of Lightning",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "lantern-of-revealing",
+  "name": "Lantern of Revealing",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "luck-blade",
+  "name": "Luck Blade",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "mace-of-disruption",
+  "name": "Mace of Disruption",
+  "rarity": "Rare"
+ },
+ {
+  "id": "mace-of-smiting",
+  "name": "Mace of Smiting",
+  "rarity": "Rare"
+ },
+ {
+  "id": "mace-of-terror",
+  "name": "Mace of Terror",
+  "rarity": "Rare"
+ },
+ {
+  "id": "mantle-of-spell-resistance",
+  "name": "Mantle of Spell Resistance",
+  "rarity": "Rare"
+ },
+ {
+  "id": "manual-of-bodily-health",
+  "name": "Manual of Bodily Health",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "manual-of-gainful-exercise",
+  "name": "Manual of Gainful Exercise",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "manual-of-golems",
+  "name": "Manual of Golems",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "manual-of-quickness-of-action",
+  "name": "Manual of Quickness of Action",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "marvelous-pigments",
+  "name": "Marvelous Pigments",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "medallion-of-thoughts",
+  "name": "Medallion of Thoughts",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "mirror-of-life-trapping",
+  "name": "Mirror of Life Trapping",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "mithral-armor",
+  "name": "Mithral Armor",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "mysterious-deck",
+  "name": "Mysterious Deck",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "necklace-of-adaptation",
+  "name": "Necklace of Adaptation",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "necklace-of-fireballs",
+  "name": "Necklace of Fireballs",
+  "rarity": "Rare"
+ },
+ {
+  "id": "necklace-of-prayer-beads",
+  "name": "Necklace of Prayer Beads",
+  "rarity": "Rare"
+ },
+ {
+  "id": "nine-lives-stealer",
+  "name": "Nine Lives Stealer",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "oathbow",
+  "name": "Oathbow",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "oil-of-etherealness",
+  "name": "Oil of Etherealness",
+  "rarity": "Rare"
+ },
+ {
+  "id": "oil-of-sharpness",
+  "name": "Oil of Sharpness",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "oil-of-slipperiness",
+  "name": "Oil of Slipperiness",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "pearl-of-power",
+  "name": "Pearl of Power",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "periapt-of-health",
+  "name": "Periapt of Health",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "periapt-of-proof-against-poison",
+  "name": "Periapt of Proof against Poison",
+  "rarity": "Rare"
+ },
+ {
+  "id": "periapt-of-wound-closure",
+  "name": "Periapt of Wound Closure",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "philter-of-love",
+  "name": "Philter of Love",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "pipes-of-haunting",
+  "name": "Pipes of Haunting",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "pipes-of-the-sewers",
+  "name": "Pipes of the Sewers",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "plate-armor-of-etherealness",
+  "name": "Plate Armor of Etherealness",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "portable-hole",
+  "name": "Portable Hole",
+  "rarity": "Rare"
+ },
+ {
+  "id": "potion-of-animal-friendship",
+  "name": "Potion of Animal Friendship",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "potion-of-clairvoyance",
+  "name": "Potion of Clairvoyance",
+  "rarity": "Rare"
+ },
+ {
+  "id": "potion-of-climbing",
+  "name": "Potion of Climbing",
+  "rarity": "Common"
+ },
+ {
+  "id": "potion-of-diminution",
+  "name": "Potion of Diminution",
+  "rarity": "Rare"
+ },
+ {
+  "id": "potion-of-flying",
+  "name": "Potion of Flying",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "potion-of-gaseous-form",
+  "name": "Potion of Gaseous Form",
+  "rarity": "Rare"
+ },
+ {
+  "id": "potion-of-giant-strength",
+  "name": "Potion of Giant Strength",
+  "rarity": "Rarity Varies"
+ },
+ {
+  "id": "potion-of-growth",
+  "name": "Potion of Growth",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "potion-of-heroism",
+  "name": "Potion of Heroism",
+  "rarity": "Rare"
+ },
+ {
+  "id": "potion-of-invisibility",
+  "name": "Potion of Invisibility",
+  "rarity": "Rare"
+ },
+ {
+  "id": "potion-of-invulnerability",
+  "name": "Potion of Invulnerability",
+  "rarity": "Rare"
+ },
+ {
+  "id": "potion-of-longevity",
+  "name": "Potion of Longevity",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "potion-of-mind-reading",
+  "name": "Potion of Mind Reading",
+  "rarity": "Rare"
+ },
+ {
+  "id": "potion-of-poison",
+  "name": "Potion of Poison",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "potion-of-resistance",
+  "name": "Potion of Resistance",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "potion-of-speed",
+  "name": "Potion of Speed",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "potion-of-vitality",
+  "name": "Potion of Vitality",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "potion-of-water-breathing",
+  "name": "Potion of Water Breathing",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "potions-of-healing",
+  "name": "Potions of Healing",
+  "rarity": "Rarity Varies"
+ },
+ {
+  "id": "quarterstaff-of-the-acrobat",
+  "name": "Quarterstaff of the Acrobat",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "ring-of-animal-influence",
+  "name": "Ring of Animal Influence",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ring-of-djinni-summoning",
+  "name": "Ring of Djinni Summoning",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "ring-of-elemental-command",
+  "name": "Ring of Elemental Command",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "ring-of-evasion",
+  "name": "Ring of Evasion",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ring-of-feather-falling",
+  "name": "Ring of Feather Falling",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ring-of-free-action",
+  "name": "Ring of Free Action",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ring-of-invisibility",
+  "name": "Ring of Invisibility",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "ring-of-jumping",
+  "name": "Ring of Jumping",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "ring-of-mind-shielding",
+  "name": "Ring of Mind Shielding",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "ring-of-protection",
+  "name": "Ring of Protection",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ring-of-regeneration",
+  "name": "Ring of Regeneration",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "ring-of-resistance",
+  "name": "Ring of Resistance",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ring-of-shooting-stars",
+  "name": "Ring of Shooting Stars",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "ring-of-spell-storing",
+  "name": "Ring of Spell Storing",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ring-of-spell-turning",
+  "name": "Ring of Spell Turning",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "ring-of-swimming",
+  "name": "Ring of Swimming",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "ring-of-telekinesis",
+  "name": "Ring of Telekinesis",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "ring-of-the-ram",
+  "name": "Ring of the Ram",
+  "rarity": "Rare"
+ },
+ {
+  "id": "ring-of-three-wishes",
+  "name": "Ring of Three Wishes",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "ring-of-warmth",
+  "name": "Ring of Warmth",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "ring-of-water-walking",
+  "name": "Ring of Water Walking",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "ring-of-x-ray-vision",
+  "name": "Ring of X-ray Vision",
+  "rarity": "Rare"
+ },
+ {
+  "id": "robe-of-eyes",
+  "name": "Robe of Eyes",
+  "rarity": "Rare"
+ },
+ {
+  "id": "robe-of-scintillating-colors",
+  "name": "Robe of Scintillating Colors",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "robe-of-stars",
+  "name": "Robe of Stars",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "robe-of-the-archmagi",
+  "name": "Robe of the Archmagi",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "robe-of-useful-items",
+  "name": "Robe of Useful Items",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "rod-of-absorption",
+  "name": "Rod of Absorption",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "rod-of-alertness",
+  "name": "Rod of Alertness",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "rod-of-lordly-might",
+  "name": "Rod of Lordly Might",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "rod-of-resurrection",
+  "name": "Rod of Resurrection",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "rod-of-rulership",
+  "name": "Rod of Rulership",
+  "rarity": "Rare"
+ },
+ {
+  "id": "rod-of-security",
+  "name": "Rod of Security",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "rope-of-climbing",
+  "name": "Rope of Climbing",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "rope-of-entanglement",
+  "name": "Rope of Entanglement",
+  "rarity": "Rare"
+ },
+ {
+  "id": "scarab-of-protection",
+  "name": "Scarab of Protection",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "scimitar-of-speed",
+  "name": "Scimitar of Speed",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "sending-stones",
+  "name": "Sending Stones",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "sentinel-shield",
+  "name": "Sentinel Shield",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "shield",
+  "name": "Shield",
+  "rarity": "Uncommon (+1), Rare (+2), or Very Rare (+3)"
+ },
+ {
+  "id": "shield-1",
+  "name": "Shield +1",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "shield-2",
+  "name": "Shield +2",
+  "rarity": "Rare"
+ },
+ {
+  "id": "shield-3",
+  "name": "Shield +3",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "shield-of-missile-attraction",
+  "name": "Shield of Missile Attraction",
+  "rarity": "Rare"
+ },
+ {
+  "id": "shield-of-the-cavalier",
+  "name": "Shield of the Cavalier",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "slippers-of-spider-climbing",
+  "name": "Slippers of Spider Climbing",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "sovereign-glue",
+  "name": "Sovereign Glue",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "spell-scroll",
+  "name": "Spell Scroll",
+  "rarity": "Rarity Varies"
+ },
+ {
+  "id": "spellguard-shield",
+  "name": "Spellguard Shield",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "sphere-of-annihilation",
+  "name": "Sphere of Annihilation",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "staff-of-charming",
+  "name": "Staff of Charming",
+  "rarity": "Rare"
+ },
+ {
+  "id": "staff-of-fire",
+  "name": "Staff of Fire",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "staff-of-frost",
+  "name": "Staff of Frost",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "staff-of-healing",
+  "name": "Staff of Healing",
+  "rarity": "Rare"
+ },
+ {
+  "id": "staff-of-power",
+  "name": "Staff of Power",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "staff-of-striking",
+  "name": "Staff of Striking",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "staff-of-swarming-insects",
+  "name": "Staff of Swarming Insects",
+  "rarity": "Rare"
+ },
+ {
+  "id": "staff-of-the-magi",
+  "name": "Staff of the Magi",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "staff-of-the-python",
+  "name": "Staff of the Python",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "staff-of-the-woodlands",
+  "name": "Staff of the Woodlands",
+  "rarity": "Rare"
+ },
+ {
+  "id": "staff-of-thunder-and-lightning",
+  "name": "Staff of Thunder and Lightning",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "staff-of-withering",
+  "name": "Staff of Withering",
+  "rarity": "Rare"
+ },
+ {
+  "id": "stone-of-controlling-earth-elementals",
+  "name": "Stone of Controlling Earth Elementals",
+  "rarity": "Rare"
+ },
+ {
+  "id": "stone-of-good-luck-luckstone",
+  "name": "Stone of Good Luck (Luckstone)",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "sun-blade",
+  "name": "Sun Blade",
+  "rarity": "Rare"
+ },
+ {
+  "id": "sword-of-life-stealing",
+  "name": "Sword of Life Stealing",
+  "rarity": "Rare"
+ },
+ {
+  "id": "sword-of-sharpness",
+  "name": "Sword of Sharpness",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "sword-of-wounding",
+  "name": "Sword of Wounding",
+  "rarity": "Rare"
+ },
+ {
+  "id": "talisman-of-pure-good",
+  "name": "Talisman of Pure Good",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "talisman-of-the-sphere",
+  "name": "Talisman of the Sphere",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "talisman-of-ultimate-evil",
+  "name": "Talisman of Ultimate Evil",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "thunderous-greatclub",
+  "name": "Thunderous Greatclub",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "tome-of-clear-thought",
+  "name": "Tome of Clear Thought",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "tome-of-leadership-and-influence",
+  "name": "Tome of Leadership and Influence",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "tome-of-understanding",
+  "name": "Tome of Understanding",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "trident-of-fish-command",
+  "name": "Trident of Fish Command",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "universal-solvent",
+  "name": "Universal Solvent",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "vicious-weapon",
+  "name": "Vicious Weapon",
+  "rarity": "Rare"
+ },
+ {
+  "id": "vorpal-sword",
+  "name": "Vorpal Sword",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "wand-of-binding",
+  "name": "Wand of Binding",
+  "rarity": "Rare"
+ },
+ {
+  "id": "wand-of-enemy-detection",
+  "name": "Wand of Enemy Detection",
+  "rarity": "Rare"
+ },
+ {
+  "id": "wand-of-fear",
+  "name": "Wand of Fear",
+  "rarity": "Rare"
+ },
+ {
+  "id": "wand-of-fireballs",
+  "name": "Wand of Fireballs",
+  "rarity": "Rare"
+ },
+ {
+  "id": "wand-of-lightning-bolts",
+  "name": "Wand of Lightning Bolts",
+  "rarity": "Rare"
+ },
+ {
+  "id": "wand-of-magic-detection",
+  "name": "Wand of Magic Detection",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "wand-of-magic-missiles",
+  "name": "Wand of Magic Missiles",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "wand-of-paralysis",
+  "name": "Wand of Paralysis",
+  "rarity": "Rare"
+ },
+ {
+  "id": "wand-of-polymorph",
+  "name": "Wand of Polymorph",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "wand-of-secrets",
+  "name": "Wand of Secrets",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "wand-of-the-war-mage",
+  "name": "Wand of the War Mage",
+  "rarity": "Uncommon (+1), Rare (+2), or Very Rare (+3)"
+ },
+ {
+  "id": "wand-of-the-war-mage-1",
+  "name": "Wand of the War Mage +1",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "wand-of-the-war-mage-2",
+  "name": "Wand of the War Mage +2",
+  "rarity": "Rare"
+ },
+ {
+  "id": "wand-of-the-war-mage-3",
+  "name": "Wand of the War Mage +3",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "wand-of-web",
+  "name": "Wand of Web",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "wand-of-wonder",
+  "name": "Wand of Wonder",
+  "rarity": "Rare"
+ },
+ {
+  "id": "weapon",
+  "name": "Weapon",
+  "rarity": "Uncommon (+1), Rare (+2), or Very Rare (+3)"
+ },
+ {
+  "id": "weapon-1",
+  "name": "Weapon +1",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "weapon-2",
+  "name": "Weapon +2",
+  "rarity": "Rare"
+ },
+ {
+  "id": "weapon-3",
+  "name": "Weapon +3",
+  "rarity": "Very Rare"
+ },
+ {
+  "id": "weapon-of-warning",
+  "name": "Weapon of Warning",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "well-of-many-worlds",
+  "name": "Well of Many Worlds",
+  "rarity": "Legendary"
+ },
+ {
+  "id": "wind-fan",
+  "name": "Wind Fan",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "winged-boots",
+  "name": "Winged Boots",
+  "rarity": "Uncommon"
+ },
+ {
+  "id": "wings-of-flying",
+  "name": "Wings of Flying",
+  "rarity": "Rare"
+ }
+]

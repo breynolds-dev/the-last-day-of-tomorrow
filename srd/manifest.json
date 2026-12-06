@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "edition": "dnd-2024",
+  "canonicalSRD": "5.2.1",
+  "upstream": "5e-bits/5e-srd-api",
+  "commit": "a2a71c47850b401b1b125c3fddae12aa1e83e4f9",
+  "sourceRoot": "packages/5e-database/src/2024/en",
+  "retrieved": "2026-12-06",
+  "datasets": {
+    "monsters": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Monsters.json",
+      "gitBlobSha": "7740fc7ae7704e011dad69bc4a23d2021c899981",
+      "count": 341,
+      "index": "index/monsters.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "spells": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Spells.json",
+      "gitBlobSha": "b6c275e4a1e12ffac9b2cc21794fb508294241b6",
+      "count": 339,
+      "index": "index/spells.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "magic-items": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Magic-Items.json",
+      "gitBlobSha": "5439c128e3289932a2ca04ac84a79e26e9d7e403",
+      "count": 277,
+      "index": "index/magic-items.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "equipment": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Equipment.json",
+      "gitBlobSha": "fc93a84b67aa1a6759a7808c4e7e889e879d6ee4",
+      "count": 182,
+      "index": "index/equipment.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "classes": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Classes.json",
+      "gitBlobSha": "a6c736b130530ccb20dc59b7e37260aee9cb488e",
+      "count": 12,
+      "index": "index/classes.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "conditions": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Conditions.json",
+      "gitBlobSha": "7831d0da6e7b4549b95c9bee99330f1d632ca398",
+      "count": 15,
+      "index": "index/conditions.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "skills": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Skills.json",
+      "gitBlobSha": "3548b6f9857d30903ee56210594642c768e187a4",
+      "count": 18,
+      "index": "index/skills.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "ability-scores": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Ability-Scores.json",
+      "gitBlobSha": "4270f6289745519debd88eca9614029b9219b8ca",
+      "count": 6,
+      "index": "index/ability-scores.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "damage-types": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Damage-Types.json",
+      "gitBlobSha": "57441469efa79bc1e5821c5fcb9e466af079e947",
+      "count": 13,
+      "index": "index/damage-types.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    },
+    "magic-schools": {
+      "path": "packages/5e-database/src/2024/en/5e-SRD-Magic-Schools.json",
+      "gitBlobSha": "8c09b288617e8159d8debf7493265470cad802a7",
+      "count": 8,
+      "index": "index/magic-schools.json",
+      "status": "parsed; factual index; not fully SRD-audited"
+    }
+  },
+  "officialVerification": "partial; see validation.md"
+}
