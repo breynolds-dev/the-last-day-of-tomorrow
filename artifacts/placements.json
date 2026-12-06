@@ -1,0 +1,290 @@
+[
+  {
+    "id": "ART-01",
+    "name": "Coin of Catastrophic Misfortune",
+    "location": "LOC-IN-01",
+    "window": "06:00 onward",
+    "method": "Replace coin under table",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-02",
+    "name": "Crown of Temporary Competence",
+    "location": "LOC-CR-03",
+    "window": "after authorized access",
+    "method": "Defective item shelf",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-03",
+    "name": "Elixir of Arcane Bankruptcy",
+    "location": "LOC-AC-02",
+    "window": "before 07:15 or lab safe",
+    "method": "Prevent accident or collect earlier",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-04",
+    "name": "Sword of Absolutely Not",
+    "location": "LOC-OL-02",
+    "window": "06:00 onward",
+    "method": "Gerald's fireplace",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-05",
+    "name": "Duck of Unreasonable Authority",
+    "location": "LOC-MK-03",
+    "window": "07:00 onward",
+    "method": "Win, buy or trade prize",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-06",
+    "name": "Chair of Unwarranted Importance",
+    "location": "LOC-AR-04",
+    "window": "after archive visitor access",
+    "method": "Waiting room seat",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-07",
+    "name": "Shears of Destiny",
+    "location": "LOC-TR-03",
+    "window": "06:00 onward",
+    "method": "Tailor negotiation",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-08",
+    "name": "Bell of Final Judgment",
+    "location": "LOC-AR-03",
+    "window": "restricted access",
+    "method": "Collection display",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-09",
+    "name": "Quill of Divine Revision",
+    "location": "LOC-AR-03",
+    "window": "restricted access",
+    "method": "Legal manuscripts",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-10",
+    "name": "Sandwich of Absolute Invulnerability",
+    "location": "LOC-MK-05",
+    "window": "07:05–12:00 unless acquired",
+    "method": "Nana Crumb",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "ART-11",
+    "name": "Emergency Phoenix",
+    "location": "LOC-TE-03",
+    "window": "shrine negotiation; easiest after 15:15",
+    "method": "Mortis",
+    "status": "established item; mechanics per Phase 1/4"
+  },
+  {
+    "id": "PLACE-12",
+    "name": "Broom of Unwanted Guests",
+    "location": "LOC-IN-01",
+    "window": "subject to scene access",
+    "method": "Brenda",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-13",
+    "name": "Bag of Infinite Cabbages",
+    "location": "LOC-IN-03",
+    "window": "subject to scene access",
+    "method": "Cabbage merchant",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-14",
+    "name": "Official Clipboard",
+    "location": "LOC-CR-04",
+    "window": "subject to scene access",
+    "method": "Clerk",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-15",
+    "name": "Sock of Returning",
+    "location": "LOC-TR-02",
+    "window": "subject to scene access",
+    "method": "Laundry guild",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-16",
+    "name": "Brick of Perfect Accuracy",
+    "location": "LOC-MK-04",
+    "window": "subject to scene access",
+    "method": "Melee prize",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-17",
+    "name": "Gloves of the Worldbreaker",
+    "location": "LOC-MK-04",
+    "window": "subject to scene access",
+    "method": "Strength competition",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-18",
+    "name": "Shield of Return to Sender",
+    "location": "LOC-MK-07",
+    "window": "subject to scene access",
+    "method": "Auction",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-19",
+    "name": "Boots of Aggressive Convenience",
+    "location": "LOC-OL-02",
+    "window": "subject to scene access",
+    "method": "Gerald's storeroom",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-20",
+    "name": "Unreasonable Hammer",
+    "location": "LOC-AC-07",
+    "window": "subject to scene access",
+    "method": "Workshop",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-21",
+    "name": "Receipt of Refunds",
+    "location": "LOC-CR-03",
+    "window": "subject to scene access",
+    "method": "Audit desk",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-22",
+    "name": "Hourglass of Procrastination",
+    "location": "LOC-OL-03",
+    "window": "subject to scene access",
+    "method": "Clockmaker shelf",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-23",
+    "name": "Ring of Foregone Conclusions",
+    "location": "LOC-MK-06",
+    "window": "subject to scene access",
+    "method": "Lottery booth",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-24",
+    "name": "Potion of Excessive Multiplicity",
+    "location": "LOC-AC-03",
+    "window": "subject to scene access",
+    "method": "Probability lab",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-25",
+    "name": "Stick of Absolute Stability",
+    "location": "LOC-TR-04",
+    "window": "subject to scene access",
+    "method": "Cobbler",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-26",
+    "name": "Key to Almost Everything",
+    "location": "LOC-MK-07",
+    "window": "subject to scene access",
+    "method": "Puzzle box stall",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-27",
+    "name": "Emergency Exit Sign",
+    "location": "LOC-AR-05",
+    "window": "subject to scene access",
+    "method": "Service stacks",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-28",
+    "name": "Hat of Being Someone Else's Problem",
+    "location": "LOC-OL-05",
+    "window": "subject to scene access",
+    "method": "Wizard cellar",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-29",
+    "name": "Spoon of Insatiable Hunger",
+    "location": "LOC-MK-05",
+    "window": "subject to scene access",
+    "method": "Cooking tent",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-30",
+    "name": "Manual of Questionable Engineering",
+    "location": "LOC-AC-07",
+    "window": "subject to scene access",
+    "method": "Workshop manual",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-31",
+    "name": "Other Left Sock",
+    "location": "LOC-TR-04",
+    "window": "subject to scene access",
+    "method": "Fey collection",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-32",
+    "name": "Immovable Rod",
+    "location": "LOC-IN-04",
+    "window": "subject to scene access",
+    "method": "Bakery doorstop",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-33",
+    "name": "Staff of the Magi",
+    "location": "LOC-AC-04",
+    "window": "subject to scene access",
+    "method": "Curtain rod",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-34",
+    "name": "Decanter of Endless Water",
+    "location": "LOC-MK-05",
+    "window": "subject to scene access",
+    "method": "Lemonade stand",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-35",
+    "name": "Portable Hole",
+    "location": "LOC-TR-02",
+    "window": "subject to scene access",
+    "method": "Laundry disposal",
+    "status": "candidate placement; not yet canonical item rules"
+  },
+  {
+    "id": "PLACE-36",
+    "name": "Gem of Seeing",
+    "location": "LOC-MK-06",
+    "window": "subject to scene access",
+    "method": "Fortune teller spectacles",
+    "status": "candidate placement; not yet canonical item rules"
+  }
+]

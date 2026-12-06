@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "EVT-01",
+    "time": "06:00",
+    "location": "LOC-IN-01",
+    "actors": [
+      "NPC-brenda"
+    ],
+    "description": "Breakfast burns; rooster, bell, first-loop greeting",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Breakfast and coin access; PCs start in guest rooms.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-16",
+    "time": "06:05",
+    "location": "LOC-IN-03",
+    "actors": [
+      "NPC-cabbage",
+      "NPC-cluckington"
+    ],
+    "description": "Cabbage spill",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Cart tips; catch produce or follow chicken; no mandatory reward.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-17",
+    "time": "06:15",
+    "location": "LOC-OL-01",
+    "actors": [
+      "NPC-bernard"
+    ],
+    "description": "Daily prophecy",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Bernard predicts apocalypse for wrong reasons; points to book stall.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-18",
+    "time": "06:20",
+    "location": "LOC-IN-04",
+    "actors": [
+      "NPC-baker"
+    ],
+    "description": "Bakery opens",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Door held by odd rod; replacement negotiation possible.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-19",
+    "time": "06:30",
+    "location": "LOC-TR-02",
+    "actors": [
+      "NPC-launderer"
+    ],
+    "description": "Laundry dispatch",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Sock machine misroutes parcel to palace; maintenance map exposed.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-20",
+    "time": "06:40",
+    "location": "LOC-AC-01",
+    "actors": [
+      "NPC-scribe"
+    ],
+    "description": "Academy pamphlets",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Misprint lists experimental refreshments and 07:15 test.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-02",
+    "time": "07:00",
+    "location": "LOC-AC-02",
+    "actors": [
+      "NPC-mortimer",
+      "NPC-fizzlewick"
+    ],
+    "description": "Academy demonstration",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Demonstration starts; exposed faulty regulator.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-21",
+    "time": "07:00",
+    "location": "LOC-MK-03",
+    "actors": [
+      "NPC-carnival"
+    ],
+    "description": "Carnival opens",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Duck offered as prize; no unique check required, purchase/trade options.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-22",
+    "time": "07:05",
+    "location": "LOC-MK-05",
+    "actors": [
+      "NPC-cook"
+    ],
+    "description": "Sandwich prepared",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Nana makes invulnerability sandwich; remains until acquired or eaten at 12:00.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-23",
+    "time": "07:10",
+    "location": "LOC-AC-02",
+    "actors": [
+      "NPC-fizzlewick"
+    ],
+    "description": "Regulator sparks",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Clear warning; bench accessible via permission or intervention.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-03",
+    "time": "07:15",
+    "location": "LOC-AC-02",
+    "actors": [
+      "NPC-fizzlewick"
+    ],
+    "description": "Laboratory accident",
+    "guard": {
+      "all": [],
+      "none": [
+        "lab-safe"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Explosion ruins unclaimed elixir; if acquired it remains with holder.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Demonstration ends safely; unclaimed elixir remains.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-24",
+    "time": "07:30",
+    "location": "LOC-AC-07",
+    "actors": [
+      "NPC-mechanic"
+    ],
+    "description": "Toy delivery error",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Kevin's squeaky toy left here; delivery route known to mechanic.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-25",
+    "time": "07:45",
+    "location": "LOC-MK-04",
+    "actors": [
+      "NPC-cluckington",
+      "NPC-archer"
+    ],
+    "description": "Familiar exhibition",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Chicken demonstrates credentials; wizards embarrassed.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-04",
+    "time": "08:00",
+    "location": "LOC-MK-02",
+    "actors": [
+      "NPC-larry"
+    ],
+    "description": "Festival competitions begin",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Prize events and Larry's archery demonstration open.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-26",
+    "time": "08:10",
+    "location": "LOC-MK-06",
+    "actors": [
+      "NPC-bookmaker",
+      "NPC-fortune"
+    ],
+    "description": "Lottery opens",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Records show Larry's repeated wins; Fortuna loses a coin toss.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-29",
+    "time": "08:20",
+    "location": "LOC-MK-02",
+    "actors": [
+      "NPC-larry",
+      "NPC-assassin"
+    ],
+    "description": "First failed ambush",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Larry drops sword; existing sign deflects projectile; witnesses can inspect scene.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-30",
+    "time": "08:30",
+    "location": "LOC-MK-07",
+    "actors": [
+      "NPC-auction",
+      "NPC-merchant"
+    ],
+    "description": "Antiquities auction",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Misplaced relic descriptions; auction continues to 10:30.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-31",
+    "time": "08:40",
+    "location": "LOC-CR-04",
+    "actors": [
+      "NPC-clerk"
+    ],
+    "description": "Records desk opens",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Public copies of 472-B and hero reward contract; request takes 10 minutes.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-32",
+    "time": "08:50",
+    "location": "LOC-CR-02",
+    "actors": [
+      "NPC-reginald"
+    ],
+    "description": "Guard inspection notice",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Reginald politely posts inspection requirements and authorized signatories.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-05",
+    "time": "09:00",
+    "location": "LOC-MK-08",
+    "actors": [
+      "NPC-king",
+      "NPC-herald"
+    ],
+    "description": "Hero ceremony and treasury opening",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Ceremony offered; title only on acceptance. Treasury appointments open.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-33",
+    "time": "09:10",
+    "location": "LOC-MK-08",
+    "actors": [
+      "NPC-herald"
+    ],
+    "description": "Commemorative statue unveiled",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Name errors and oversized statue; registry records accepted titles.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-34",
+    "time": "09:20",
+    "location": "LOC-CR-03",
+    "actors": [
+      "NPC-aurelius"
+    ],
+    "description": "Audit appointments",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Reward accounting discrepancy available; tax exemption documents in records.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-35",
+    "time": "09:25",
+    "location": "LOC-MK-02",
+    "actors": [
+      "NPC-larry",
+      "NPC-assassin"
+    ],
+    "description": "Second failed ambush",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Poisoned drink exchange narrowly misses Larry; observation reveals bounded causes.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-36",
+    "time": "09:45",
+    "location": "LOC-TE-07",
+    "actors": [
+      "NPC-ambassador",
+      "NPC-embassy"
+    ],
+    "description": "Diplomatic appointment",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Ambassador can issue immunity before attack; public lobby open all day.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-37",
+    "time": "09:50",
+    "location": "LOC-TE-07",
+    "actors": [
+      "NPC-embassy"
+    ],
+    "description": "Seal delivery",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Authenticated Executioner orders placed in cabinet; copy visible to authorized viewers.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-06",
+    "time": "10:00",
+    "location": "LOC-TE-07",
+    "actors": [
+      "NPC-ambassador"
+    ],
+    "description": "Diplomatic attack and first celestial anomalies",
+    "guard": {
+      "all": [],
+      "none": [
+        "ambassador-safe"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Ambassador killed by separate celestial assailant; papers recoverable; record death.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Ambassador lives; credentials can be issued.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-38",
+    "time": "10:10",
+    "location": "LOC-OL-04",
+    "actors": [
+      "NPC-painter"
+    ],
+    "description": "Portrait changes",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "First obvious future disaster image; painting continues hourly.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-39",
+    "time": "10:15",
+    "location": "LOC-OL-03",
+    "actors": [
+      "NPC-clockmaker"
+    ],
+    "description": "Clock demonstration",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Shows boundary discrepancy; no need to survive until sunset.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-40",
+    "time": "10:20",
+    "location": "LOC-TR-03",
+    "actors": [
+      "NPC-tailor"
+    ],
+    "description": "Trouser curse ends",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Shears sever mundane customer's supernatural curse; proof of function.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-27",
+    "time": "10:30",
+    "location": "LOC-SA-04",
+    "actors": [
+      "NPC-margaret"
+    ],
+    "description": "Firework sabotage",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Margaret attempts cancellation; technician refuses without proof.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-41",
+    "time": "10:30",
+    "location": "LOC-TR-04",
+    "actors": [
+      "NPC-cobbler",
+      "NPC-fey"
+    ],
+    "description": "Missing left shoe",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Fey trades information for harmless collection help.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-42",
+    "time": "10:45",
+    "location": "LOC-OL-05",
+    "actors": [
+      "NPC-wizard",
+      "NPC-cluckington"
+    ],
+    "description": "Grand Archmage meeting",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Binding appointment contract examined.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-07",
+    "time": "11:00",
+    "location": "LOC-SA-04",
+    "actors": [
+      "NPC-fireworks",
+      "NPC-margaret",
+      "NPC-kevin"
+    ],
+    "description": "Fireworks",
+    "guard": {
+      "all": [],
+      "none": [
+        "fireworks-cancelled"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Fireworks trigger escape unless Kevin is calm or toy returned; resolve EVT-28.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "No fireworks; no escape from this trigger.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-28",
+    "time": "11:00",
+    "location": "LOC-SA-02",
+    "actors": [
+      "NPC-kevin"
+    ],
+    "description": "Kevin's escape",
+    "guard": {
+      "all": [],
+      "none": [
+        "fireworks-cancelled",
+        "toy-returned",
+        "kevin-calm"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Kevin escapes to SA-01, then heads toward MK-01 at 11:20; follow conditional route, no automatic death.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Kevin remains contained; Margaret can recruit him.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-43",
+    "time": "11:10",
+    "location": "LOC-TR-05",
+    "actors": [
+      "NPC-cheese"
+    ],
+    "description": "Cheese absorbs magic",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Controlled low-energy test suggests sink principle.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-44",
+    "time": "11:20",
+    "location": "LOC-TE-05",
+    "actors": [
+      "NPC-aletheia"
+    ],
+    "description": "Shrine whispers",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Voice identifies drain without waiting for physical manifestation.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-45",
+    "time": "11:30",
+    "location": "LOC-AR-01",
+    "actors": [
+      "NPC-clerk47"
+    ],
+    "description": "Permit queue",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Application delays grow; same permit obtainable through embassy earlier.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-46",
+    "time": "11:45",
+    "location": "LOC-CR-05",
+    "actors": [
+      "NPC-chef"
+    ],
+    "description": "Lunch preparations",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Chef confirms mandated 12:00 break.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-08",
+    "time": "12:00",
+    "location": "LOC-MK-08",
+    "actors": [
+      "NPC-executioner"
+    ],
+    "description": "Celestial advance and independent shadows",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Executioner activates; if orders rewritten obey new target, otherwise patrol title holders; no auto-hit.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-47",
+    "time": "12:00",
+    "location": "LOC-CR-02",
+    "actors": [
+      "NPC-reginald",
+      "NPC-deputy"
+    ],
+    "description": "Lunch handover",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Deputy replaces Reginald; normal authorization still required.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-48",
+    "time": "12:00",
+    "location": "LOC-MK-05",
+    "actors": [
+      "NPC-cook"
+    ],
+    "description": "Lunch",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Nana eats unclaimed sandwich; earlier acquisition prevents loss.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-49",
+    "time": "12:30",
+    "location": "LOC-CR-02",
+    "actors": [
+      "NPC-reginald",
+      "NPC-deputy"
+    ],
+    "description": "Guard returns",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Reginald resumes unless inspection or transfer supersedes schedule.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-50",
+    "time": "12:45",
+    "location": "LOC-TE-03",
+    "actors": [
+      "NPC-mortis"
+    ],
+    "description": "Death paperwork",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Mortis speaks through shrine; records and contract clue.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-09",
+    "time": "13:00",
+    "location": "LOC-TE-01",
+    "actors": [],
+    "description": "Statues weep gold",
+    "guard": {
+      "all": [],
+      "none": [
+        "ritual-stopped"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Divine depletion visible; collect evidence.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "No new weeping if source stopped.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-51",
+    "time": "13:15",
+    "location": "LOC-OL-04",
+    "actors": [
+      "NPC-painter"
+    ],
+    "description": "Portrait shows empty city",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Shows projected sunset outcome, updates after actual interventions.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-52",
+    "time": "13:30",
+    "location": "LOC-AC-03",
+    "actors": [],
+    "description": "Probability apparatus test",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Research staff operate controlled luck sink if lab accessible.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-10",
+    "time": "14:00",
+    "location": "LOC-TE-07",
+    "actors": [],
+    "description": "Divine seal fractures",
+    "guard": {
+      "all": [],
+      "none": [
+        "ritual-stopped"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Ritual destabilizes; order seal remains legible, can still edit with authorization.",
+      "set": [],
+      "clear": [
+        "seal-intact"
+      ]
+    },
+    "onFalse": {
+      "outcome": "No new fracture.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-53",
+    "time": "14:15",
+    "location": "LOC-TE-04",
+    "actors": [
+      "NPC-justicar"
+    ],
+    "description": "Charter becomes disputed",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Legal records reveal authority depends on valid appointment.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-54",
+    "time": "14:30",
+    "location": "LOC-AR-02",
+    "actors": [
+      "NPC-archivist"
+    ],
+    "description": "Archive research period",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Public research hall holds anchor records; access by permit or authorized staff.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-11",
+    "time": "15:00",
+    "location": "LOC-TE-01",
+    "actors": [
+      "NPC-fortuna",
+      "NPC-mortis",
+      "NPC-justicar",
+      "NPC-aletheia",
+      "NPC-vesper"
+    ],
+    "description": "Weakened gods manifest",
+    "guard": {
+      "all": [],
+      "none": [
+        "ritual-stopped"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Manifest at their scheduled shrines; accessible witnesses.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "They remain available by shrine or guise.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-55",
+    "time": "15:10",
+    "location": "LOC-TE-02",
+    "actors": [
+      "NPC-fortuna"
+    ],
+    "description": "Fortuna's complaint",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Blessing contract remains independent; revocation needs documented authority.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-56",
+    "time": "15:15",
+    "location": "LOC-TE-03",
+    "actors": [
+      "NPC-mortis"
+    ],
+    "description": "Mortis manifests",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Emergency Phoenix negotiation and death contract.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-57",
+    "time": "15:20",
+    "location": "LOC-TE-06",
+    "actors": [
+      "NPC-vesper"
+    ],
+    "description": "Twilight warning",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Confirms stored divine energy persists even if operator dies.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-58",
+    "time": "15:30",
+    "location": "LOC-TE-05",
+    "actors": [
+      "NPC-aletheia"
+    ],
+    "description": "Knowledge returns briefly",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Explains Hourglass distribution function and compatible sinks.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-59",
+    "time": "15:45",
+    "location": "LOC-AR-05",
+    "actors": [],
+    "description": "Service bridge survey",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Route map shows access opens with gateway, not before.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-12",
+    "time": "16:00",
+    "location": "LOC-TE-07",
+    "actors": [],
+    "description": "Citadel gateway opens",
+    "guard": {
+      "all": [],
+      "none": []
+    },
+    "onTrue": {
+      "outcome": "Gateway accessible; service bridge also usable with route knowledge.",
+      "set": [
+        "citadel-open"
+      ],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-60",
+    "time": "16:15",
+    "location": "LOC-CI-02",
+    "actors": [],
+    "description": "Celestial barriers activate",
+    "guard": {
+      "all": [],
+      "none": [
+        "victory"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Horsemen obstacle placeholders; alternate route design in Phase 4.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-61",
+    "time": "16:30",
+    "location": "LOC-CI-03",
+    "actors": [],
+    "description": "Anchors flare",
+    "guard": {
+      "all": [],
+      "none": [
+        "victory"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Observe independent protections; no mandatory battle.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-62",
+    "time": "16:45",
+    "location": "LOC-CI-04",
+    "actors": [
+      "NPC-malachar"
+    ],
+    "description": "Speech rehearsal",
+    "guard": {
+      "all": [],
+      "none": [
+        "victory"
+      ]
+    },
+    "onTrue": {
+      "outcome": "He boasts of mathematical calculations; records show design error.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-13",
+    "time": "17:00",
+    "location": "LOC-CI-04",
+    "actors": [
+      "NPC-malachar"
+    ],
+    "description": "Final ascension stage",
+    "guard": {
+      "all": [],
+      "none": [
+        "ritual-stopped"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Malachar attempts completion; stored energy still must be handled.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "No further accumulation; stored energy persists.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-63",
+    "time": "17:15",
+    "location": "LOC-CI-05",
+    "actors": [],
+    "description": "Energy conduit overload",
+    "guard": {
+      "all": [],
+      "none": [
+        "victory"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Stored energy warning, conditional on unresolved energy; exact damage deferred.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-64",
+    "time": "17:30",
+    "location": "LOC-TE-06",
+    "actors": [
+      "NPC-vesper"
+    ],
+    "description": "Sun hesitates",
+    "guard": {
+      "all": [],
+      "none": [
+        "victory"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Ominous sign if victory not achieved.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-65",
+    "time": "17:50",
+    "location": "LOC-OL-04",
+    "actors": [
+      "NPC-painter"
+    ],
+    "description": "Last portrait",
+    "guard": {
+      "all": [],
+      "none": [
+        "victory"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Projected outcome available for final decision.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-14",
+    "time": "17:59",
+    "location": "LOC-CI-05",
+    "actors": [],
+    "description": "Reality unravels",
+    "guard": {
+      "all": [],
+      "none": [
+        "victory",
+        "deadline-extended"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Visible imminent collapse, not automatic damage unless scene defines it.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Victory or extension prevents imminent cue; if extended cue occurs 18:29.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-15",
+    "time": "18:00",
+    "location": "LOC-CI-05",
+    "actors": [],
+    "description": "Default deadline",
+    "guard": {
+      "all": [],
+      "none": [
+        "victory",
+        "deadline-extended"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Reset under TL-02 unless victory completed.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "No reset at default deadline if extension or victory.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-66",
+    "time": "18:29",
+    "location": "LOC-CI-05",
+    "actors": [],
+    "description": "Extended collapse cue",
+    "guard": {
+      "all": [
+        "deadline-extended"
+      ],
+      "none": [
+        "victory"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Only with active extension and no victory.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  },
+  {
+    "id": "EVT-67",
+    "time": "18:30",
+    "location": "LOC-CI-05",
+    "actors": [],
+    "description": "Extended deadline",
+    "guard": {
+      "all": [
+        "deadline-extended"
+      ],
+      "none": [
+        "victory"
+      ]
+    },
+    "onTrue": {
+      "outcome": "Reset under TL-02 unless victory completed.",
+      "set": [],
+      "clear": []
+    },
+    "onFalse": {
+      "outcome": "Skip; retain current state.",
+      "set": [],
+      "clear": []
+    }
+  }
+]

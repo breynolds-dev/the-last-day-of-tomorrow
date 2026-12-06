@@ -1,0 +1,72 @@
+[
+  {
+    "id": "DIST-IN",
+    "name": "Hourglass Ward",
+    "hub": "LOC-IN-01",
+    "description": "Residential lanes and breakfast chaos",
+    "realm": "city"
+  },
+  {
+    "id": "DIST-MK",
+    "name": "Festival Market",
+    "hub": "LOC-MK-01",
+    "description": "Games, cabbage carts, prizes and public rumors",
+    "realm": "city"
+  },
+  {
+    "id": "DIST-CR",
+    "name": "Crown Quarter",
+    "hub": "LOC-CR-01",
+    "description": "Royal ceremony, regulations and treasury",
+    "realm": "city"
+  },
+  {
+    "id": "DIST-AC",
+    "name": "Academy Hill",
+    "hub": "LOC-AC-01",
+    "description": "Experiments, resurrection and magical demonstrations",
+    "realm": "city"
+  },
+  {
+    "id": "DIST-SA",
+    "name": "Menagerie Ward",
+    "hub": "LOC-SA-01",
+    "description": "Kevin, animal exhibits and fireworks",
+    "realm": "city"
+  },
+  {
+    "id": "DIST-TE",
+    "name": "Temple District",
+    "hub": "LOC-TE-01",
+    "description": "Divine contracts and weakening gods",
+    "realm": "city"
+  },
+  {
+    "id": "DIST-TR",
+    "name": "Trades and Riverside",
+    "hub": "LOC-TR-01",
+    "description": "Laundry guild, tailor and energy research",
+    "realm": "city"
+  },
+  {
+    "id": "DIST-OL",
+    "name": "Old Town",
+    "hub": "LOC-OL-01",
+    "description": "Clockmaker, gallery, retired heroes and false prophets",
+    "realm": "city"
+  },
+  {
+    "id": "DIST-AR",
+    "name": "Celestial Archives",
+    "hub": "LOC-AR-01",
+    "description": "Extradimensional bureaucracy, within the loop",
+    "realm": "celestial-within-loop"
+  },
+  {
+    "id": "DIST-CI",
+    "name": "Celestial Citadel",
+    "hub": "LOC-CI-01",
+    "description": "Malachar and the ritual, within the loop",
+    "realm": "celestial-within-loop"
+  }
+]

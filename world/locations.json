@@ -1,0 +1,429 @@
+[
+  {
+    "id": "LOC-IN-01",
+    "district": "DIST-IN",
+    "name": "Rusty Hourglass Inn",
+    "access": "public",
+    "hook": "Brenda; coin under table, breakfast hub"
+  },
+  {
+    "id": "LOC-IN-02",
+    "district": "DIST-IN",
+    "name": "Inn guest rooms",
+    "access": "guest",
+    "hook": "Morning PC snapshot"
+  },
+  {
+    "id": "LOC-IN-03",
+    "district": "DIST-IN",
+    "name": "Cabbage Lane",
+    "access": "public",
+    "hook": "Cabbage spill and chicken chase"
+  },
+  {
+    "id": "LOC-IN-04",
+    "district": "DIST-IN",
+    "name": "Dawn Bakery",
+    "access": "public",
+    "hook": "Immovable Rod doorstop candidate"
+  },
+  {
+    "id": "LOC-IN-05",
+    "district": "DIST-IN",
+    "name": "Municipal pump house",
+    "access": "staff",
+    "hook": "Utility tunnels, maintenance map"
+  },
+  {
+    "id": "LOC-MK-01",
+    "district": "DIST-MK",
+    "name": "Festival crossroads",
+    "access": "public",
+    "hook": "Rumors, public stage access"
+  },
+  {
+    "id": "LOC-MK-02",
+    "district": "DIST-MK",
+    "name": "Grand prize pavilion",
+    "access": "public; guarded prize",
+    "hook": "Larry's station; prize display and escape routes"
+  },
+  {
+    "id": "LOC-MK-03",
+    "district": "DIST-MK",
+    "name": "Children's carnival",
+    "access": "public",
+    "hook": "Duck prize, games"
+  },
+  {
+    "id": "LOC-MK-04",
+    "district": "DIST-MK",
+    "name": "Archery and melee grounds",
+    "access": "public",
+    "hook": "Competition, martial challenges"
+  },
+  {
+    "id": "LOC-MK-05",
+    "district": "DIST-MK",
+    "name": "Cooking and cheese tents",
+    "access": "public",
+    "hook": "Sandwich, energy-absorbing cheese research"
+  },
+  {
+    "id": "LOC-MK-06",
+    "district": "DIST-MK",
+    "name": "Fortune and lottery row",
+    "access": "public",
+    "hook": "Larry evidence, prophetic readings"
+  },
+  {
+    "id": "LOC-MK-07",
+    "district": "DIST-MK",
+    "name": "Antiquities auction",
+    "access": "public",
+    "hook": "Artifact clues, suspicious merchant"
+  },
+  {
+    "id": "LOC-MK-08",
+    "district": "DIST-MK",
+    "name": "Royal festival stage",
+    "access": "public",
+    "hook": "Hero ceremony, resign title at registry"
+  },
+  {
+    "id": "LOC-CR-01",
+    "district": "DIST-CR",
+    "name": "Palace forecourt",
+    "access": "public",
+    "hook": "Reginald, public notice board"
+  },
+  {
+    "id": "LOC-CR-02",
+    "district": "DIST-CR",
+    "name": "Palace gate",
+    "access": "authorized",
+    "hook": "Inspection regulation, guard roster"
+  },
+  {
+    "id": "LOC-CR-03",
+    "district": "DIST-CR",
+    "name": "Royal treasury",
+    "access": "authorized",
+    "hook": "Aurelius, defective artifact shelf"
+  },
+  {
+    "id": "LOC-CR-04",
+    "district": "DIST-CR",
+    "name": "Royal records office",
+    "access": "public reading room; vault staff-only",
+    "hook": "Regulations and reward contract"
+  },
+  {
+    "id": "LOC-CR-05",
+    "district": "DIST-CR",
+    "name": "Royal kitchen",
+    "access": "staff",
+    "hook": "Lunch schedule, chef, servant route"
+  },
+  {
+    "id": "LOC-CR-06",
+    "district": "DIST-CR",
+    "name": "Ambassador's reception",
+    "access": "invitation or public outer lobby",
+    "hook": "Diplomatic documents and threatened witness"
+  },
+  {
+    "id": "LOC-AC-01",
+    "district": "DIST-AC",
+    "name": "Academy gate",
+    "access": "public",
+    "hook": "Demonstration tickets and accident notices"
+  },
+  {
+    "id": "LOC-AC-02",
+    "district": "DIST-AC",
+    "name": "Experimental refreshments lab",
+    "access": "public demonstration; service bench restricted",
+    "hook": "Elixir before accident"
+  },
+  {
+    "id": "LOC-AC-03",
+    "district": "DIST-AC",
+    "name": "Probability laboratory",
+    "access": "research permit or Mortimer challenge",
+    "hook": "Larry's causal limits and luck sink"
+  },
+  {
+    "id": "LOC-AC-04",
+    "district": "DIST-AC",
+    "name": "Mortimer's office",
+    "access": "challenge or permission",
+    "hook": "Security contract, soul repository, Hourglass sketches"
+  },
+  {
+    "id": "LOC-AC-05",
+    "district": "DIST-AC",
+    "name": "Academy basement",
+    "access": "staff or known service entrance",
+    "hook": "Emergency clone, power lines"
+  },
+  {
+    "id": "LOC-AC-06",
+    "district": "DIST-AC",
+    "name": "Academy roof",
+    "access": "staff or stairs from lab",
+    "hook": "Planar beacon"
+  },
+  {
+    "id": "LOC-AC-07",
+    "district": "DIST-AC",
+    "name": "Mechanical workshop",
+    "access": "public repair counter",
+    "hook": "Restoration machine, Kevin toy delivery error"
+  },
+  {
+    "id": "LOC-SA-01",
+    "district": "DIST-SA",
+    "name": "Sanctuary entrance",
+    "access": "public",
+    "hook": "Margaret, feeding notices"
+  },
+  {
+    "id": "LOC-SA-02",
+    "district": "DIST-SA",
+    "name": "Kevin's enclosure",
+    "access": "staff; visible public viewing area",
+    "hook": "Containment and obedience signals"
+  },
+  {
+    "id": "LOC-SA-03",
+    "district": "DIST-SA",
+    "name": "Feed store",
+    "access": "staff or Margaret permission",
+    "hook": "Feeding history and cosmic appetite"
+  },
+  {
+    "id": "LOC-SA-04",
+    "district": "DIST-SA",
+    "name": "Fireworks field",
+    "access": "public perimeter",
+    "hook": "Firework controls, Margaret's sabotage"
+  },
+  {
+    "id": "LOC-SA-05",
+    "district": "DIST-SA",
+    "name": "Exotic pet ring",
+    "access": "public",
+    "hook": "Exhibits and handlers"
+  },
+  {
+    "id": "LOC-TE-01",
+    "district": "DIST-TE",
+    "name": "Temple square",
+    "access": "public",
+    "hook": "Shrines, falling divine power"
+  },
+  {
+    "id": "LOC-TE-02",
+    "district": "DIST-TE",
+    "name": "Temple of Fortuna",
+    "access": "public",
+    "hook": "Blessing records, misfortune clues"
+  },
+  {
+    "id": "LOC-TE-03",
+    "district": "DIST-TE",
+    "name": "Temple of Mortis",
+    "access": "public",
+    "hook": "Death contract and Emergency Phoenix"
+  },
+  {
+    "id": "LOC-TE-04",
+    "district": "DIST-TE",
+    "name": "Hall of Divine Law",
+    "access": "public reading room",
+    "hook": "Divine jurisdiction, original charter"
+  },
+  {
+    "id": "LOC-TE-05",
+    "district": "DIST-TE",
+    "name": "Empty shrine",
+    "access": "public",
+    "hook": "Trapped god, energy theft evidence"
+  },
+  {
+    "id": "LOC-TE-06",
+    "district": "DIST-TE",
+    "name": "Twilight observatory",
+    "access": "public",
+    "hook": "Vesper, sunset warning"
+  },
+  {
+    "id": "LOC-TE-07",
+    "district": "DIST-TE",
+    "name": "Divine embassy",
+    "access": "public reception; restricted seal cabinet",
+    "hook": "Executioner order seal and portal permit desk"
+  },
+  {
+    "id": "LOC-TR-01",
+    "district": "DIST-TR",
+    "name": "Riverside junction",
+    "access": "public",
+    "hook": "Dock deliveries and workshop access"
+  },
+  {
+    "id": "LOC-TR-02",
+    "district": "DIST-TR",
+    "name": "Brotherhood laundry",
+    "access": "public counter; hidden workshop",
+    "hook": "Teleportation accidents, socks and maps"
+  },
+  {
+    "id": "LOC-TR-03",
+    "district": "DIST-TR",
+    "name": "Tailor's shop",
+    "access": "public",
+    "hook": "Shears and Reginald measurements"
+  },
+  {
+    "id": "LOC-TR-04",
+    "district": "DIST-TR",
+    "name": "Cobbler and fey alley",
+    "access": "public",
+    "hook": "Left shoes and glue candidate"
+  },
+  {
+    "id": "LOC-TR-05",
+    "district": "DIST-TR",
+    "name": "Cheesemaker cellar",
+    "access": "permission or investigation",
+    "hook": "Energy sink experiments"
+  },
+  {
+    "id": "LOC-TR-06",
+    "district": "DIST-TR",
+    "name": "Public convenience",
+    "access": "public",
+    "hook": "Haunted outhouse portal"
+  },
+  {
+    "id": "LOC-OL-01",
+    "district": "DIST-OL",
+    "name": "Old Town crossroads",
+    "access": "public",
+    "hook": "Bernard's sign and gossip"
+  },
+  {
+    "id": "LOC-OL-02",
+    "district": "DIST-OL",
+    "name": "Gerald's tavern",
+    "access": "public",
+    "hook": "Sword, former adventurers"
+  },
+  {
+    "id": "LOC-OL-03",
+    "district": "DIST-OL",
+    "name": "Clockmaker's shop",
+    "access": "public",
+    "hook": "Temporal boundary instruments"
+  },
+  {
+    "id": "LOC-OL-04",
+    "district": "DIST-OL",
+    "name": "Prophetic gallery",
+    "access": "public",
+    "hook": "Changing painting"
+  },
+  {
+    "id": "LOC-OL-05",
+    "district": "DIST-OL",
+    "name": "Retired wizards' cellar",
+    "access": "invitation or chicken contest",
+    "hook": "Grand Archmage contracts"
+  },
+  {
+    "id": "LOC-OL-06",
+    "district": "DIST-OL",
+    "name": "Mortimer's residence",
+    "access": "permission or investigation",
+    "hook": "Replacement body"
+  },
+  {
+    "id": "LOC-OL-07",
+    "district": "DIST-OL",
+    "name": "Bernard's book stall",
+    "access": "public",
+    "hook": "Accurate manuscript amidst nonsense"
+  },
+  {
+    "id": "LOC-AR-01",
+    "district": "DIST-AR",
+    "name": "Archive vestibule",
+    "access": "permit or shortcut",
+    "hook": "Reception, clerk 47"
+  },
+  {
+    "id": "LOC-AR-02",
+    "district": "DIST-AR",
+    "name": "Public research hall",
+    "access": "visitor permit",
+    "hook": "Anchor plans, ancient ritual cases"
+  },
+  {
+    "id": "LOC-AR-03",
+    "district": "DIST-AR",
+    "name": "Restricted collection",
+    "access": "staff or authorized visitor",
+    "hook": "Bell and Quill"
+  },
+  {
+    "id": "LOC-AR-04",
+    "district": "DIST-AR",
+    "name": "Celestial waiting room",
+    "access": "visitor permit",
+    "hook": "Chair of Unwarranted Importance"
+  },
+  {
+    "id": "LOC-AR-05",
+    "district": "DIST-AR",
+    "name": "Service stacks",
+    "access": "staff or shortcut",
+    "hook": "Overdue book, alternate routes"
+  },
+  {
+    "id": "LOC-CI-01",
+    "district": "DIST-CI",
+    "name": "Citadel landing",
+    "access": "gateway or late archive route",
+    "hook": "Arrival and celestial defenses"
+  },
+  {
+    "id": "LOC-CI-02",
+    "district": "DIST-CI",
+    "name": "Hall of minor inconveniences",
+    "access": "open after landing; obstacles",
+    "hook": "Four Horsemen candidate"
+  },
+  {
+    "id": "LOC-CI-03",
+    "district": "DIST-CI",
+    "name": "Anchor gallery",
+    "access": "contested",
+    "hook": "Life, Form, Power, Rule mechanisms"
+  },
+  {
+    "id": "LOC-CI-04",
+    "district": "DIST-CI",
+    "name": "Throne and ritual chamber",
+    "access": "contested",
+    "hook": "Malachar, Hourglass"
+  },
+  {
+    "id": "LOC-CI-05",
+    "district": "DIST-CI",
+    "name": "Energy distribution chamber",
+    "access": "contested",
+    "hook": "Sinks, conduits and victory controls"
+  }
+]

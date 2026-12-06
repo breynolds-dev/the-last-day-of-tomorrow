@@ -1,0 +1,613 @@
+[
+  {
+    "id": "NPC-brenda",
+    "name": "Brenda",
+    "role": "innkeeper",
+    "initial": "LOC-IN-01",
+    "moves": [],
+    "knowledge": "Breakfast, coin and broom",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-tock",
+    "name": "Tock",
+    "role": "time-bound deity",
+    "initial": "LOC-IN-01",
+    "moves": [],
+    "knowledge": "Appears to PCs on request after first reset; knows loop, not every solution",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-cluckington",
+    "name": "Sir Cluckington",
+    "role": "chicken, Grand Archmage",
+    "initial": "LOC-IN-03",
+    "moves": [
+      {
+        "arrive": "06:10",
+        "to": "LOC-OL-05"
+      },
+      {
+        "arrive": "07:45",
+        "to": "LOC-MK-04"
+      },
+      {
+        "arrive": "09:00",
+        "to": "LOC-MK-08"
+      },
+      {
+        "arrive": "10:30",
+        "to": "LOC-OL-05"
+      }
+    ],
+    "knowledge": "Uses enchanted hat; departures are event-driven",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-bernard",
+    "name": "Bernard",
+    "role": "false prophet",
+    "initial": "LOC-OL-01",
+    "moves": [
+      {
+        "arrive": "07:00",
+        "to": "LOC-OL-07"
+      },
+      {
+        "arrive": "12:00",
+        "to": "LOC-OL-01"
+      }
+    ],
+    "knowledge": "Manuscript among bad predictions",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-gerald",
+    "name": "Gerald",
+    "role": "retired adventurer",
+    "initial": "LOC-OL-02",
+    "moves": [],
+    "knowledge": "Sword and retired guard acquaintances",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-reginald",
+    "name": "Sir Reginald",
+    "role": "palace guardian",
+    "initial": "LOC-CR-02",
+    "moves": [
+      {
+        "arrive": "12:00",
+        "to": "LOC-CR-05"
+      },
+      {
+        "arrive": "12:30",
+        "to": "LOC-CR-02"
+      }
+    ],
+    "knowledge": "Lunch mandated; deputy covers gate",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-aurelius",
+    "name": "Aurelius Goldscale",
+    "role": "royal auditor",
+    "initial": "LOC-CR-03",
+    "moves": [],
+    "knowledge": "Reward error and undeclared income",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-larry",
+    "name": "Lucky Larry",
+    "role": "prize guardian",
+    "initial": "LOC-MK-02",
+    "moves": [],
+    "knowledge": "Remains at pavilion unless contest or duty diverts him; demonstrations held beside pavilion",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-mortimer",
+    "name": "Professor Mortimer",
+    "role": "wizard",
+    "initial": "LOC-AC-04",
+    "moves": [
+      {
+        "arrive": "07:00",
+        "to": "LOC-AC-02"
+      },
+      {
+        "arrive": "07:20",
+        "to": "LOC-AC-04"
+      }
+    ],
+    "knowledge": "Challenge contract and resurrection network",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-margaret",
+    "name": "Margaret",
+    "role": "caretaker",
+    "initial": "LOC-SA-01",
+    "moves": [
+      {
+        "arrive": "07:30",
+        "to": "LOC-SA-03"
+      },
+      {
+        "arrive": "08:00",
+        "to": "LOC-SA-02"
+      },
+      {
+        "arrive": "10:30",
+        "to": "LOC-SA-04"
+      },
+      {
+        "arrive": "10:55",
+        "to": "LOC-SA-02"
+      }
+    ],
+    "knowledge": "Toy and fireworks",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-kevin",
+    "name": "Kevin",
+    "role": "cosmic pet",
+    "initial": "LOC-SA-02",
+    "moves": [],
+    "knowledge": "Conditional movement after escape",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-executioner",
+    "name": "Celestial Executioner",
+    "role": "divine construct",
+    "initial": "LOC-TE-07",
+    "moves": [],
+    "knowledge": "Dormant until EVT-08; then patrols MK-08 unless orders changed",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-archivist",
+    "name": "Celestial Archivist",
+    "role": "librarian",
+    "initial": "LOC-AR-02",
+    "moves": [],
+    "knowledge": "Employee exam and overdue book",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-malachar",
+    "name": "Malachar",
+    "role": "minor God of Ambition",
+    "initial": "LOC-CI-04",
+    "moves": [],
+    "knowledge": "Ritual already drawing power; inaccessible via normal route until 16:00",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-fortuna",
+    "name": "Fortuna",
+    "role": "luck goddess",
+    "initial": "LOC-MK-06",
+    "moves": [
+      {
+        "arrive": "09:30",
+        "to": "LOC-TE-02"
+      },
+      {
+        "arrive": "15:00",
+        "to": "LOC-TE-02"
+      }
+    ],
+    "knowledge": "Present in mortal guise before manifesting",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-mortis",
+    "name": "Mortis",
+    "role": "death god",
+    "initial": "LOC-TE-03",
+    "moves": [],
+    "knowledge": "Voice through shrine before 15:00; physically present afterward",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-justicar",
+    "name": "Justicar",
+    "role": "law god",
+    "initial": "LOC-TE-04",
+    "moves": [],
+    "knowledge": "Voice before manifestation; disputed legal status",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-aletheia",
+    "name": "Aletheia",
+    "role": "knowledge goddess",
+    "initial": "LOC-TE-05",
+    "moves": [],
+    "knowledge": "Trapped shrine voice, later manifests",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-vesper",
+    "name": "Vesper",
+    "role": "twilight deity",
+    "initial": "LOC-TE-06",
+    "moves": [],
+    "knowledge": "Sunset warning",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-clerk47",
+    "name": "Divine Clerk 47",
+    "role": "celestial clerk",
+    "initial": "LOC-AR-01",
+    "moves": [],
+    "knowledge": "Permits and appointment registry",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-king",
+    "name": "King Osric",
+    "role": "king",
+    "initial": "LOC-CR-01",
+    "moves": [
+      {
+        "arrive": "09:00",
+        "to": "LOC-MK-08"
+      },
+      {
+        "arrive": "09:45",
+        "to": "LOC-CR-01"
+      },
+      {
+        "arrive": "12:30",
+        "to": "LOC-CR-05"
+      }
+    ],
+    "knowledge": "Hero titles and royal authority",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-ambassador",
+    "name": "Ambassador Pell",
+    "role": "celestial diplomat",
+    "initial": "LOC-CR-06",
+    "moves": [
+      {
+        "arrive": "09:30",
+        "to": "LOC-TE-07"
+      }
+    ],
+    "knowledge": "Threat at 10:00; credentials",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-assassin",
+    "name": "Nils the Unfortunate",
+    "role": "assassin",
+    "initial": "LOC-MK-06",
+    "moves": [
+      {
+        "arrive": "08:00",
+        "to": "LOC-MK-02"
+      },
+      {
+        "arrive": "09:30",
+        "to": "LOC-MK-02"
+      },
+      {
+        "arrive": "10:30",
+        "to": "LOC-OL-02"
+      }
+    ],
+    "knowledge": "Mistakenly targets Larry; unrelated to actual diplomatic attack",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-clockmaker",
+    "name": "Orla Tickwright",
+    "role": "clockmaker",
+    "initial": "LOC-OL-03",
+    "moves": [],
+    "knowledge": "Boundary experiments",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-painter",
+    "name": "Ivo",
+    "role": "artist",
+    "initial": "LOC-OL-04",
+    "moves": [],
+    "knowledge": "Cursed portrait",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-tailor",
+    "name": "Mabel Hem",
+    "role": "tailor",
+    "initial": "LOC-TR-03",
+    "moves": [],
+    "knowledge": "Shears and armor appointments",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-launderer",
+    "name": "Sister Rinse",
+    "role": "laundry leader",
+    "initial": "LOC-TR-02",
+    "moves": [],
+    "knowledge": "Hidden passages",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-chef",
+    "name": "Chef Bastian",
+    "role": "palace chef",
+    "initial": "LOC-CR-05",
+    "moves": [],
+    "knowledge": "Reginald's lunch rule",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-fizzlewick",
+    "name": "Archmage Fizzlewick",
+    "role": "demonstrator",
+    "initial": "LOC-AC-02",
+    "moves": [
+      {
+        "arrive": "07:20",
+        "to": "LOC-AC-07"
+      }
+    ],
+    "knowledge": "Accident clues",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-cook",
+    "name": "Nana Crumb",
+    "role": "cook",
+    "initial": "LOC-MK-05",
+    "moves": [],
+    "knowledge": "Sandwich recipe",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-bookmaker",
+    "name": "Pip Odds",
+    "role": "bookmaker",
+    "initial": "LOC-MK-06",
+    "moves": [],
+    "knowledge": "Larry's record",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-merchant",
+    "name": "Merrin Odds-and-Ends",
+    "role": "merchant",
+    "initial": "LOC-MK-07",
+    "moves": [],
+    "knowledge": "Misplaced artifacts",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-guard",
+    "name": "Sergeant Della",
+    "role": "retired guard",
+    "initial": "LOC-OL-02",
+    "moves": [
+      {
+        "arrive": "11:00",
+        "to": "LOC-CR-04"
+      }
+    ],
+    "knowledge": "Regulation and postern",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-deputy",
+    "name": "Deputy Flint",
+    "role": "palace guard",
+    "initial": "LOC-CR-01",
+    "moves": [
+      {
+        "arrive": "12:00",
+        "to": "LOC-CR-02"
+      },
+      {
+        "arrive": "12:30",
+        "to": "LOC-CR-01"
+      }
+    ],
+    "knowledge": "Lunch cover; normal permissions still required",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-clerk",
+    "name": "Tamsin Ledger",
+    "role": "records clerk",
+    "initial": "LOC-CR-04",
+    "moves": [],
+    "knowledge": "Reward contract and public reading room",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+  },
+  {
+    "id": "NPC-cabbage",
+    "name": "Cabbage merchant",
+    "initial": "LOC-IN-03",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-baker",
+    "name": "Baker",
+    "initial": "LOC-IN-04",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-pump",
+    "name": "Pump attendant",
+    "initial": "LOC-IN-05",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-carnival",
+    "name": "Carnival owner",
+    "initial": "LOC-MK-03",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-archer",
+    "name": "Archery judge",
+    "initial": "LOC-MK-04",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-cheese",
+    "name": "Cheesemaker",
+    "initial": "LOC-TR-05",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-fortune",
+    "name": "Fortune teller",
+    "initial": "LOC-MK-06",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-auction",
+    "name": "Auctioneer",
+    "initial": "LOC-MK-07",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-herald",
+    "name": "Royal herald",
+    "initial": "LOC-MK-08",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-dentist",
+    "name": "Royal dentist",
+    "initial": "LOC-CR-01",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-porter",
+    "name": "Palace porter",
+    "initial": "LOC-CR-05",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-scribe",
+    "name": "Academy student",
+    "initial": "LOC-AC-01",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-mechanic",
+    "name": "Mechanic",
+    "initial": "LOC-AC-07",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-handler",
+    "name": "Feed clerk",
+    "initial": "LOC-SA-03",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-fireworks",
+    "name": "Fireworks technician",
+    "initial": "LOC-SA-04",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-priest",
+    "name": "Fortuna priest",
+    "initial": "LOC-TE-02",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-lawyer",
+    "name": "Temple lawyer",
+    "initial": "LOC-TE-04",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-embassy",
+    "name": "Embassy attendant",
+    "initial": "LOC-TE-07",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-cobbler",
+    "name": "Cobbler",
+    "initial": "LOC-TR-04",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-fey",
+    "name": "Left-shoe fey",
+    "initial": "LOC-TR-04",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-wizard",
+    "name": "Disgraced wizard",
+    "initial": "LOC-OL-05",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  },
+  {
+    "id": "NPC-librarian",
+    "name": "Archive assistant",
+    "initial": "LOC-AR-02",
+    "moves": [],
+    "role": "minor recurring NPC",
+    "notes": "Stationary baseline unless event/PC action changes it."
+  }
+]
