@@ -1,2 +1,2 @@
-# Checkpoints (draft)
-CP-00 Not Again; CP-01 We've Done Breakfast; CP-02 Professional Cheaters; CP-03 Technically Authorized; CP-04 Kevin Is a Good Boy; CP-05 Qualified to Be Gods; CP-06 Just Another Tuesday. Not mandatory order. Store route steps, prerequisites, time, HP, slots, charges, attunement, consumables, allies, event changes and effects remaining. Replay from morning state; never merge contradictory snapshots. Alternative violent and clever routes can coexist.
+# Checkpoints
+Canonical [mechanics](mechanics.md). Suggested names: CP-00 Not Again; CP-01 We've Done Breakfast; CP-02 Professional Cheaters; CP-03 Technically Authorized; CP-04 Kevin Is a Good Boy; CP-05 Qualified to Be Gods; CP-06 Just Another Tuesday. Actual route timing awaits city design.
