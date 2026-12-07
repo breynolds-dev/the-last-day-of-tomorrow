@@ -1,0 +1,57 @@
+{
+  "id": "SQ-03",
+  "name": "Divine Help Desk",
+  "mandatory": false,
+  "status": "playable homebrew design; tabletop pending",
+  "hookLocation": "LOC-TE-07",
+  "actor": "NPC-embassy",
+  "hookWindow": {
+    "start": "06:00",
+    "end": "18:00"
+  },
+  "hook": "A numbered ticket machine prints ticket 1,487 while the service board reads NOW SERVING: YESTERDAY.",
+  "dialogue": "Have you tried praying again? I am required to ask.",
+  "truth": "The embassy's ordinary complaint intake is overwhelmed. The real divine-energy disruption is separate; the help desk cannot fix it by closing a ticket.",
+  "steps": [
+    {
+      "id": "SQ-03-1",
+      "action": "Read the service board and choose one issue: visitor access, divine order, or missing deity. The attendant provides the appropriate existing form or points to its public guide.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-03-2",
+      "action": "Complete three fields: named requester, actual purpose, requested action. With a legitimate purpose the clerk accepts it without a check.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-03-3",
+      "action": "Receive a mundane routing slip for the appropriate office. A visitor applicant may instead begin the existing ENC-07 permit procedure; its time and access requirements govern, not an extra duplicate form.",
+      "seconds": 300
+    }
+  ],
+  "alternatives": "Skip the queue by using existing public CL-29/78/84 documents or an actual appointment. Official Clipboard cannot create signed divine authorization. If using the permit procedure, count overlapping form steps once, not both quest and permit costs.",
+  "failure": "Missing field yields a clear correction. If attendant absent or reception unsafe after EVT-06, public instructions remain, and Hall of Divine Law or alternate archive route is available.",
+  "reward": "Correct routing and knowledge of the distinction between a request and an authenticated order; actual permit/immunity/amendment only under ENC-06/07. No blanket priority over NPC schedules.",
+  "replay": "Known form reduces unnecessary discussion but actual application and authorized signature remain required.",
+  "clues": [
+    "CL-29",
+    "CL-78",
+    "CL-84"
+  ],
+  "items": [
+    "ART-14",
+    "ART-09"
+  ],
+  "encounters": [
+    "ENC-06",
+    "ENC-07",
+    "ENC-14"
+  ],
+  "events": [
+    "EVT-06"
+  ],
+  "standardRefs": [],
+  "timing": "Listed local handling estimates only; actual travel, permissions, purchases, clue handling, rest and combat separate unless expressly included. Shared clock TL-03/04. No NPC teleport; actual availability and state govern. End time is latest hook start, not guaranteed completion; obey any explicit delivery deadline and collapse.",
+  "reset": "Physical state, payment, permits and prizes reset. Persistent knowledge only; no new permanent level, gift, or mastery rank merely for completion.",
+  "checkPolicy": "No mandatory successful roll for critical knowledge. Optional quest contest/repair rolls govern only actual task outcome. Existing CL scenes retain exact access, handling and no-roll core policy."
+}

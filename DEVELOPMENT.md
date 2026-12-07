@@ -1,5 +1,5 @@
 # Development roadmap
-Status: Phase 5A mystery quests designed; static references checked; not playtested.
+Status: Phase 5B thirty optional quests designed; static references checked; not playtested.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
@@ -10,7 +10,7 @@ Status: Phase 5A mystery quests designed; static references checked; not playtes
 | F06 Districts | F03,F04 | travel times, locations, NPC schedules and entrances | design complete; scene feasibility pending |
 | F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8 major and 10 conventional encounters designed; official trait audit and playtest pending |
 | F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | 36/36 item placements defined; playtest pending |
-| F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | 20 mystery quests designed; additional quests and attractions pending |
+| F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | 30 optional quests designed; festival attractions pending |
 | F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | pending |
 | F11 DM/player aids | F01–F10 | runnable session guide, trackers, spoiler-free handouts | pending |
 | F12 Playtest | F11 | test route timing, party death, artifact exploits, Larry, alternate endings | pending |
@@ -56,3 +56,6 @@ Ten optional encounters ENC-09–18, 30 fixed roster variants; event hooks, tact
 
 ## Phase 5A — mysteries and rabbit holes
 All20 FL outlines expanded into individual JSON and Markdown quest designs with hooks, dialogue, existing timed clue beats, concrete resolution, failure, rewards and replay. Static references and original reward coverage checked; actual multi-scene routes and tabletop pending. Next Phase5B additional standalone quests, then Phase5C festival attractions.
+
+## Phase 5B — standalone quests
+Ten SQ-01–10 playable designs, 30 local steps, existing clues and items, actual actor/access conditions, alternative resolutions, failure, rewards and replay. No new critical gates or artifact instances. Static references passed; route timing and tabletop pending. Next Phase5C festival attractions, then Phase6 story and finale.

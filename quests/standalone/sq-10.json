@@ -1,0 +1,50 @@
+{
+  "id": "SQ-10",
+  "name": "An Epic Misunderstanding",
+  "mandatory": false,
+  "status": "playable homebrew design; tabletop pending",
+  "hookLocation": "LOC-OL-01",
+  "actor": "NPC-bernard",
+  "hookWindow": {
+    "start": "06:15",
+    "end": "06:40"
+  },
+  "hook": "Bernard's elderly customer mistakes the heroes for the prophesied repair crew destined to return her lost recipe card.",
+  "dialogue": "The prophecy said four heroes. Or possibly four eggs. The handwriting is dreadful.",
+  "truth": "The prophecy is an ordinary shopping list on a misread card. The customer is a local extra, not a new scheduled NPC or hidden god. Bernard moves according to his actual schedule.",
+  "steps": [
+    {
+      "id": "SQ-10-1",
+      "action": "Inspect the card and ask which ingredients are missing. Read 'four eggs' and the bakery mark, not 'four heroes'.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-10-2",
+      "action": "Either explain the misreading kindly or offer to buy one ordinary packet of eggs from bakery after06:20 (2 sp, 5 min purchase plus actual travel). Customer waits at crossroads until07:30 if offer accepted; otherwise leaves after explanation.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-10-3",
+      "action": "Return actual eggs/card if volunteered; customer thanks heroes. Bernard may direct them to his actual book stall after07:00, but do not move him to crossroads.",
+      "seconds": 300
+    }
+  ],
+  "alternatives": "Explanation alone resolves misunderstanding without purchase. If no customer present, the quest is unavailable until next loop; Bernard's public manuscript remains independently accessible.",
+  "failure": "Missed delivery window means no payment; eggs remain actual inventory. Incorrect prophecy interpretation does not change campaign destiny.",
+  "reward": "If delivery completed by07:30 customer pays 1 gp including reimbursement once this loop; otherwise gratitude only. Lead to CL-22/85, not automatic knowledge.",
+  "replay": "Known explanation 5 min; optional delivery requires actual goods, travel and customer window. No repeated gold accumulation across reset.",
+  "clues": [
+    "CL-22",
+    "CL-85"
+  ],
+  "items": [],
+  "encounters": [],
+  "events": [
+    "EVT-17",
+    "EVT-18"
+  ],
+  "standardRefs": [],
+  "timing": "Listed local handling estimates only; actual travel, permissions, purchases, clue handling, rest and combat separate unless expressly included. Shared clock TL-03/04. No NPC teleport; actual availability and state govern. End time is latest hook start, not guaranteed completion; obey any explicit delivery deadline and collapse.",
+  "reset": "Physical state, payment, permits and prizes reset. Persistent knowledge only; no new permanent level, gift, or mastery rank merely for completion.",
+  "checkPolicy": "No mandatory successful roll for critical knowledge. Optional quest contest/repair rolls govern only actual task outcome. Existing CL scenes retain exact access, handling and no-roll core policy."
+}

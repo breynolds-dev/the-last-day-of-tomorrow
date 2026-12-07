@@ -1,0 +1,51 @@
+{
+  "id": "SQ-09",
+  "name": "The Heroic Chicken",
+  "mandatory": false,
+  "status": "playable homebrew design; tabletop pending",
+  "hookLocation": "LOC-MK-04",
+  "actor": "NPC-cluckington",
+  "hookWindow": {
+    "start": "07:45",
+    "end": "08:15"
+  },
+  "hook": "Sir Cluckington marches toward a ceremonial ribbon caught beneath a practice obstacle. He has evidently decided to perform another heroic deed.",
+  "dialogue": "A very authoritative cluck. The judge translates: 'He demands an audience.'",
+  "truth": "The chicken wants the ribbon, not to rescue a deity. The judge has prepared a safe ordinary obstacle course; no new spell or power is granted to Cluckington.",
+  "steps": [
+    {
+      "id": "SQ-09-1",
+      "action": "While chicken and judge actually present, ask judge about ribbon course. Clear spectators, place ribbon at end of 20-ft lane with one low hurdle and two mundane cones.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-09-2",
+      "action": "Guide the chicken using a visible food reward or familiar handler cue. If uncertain, DC15 Wisdom Animal Handling; success leads it along safe course in actual movement, failure makes it stop to peck. A clearly open route and food at ribbon allow automatic completion without coercion.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-09-3",
+      "action": "Judge presents a mundane ribbon to chicken. Congratulate him; judge explains existing exhibition certificate and invitation procedure.",
+      "seconds": 300
+    }
+  ],
+  "alternatives": "Let the chicken perform independently if it chooses; no need to pick it up or use Duck. If chicken absent, inspect certificate CL-18 independently, meet at actual later location for invitation.",
+  "failure": "No attack or forced duel on failed handling. Stop if animal distressed; judge offers to retry only while both available. Never delay its schedule by fiat.",
+  "reward": "A mundane souvenir ribbon for the assisting PC, no mechanical buff; genuine congratulations may support ordinary invitation per CL-63, not automatic staff badge or divine status.",
+  "replay": "Skip spectacle once known; actual congratulations/invitation and certificate acquisition still required as appropriate.",
+  "clues": [
+    "CL-18",
+    "CL-63"
+  ],
+  "items": [],
+  "encounters": [
+    "ENC-07"
+  ],
+  "events": [
+    "EVT-25"
+  ],
+  "standardRefs": [],
+  "timing": "Listed local handling estimates only; actual travel, permissions, purchases, clue handling, rest and combat separate unless expressly included. Shared clock TL-03/04. No NPC teleport; actual availability and state govern. End time is latest hook start, not guaranteed completion; obey any explicit delivery deadline and collapse.",
+  "reset": "Physical state, payment, permits and prizes reset. Persistent knowledge only; no new permanent level, gift, or mastery rank merely for completion.",
+  "checkPolicy": "No mandatory successful roll for critical knowledge. Optional quest contest/repair rolls govern only actual task outcome. Existing CL scenes retain exact access, handling and no-roll core policy."
+}

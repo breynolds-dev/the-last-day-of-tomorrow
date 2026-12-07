@@ -1,0 +1,52 @@
+{
+  "id": "SQ-04",
+  "name": "The Bell That Wouldn't Ring",
+  "mandatory": false,
+  "status": "playable homebrew design; tabletop pending",
+  "hookLocation": "LOC-TE-04",
+  "actor": "NPC-lawyer",
+  "hookWindow": {
+    "start": "06:00",
+    "end": "18:00"
+  },
+  "hook": "A temple lawyer shakes a silent brass training bell and declares its warranty has entered litigation.",
+  "dialogue": "The bell is perfectly functional. It is simply refusing to issue an unqualified judgment.",
+  "truth": "The practice bell's clapper is held by a mundane transport pin. This is not the unique Bell of Final Judgment, which remains in the restricted archive.",
+  "steps": [
+    {
+      "id": "SQ-04-1",
+      "action": "Inspect the practice bell and its instruction card. Find the visible retaining pin and notice the label TRAINING ONLY.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-04-2",
+      "action": "Remove the pin with a Utilize action, then ring the mundane bell. If damaged, repair with appropriate tools (DC15 Dexterity, 5 min) or ask the lawyer for help.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-04-3",
+      "action": "Compare the training card to the public precedent: suppression is not severance. The lawyer directs the party to CL-53, with its existing handling time.",
+      "seconds": 300
+    }
+  ],
+  "alternatives": "Read card without repairing the bell; use ordinary tools or Mending only if actual damage suits spell. No need for access to the real Bell or a deity.",
+  "failure": "If repair fails, lawyer supplies a replacement pin for the prop, not a replacement artifact. The legal precedent is still available.",
+  "reward": "2 gp for an intact restored practice bell, once this loop, plus lead to CL-53 and actual restricted Bell loan procedure. No suppression effect from the prop.",
+  "replay": "Known pin release and proof of function takes 5 min if still pinned; reward once per loop; no real Bell charge affected.",
+  "clues": [
+    "CL-53",
+    "CL-17"
+  ],
+  "items": [
+    "ART-08",
+    "ART-07"
+  ],
+  "encounters": [
+    "ENC-08"
+  ],
+  "events": [],
+  "standardRefs": [],
+  "timing": "Listed local handling estimates only; actual travel, permissions, purchases, clue handling, rest and combat separate unless expressly included. Shared clock TL-03/04. No NPC teleport; actual availability and state govern. End time is latest hook start, not guaranteed completion; obey any explicit delivery deadline and collapse.",
+  "reset": "Physical state, payment, permits and prizes reset. Persistent knowledge only; no new permanent level, gift, or mastery rank merely for completion.",
+  "checkPolicy": "No mandatory successful roll for critical knowledge. Optional quest contest/repair rolls govern only actual task outcome. Existing CL scenes retain exact access, handling and no-roll core policy."
+}

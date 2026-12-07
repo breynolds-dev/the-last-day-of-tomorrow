@@ -1,0 +1,245 @@
+[
+  {
+    "id": "SQ-01",
+    "name": "The Uncooperative Door",
+    "hookLocation": "LOC-TR-04",
+    "hookWindow": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "actor": "NPC-cobbler",
+    "clues": [
+      "CL-62"
+    ],
+    "items": [
+      "ART-25",
+      "ART-26",
+      "ART-31"
+    ],
+    "encounters": [],
+    "events": [],
+    "localHandlingSeconds": 900,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-01.json"
+  },
+  {
+    "id": "SQ-02",
+    "name": "The World's Worst Sword Instructor",
+    "hookLocation": "LOC-OL-02",
+    "hookWindow": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "actor": "NPC-gerald",
+    "clues": [
+      "CL-51",
+      "CL-08"
+    ],
+    "items": [
+      "ART-04",
+      "ART-19"
+    ],
+    "encounters": [
+      "ENC-02"
+    ],
+    "events": [],
+    "localHandlingSeconds": 900,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-02.json"
+  },
+  {
+    "id": "SQ-03",
+    "name": "Divine Help Desk",
+    "hookLocation": "LOC-TE-07",
+    "hookWindow": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "actor": "NPC-embassy",
+    "clues": [
+      "CL-29",
+      "CL-78",
+      "CL-84"
+    ],
+    "items": [
+      "ART-14",
+      "ART-09"
+    ],
+    "encounters": [
+      "ENC-06",
+      "ENC-07",
+      "ENC-14"
+    ],
+    "events": [
+      "EVT-06"
+    ],
+    "localHandlingSeconds": 900,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-03.json"
+  },
+  {
+    "id": "SQ-04",
+    "name": "The Bell That Wouldn't Ring",
+    "hookLocation": "LOC-TE-04",
+    "hookWindow": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "actor": "NPC-lawyer",
+    "clues": [
+      "CL-53",
+      "CL-17"
+    ],
+    "items": [
+      "ART-08",
+      "ART-07"
+    ],
+    "encounters": [
+      "ENC-08"
+    ],
+    "events": [],
+    "localHandlingSeconds": 900,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-04.json"
+  },
+  {
+    "id": "SQ-05",
+    "name": "Unauthorized Short Rest",
+    "hookLocation": "LOC-IN-01",
+    "hookWindow": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "actor": "NPC-brenda",
+    "clues": [
+      "CL-01",
+      "CL-80"
+    ],
+    "items": [],
+    "encounters": [],
+    "events": [],
+    "localHandlingSeconds": 600,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-05.json"
+  },
+  {
+    "id": "SQ-06",
+    "name": "Grappling Championships",
+    "hookLocation": "LOC-MK-04",
+    "hookWindow": {
+      "start": "08:00",
+      "end": "18:00"
+    },
+    "actor": "NPC-archer",
+    "clues": [
+      "CL-61"
+    ],
+    "items": [
+      "ART-17",
+      "ART-16"
+    ],
+    "encounters": [],
+    "events": [
+      "EVT-04"
+    ],
+    "localHandlingSeconds": 618,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-06.json"
+  },
+  {
+    "id": "SQ-07",
+    "name": "The Extremely Thorough Librarian",
+    "hookLocation": "LOC-AR-02",
+    "hookWindow": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "actor": "NPC-librarian",
+    "clues": [
+      "CL-30",
+      "CL-76"
+    ],
+    "items": [
+      "ART-08",
+      "ART-09"
+    ],
+    "encounters": [
+      "ENC-07"
+    ],
+    "events": [
+      "EVT-54"
+    ],
+    "localHandlingSeconds": 900,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-07.json"
+  },
+  {
+    "id": "SQ-08",
+    "name": "The Missing Five Feet",
+    "hookLocation": "LOC-IN-05",
+    "hookWindow": {
+      "start": "06:00",
+      "end": "18:00"
+    },
+    "actor": "NPC-pump",
+    "clues": [
+      "CL-54"
+    ],
+    "items": [
+      "ART-20",
+      "ART-29"
+    ],
+    "encounters": [],
+    "events": [],
+    "localHandlingSeconds": 900,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-08.json"
+  },
+  {
+    "id": "SQ-09",
+    "name": "The Heroic Chicken",
+    "hookLocation": "LOC-MK-04",
+    "hookWindow": {
+      "start": "07:45",
+      "end": "08:15"
+    },
+    "actor": "NPC-cluckington",
+    "clues": [
+      "CL-18",
+      "CL-63"
+    ],
+    "items": [],
+    "encounters": [
+      "ENC-07"
+    ],
+    "events": [
+      "EVT-25"
+    ],
+    "localHandlingSeconds": 900,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-09.json"
+  },
+  {
+    "id": "SQ-10",
+    "name": "An Epic Misunderstanding",
+    "hookLocation": "LOC-OL-01",
+    "hookWindow": {
+      "start": "06:15",
+      "end": "06:40"
+    },
+    "actor": "NPC-bernard",
+    "clues": [
+      "CL-22",
+      "CL-85"
+    ],
+    "items": [],
+    "encounters": [],
+    "events": [
+      "EVT-17",
+      "EVT-18"
+    ],
+    "localHandlingSeconds": 900,
+    "status": "playable homebrew design; tabletop pending",
+    "file": "sq-10.json"
+  }
+]

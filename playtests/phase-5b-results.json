@@ -1,0 +1,17 @@
+{
+  "status": "static reference checks executed; tabletop, exact route feasibility and official combat-rule audit pending",
+  "errors": [],
+  "quests": 10,
+  "steps": 30,
+  "acceptanceScenarios": 47,
+  "checked": [
+    "locations",
+    "NPC IDs",
+    "clues",
+    "items",
+    "events",
+    "encounter ID ranges",
+    "standard creature index reference",
+    "unique quest IDs"
+  ]
+}
