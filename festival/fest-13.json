@@ -1,0 +1,34 @@
+{
+  "id": "FEST-13",
+  "name": "Carnival Games",
+  "location": "LOC-MK-03",
+  "actor": "NPC-carnival",
+  "window": {
+    "start": "07:00",
+    "end": "17:30"
+  },
+  "hook": "The owner squeezes a duck. Everyone in the booth briefly feels underqualified.",
+  "premise": "Existing Duck ring toss, shared unique prize; optional mundane games only.",
+  "procedure": "ART-05 ring toss: 1 sp, 5 min, three DC12 Dexterity checks, two successes wins actual unclaimed Duck. Purchase10 gp/5 min or equivalent prize trade5 min. Other ordinary games (beanbag toss, guessing jar) cost1 sp/5 min, one DC12 relevant check; success gives mundane ribbon, no additional magic.",
+  "reward": "One actual Duck or mundane ribbon. No repeat artifact prize.",
+  "failure": "If Mimics active, actual safe access and owner presence govern; no mandatory combat. Failed toss allows purchase or trade. No duplicate duck after claimed.",
+  "clues": [
+    "CL-57"
+  ],
+  "items": [
+    "ART-05"
+  ],
+  "events": [
+    "EVT-21"
+  ],
+  "encounters": [
+    "ENC-12"
+  ],
+  "quests": [],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "scope": "per loop; not persistent progression",
+  "activities": [
+    {
+      "id": "relay",
+      "refs": [
+        "FEST-03",
+        "ENC-02:L2"
+      ],
+      "uniqueRewards": [
+        "champion-cup",
+        "royal-service-voucher"
+      ],
+      "note": "Single actual cup, steward authorization and designated holder."
+    },
+    {
+      "id": "strength-brick",
+      "refs": [
+        "FEST-04",
+        "ART-16"
+      ],
+      "uniqueRewards": [
+        "ART-16"
+      ]
+    },
+    {
+      "id": "strength-gloves",
+      "refs": [
+        "FEST-04",
+        "ART-17"
+      ],
+      "uniqueRewards": [
+        "ART-17"
+      ]
+    },
+    {
+      "id": "grapple",
+      "refs": [
+        "FEST-05",
+        "SQ-06"
+      ],
+      "uniqueRewards": [
+        "grapple-prize-5gp"
+      ]
+    },
+    {
+      "id": "cooking",
+      "refs": [
+        "FEST-06",
+        "FL-14",
+        "ART-10"
+      ],
+      "uniqueRewards": [
+        "ART-10"
+      ]
+    },
+    {
+      "id": "ring-prediction",
+      "refs": [
+        "FEST-08",
+        "ART-23"
+      ],
+      "uniqueRewards": [
+        "ART-23"
+      ]
+    },
+    {
+      "id": "chicken-ribbon",
+      "refs": [
+        "FEST-09",
+        "SQ-09"
+      ],
+      "uniqueRewards": [
+        "chicken-assistance-ribbon"
+      ]
+    },
+    {
+      "id": "kevin-show",
+      "refs": [
+        "FEST-10",
+        "ENC-03:K-C",
+        "FL-20"
+      ],
+      "uniqueRewards": []
+    },
+    {
+      "id": "lab-safety",
+      "refs": [
+        "FEST-11",
+        "ENC-05",
+        "I-01",
+        "ART-03"
+      ],
+      "uniqueRewards": [
+        "ART-03"
+      ]
+    },
+    {
+      "id": "shield-stock",
+      "refs": [
+        "FEST-12",
+        "ART-18"
+      ],
+      "uniqueRewards": [
+        "ART-18"
+      ]
+    },
+    {
+      "id": "duck-toss",
+      "refs": [
+        "FEST-13",
+        "ART-05"
+      ],
+      "uniqueRewards": [
+        "ART-05"
+      ]
+    },
+    {
+      "id": "key-box",
+      "refs": [
+        "FEST-12",
+        "FEST-14",
+        "ART-26"
+      ],
+      "uniqueRewards": [
+        "ART-26"
+      ]
+    },
+    {
+      "id": "protector-title",
+      "refs": [
+        "FEST-15",
+        "ENC-06",
+        "I-09"
+      ],
+      "uniqueRewards": [],
+      "note": "Per-character named acceptance and resignation, not shared consent."
+    }
+  ],
+  "stateFields": [
+    "activityId",
+    "attempts (actual participants, timestamps, fees, rolls/results)",
+    "rewardClaimed",
+    "actualHolder",
+    "stockStatus",
+    "relatedQuestOrEncounterState"
+  ],
+  "rule": "One physical instance and existing acquisition rules. Shared action charged once; no duplicate entry, prize or quest reward. Mundane contest caps per participant where expressly stated, otherwise one stated prize per loop. Reset restores ledger to morning. No new timeline flags."
+}

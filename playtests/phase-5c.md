@@ -1,0 +1,75 @@
+# Festival acceptance scenarios
+Design expectations; not tabletop executed.
+
+- FEST-01-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-01-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-01-T3: Withdraw at any time; dangerous magic disqualifies. Failure does not gate anything. Brick contest FEST-04 separate.
+- FEST-01-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-02-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-02-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-02-T3: If Larry diverted, steward runs ordinary event; no fabricated demonstration. No Grand Prize transfer; use FEST-03.
+- FEST-02-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-03-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-03-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-03-T3: If Larry absent, use actual steward deputy/duty procedure or defer. Nomination does not require harming Larry. Do not replay lucky outcomes as automatic.
+- FEST-03-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-04-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-04-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-04-T3: After loss purchase/trade remains; after acquisition practice only, no second item. No mandatory contest to obtain item.
+- FEST-04-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-05-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-05-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-05-T3: Withdraw or practice after loss; no injury by default, disqualify actual rule-breaking. Separate strength prize terms.
+- FEST-05-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-06-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-06-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-06-T3: If consumed at noon, no substitute; ordinary contest for flavor only. Failed check allows purchase before deadline. Nana's actual state governs.
+- FEST-06-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-07-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-07-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-07-T3: If ooze encounter activates, actual containment/evacuation applies at cellar; tasting remains separate unless actual closure. No mandatory fight.
+- FEST-07-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-08-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-08-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-08-T3: Ordinary random results never checkpointed as guaranteed. If Larry absent do not fabricate new luck evidence. No duplicate tickets via refund exploit.
+- FEST-08-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-09-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-09-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-09-T3: Chicken absent: certificate still readable when established; no fabricated appearance. Actual invitation at later location separate. Never force animal distress.
+- FEST-09-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-10-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-10-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-10-T3: If Margaret absent or Kevin panicked, use public CL-12/31 and actual location. Close unsafe show, no forced fight.
+- FEST-10-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-11-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-11-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-11-T3: If cutoff missed, local accident/ENC-11 actual guard governs. No replacement bottle. If safe, no invented accident or elemental release.
+- FEST-11-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-12-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-12-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-12-T3: If sold, track actual holder; no copy or forced buyback. ART-21 refund follows its own limits; no recharge.
+- FEST-12-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-13-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-13-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-13-T3: If Mimics active, actual safe access and owner presence govern; no mandatory combat. Failed toss allows purchase or trade. No duplicate duck after claimed.
+- FEST-13-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-14-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-14-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-14-T3: Wrong sequence resets sliders only; no damage or penalty beyond elapsed time. Offer hint or purchase; after sale puzzle practice no prize. No claim of authentic celestial authority.
+- FEST-14-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+- FEST-15-T1: Actual window, host/access and safety determine participation; absent actor not relocated.
+- FEST-15-T2: Resolve procedure and charge time/fee once; no extra mandatory roll for existing clue.
+- FEST-15-T3: Declining or later lawful resignation removes eligibility per ENC-06; no punishment for absence. No automatic feast teleport, free Short Rest, or compulsory honor.
+- FEST-15-T4: Apply actual reward once, track holder/result; reset restores morning, knowledge only persists.
+
+## Cross-activity
+- FEST-05/SQ-06 one entry and prize
+- FEST-03/ENC-02 single cup and voucher, no guaranteed lucky win
+- FEST-06/ART-10 noon consumption and actual custody
+- FEST-12/14 one ART-26 inventory
+- FEST-13/ART-05 one Duck
+- FEST-09/SQ-09 same ribbon course cost
+- FEST-11/I-01 prevents actual accident and ENC-11 release
+- FEST-15 individual title acceptance; no forced eligibility
+- FEST-07 cheesemaker remains at cellar; no fabricated travel
+- Player program excludes hidden mechanics and artifact locations

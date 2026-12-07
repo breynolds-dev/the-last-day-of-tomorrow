@@ -1,0 +1,36 @@
+{
+  "id": "FEST-09",
+  "name": "Familiar Exhibition",
+  "location": "LOC-MK-04",
+  "actor": "NPC-archer",
+  "window": {
+    "start": "07:45",
+    "end": "08:15"
+  },
+  "hook": "The judge reads a certificate while a chicken looks down on every wizard in attendance.",
+  "premise": "Actual EVT-25 certificate display; SQ-09 ribbon course optional shared activity, no extra chicken power.",
+  "procedure": "Watch certificate display using CL-18 handling10 min. Optional own familiar demonstration5 min: perform one legal safe trick within actual familiar abilities; DC15 relevant Animal Handling only if uncertain and creature willing. SQ-09 uses its existing 15-min sequence and actual chicken presence, no double cost for same ribbon course.",
+  "reward": "Mundane ribbon for safe performance, existing certificate knowledge and invitation lead; no automatic divine status.",
+  "failure": "Chicken absent: certificate still readable when established; no fabricated appearance. Actual invitation at later location separate. Never force animal distress.",
+  "clues": [
+    "CL-18",
+    "CL-63"
+  ],
+  "items": [],
+  "events": [
+    "EVT-25"
+  ],
+  "encounters": [
+    "ENC-07"
+  ],
+  "quests": [
+    "SQ-09",
+    "FL-09"
+  ],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

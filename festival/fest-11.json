@@ -1,0 +1,43 @@
+{
+  "id": "FEST-11",
+  "name": "Academy Magical Demonstrations",
+  "location": "LOC-AC-02",
+  "actor": "NPC-fizzlewick",
+  "window": {
+    "start": "07:00",
+    "end": "07:15"
+  },
+  "hook": "Fizzlewick announces that the apparatus is completely safe. A small sign reads PROBABLY.",
+  "premise": "Existing EVT-02/23/03 regulator demonstration; no added explosion, elixir or mandatory show.",
+  "procedure": "Observe CL-34 during its actual window, 5 min. Prevent accident using ENC-05 cutoff permission5 min plus actual switch action; known cutoff and access matter. Elixir retrieval uses ART-03/ENC-05 separately. After accident, actual workshop copies CL-35/89; 13:30 probability test at AC-03 is separate authorized event, use ENC-02 L6 if desired.",
+  "reward": "Actual safety knowledge, possible saved Elixir and staff cooperation; no automatic item possession.",
+  "failure": "If cutoff missed, local accident/ENC-11 actual guard governs. No replacement bottle. If safe, no invented accident or elemental release.",
+  "clues": [
+    "CL-33",
+    "CL-34",
+    "CL-35",
+    "CL-89"
+  ],
+  "items": [
+    "ART-03",
+    "ART-24"
+  ],
+  "events": [
+    "EVT-02",
+    "EVT-23",
+    "EVT-03",
+    "EVT-52"
+  ],
+  "encounters": [
+    "ENC-05",
+    "ENC-11",
+    "ENC-02"
+  ],
+  "quests": [],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

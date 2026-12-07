@@ -1,0 +1,34 @@
+{
+  "id": "FEST-14",
+  "name": "Celestial Puzzle Box",
+  "location": "LOC-MK-07",
+  "actor": "NPC-merchant",
+  "window": {
+    "start": "08:30",
+    "end": "10:30"
+  },
+  "hook": "A little brass box reads 'OPEN WITHOUT REQUESTING ADMINISTRATIVE PRIVILEGES.'",
+  "premise": "Actual ART-26 puzzle-box stall; despite name, mundane demonstration puzzle, not a divine lock.",
+  "procedure": "Three visible sliders show sun, key, door. Inscription: 'First light reveals the key; the key opens the door.' Demonstrate sequence sun→key→door, then pull handle. Existing ART-26 acquisition: 10 min total; DC15 Investigation if unfamiliar and seeking hint, known or logically solved sequence automatic. Purchase25 gp/5 min alternative. No extra charge for reading inscription.",
+  "reward": "One actual Key to Almost Everything if still unclaimed; ordinary box stays with stall.",
+  "failure": "Wrong sequence resets sliders only; no damage or penalty beyond elapsed time. Offer hint or purchase; after sale puzzle practice no prize. No claim of authentic celestial authority.",
+  "clues": [
+    "CL-75"
+  ],
+  "items": [
+    "ART-26"
+  ],
+  "events": [
+    "EVT-30"
+  ],
+  "encounters": [],
+  "quests": [
+    "FL-16"
+  ],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

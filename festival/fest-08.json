@@ -1,0 +1,39 @@
+{
+  "id": "FEST-08",
+  "name": "Impossible Lottery and Fortune Booth",
+  "location": "LOC-MK-06",
+  "actor": "NPC-bookmaker",
+  "window": {
+    "start": "08:10",
+    "end": "17:30"
+  },
+  "hook": "Pip declares the lottery fair and the universe deeply suspicious.",
+  "premise": "Ordinary draw and existing ART-23 prediction contest distinct; fortune teller stationary at same location.",
+  "procedure": "Ordinary draw: pay1 sp, 5 min; roll one d6 openly, 6 wins 5 sp once per loop per entrant, otherwise no prize. No forced Larry participation. For ring use existing ART-23 demonstration5 min, DC20 Wisdom (Insight) prediction contest10 min/1 gp or purchase50 gp/5 min. Fortune reading optional5 min/1 sp is entertainment, no guaranteed prophecy. Gem loan follows ITEM-36.",
+  "reward": "Actual mundane winnings or one unique Ring through existing terms; Gem separately. Ledger CL-07 independent.",
+  "failure": "Ordinary random results never checkpointed as guaranteed. If Larry absent do not fabricate new luck evidence. No duplicate tickets via refund exploit.",
+  "clues": [
+    "CL-07",
+    "CL-09",
+    "CL-65"
+  ],
+  "items": [
+    "ART-23",
+    "ITEM-36"
+  ],
+  "events": [
+    "EVT-26"
+  ],
+  "encounters": [
+    "ENC-02"
+  ],
+  "quests": [
+    "FL-10"
+  ],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}
