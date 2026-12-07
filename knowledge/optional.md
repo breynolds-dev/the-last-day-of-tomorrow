@@ -11,7 +11,7 @@
 | O08 | Archive bridge opens with gateway | citadel-service-route |
 | O09 | Signed permission or corrected contract authorizes treasury | reacquire permission each loop |
 | O10 | Wizard cellar passage reaches law hall | wizard-contract-route |
-| O11 | Bakery doorstop may be Immovable Rod | PLACE-32 |
+| O11 | Bakery doorstop may be Immovable Rod | ITEM-32 (placement PLACE-32) |
 | O12 | Brenda owns unusual broom | ART-12 (placement PLACE-12) |
 | O13 | Cabbage bag seems inexhaustible | ART-13 (placement PLACE-13) |
 | O14 | Carnival prize is authoritative duck | ART-05 |
@@ -40,10 +40,10 @@
 | O37 | Probability lab has duplication potion | ART-24 (placement PLACE-24) |
 | O38 | Auction puzzle box displays universal key | ART-26 (placement PLACE-26) |
 | O39 | Melee prize includes suspiciously accurate brick | ART-16 (placement PLACE-16) |
-| O40 | Mortimer's curtain rod may be magic staff | PLACE-33 |
-| O41 | Lemonade stand uses inexhaustible decanter | PLACE-34 |
-| O42 | Laundry disposal may be Portable Hole | PLACE-35 |
-| O43 | Fortune teller wears unusual spectacles | PLACE-36 |
+| O40 | Mortimer's curtain rod may be magic staff | ITEM-33 (placement PLACE-33) |
+| O41 | Lemonade stand uses inexhaustible decanter | ITEM-34 (placement PLACE-34) |
+| O42 | Laundry disposal may be Portable Hole | ITEM-35 (placement PLACE-35) |
+| O43 | Fortune teller wears unusual spectacles | ITEM-36 (placement PLACE-36) |
 | O44 | Nils mistakes Larry for diplomat; Pell attack is unrelated | close false lead |
 | O45 | King's noises are enchanted dentures, not mimic | benign introduction |
 | O46 | Mayor's duplicate attends boring meetings; unrelated to apocalypse | identity experiment |

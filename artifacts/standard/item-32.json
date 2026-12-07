@@ -1,0 +1,42 @@
+{
+  "id": "ITEM-32",
+  "placementId": "PLACE-32",
+  "name": "Immovable Rod",
+  "srdRef": "srd:2024:magic-items:immovable-rod",
+  "source": {
+    "version": "5.2.1",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf",
+    "pages": [
+      227
+    ],
+    "verifiedFields": [
+      "category",
+      "rarity",
+      "attunement",
+      "activation",
+      "load",
+      "movement DC and distance"
+    ],
+    "scope": "Official PDF item entry inspected; campaign paraphrase and numeric reference, not upstream full-text parity."
+  },
+  "category": "Rod",
+  "rarity": "Uncommon",
+  "attunement": "None",
+  "activation": "Utilize to toggle; Utilize for Athletics attempt",
+  "charges": "No charges",
+  "summary": "Fixed rod supports 8,000 lb; overload releases it. DC30 Strength (Athletics) can move it up to10 ft. Any creature can press button.",
+  "acquisition": "LOC-IN-04: Bakery opens06:20; supply ordinary door wedge or pay 1 gp for replacement (5 min), then request loan (5 min). Baker shows button. Retrieve actual rod; leave door supported.",
+  "window": "06:20–18:00, unless actually moved or acquired",
+  "clues": [
+    "CL-55"
+  ],
+  "campaignInteraction": "Unlike ART-25, rod has its own overload and DC30 movement rule, no ten-minute duration and no limited charge. Strength40 gloves can help the actual Athletics check; Larry's luck cannot invent a missing escape but can use reachable button or real movement. Ordinary antimagic suppresses magical fixation; resolve actual gravity/load. Do not count this as a second Stick.",
+  "reset": "TL-01 restores the recorded morning object, charges, attunement, holder and contents. No separate dawn recharge on reset; ordinary standard recharge and other standard mechanisms apply if actually triggered during play. At permanent victory preserve actual state.",
+  "tests": [
+    "Button toggles with Utilize, not Magic.",
+    "DC30 Athletics moves up to10 ft without deactivating.",
+    "Load above8000 lb releases.",
+    "Other creature may press button; no guaranteed perfect trap."
+  ],
+  "status": "standard SRD item; campaign placement and interaction design unplaytested"
+}

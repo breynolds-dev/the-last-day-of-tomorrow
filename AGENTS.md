@@ -12,3 +12,5 @@ Major encounter convention: encounters/benchmark-template.md; ENC-01/02 are benc
 Core item canon: artifacts/core/art-XX.json, matching Markdown, compact index. Read only relevant item records; update both forms and placements when changing mechanics. Player cards are DM distribution copies, never reveal unacquired item powers. Preserve one instance/charge, actual custody and timers. Do not infer mechanics for PLACE candidates.
 
 Additional item canon: artifacts/additional/art-XX.json and matching Markdown, compact index. ART-12–31 resolve from original PLACE-12–31; do not change those placement IDs or count them twice. Keep actual charge/holder and effect state; update item records and placement registry together. Standard PLACE-32–36 still candidates until verified.
+
+Standard item canon: artifacts/standard/item-XX.json and matching Markdown, ITEM-32–36 resolve original PLACE aliases. Use official SRD pages and preserve normal charge mechanics; explicitly label campaign overrides. Do not treat all standard items as once-per-loop artifacts.

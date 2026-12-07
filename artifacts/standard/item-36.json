@@ -1,0 +1,48 @@
+{
+  "id": "ITEM-36",
+  "placementId": "PLACE-36",
+  "name": "Gem of Seeing",
+  "srdRef": "srd:2024:magic-items:gem-of-seeing",
+  "source": {
+    "version": "5.2.1",
+    "url": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf",
+    "pages": [
+      223
+    ],
+    "verifiedFields": [
+      "category",
+      "rarity",
+      "attunement",
+      "charges",
+      "activation",
+      "range",
+      "duration",
+      "dawn recharge"
+    ],
+    "scope": "Official PDF item entry inspected; campaign paraphrase and numeric reference, not upstream full-text parity."
+  },
+  "category": "Wondrous item",
+  "rarity": "Rare",
+  "attunement": "Required",
+  "activation": "Magic action spend1 charge; peer through gem",
+  "charges": {
+    "max": 3,
+    "morning": 3,
+    "dawn": "1d3"
+  },
+  "summary": "120-ft Truesight for10 minutes while looking through gem. Three charges; dawn replenishes1d3 expended charges.",
+  "acquisition": "LOC-MK-06: Fortune teller from08:10: request loan of removable gemstone lens from spectacles for genuine investigation (10 min), leave 10 gp deposit or perform one public fortune-reading errand (10 min). Ordinary frame remains with owner. Gem unattuned at morning, three charges. Standard attunement separate.",
+  "window": "08:10–18:00 subject to actual custody",
+  "clues": [
+    "CL-65"
+  ],
+  "campaignInteraction": "Truesight follows official definition: does not read minds, authenticate documents, see through solid walls, disclose hidden knowledge automatically, or predict Larry's future probability. Reveal actual invisible/illusory evidence only if present and within sense range. No extra charge from swapping user; no separate dawn recharge at reset.",
+  "reset": "TL-01 restores the recorded morning object, charges, attunement, holder and contents. No separate dawn recharge on reset; ordinary standard recharge and other standard mechanisms apply if actually triggered during play. At permanent victory preserve actual state.",
+  "tests": [
+    "One charge gives10 minutes while peering through gem.",
+    "Attunement required.",
+    "No sight through solid wall.",
+    "No automatic legal authenticity or probability knowledge."
+  ],
+  "status": "standard SRD item; campaign placement and interaction design unplaytested"
+}
