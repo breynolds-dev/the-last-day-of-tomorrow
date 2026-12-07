@@ -16,3 +16,6 @@ Phase 4A benchmark batch: ENC-01 and ENC-02 playable design, no verified custom 
 Phase 4A batch 2: ENC-03/04/05 playable design; 5/8 major encounters designed. [Acceptance cases](../playtests/phase-4a-batch2.md). Historical second batch.
 
 Phase 4A celestial batch: ENC-06/07/08 designed; 8/8 major encounters at design level. [Acceptance cases](../playtests/phase-4a-celestial.md). Final catastrophe ledger and endings Phase6; item mechanics Phase4B; conventional combats Phase4C.
+
+## Phase 4C
+[Conventional encounters](conventional/README.md): ENC-09–18, ten optional scenes and 30 fixed roster variants. Major encounter designs unchanged; conventional XP checked against pinned index, official trait audits and playtesting pending.

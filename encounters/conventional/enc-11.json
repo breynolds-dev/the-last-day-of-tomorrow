@@ -1,0 +1,96 @@
+{
+  "id": "ENC-11",
+  "name": "The Extremely Literal Fire Drill",
+  "location": "LOC-AC-02",
+  "event": "EVT-03",
+  "time": "07:15",
+  "variants": [
+    {
+      "id": "light",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:fire-elemental",
+          "count": 2,
+          "name": "Fire Elemental",
+          "ac": [
+            13
+          ],
+          "hp": 93,
+          "cr": 5,
+          "xpEach": 1800
+        }
+      ],
+      "xp": 3600,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "standard",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:fire-elemental",
+          "count": 4,
+          "name": "Fire Elemental",
+          "ac": [
+            13
+          ],
+          "hp": 93,
+          "cr": 5,
+          "xpEach": 1800
+        }
+      ],
+      "xp": 7200,
+      "budgets": {
+        "3": "moderate",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "heavy",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:fire-elemental",
+          "count": 6,
+          "name": "Fire Elemental",
+          "ac": [
+            13
+          ],
+          "hp": 93,
+          "cr": 5,
+          "xpEach": 1800
+        }
+      ],
+      "xp": 10800,
+      "budgets": {
+        "3": "high",
+        "4": "moderate",
+        "5": "moderate",
+        "6": "low or below"
+      }
+    }
+  ],
+  "hook": "A safety notice declares FIRE DRILL while the fire begins conducting its own drill.",
+  "trigger": "Only if actual regulator explosion occurs: two containment vessels already visible release elementals; expanded roster replaces baseline count before loop begins, not reinforcement. Local accident damage remains ENC-05; no extra automatic explosion.",
+  "map": "70×50 ft demonstration room; west viewing exit, east staff exit; regulator (35,25), containment vessels north, water barrels (10,10),(60,10); creatures start north; party viewing rail south.",
+  "alternate": "Known cutoff before07:15 prevents release; afterward staff can close two intact containment valves (one Utilize action each) and offer elementals an actual open route back into vessels. Containment only if they enter voluntarily or are forced by legal effects. Extinguish fires with actual water and standard elemental traits.",
+  "reward": "Safe rescue earns staff cooperation; elixir already destroyed if unclaimed at bench. CL-33/35/93 independent.",
+  "facts": [
+    "K17"
+  ],
+  "clues": [
+    "CL-33",
+    "CL-34",
+    "CL-35",
+    "CL-93"
+  ],
+  "note": "No forced elemental release if I-01 lab-safe; do not duplicate original accident damage.",
+  "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
+  "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
+  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+}

@@ -1,0 +1,359 @@
+{
+  "status": "static ID, reference, event time and pinned XP sums checked; no tabletop or official trait audit",
+  "errors": [],
+  "encounters": 10,
+  "variants": 30,
+  "acceptanceScenarios": 54,
+  "rosters": [
+    {
+      "id": "ENC-09",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 1600,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 2400,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 3200,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-10",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 3100,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 5300,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 7300,
+          "budgets": {
+            "3": "moderate",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-11",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 3600,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 7200,
+          "budgets": {
+            "3": "moderate",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 10800,
+          "budgets": {
+            "3": "high",
+            "4": "moderate",
+            "5": "moderate",
+            "6": "low or below"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-12",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 1800,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 3600,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 5400,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-13",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 5100,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 8300,
+          "budgets": {
+            "3": "moderate",
+            "4": "moderate",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 12000,
+          "budgets": {
+            "3": "high",
+            "4": "high",
+            "5": "moderate",
+            "6": "moderate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-14",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 4600,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 6900,
+          "budgets": {
+            "3": "moderate",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 11500,
+          "budgets": {
+            "3": "high",
+            "4": "moderate",
+            "5": "moderate",
+            "6": "moderate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-15",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 4700,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 9400,
+          "budgets": {
+            "3": "high",
+            "4": "moderate",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 12300,
+          "budgets": {
+            "3": "high",
+            "4": "high",
+            "5": "moderate",
+            "6": "moderate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-16",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 5900,
+          "budgets": {
+            "3": "moderate",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 11800,
+          "budgets": {
+            "3": "high",
+            "4": "high",
+            "5": "moderate",
+            "6": "moderate"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 15400,
+          "budgets": {
+            "3": "above high",
+            "4": "high",
+            "5": "high",
+            "6": "moderate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-17",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 5900,
+          "budgets": {
+            "3": "moderate",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 15000,
+          "budgets": {
+            "3": "above high",
+            "4": "high",
+            "5": "high",
+            "6": "moderate"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 15800,
+          "budgets": {
+            "3": "above high",
+            "4": "high",
+            "5": "high",
+            "6": "moderate"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ENC-18",
+      "variants": [
+        {
+          "id": "light",
+          "xp": 5400,
+          "budgets": {
+            "3": "low or below",
+            "4": "low or below",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "standard",
+          "xp": 9000,
+          "budgets": {
+            "3": "high",
+            "4": "moderate",
+            "5": "low or below",
+            "6": "low or below"
+          }
+        },
+        {
+          "id": "heavy",
+          "xp": 12600,
+          "budgets": {
+            "3": "above high",
+            "4": "high",
+            "5": "moderate",
+            "6": "moderate"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 # Development roadmap
-Status: Phase 4B artifact placement and design complete; five standard entries audited; not playtested.
+Status: Phase 4 encounter and artifact design complete; conventional roster checks passed; not playtested.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
@@ -8,7 +8,7 @@ Status: Phase 4B artifact placement and design complete; five standard entries a
 | F04 Knowledge matrix | F02,F03 | every critical fact has 3+ independent reachable sources | design complete; static checks passed; dynamic playtest pending |
 | F05 SRD validation | none | verify 2024 endpoints, creature XP, spells, item rules, attribution | partial: pinned data and indexes available; official record audit pending |
 | F06 Districts | F03,F04 | travel times, locations, NPC schedules and entrances | design complete; scene feasibility pending |
-| F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8/8 major encounters designed; conventional combat and playtest pending |
+| F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8 major and 10 conventional encounters designed; official trait audit and playtest pending |
 | F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | 36/36 item placements defined; playtest pending |
 | F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | pending |
 | F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | pending |
@@ -50,3 +50,6 @@ ART-12–31 specified in individual JSON and Markdown with original PLACE aliase
 
 ## Phase 4B.3 — standard items
 All five standard SRD items defined, official entries audited and names/rarities matched pinned index. All36 placements now defined; standard charges preserved, explicit bounded planar displacement rule recorded. Static references passed. Full upstream parity, creature trait audit, dynamic simulation and tabletop pending. Next Phase4C conventional combat and encounter budgets.
+
+## Phase 4C — conventional combat
+Ten optional encounters ENC-09–18, 30 fixed roster variants; event hooks, tactical scenes, alternatives and consequences. Pinned XP and references checked, official trait audit and tabletop pending. Phase4 design complete. Next Phase5 quests and festival (25–35 quests,12–16 attractions), then Phase6 finale.

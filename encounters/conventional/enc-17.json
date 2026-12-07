@@ -1,0 +1,106 @@
+{
+  "id": "ENC-17",
+  "name": "The Citadel's Last Defense",
+  "location": "LOC-CI-02",
+  "event": "EVT-60",
+  "time": "16:15",
+  "variants": [
+    {
+      "id": "light",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:stone-golem",
+          "count": 1,
+          "name": "Stone Golem",
+          "ac": [
+            18
+          ],
+          "hp": 220,
+          "cr": 10,
+          "xpEach": 5900
+        }
+      ],
+      "xp": 5900,
+      "budgets": {
+        "3": "moderate",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "standard",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:iron-golem",
+          "count": 1,
+          "name": "Iron Golem",
+          "ac": [
+            20
+          ],
+          "hp": 252,
+          "cr": 16,
+          "xpEach": 15000
+        }
+      ],
+      "xp": 15000,
+      "budgets": {
+        "3": "above high",
+        "4": "high",
+        "5": "high",
+        "6": "moderate"
+      }
+    },
+    {
+      "id": "heavy",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:iron-golem",
+          "count": 1,
+          "name": "Iron Golem",
+          "ac": [
+            20
+          ],
+          "hp": 252,
+          "cr": 16,
+          "xpEach": 15000
+        },
+        {
+          "ref": "srd:2024:monsters:animated-armor",
+          "count": 4,
+          "name": "Animated Armor",
+          "ac": [
+            18
+          ],
+          "hp": 33,
+          "cr": 1,
+          "xpEach": 200
+        }
+      ],
+      "xp": 15800,
+      "budgets": {
+        "3": "above high",
+        "4": "high",
+        "5": "high",
+        "6": "moderate"
+      }
+    }
+  ],
+  "hook": "A vast sentinel declares that the apocalypse is outside normal visiting hours.",
+  "trigger": "Actual corridor security activates16:15 if not manually disabled. This is mundane magical security, not Malachar Rule anchor; no hidden additional barrier. Before activation passage free subject to ordinary Citadel access.",
+  "map": "80×40 ft hall; entrances west/east; control alcove (40,35); sentinel (40,20); pillars (25,10),(55,30); armor variant flanks. Actual corridor detour via marked service alcove adds10 min.",
+  "alternate": "Read public sign and turn maintenance switch (two Utilize actions at alcove); known procedure no check. Alternate detour costs10 min and bypasses combat if open. Genuine maintenance authorization grants safe passage.",
+  "reward": "No mandatory fight before anchors; combat defeat does not stop source or remove energy.",
+  "facts": [
+    "K25",
+    "K26"
+  ],
+  "clues": [
+    "CL-48",
+    "CL-49"
+  ],
+  "note": "Iron golem variant high for four PCs; warn before commitment, do not assume Crown.",
+  "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
+  "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
+  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+}

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ENC-09",
+    "name": "The Animated Laundry",
+    "location": "LOC-TR-02",
+    "event": "EVT-19",
+    "time": "06:30",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 1600,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 2400,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 3200,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      }
+    ],
+    "file": "enc-09.json"
+  },
+  {
+    "id": "ENC-10",
+    "name": "Attack of the Killer Cheese",
+    "location": "LOC-TR-05",
+    "event": "EVT-43",
+    "time": "11:10",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 3100,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 5300,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 7300,
+        "budgets": {
+          "3": "moderate",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      }
+    ],
+    "file": "enc-10.json"
+  },
+  {
+    "id": "ENC-11",
+    "name": "The Extremely Literal Fire Drill",
+    "location": "LOC-AC-02",
+    "event": "EVT-03",
+    "time": "07:15",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 3600,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 7200,
+        "budgets": {
+          "3": "moderate",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 10800,
+        "budgets": {
+          "3": "high",
+          "4": "moderate",
+          "5": "moderate",
+          "6": "low or below"
+        }
+      }
+    ],
+    "file": "enc-11.json"
+  },
+  {
+    "id": "ENC-12",
+    "name": "Furniture With Trust Issues",
+    "location": "LOC-MK-03",
+    "event": "EVT-21",
+    "time": "07:00",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 1800,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 3600,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 5400,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      }
+    ],
+    "file": "enc-12.json"
+  },
+  {
+    "id": "ENC-13",
+    "name": "The Uncooperative Dead",
+    "location": "LOC-OL-05",
+    "event": "EVT-42",
+    "time": "10:45",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 5100,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 8300,
+        "budgets": {
+          "3": "moderate",
+          "4": "moderate",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 12000,
+        "budgets": {
+          "3": "high",
+          "4": "high",
+          "5": "moderate",
+          "6": "moderate"
+        }
+      }
+    ],
+    "file": "enc-13.json"
+  },
+  {
+    "id": "ENC-14",
+    "name": "Unauthorized Celestial Visitors",
+    "location": "LOC-TE-07",
+    "event": "EVT-06",
+    "time": "10:00",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 4600,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 6900,
+        "budgets": {
+          "3": "moderate",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 11500,
+        "budgets": {
+          "3": "high",
+          "4": "moderate",
+          "5": "moderate",
+          "6": "moderate"
+        }
+      }
+    ],
+    "file": "enc-14.json"
+  },
+  {
+    "id": "ENC-15",
+    "name": "Academy Security Malfunction",
+    "location": "LOC-AC-05",
+    "event": "EVT-52",
+    "time": "13:30",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 4700,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 9400,
+        "budgets": {
+          "3": "high",
+          "4": "moderate",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 12300,
+        "budgets": {
+          "3": "high",
+          "4": "high",
+          "5": "moderate",
+          "6": "moderate"
+        }
+      }
+    ],
+    "file": "enc-15.json"
+  },
+  {
+    "id": "ENC-16",
+    "name": "Divine Civil Disagreement",
+    "location": "LOC-TE-01",
+    "event": "EVT-11",
+    "time": "15:00",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 5900,
+        "budgets": {
+          "3": "moderate",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 11800,
+        "budgets": {
+          "3": "high",
+          "4": "high",
+          "5": "moderate",
+          "6": "moderate"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 15400,
+        "budgets": {
+          "3": "above high",
+          "4": "high",
+          "5": "high",
+          "6": "moderate"
+        }
+      }
+    ],
+    "file": "enc-16.json"
+  },
+  {
+    "id": "ENC-17",
+    "name": "The Citadel's Last Defense",
+    "location": "LOC-CI-02",
+    "event": "EVT-60",
+    "time": "16:15",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 5900,
+        "budgets": {
+          "3": "moderate",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 15000,
+        "budgets": {
+          "3": "above high",
+          "4": "high",
+          "5": "high",
+          "6": "moderate"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 15800,
+        "budgets": {
+          "3": "above high",
+          "4": "high",
+          "5": "high",
+          "6": "moderate"
+        }
+      }
+    ],
+    "file": "enc-17.json"
+  },
+  {
+    "id": "ENC-18",
+    "name": "Reality Is Coming Apart",
+    "location": "LOC-CI-05",
+    "event": "EVT-63",
+    "time": "17:15",
+    "variants": [
+      {
+        "id": "light",
+        "xp": 5400,
+        "budgets": {
+          "3": "low or below",
+          "4": "low or below",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "standard",
+        "xp": 9000,
+        "budgets": {
+          "3": "high",
+          "4": "moderate",
+          "5": "low or below",
+          "6": "low or below"
+        }
+      },
+      {
+        "id": "heavy",
+        "xp": 12600,
+        "budgets": {
+          "3": "above high",
+          "4": "high",
+          "5": "moderate",
+          "6": "moderate"
+        }
+      }
+    ],
+    "file": "enc-18.json"
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "id": "ENC-09",
+  "name": "The Animated Laundry",
+  "location": "LOC-TR-02",
+  "event": "EVT-19",
+  "time": "06:30",
+  "variants": [
+    {
+      "id": "light",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:animated-armor",
+          "count": 8,
+          "name": "Animated Armor",
+          "ac": [
+            18
+          ],
+          "hp": 33,
+          "cr": 1,
+          "xpEach": 200
+        }
+      ],
+      "xp": 1600,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "standard",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:animated-armor",
+          "count": 12,
+          "name": "Animated Armor",
+          "ac": [
+            18
+          ],
+          "hp": 33,
+          "cr": 1,
+          "xpEach": 200
+        }
+      ],
+      "xp": 2400,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "heavy",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:animated-armor",
+          "count": 16,
+          "name": "Animated Armor",
+          "ac": [
+            18
+          ],
+          "hp": 33,
+          "cr": 1,
+          "xpEach": 200
+        }
+      ],
+      "xp": 3200,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    }
+  ],
+  "hook": "A laundry rack marches out wearing eight suits of armor; the foreman insists they are on a delivery route.",
+  "trigger": "A mislabeled dispatch rune animates the actual stored armor. If the rune is covered before activation, no encounter; otherwise armor attacks anyone blocking its delivery lane, not the entire city.",
+  "map": "60×40 ft; south public door; east loading door; racks at (15,15),(45,15); rune at (30,30); armor begins north of racks; party south. Racks give half cover.",
+  "alternate": "Use a Utilize action at the marked rune within5 ft to turn its mechanical selector to OFF; 2 actions total, one to open cover, one to switch. The construct animation ends only for this scene's suits. Alternatively clear delivery lane and allow suits to exit to fenced yard (5 min outside combat).",
+  "reward": "Laundry dispatch records remain accessible from public counter; after resolution launderer offers ordinary tour and CL-15/77 evidence. No automatic artifact loan.",
+  "facts": [
+    "K06",
+    "O02"
+  ],
+  "clues": [
+    "CL-15",
+    "CL-77"
+  ],
+  "note": "Very easy warm-up; intentionally below low budget. No mandatory combat.",
+  "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
+  "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
+  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+}
