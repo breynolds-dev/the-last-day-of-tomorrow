@@ -30,3 +30,5 @@ Finale energy canon: finale/energy-config.json and energy-mechanics.md. Track DE
 Ending canon: finale/endings/ individual END-01–08 records, selection-schema and select-ending.mjs. Classify only actual completed victory; contribution tags require actual evidence; unknown Life status cannot certify permanent death. Use actual casualties, energy destinations, custody and NPC availability in epilogue. Maintain authority.md, regression fixtures and attribution. Never add a fourth victory prerequisite.
 
 Narrative orchestration: campaign/README.md, campaign/sessions/ and campaign/revelations.json. Session guides are suggestions, not gating rules. Use actual state, travel, clue grants, actor presence and release; no forced reset or scripted failure. Read only relevant scene records. Maintain spoiler-safe handouts and attribution.
+
+Phase6D route templates are conditional, not guaranteed checkpoints. Graph distance does not prove access, combat survival, custody or consent. Re-run route-engine.mjs with actual control timestamps and verify actual state. Never claim full dynamic validation from conditional ledger tests.

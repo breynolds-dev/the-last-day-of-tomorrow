@@ -1,0 +1,328 @@
+{
+  "id": "ROUTE-02",
+  "name": "Restore the pantheon",
+  "groups": {
+    "A": {
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "time": 1019.4,
+      "location": "LOC-CI-05",
+      "flags": [
+        "citadel-open"
+      ],
+      "facts": [
+        "K10",
+        "K11",
+        "K13",
+        "K16",
+        "K26",
+        "K27",
+        "K12"
+      ],
+      "items": []
+    }
+  },
+  "steps": [
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 360,
+      "end": 410,
+      "durationSeconds": 3000,
+      "location": "LOC-IN-02",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-IN-02",
+      "to": "LOC-TE-04",
+      "path": [
+        "LOC-IN-02",
+        "LOC-IN-01",
+        "LOC-MK-01",
+        "LOC-TE-01",
+        "LOC-TE-04"
+      ],
+      "graphMinutes": 50,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "clue",
+      "ref": "CL-28",
+      "start": 410,
+      "end": 425,
+      "durationSeconds": 900,
+      "location": "LOC-TE-04",
+      "note": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged.",
+      "grants": [
+        "K10",
+        "K11",
+        "K13",
+        "K16",
+        "K26",
+        "K27"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 425,
+      "end": 440,
+      "durationSeconds": 900,
+      "location": "LOC-TE-04",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-TE-04",
+      "to": "LOC-TE-06",
+      "path": [
+        "LOC-TE-04",
+        "LOC-TE-06"
+      ],
+      "graphMinutes": 15,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "clue",
+      "ref": "CL-99",
+      "start": 440,
+      "end": 450,
+      "durationSeconds": 600,
+      "location": "LOC-TE-06",
+      "note": "Full vessel remains dangerous after operator death; discharge before sunset. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.",
+      "grants": [
+        "K12"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 450,
+      "end": 465,
+      "durationSeconds": 900,
+      "location": "LOC-TE-06",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-TE-06",
+      "to": "LOC-TE-07",
+      "path": [
+        "LOC-TE-06",
+        "LOC-TE-07"
+      ],
+      "graphMinutes": 15,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "wait",
+      "ref": "TL-03",
+      "start": 465,
+      "end": 960,
+      "durationSeconds": 29700,
+      "location": "LOC-TE-07",
+      "note": "Wait for EVT-12; no early entry"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 960,
+      "end": 965,
+      "durationSeconds": 300,
+      "location": "LOC-TE-07",
+      "note": "SC-09; extra minute only for Kevin full opening",
+      "from": "LOC-TE-07",
+      "to": "LOC-CI-01",
+      "path": [
+        "LOC-TE-07",
+        "LOC-CI-01"
+      ],
+      "graphMinutes": 5,
+      "extraMinutes": 0,
+      "flags": [
+        "citadel-open"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 965,
+      "end": 975,
+      "durationSeconds": 600,
+      "location": "LOC-CI-01",
+      "note": "Hub local edge; actual passage contested, optional ENC-17 may require detour",
+      "from": "LOC-CI-01",
+      "to": "LOC-CI-05",
+      "path": [
+        "LOC-CI-01",
+        "LOC-CI-05"
+      ],
+      "graphMinutes": 10,
+      "extraMinutes": 0,
+      "flags": [
+        "citadel-open"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "inspect",
+      "ref": "Phase6A",
+      "start": 975,
+      "end": 980,
+      "durationSeconds": 300,
+      "location": "LOC-CI-05",
+      "note": "Inspect actual console, verify safe controls"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "shutdown",
+      "ref": "I-12",
+      "start": 980,
+      "end": 981,
+      "durationSeconds": 60,
+      "location": "LOC-CI-05",
+      "note": "Emergency disconnect, two Utilize actions outside initiative"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "setup",
+      "ref": "Phase6A:return",
+      "start": 981,
+      "end": 991,
+      "durationSeconds": 600,
+      "location": "LOC-CI-05",
+      "note": "Actual outlet setup"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "transfer",
+      "ref": "I-13",
+      "start": 991,
+      "end": 1018.4,
+      "durationSeconds": 1644,
+      "location": "LOC-CI-05",
+      "note": "Continuous measured transfer; only when durable zero balance"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "release",
+      "ref": "TL-02",
+      "start": 1018.4,
+      "end": 1019.4,
+      "durationSeconds": 60,
+      "location": "LOC-CI-05",
+      "note": "Tock warning, consent, actual release"
+    }
+  ],
+  "risks": [
+    "Contested CI-05 access and hostile intervention not simulated. If sentinel blocks route, add actual detour or resolve encounter, recompute."
+  ],
+  "assumptions": [
+    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release."
+  ],
+  "status": "conditional schedule and energy calculation; not full world simulation",
+  "energy": {
+    "inputs": {
+      "stop": 981,
+      "setup": 991,
+      "sink": "return",
+      "deadline": 1080
+    },
+    "result": {
+      "victory": true,
+      "at": 61164,
+      "stored": 0,
+      "drawn": 8220,
+      "used": {
+        "return": 8220
+      },
+      "overload": false
+    }
+  },
+  "endpoint": "16:59:24"
+}

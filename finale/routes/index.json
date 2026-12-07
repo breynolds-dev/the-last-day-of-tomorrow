@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ROUTE-01",
+    "name": "Minimal preparation: cold storage",
+    "status": "conditional schedule and energy calculation; not full world simulation",
+    "endpoint": "16:52:36",
+    "victoryUnderAssumptions": true,
+    "file": "route-01.json"
+  },
+  {
+    "id": "ROUTE-02",
+    "name": "Restore the pantheon",
+    "status": "conditional schedule and energy calculation; not full world simulation",
+    "endpoint": "16:59:24",
+    "victoryUnderAssumptions": true,
+    "file": "route-02.json"
+  },
+  {
+    "id": "ROUTE-03",
+    "name": "Kevin voluntary feeding",
+    "status": "conditional schedule and energy calculation; not full world simulation",
+    "endpoint": "16:45:36",
+    "victoryUnderAssumptions": true,
+    "file": "route-03.json"
+  },
+  {
+    "id": "ROUTE-04",
+    "name": "Justicar lawful suspension",
+    "status": "conditional schedule and energy calculation; not full world simulation",
+    "endpoint": "17:20:48",
+    "victoryUnderAssumptions": true,
+    "file": "route-04.json"
+  },
+  {
+    "id": "ROUTE-05",
+    "name": "Sword-assisted combat",
+    "status": "conditional schedule and energy calculation; not full world simulation",
+    "endpoint": "17:40:06",
+    "victoryUnderAssumptions": true,
+    "file": "route-05.json"
+  },
+  {
+    "id": "ROUTE-06",
+    "name": "Negotiated surrender",
+    "status": "conditional schedule and energy calculation; not full world simulation",
+    "endpoint": "17:24:48",
+    "victoryUnderAssumptions": true,
+    "file": "route-06.json"
+  },
+  {
+    "id": "ROUTE-07",
+    "name": "Split-party preparation",
+    "status": "conditional schedule and energy calculation; not full world simulation",
+    "endpoint": "17:13:06",
+    "victoryUnderAssumptions": true,
+    "file": "route-07.json"
+  },
+  {
+    "id": "ROUTE-08",
+    "name": "Late emergency recovery with extension",
+    "status": "conditional schedule and energy calculation; not full world simulation",
+    "endpoint": "18:15:00",
+    "victoryUnderAssumptions": true,
+    "file": "route-08.json"
+  }
+]
