@@ -1,0 +1,588 @@
+{
+  "status": "executed JS selection cases and static clue references; no tactical/route/tabletop proof",
+  "errors": [],
+  "total": 22,
+  "passed": 22,
+  "tests": [
+    {
+      "name": "return",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-01",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    },
+    {
+      "name": "kevin",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 0,
+        "contained": 0,
+        "consumed": 8220,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-02",
+        "END-08"
+      ],
+      "primary": "END-02",
+      "pass": true
+    },
+    {
+      "name": "contain",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 0,
+        "contained": 8220,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-05",
+        "END-08"
+      ],
+      "primary": "END-05",
+      "pass": true
+    },
+    {
+      "name": "ground",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 0,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 8220,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-05",
+        "END-08"
+      ],
+      "primary": "END-05",
+      "pass": true
+    },
+    {
+      "name": "legal",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": true,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-01",
+        "END-03",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    },
+    {
+      "name": "divine",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": true,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-01",
+        "END-04",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    },
+    {
+      "name": "voluntary",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": true,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-01",
+        "END-06",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    },
+    {
+      "name": "dead severed",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "dead",
+        "pendingRestoration": false,
+        "effectiveLifeLink": false
+      },
+      "eligible": [
+        "END-01",
+        "END-07",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    },
+    {
+      "name": "mixed",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 4000,
+        "contained": 0,
+        "consumed": 4220,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-02",
+        "END-08"
+      ],
+      "primary": "END-08",
+      "pass": true
+    },
+    {
+      "name": "mixed contain",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 4000,
+        "contained": 4220,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-05",
+        "END-08"
+      ],
+      "primary": "END-08",
+      "pass": true
+    },
+    {
+      "name": "pending restoration",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "dead",
+        "pendingRestoration": true,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-01",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    },
+    {
+      "name": "unknown restoration",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "dead",
+        "pendingRestoration": null,
+        "effectiveLifeLink": null
+      },
+      "eligible": [
+        "END-01",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    },
+    {
+      "name": "dead active life",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "dead",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-01",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    },
+    {
+      "name": "no release",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": false,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [],
+      "primary": null,
+      "pass": true
+    },
+    {
+      "name": "connected",
+      "input": {
+        "victory": true,
+        "sourceConnected": true,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [],
+      "primary": null,
+      "pass": true
+    },
+    {
+      "name": "stored remains",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 10,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [],
+      "primary": null,
+      "pass": true
+    },
+    {
+      "name": "unsafe sink",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": false,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [],
+      "primary": null,
+      "pass": true
+    },
+    {
+      "name": "bad ledger",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8210,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [],
+      "primary": null,
+      "pass": true
+    },
+    {
+      "name": "no victory",
+      "input": {
+        "victory": false,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [],
+      "primary": null,
+      "pass": true
+    },
+    {
+      "name": "zero draw",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 0,
+        "returned": 0,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [
+        "END-08"
+      ],
+      "primary": "END-08",
+      "pass": true
+    },
+    {
+      "name": "negative disposition",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8230,
+        "contained": -10,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": false,
+        "divineContribution": false,
+        "voluntaryCompliance": false,
+        "malacharStatus": "alive",
+        "pendingRestoration": false,
+        "effectiveLifeLink": true
+      },
+      "eligible": [],
+      "primary": null,
+      "pass": true
+    },
+    {
+      "name": "all contribution tags",
+      "input": {
+        "victory": true,
+        "sourceConnected": false,
+        "stored": 0,
+        "drawn": 8220,
+        "returned": 8220,
+        "contained": 0,
+        "consumed": 0,
+        "dispersed": 0,
+        "durable": true,
+        "safeguardDisengaged": true,
+        "legalContribution": true,
+        "divineContribution": true,
+        "voluntaryCompliance": true,
+        "malacharStatus": "dead",
+        "pendingRestoration": false,
+        "effectiveLifeLink": false
+      },
+      "eligible": [
+        "END-01",
+        "END-03",
+        "END-04",
+        "END-06",
+        "END-07",
+        "END-08"
+      ],
+      "primary": "END-01",
+      "pass": true
+    }
+  ]
+}

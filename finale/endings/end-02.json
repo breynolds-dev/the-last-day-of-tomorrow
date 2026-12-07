@@ -1,0 +1,23 @@
+{
+  "id": "END-02",
+  "name": "Kevin Is a Very Good Boy",
+  "trigger": "consumed > 0",
+  "outlet": "kevin",
+  "procedure": "Recruit and test Kevin under ENC-03 and Phase6A; bring actual willing animal to landing apron, connect feed and verify capacity. Protect handler and feed line while transferring. Other outlets may resolve remainder. Source must be isolated and release completed.",
+  "scene": "The great beast swallows the last luminous stream. The sky steadies. Kevin looks toward his handler, sits, and gives one enormous, earth-shaking wag of his tail.",
+  "dialogue": "Margaret (if present): 'Who saved the entire universe? You did. Yes, you did.'",
+  "consequence": "Consumed energy is inert, not returned to gods or converted to a combat buff. Gods retain actual deficits. Kevin is not automatically a deity. If he died after consuming energy, the consumption remains valid but replace cheerful scene with remembrance. If he panicked, record damage and actual casualties.",
+  "epilogue": "If Kevin lives, a commemorative statue shows him sitting politely; the sculptor files a complaint about the amount of stone required.",
+  "clues": [
+    "CL-12",
+    "CL-13",
+    "CL-28",
+    "CL-31"
+  ],
+  "encounters": [
+    "ENC-03"
+  ],
+  "mandatory": false,
+  "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+  "provenance": "Campaign-specific ending derived from existing campaign premise and Phase6A mechanics; no identified direct external narrative adaptation."
+}

@@ -34,3 +34,6 @@ Eligible mastery: Study/Arcana of anchor systems, actual sabotage checks, saves 
 
 ## Phase6A finalized energy rules
 Use [energy ledger](../finale/energy-mechanics.md) for source controls, finite outlets and release. Primary selector and independent emergency disconnect are accessible with actual movement, no boss kill required. Power feed cuts on source isolation; other anchors remain independently tracked. Earlier deferred numeric language superseded. Malachar's negotiation/legal compliance requires actual control actions. No energy deletion on death.
+
+## Phase6B authority and ending integration
+[Authority and negotiation](../finale/authority.md) specifies F4/F5 evidence, existing hearing/presentation costs, scope of lawful suspension and actual physical compliance. Legal ruling is not mind control or automatic I-12. [Endings](../finale/endings/README.md) classify actual release state; death without inactive Life link and no pending return is not permanent defeat. No mandatory boss death or ending label.

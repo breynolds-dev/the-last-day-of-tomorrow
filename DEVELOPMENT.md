@@ -1,5 +1,5 @@
 # Development roadmap
-Status: Phase 6A catastrophe mechanics designed; numerical ledger scenarios checked; not playtested.
+Status: Phase 6B alternate endings designed; numerical and narrative-selection scenarios checked; not playtested.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
@@ -11,7 +11,7 @@ Status: Phase 6A catastrophe mechanics designed; numerical ledger scenarios chec
 | F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8 major and 10 conventional encounters designed; official trait audit and playtest pending |
 | F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | 36/36 item placements defined; playtest pending |
 | F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | 30 optional quests and 15 attractions designed; playtest pending |
-| F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | 6A energy mechanics complete; endings and route validation pending |
+| F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | 6A energy mechanics and 6B endings complete; narrative and route validation pending |
 | F11 DM/player aids | F01–F10 | runnable session guide, trackers, spoiler-free handouts | pending |
 | F12 Playtest | F11 | test route timing, party death, artifact exploits, Larry, alternate endings | pending |
 Phase 1 references: [loop](rules/time-loop.md), [death](rules/death-and-resurrection.md), [divine laws](rules/divine-laws.md), [artifacts](rules/artifact-interactions.md), [spells](rules/spell-interactions.md), [exceptions](rules/campaign-exceptions.md), [mastery](progression/mastery.md), [gifts](progression/temporal-gifts.md), [checkpoints](checkpoints/mechanics.md), [validation](srd/validation.md), [acceptance cases](playtests/phase-1.md).
@@ -68,3 +68,6 @@ Added [creative attribution register](ATTRIBUTION.md) for documented inspiration
 
 ## Phase 6A — catastrophe mechanics
 Four finite outlets, quantitative inlet/ledger, primary and fallback controls, conditional overload and hard-capacity destruction, safeguard release. Fifteen numerical scenarios executed, no claim of route or tabletop feasibility. No mandatory artifact or boss kill. Attribution updated. Next 6B endings, 6C narrative, 6D full-day routes/checkpoint validation.
+
+## Phase 6B — alternate endings
+Eight END modules, scoped divine authority/negotiation procedure, deterministic narrative classifier with 22 executed selection cases, actual final-state consequence modules and regression runner. No new victory condition or mandatory item. Attribution updated. Full route, tactical and tabletop testing pending. Next Phase6C campaign narrative, then 6D optimized routes/checkpoints.

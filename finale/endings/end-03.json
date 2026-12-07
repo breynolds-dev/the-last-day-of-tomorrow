@@ -1,0 +1,25 @@
+{
+  "id": "END-03",
+  "name": "The Divine Audit",
+  "trigger": "effective legal suspension was recorded and complied with",
+  "outlet": "any",
+  "procedure": "Obtain valid Justicar order under the procedure in authority.md, present to Malachar or implement through authorized control operator. Actual suspension and physical shutdown recorded; choose any adequate outlet and release. Aurelius inquiry is useful evidence but not a compulsory document.",
+  "scene": "The last proclamation is read aloud. The ritual falls silent not because the god was slain, but because his jurisdiction has been withdrawn. The longest pause of the day follows.",
+  "dialogue": "Aurelius (if available): 'For once, I am pleased to report a substantial reduction in projected liability.'",
+  "consequence": "Record exact suspension scope and Rule status. Legal suspension is enforceable only within charter, not blanket control over Malachar. If alive he may face later hearing, not guaranteed imprisonment. Treasury debts and unrelated Executioner mandates remain separate.",
+  "epilogue": "A new form appears at the embassy: APPLICATION TO DESTROY REALITY, DENIED IN ADVANCE.",
+  "clues": [
+    "CL-17",
+    "CL-23",
+    "CL-28",
+    "CL-37",
+    "CL-84"
+  ],
+  "encounters": [
+    "ENC-04",
+    "ENC-08"
+  ],
+  "mandatory": false,
+  "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+  "provenance": "Campaign-specific ending derived from existing campaign premise and Phase6A mechanics; no identified direct external narrative adaptation."
+}
