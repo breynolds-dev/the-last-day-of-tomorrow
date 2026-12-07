@@ -14,7 +14,8 @@ D&D 2024 / SRD 5.2.1 time-loop mini-campaign for level 11 heroes. **Public repos
 - [Artifacts](artifacts/README.md)
 - [Quests](quests/README.md)
 - [SRD references](srd/README.md)
-- [Attribution](licenses/README.md)
+- [Creative inspirations and source attribution](ATTRIBUTION.md)
+- [Licensing and SRD attribution](licenses/README.md)
 
 - [Everwick world atlas](world/README.md)
 - [NPC schedules](npcs/README.md)

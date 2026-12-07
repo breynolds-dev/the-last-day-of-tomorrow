@@ -1,0 +1,206 @@
+# Attribution and creative provenance
+**Retrospective record, 2026-12-07; through Phase 5B. DM spoilers.** This is a living source register, not a license grant or a guarantee of originality. It distinguishes documented creative influences, standard game material, campaign-specific development, and uncertain provenance. The campaign was developed collaboratively from the project owner's brief and AI-assisted brainstorming. No claim of independent human authorship or exclusive copyright is made.
+
+## 1. Documented narrative and design inspirations
+These works were named in the original campaign brainstorming or supplied as a reference. The mapping describes high-level design influence, not a claim that specific scenes or puzzles were copied. Retrospective mappings are based on recoverable discussion and current design, not a contemporaneous citation for every sentence.
+
+| Source | Creator / publication | Influence on this campaign | Scope |
+|---|---|---|---|
+| Edge of Tomorrow (2014) | Directed by Doug Liman; based on Hiroshi Sakurazaka's All You Need Is Kill | Learning through repeated failed attempts, increasing competence, optimized runs and facing overwhelming opponents | Explicit user-requested comparison; no film characters, dialogue or battle scenes intentionally adapted |
+| Groundhog Day (1993) | Directed by Harold Ramis; screenplay by Danny Rubin and Harold Ramis | Repeating everyday routines, recurring jokes, growing familiarity with NPC behavior, a day that finally moves forward | Explicit user-requested comparison; no film scenes or characters intentionally adapted |
+| The Legend of Zelda: Majora's Mask (2000) | Nintendo | Scheduled NPC routines, approaching catastrophe, unrelated side stories that become meaningful through repetition | Named during brainstorming; broad structural influence, not a recreation of Termina, its quests or three-day clock |
+| Discworld | Terry Pratchett | Absurd fantasy institutions, bureaucracy, divine administration, comic rules with genuine consequences | Named tonal influence; no specific novel, character or puzzle identified as a direct source |
+| The Hitchhiker's Guide to the Galaxy | Douglas Adams | Cosmic absurdity, mundane administrative language applied to existential danger | Named tonal influence; no specific scene or dialogue identified as adapted |
+| Outer Wilds (2019) | Mobius Digital; published by Annapurna Interactive | Knowledge as progression, exploration of a repeating catastrophe, independent discoveries enabling later solutions | Named structural influence; no specific planet, puzzle or ending intentionally adapted |
+| No Time for the Wicked: Trapped on the Cyre 1313 (2024) | Ryan Loos, Dungeon Masters Guild | Practical tabletop loop structure, timed events, NPC routines, consequences of interventions, avoiding repeated narration of solved tasks | User-supplied adventure, conceptual reference only; see detailed comparison below |
+
+## 2. User-supplied adventure: No Time for the Wicked
+Reference inspected: user-provided PDF titled *No Time for the Wicked: Trapped on the Cyre 1313*, written by Ryan Loos, copyright 2024. Credits and legal notice p. 2; summary p. 3; running the adventure p. 4; timing and skipping repeated tasks p. 6; train routines and encounters pp. 8–30; escape p. 31; supporting material pp. 32–35. Page numbers are printed pages. The source itself credits Megan Caldwell's *Cyre 1313: The Mourning Rail* and the official *Van Richten's Guide to Ravenloft* (Cyre 1313 section), with Ravenloft and Eberron lore. These are **indirect antecedents of the reference adventure**, not separately established sources of Everwick material.
+
+| Concept examined | Reference | Everwick treatment |
+|---|---|---|
+| Repeating doomed environment and player memory | pp. 3–6 | A festival city, twelve-hour day, heroes retain knowledge; Tock's safeguard rather than a Ravenloft punishment |
+| Clock-driven events and NPC routines | pp. 6–14, 17–30 | Shared world clock, district travel graph, scheduled actors, conditional event guards |
+| Skipping previously solved activity | p. 6 | Explicit checkpoint recipes with actual prerequisites, costs, custody and failure conditions |
+| Learning by changing circumstances | pp. 8–30 | Independent clue network, alternate solutions and optional unrelated mysteries |
+| Death/reset and escape conditions | pp. 3–6, 31 | Individual death Echoes, total-party death reset, voluntary reset and distinct source/storage victory objectives; not the train's escape condition |
+
+The reference uses a doomed lightning rail, specific Ravenloft/Eberron characters and a particular required escape solution. Those named characters, train geography, maps, dialogue, art, and specific escape puzzle are not intended to be imported. Animated Armor and Mimics occur in both adventures; Everwick uses standard SRD creatures with new laundry/carnival premises. Shared creature names alone are not evidence of copying a scene. Do not publish the supplied PDF or reproduce its protected text, maps or artwork. Its DMsGuild Community Content Agreement is not a blanket permission to redistribute content in this public repository. No exact puzzle or NPC adaptation from the adventure has been identified in the recoverable design history; this is not an exhaustive similarity clearance.
+
+## 3. Standard D&D material and data
+The official [SRD 5.2.1](https://www.dndbeyond.com/srd), Wizards of the Coast LLC, is the rules and standard creature/item source. See [required CC BY 4.0 attribution and upstream license notes](licenses/README.md), [official PDF](https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf), [pinned manifest](srd/manifest.json) and [verification status](srd/validation.md). The user requested [D&D 5e API](https://www.dnd5eapi.co/) as the initial reference; the implementation uses the pinned 2024 dataset from [5e-bits/5e-srd-api](https://github.com/5e-bits/5e-srd-api/tree/a2a71c47850b401b1b125c3fddae12aa1e83e4f9). API availability and full upstream license/data parity are not certified. Do not treat a community index as independent official verification.
+
+| Campaign content | Direct rules source / adaptation |
+|---|---|
+| Standard actions, spells, saving throws, conditions, rests, attunement, class features and encounter XP | SRD 5.2.1 / 2024 rules; campaign exceptions documented separately in rules/ |
+| ENC-01 Sir Reginald | Knight and Iron Golem inspiration; custom armor, regulation and encounter mechanics |
+| ENC-02 Lucky Larry | Commoner baseline; custom causal-luck blessing and environmental puzzle |
+| ENC-03 Kevin | Tarrasque baseline; custom magical appetite, toy/cue and fireworks behavior |
+| ENC-04 Aurelius | Ancient Gold Dragon baseline; custom audit and treasury law |
+| ENC-05 Mortimer | Archmage baseline; custom external restoration network |
+| ENC-06 Celestial Executioner | Solar baseline; custom mandate and local restoration |
+| ENC-07 Celestial Archivist | Sphinx of Valor baseline, Sphinx of Lore thematic reference; custom library jurisdiction |
+| ENC-08 Malachar | Original custom deity, Solar/lich-style thematic mechanics; no validated CR |
+| ENC-09–18 | Standard monster rosters from pinned 2024 index; campaign scenarios and alternatives custom. See individual [records](encounters/conventional/README.md) |
+| ITEM-32–36 | Immovable Rod, Staff of the Magi, Decanter of Endless Water, Portable Hole, Gem of Seeing; official item mechanics, custom placements and explicit boundary rulings |
+| SQ-02 and SQ-06 | Standard Graze and 2024 grapple/shove rules; Gladiator practice opponent; custom lessons and competition rules |
+
+## 4. Campaign-specific content register
+The following content is recorded as developed for this project, with no identified direct external narrative source beyond the broad influences above. This classification is not proof that no similar idea exists elsewhere. Standard mechanics, common fantasy tropes and names may overlap with other works. See [design overview](design/overview.md), [NPC schedules](npcs/schedules.json), [major encounters](encounters/README.md), [quest registry](quests/README.md), and [artifact registry](artifacts/README.md).
+
+| Content | Provenance / distinction |
+|---|---|
+| Everwick, Festival of Divine Appreciation, Tock, Malachar, Hourglass of Eternity and dual catastrophe objective | Campaign-specific premise developed from the user's loop brief; broad time-loop and cosmic-bureaucracy inspirations only |
+| Reginald's inspection rules, Larry's finite luck and prize, Kevin's missing toy, Aurelius's tax appeal, Mortimer's six backups, Executioner's title and mandate, Archivist's employment exam, Malachar's four anchors | Campaign-specific puzzles; underlying creature sources listed above. No verified one-to-one published puzzle source |
+| Sir Cluckington, Brenda, Gerald, Margaret, Pell, Nils and other city NPCs | Campaign-specific characterization and roles; no identified direct external character source. Names are not certified unique |
+| Fortuna, Mortis, Justicar, Aletheia, Vesper and other divine names | Campaign-specific roles; some names are traditional, linguistic or generic (e.g. Fortuna is a Roman deity name, Mortis is Latin-derived, Aletheia is a Greek concept/personification of truth). No claim of inventing these names or importing a particular published pantheon |
+| Checkpoint recipes, Echoes, rank-based mastery, temporary gifts and independent clue requirements | User-requested progression goals and campaign-specific rules, influenced by repeat-run and knowledge-progression concepts; no identified direct copied rules system |
+| ART-01–31 | Campaign-specific item names, effects, prices and placements; ordinary fantasy mechanics/tropes where applicable. Some evoke standard items (e.g. ART-25 fixed object vs Immovable Rod, ART-23 dice manipulation vs Portent, ART-24 duplication vs Simulacrum), not claims of direct adaptation from those mechanics |
+| FL-01–20 and SQ-01–10 | Campaign-specific mystery premises, dialogue, resolution and rewards; standard creature/spell/item references remain attributed separately |
+| CL-01–100, K01–K28/O01–O56, district atlas, event queue and schedules | Campaign-specific authored structure; general inspiration from timed mystery exploration |
+| Prior chat conceptual image references | Illustrative search results in chat, not original campaign art or licensed assets. No image/PDF/audio asset files found in repository tree at audited commit. Do not import them without source/license review |
+
+### NPC coverage
+The following inventory covers the current scheduled NPC IDs, not a proof of unique names. The NPC's campaign role and story are project-developed unless a standard creature baseline is separately identified above.
+
+| NPC ID | Name |
+|---|---|
+| NPC-brenda | Brenda |
+| NPC-tock | Tock |
+| NPC-cluckington | Sir Cluckington |
+| NPC-bernard | Bernard |
+| NPC-gerald | Gerald |
+| NPC-reginald | Sir Reginald |
+| NPC-aurelius | Aurelius Goldscale |
+| NPC-larry | Lucky Larry |
+| NPC-mortimer | Professor Mortimer |
+| NPC-margaret | Margaret |
+| NPC-kevin | Kevin |
+| NPC-executioner | Celestial Executioner |
+| NPC-archivist | Celestial Archivist |
+| NPC-malachar | Malachar |
+| NPC-fortuna | Fortuna |
+| NPC-mortis | Mortis |
+| NPC-justicar | Justicar |
+| NPC-aletheia | Aletheia |
+| NPC-vesper | Vesper |
+| NPC-clerk47 | Divine Clerk 47 |
+| NPC-king | King Osric |
+| NPC-ambassador | Ambassador Pell |
+| NPC-assassin | Nils the Unfortunate |
+| NPC-clockmaker | Orla Tickwright |
+| NPC-painter | Ivo |
+| NPC-tailor | Mabel Hem |
+| NPC-launderer | Sister Rinse |
+| NPC-chef | Chef Bastian |
+| NPC-fizzlewick | Archmage Fizzlewick |
+| NPC-cook | Nana Crumb |
+| NPC-bookmaker | Pip Odds |
+| NPC-merchant | Merrin Odds-and-Ends |
+| NPC-guard | Sergeant Della |
+| NPC-deputy | Deputy Flint |
+| NPC-clerk | Tamsin Ledger |
+| NPC-cabbage | Cabbage merchant |
+| NPC-baker | Baker |
+| NPC-pump | Pump attendant |
+| NPC-carnival | Carnival owner |
+| NPC-archer | Archery judge |
+| NPC-cheese | Cheesemaker |
+| NPC-fortune | Fortune teller |
+| NPC-auction | Auctioneer |
+| NPC-herald | Royal herald |
+| NPC-dentist | Royal dentist |
+| NPC-porter | Palace porter |
+| NPC-scribe | Academy student |
+| NPC-mechanic | Mechanic |
+| NPC-handler | Feed clerk |
+| NPC-fireworks | Fireworks technician |
+| NPC-priest | Fortuna priest |
+| NPC-lawyer | Temple lawyer |
+| NPC-embassy | Embassy attendant |
+| NPC-cobbler | Cobbler |
+| NPC-fey | Left-shoe fey |
+| NPC-wizard | Disgraced wizard |
+| NPC-librarian | Archive assistant |
+
+### Puzzle and quest coverage
+All named mystery and standalone quests are registered here as campaign-specific designs with no identified direct published quest source. Broad genre influences are acknowledged in section 1. Specific source attribution should be added if later evidence establishes a direct adaptation.
+
+| ID | Quest |
+|---|---|
+| FL-01 | Missing Sock Brotherhood |
+| FL-02 | King Is a Mimic |
+| FL-03 | End Is Nigh |
+| FL-04 | Cheese Conspiracy |
+| FL-05 | Invisible Assassin |
+| FL-06 | Haunted Outhouse |
+| FL-07 | Twelve Dead Wizards |
+| FL-08 | Missing Left Shoes |
+| FL-09 | Golden Chicken Cult |
+| FL-10 | Impossible Lottery |
+| FL-11 | Dragon's Secret |
+| FL-12 | Cursed Portrait |
+| FL-13 | Mayor's Evil Twin |
+| FL-14 | Mysterious Sandwich |
+| FL-15 | Broken Clockmaker |
+| FL-16 | Suspicious Merchant |
+| FL-17 | Library Murder |
+| FL-18 | World's Worst Assassin |
+| FL-19 | Empty Temple |
+| FL-20 | Festival Fireworks |
+| SQ-01 | The Uncooperative Door |
+| SQ-02 | The World's Worst Sword Instructor |
+| SQ-03 | Divine Help Desk |
+| SQ-04 | The Bell That Wouldn't Ring |
+| SQ-05 | Unauthorized Short Rest |
+| SQ-06 | Grappling Championships |
+| SQ-07 | The Extremely Thorough Librarian |
+| SQ-08 | The Missing Five Feet |
+| SQ-09 | The Heroic Chicken |
+| SQ-10 | An Epic Misunderstanding |
+
+### Item coverage
+| ID | Item | Provenance |
+|---|---|---|
+| ART-01 | Coin of Catastrophic Misfortune | Campaign-specific homebrew; no identified direct external item source |
+| ART-02 | Crown of Temporary Competence | Campaign-specific homebrew; no identified direct external item source |
+| ART-03 | Elixir of Arcane Bankruptcy | Campaign-specific homebrew; no identified direct external item source |
+| ART-04 | Sword of Absolutely Not | Campaign-specific homebrew; no identified direct external item source |
+| ART-05 | Duck of Unreasonable Authority | Campaign-specific homebrew; no identified direct external item source |
+| ART-06 | Chair of Unwarranted Importance | Campaign-specific homebrew; no identified direct external item source |
+| ART-07 | Shears of Destiny | Campaign-specific homebrew; no identified direct external item source |
+| ART-08 | Bell of Final Judgment | Campaign-specific homebrew; no identified direct external item source |
+| ART-09 | Quill of Divine Revision | Campaign-specific homebrew; no identified direct external item source |
+| ART-10 | Sandwich of Absolute Invulnerability | Campaign-specific homebrew; no identified direct external item source |
+| ART-11 | Emergency Phoenix | Campaign-specific homebrew; no identified direct external item source |
+| ART-12 | Broom of Unwanted Guests | Campaign-specific homebrew; no identified direct external item source |
+| ART-13 | Bag of Infinite Cabbages | Campaign-specific homebrew; no identified direct external item source |
+| ART-14 | Official Clipboard | Campaign-specific homebrew; no identified direct external item source |
+| ART-15 | Sock of Returning | Campaign-specific homebrew; no identified direct external item source |
+| ART-16 | Brick of Perfect Accuracy | Campaign-specific homebrew; no identified direct external item source |
+| ART-17 | Gloves of the Worldbreaker | Campaign-specific homebrew; no identified direct external item source |
+| ART-18 | Shield of Return to Sender | Campaign-specific homebrew; no identified direct external item source |
+| ART-19 | Boots of Aggressive Convenience | Campaign-specific homebrew; no identified direct external item source |
+| ART-20 | Unreasonable Hammer | Campaign-specific homebrew; no identified direct external item source |
+| ART-21 | Receipt of Refunds | Campaign-specific homebrew; no identified direct external item source |
+| ART-22 | Hourglass of Procrastination | Campaign-specific homebrew; no identified direct external item source |
+| ART-23 | Ring of Foregone Conclusions | Campaign-specific homebrew; no identified direct external item source |
+| ART-24 | Potion of Excessive Multiplicity | Campaign-specific homebrew; no identified direct external item source |
+| ART-25 | Stick of Absolute Stability | Campaign-specific homebrew; no identified direct external item source |
+| ART-26 | Key to Almost Everything | Campaign-specific homebrew; no identified direct external item source |
+| ART-27 | Emergency Exit Sign | Campaign-specific homebrew; no identified direct external item source |
+| ART-28 | Hat of Being Someone Else's Problem | Campaign-specific homebrew; no identified direct external item source |
+| ART-29 | Spoon of Insatiable Hunger | Campaign-specific homebrew; no identified direct external item source |
+| ART-30 | Manual of Questionable Engineering | Campaign-specific homebrew; no identified direct external item source |
+| ART-31 | Other Left Sock | Campaign-specific homebrew; no identified direct external item source |
+| ITEM-32 | Immovable Rod | Official SRD item; campaign placement/overrides custom |
+| ITEM-33 | Staff of the Magi | Official SRD item; campaign placement/overrides custom |
+| ITEM-34 | Decanter of Endless Water | Official SRD item; campaign placement/overrides custom |
+| ITEM-35 | Portable Hole | Official SRD item; campaign placement/overrides custom |
+| ITEM-36 | Gem of Seeing | Official SRD item; campaign placement/overrides custom |
+
+## 5. Maintaining provenance
+For every newly introduced external source or directly adapted element, record: source title, creator/publisher, edition/date, URL or private reference identifier, exact page/section if available, affected campaign IDs/files, whether inspiration/adaptation/quotation/data/art, modifications, license or permission status, and verification status. Add entries in the same PR as the content. Do not label unknown provenance as original with certainty. Do not invent source mappings based only on resemblance. Preserve original source credit even if mechanics or names are changed. When permission is unclear, use high-level concepts or independently written mechanics rather than copying protected expression; flag material for review before distribution. For SRD reuse, retain the existing CC BY attribution and clearly mark changes. Keep commercial source files and unlicensed artwork out of the public repository.
+
+## 6. Audit limitations
+Reviewed recoverable original brainstorming context, user-supplied adventure, repository design overview, existing licensing, NPC/quest/item registries and repository tree at commit a44db2687e292bc8acefcded802868141d93d10a. This is retrospective, not a complete line-by-line comparison with all published adventures, nor a search of every prior chat or all potential AI training influences. Exact origins for individual jokes, names and puzzle ideas may be unknown. No exact external narrative adaptation beyond documented broad inspirations was established; update this register when stronger evidence appears. No legal clearance or license selection for the original campaign is implied. The project remains in development.
