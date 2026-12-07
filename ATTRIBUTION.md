@@ -234,3 +234,8 @@ Checkpoint manager and regression fixtures are project-specific implementations 
 
 ## 16. Phase 7D additions
 AI adapter, prompt, examples and regression fixtures are project-specific implementations over existing campaign records. No new external creative sources, copied code or artwork identified.
+
+## 17. Phase 8A additions
+Regression orchestration and CI configuration are project-specific tooling using standard Node/Python APIs and GitHub Actions checkout/setup actions. No new creative material introduced.
+
+CI template updated to Node 24 and Node 24-based GitHub-maintained checkout/setup actions; inactive by owner request.
