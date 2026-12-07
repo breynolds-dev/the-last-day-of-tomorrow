@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import * as state from '../dm/runtime/state.mjs';
+import {registry,initializeWorld,applyWorldTransaction} from '../dm/runtime/world.mjs';
+import {recordRecipe,beginReplay,replayBatch} from '../dm/runtime/checkpoints.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+const ctx={config:read('finale/energy-config.json'),events:read('timeline/events.json'),allowedFlags:read('world/travel.json').flags};
+const reg=registry({placements:read('artifacts/placements.json'),npcs:read('npcs/schedules.json'),locations:read('world/locations.json'),facts:read('knowledge/facts.json')});
+const baseline=initializeWorld([1,2,3].map(n=>({id:'PC'+n,hp:50,maxHp:50,dead:false,resources:{coins:{current:5,max:5}}})),reg);
+const s=state.createRuntime({...ctx,baseline,persistent:{facts:['K01']}});
+for(const d of [...s.decisions])state.acknowledge(s,d.id,'fixture only');
+const r={"id":"CP-TEST","version":1,"name":"Synthetic fixture only","baselineVersion":"test-v1","demonstration":{"loop":1,"dmApproved":true,"evidence":"synthetic fixture"},"batches":[{"steps":[{"id":"a","actor":"PC1","ref":"TL-03","description":"fixture action","mode":"deterministic","seconds":60,"location":"LOC-IN-02","requires":[{"type":"fact","id":"K01"},{"type":"resource","key":"coins","minimum":2}],"operations":[{"type":"resource","id":"PC1","key":"coins","delta":-2}],"locks":["resource:PC1:coins"]},{"id":"b","actor":"PC2","ref":"TL-03","description":"fixture concurrent action","mode":"deterministic","seconds":120,"location":"LOC-IN-02","requires":[],"operations":[],"locks":[]}]}]};
+recordRecipe(s,r,reg,'test-v1');const c=beginReplay(s,r,reg,'test-v1',state.seconds('06:00'));
+const out=replayBatch(s,r,c,ctx,reg,{...state,applyWorldTransaction},{dmApproved:true,expectedRevision:s.revision,batch:0,evidence:'fixture only'});
+assert.equal(out.status,'complete');assert.equal(s.clock,state.seconds('06:02'));assert.equal(s.world.pcs[0].resources.coins.current,3);assert.equal(s.energy.stored,20);
+console.log('Checkpoint runtime integration passed');

@@ -38,3 +38,5 @@ Phase7A: dm/reference.mjs provides local canonical lookup and optional generated
 Runtime foundation: dm/runtime/state.mjs. Only supported deterministic transitions are automatic. Textual event notices require actual DM adjudication; never mistake acknowledgment for damage/movement/custody effects. Preserve actual access and consent, protect morning baseline, no arbitrary state patch. See runtime README limitations.
 
 Use dm/runtime/world.mjs transactions with actual DM evidence and expected revision for simultaneous effects and custody. Save files are private, single-writer and not authenticated against malicious changes; do not commit them. Never infer verified item existence from placement. See runtime/world-state.md.
+
+Checkpoint API: dm/runtime/checkpoints.mjs and checkpoints/runtime.md. Never auto-unlock candidate routes or replay random success. Require current DM approval and actual resource costs; event-spanning batches are manual. Cursor is separate from save; preserve matching revision. No automatic restoration.

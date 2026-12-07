@@ -1,0 +1,53 @@
+{
+  "status": "12 executed pure JS checkpoint tests with stub runtime adapters; real runtime integration pending",
+  "tests": [
+    {
+      "name": "parallel durations use maximum and charge actual cost",
+      "pass": true
+    },
+    {
+      "name": "missing fact stops before action",
+      "pass": true
+    },
+    {
+      "name": "manual roll cannot be replayed",
+      "pass": true
+    },
+    {
+      "name": "shared lock conflict rejected",
+      "pass": true
+    },
+    {
+      "name": "same actor overlap rejected",
+      "pass": true
+    },
+    {
+      "name": "event crossing stops without mutation",
+      "pass": true
+    },
+    {
+      "name": "transaction failure rolls back entire batch",
+      "pass": true
+    },
+    {
+      "name": "stale cursor rejected",
+      "pass": true
+    },
+    {
+      "name": "no same-loop second recipe",
+      "pass": true
+    },
+    {
+      "name": "positive resource delta rejected",
+      "pass": true
+    },
+    {
+      "name": "manual resume does not grant costs or results",
+      "pass": true
+    },
+    {
+      "name": "morning and baseline mismatch rejected",
+      "pass": true
+    }
+  ]
+}

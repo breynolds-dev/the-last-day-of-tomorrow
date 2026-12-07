@@ -9,3 +9,5 @@ Demonstrate repeatable success or establish deterministic method from known fact
 ## Optimization
 When a new shortcut is learned, clone recipe, modify steps, validate all prerequisites and event times; keep old variant until new method proven. Gifts shortening activities change time only when eligible; cannot accelerate scheduled events. A 17:55 discovery remains known next loop, not its acquired physical item; earlier route may target it only if source is then accessible. Record failed replay reason for DM.
 Phase6D [candidate route templates](route-templates.md) are timing-checked examples, not demonstrated recipes. Do not promote until actual resource and world deltas and repeatability recorded.
+
+[Runtime checkpoint manager](runtime.md): conservative replay subset with manual event boundaries and explicit DM approval. Candidate routes remain unverified.
