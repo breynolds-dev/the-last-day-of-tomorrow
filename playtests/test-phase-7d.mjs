@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import * as state from '../dm/runtime/state.mjs';
+import {registry,initializeWorld,applyWorldTransaction} from '../dm/runtime/world.mjs';
+import {compactState,playerState,prepareProposal,executeApproved} from '../dm/ai/interface.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+const ctx={config:read('finale/energy-config.json'),events:read('timeline/events.json'),allowedFlags:read('world/travel.json').flags};
+const reg=registry({placements:read('artifacts/placements.json'),npcs:read('npcs/schedules.json'),locations:read('world/locations.json'),facts:read('knowledge/facts.json')});
+const s=state.createRuntime({...ctx,baseline:initializeWorld([1,2,3].map(n=>({id:'PC'+n,hp:50,maxHp:50,dead:false,resources:{coins:{current:5,max:5}}})),reg),persistent:{facts:['K01','K02']}});
+for(const d of [...s.decisions])state.acknowledge(s,d.id,'fixture');
+const p={id:'fixture',loop:s.loop,expectedRevision:s.revision,kind:'advance',reason:'fixture',refs:['TL-03'],payload:{target:s.clock+6}};
+const a={dmApproved:true,proposalId:p.id,loop:s.loop,expectedRevision:s.revision,reviewedProposal:prepareProposal(s,p),evidence:'fixture'};
+assert.equal(executeApproved(s,p,a,ctx,reg,{...state,applyWorldTransaction}).clock,21606);
+assert.equal(s.energy.stored,1);
+assert.ok(compactState(s).nearbyNpcs);
+assert.deepEqual(playerState(s,'PC1',['K01']).knownFactIds,['K01']);
+assert.throws(()=>executeApproved(s,p,a,ctx,reg,{...state,applyWorldTransaction}));
+console.log('AI adapter real-runtime regression passed');

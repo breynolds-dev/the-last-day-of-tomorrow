@@ -1,0 +1,49 @@
+{
+  "status": "executed synthetic pure JS tests with stub adapters; real runtime and model evaluation pending",
+  "tests": [
+    {
+      "name": "private summary excludes baseline and full log",
+      "pass": true
+    },
+    {
+      "name": "player projection excludes hidden flags, NPCs, energy and unknown facts",
+      "pass": true
+    },
+    {
+      "name": "missing visible fact allowlist rejected",
+      "pass": true
+    },
+    {
+      "name": "retrieve exact IDs and alias; omit oversized whole record",
+      "pass": true
+    },
+    {
+      "name": "agent cannot self-approve",
+      "pass": true
+    },
+    {
+      "name": "stale proposal rejected",
+      "pass": true
+    },
+    {
+      "name": "proposal preparation read only",
+      "pass": true
+    },
+    {
+      "name": "event notice blocks advancing",
+      "pass": true
+    },
+    {
+      "name": "approval exact proposal required",
+      "pass": true
+    },
+    {
+      "name": "approved operation uses scratch copy and rolls back on error",
+      "pass": true
+    },
+    {
+      "name": "approved advance updates revision",
+      "pass": true
+    }
+  ]
+}

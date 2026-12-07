@@ -18,3 +18,5 @@ Find returns compact matches (default20, max100). Show returns one canonical rec
 Validation: repository schema samples inspected, standalone Node execution and complete record verification pending.
 
 [Runtime foundation](runtime/README.md) (Phase 7B.1): shared clock, event notices, energy and reset.
+
+[AI-assisted DM integration](ai/README.md): private retrieval, compact state, trusted-host approval and player projection.
