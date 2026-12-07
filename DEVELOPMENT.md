@@ -97,3 +97,6 @@ Model-agnostic private retrieval, compact state, player allowlist, structured pr
 Added aggregate Node/Python runner and GitHub Actions workflow. Direct local clone blocked by DNS; full suite execution not verified. Review CI results and remediate before declaring Phase8A complete.
 
 Phase8A update: owner requested inactive CI, Node 24. Workflow moved outside active workflow directory; no repository Actions settings changed. Original Node 22 run #1 reported success; Node 24 execution pending local testing. Do not activate Actions without explicit owner approval.
+
+## Phase 8A — local regression evidence
+Owner reported all eight aggregate local regression suites passed, 518 canonical records and 36 placement aliases validated, six Python tests passed. Exact tested revision and Node version not printed. See playtests/phase-8a-local-results.json. Local regression milestone accepted; Node24-specific evidence pending. No Actions activation. Next Phase8B semantic campaign consistency audit.

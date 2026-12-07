@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-07",
+  "source": "repository owner's pasted local node playtests/run-all.mjs output",
+  "verification": "owner-reported execution; not independently executed by assistant",
+  "repositoryMainAtReport": "5ee4c7236dc3475643bd5614aaaac11bf45ee409",
+  "testedRevision": null,
+  "nodeVersion": null,
+  "pythonVersion": null,
+  "passed": 8,
+  "total": 8,
+  "canonicalRecords": 518,
+  "placementAliases": 36,
+  "endingCases": 22,
+  "pythonTests": 6,
+  "suites": [
+    {
+      "suite": "test-phase-6b.mjs",
+      "passed": true,
+      "error": null,
+      "exit": 0
+    },
+    {
+      "suite": "test-phase-6d.mjs",
+      "passed": true,
+      "error": null,
+      "exit": 0
+    },
+    {
+      "suite": "test-phase-7a.mjs",
+      "passed": true,
+      "error": null,
+      "exit": 0
+    },
+    {
+      "suite": "test-phase-7b1.mjs",
+      "passed": true,
+      "error": null,
+      "exit": 0
+    },
+    {
+      "suite": "test-phase-7b2.mjs",
+      "passed": true,
+      "error": null,
+      "exit": 0
+    },
+    {
+      "suite": "test-phase-7c.mjs",
+      "passed": true,
+      "error": null,
+      "exit": 0
+    },
+    {
+      "suite": "test-phase-7d.mjs",
+      "passed": true,
+      "error": null,
+      "exit": 0
+    },
+    {
+      "suite": "SRD Python unit tests",
+      "passed": true,
+      "error": null,
+      "exit": 0
+    }
+  ],
+  "limitations": [
+    "Output omits exact tested SHA and interpreter versions",
+    "Does not certify whole-world simulation, official rules parity or tabletop feasibility",
+    "No GitHub Actions run requested"
+  ]
+}
