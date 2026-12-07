@@ -77,3 +77,6 @@ Six flexible session guides, seven revelation themes, opening/reset/ending motif
 
 ## Phase 6D — conditional route validation
 Eight schedules checked against travel graph, clue windows and integer energy ledger; four sensitivity calculations. Corrected Kevin arrival timing. No certified deterministic checkpoint, full world-state simulation or tabletop proof. Next Phase7 DM tools and trackers, then Phase8 playtesting and remediation. Attribution updated.
+
+## Phase 7A — DM references
+Read-only Node CLI and quick reference implemented; local index/directory generator and regression runner provided. Complete standalone execution pending. Next 7B runtime state, 7C checkpoints, 7D AI retrieval integration.

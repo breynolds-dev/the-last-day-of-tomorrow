@@ -219,3 +219,6 @@ SES-01–06, revelation organization, opening/reset dialogue, Tock voice guidanc
 
 ## 11. Phase 6D additions
 Route schedules, graph and ledger regression code, and candidate checkpoint templates are project-specific implementations of existing campaign rules. No new outside narrative source or direct puzzle adaptation identified. No external code or artwork imported. Existing rules/data attribution unchanged.
+
+## 12. Phase 7A additions
+DM reference lookup, directory generator and quick-reference guide are project-specific tools over existing attributed records. No newly identified external creative source, copied code or artwork. No gameplay mechanics changed.

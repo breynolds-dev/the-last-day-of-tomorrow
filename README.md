@@ -29,3 +29,5 @@ D&D 2024 / SRD 5.2.1 time-loop mini-campaign for level 11 heroes. **Public repos
 
 ## Running the adventure
 [DM campaign guide](campaign/README.md), [player introduction](player-handouts/campaign-intro.md), [festival program](player-handouts/festival-program.md). DM guide contains spoilers.
+
+[DM quick reference and lookup tools](dm/README.md) (DM spoilers).
