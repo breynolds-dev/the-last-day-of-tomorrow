@@ -92,3 +92,6 @@ Versioned DM-attested recipe recording, prerequisite checks, parallel batches, c
 
 ## Phase 7D — AI-assisted DM interface
 Model-agnostic private retrieval, compact state, player allowlist, structured proposal/approval adapter, prompt and examples. Eleven synthetic fixture tests passed; real runtime, model and full repository tests pending. Phase7 implementation complete at design/prototype level. Next Phase8 regression execution, consistency remediation and tabletop validation.
+
+## Phase 8A — regression gate (initial batch)
+Added aggregate Node/Python runner and GitHub Actions workflow. Direct local clone blocked by DNS; full suite execution not verified. Review CI results and remediate before declaring Phase8A complete.

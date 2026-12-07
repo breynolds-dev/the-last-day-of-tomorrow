@@ -42,3 +42,5 @@ Use dm/runtime/world.mjs transactions with actual DM evidence and expected revis
 Checkpoint API: dm/runtime/checkpoints.mjs and checkpoints/runtime.md. Never auto-unlock candidate routes or replay random success. Require current DM approval and actual resource costs; event-spanning batches are manual. Cursor is separate from save; preserve matching revision. No automatic restoration.
 
 Phase7D: use dm/ai/interface.mjs and system-prompt.md. Model proposes only; trusted human host approves exact current proposal separately. Never expose executeApproved as an agent tool. Player projection requires explicit fact allowlist and separate reviewed narration. Do not treat character budget as measured token savings.
+
+Regression gate: run node playtests/run-all.mjs; do not claim green status from historical fixtures or unexecuted runners. Record verified CI run and head SHA. Fix failures before release.
