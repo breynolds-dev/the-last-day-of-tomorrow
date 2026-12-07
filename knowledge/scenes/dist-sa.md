@@ -18,7 +18,7 @@ Reveals K05, K16, K23. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-31: Feed history copy
 Location LOC-SA-01; 06:00–18:00; 15 min.
 
-Independent feeding history records divine residue consumption and toy cue; no capacity promise.
+Independent feeding history records divine residue consumption and toy cue; no capacity promise. The feed-history copy includes the existing workshop-to-feed-store service-gate notation; the notation grants route knowledge, not feed-store permission.
 
 Reveals K16, K05, O04. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
 
@@ -32,7 +32,7 @@ Reveals K16, K23. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-44: Fireworks permit
 Location LOC-SA-04; 06:00–18:00; 10 min.
 
-Public warning lists 11:00 display and cancellation authority.
+Public warning lists 11:00 display and cancellation authority. The warning identifies Kevin's trained response and documented panic at loud noise, and explicitly distinguishes the 11:00 display from deliberate hostility.
 
 Reveals K23. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-fireworks.
 

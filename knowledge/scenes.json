@@ -108,7 +108,7 @@
     },
     "minutes": 10,
     "sourceKey": "Regulation handbook",
-    "evidence": "Certified public 472-B copy mandates authentic inspection and lunch handover.",
+    "evidence": "Certified public 472-B copy mandates authentic inspection and lunch handover. The certified copy identifies the clipboard at the records desk and the deputy coverage clause.",
     "reveals": [
       "K02",
       "O34",
@@ -204,7 +204,7 @@
     },
     "minutes": 10,
     "sourceKey": "Lottery ledger",
-    "evidence": "Larry's signatures, blessing anniversary and real collateral accidents.",
+    "evidence": "Larry's signatures, blessing anniversary and real collateral accidents. The signed lottery notice identifies Fortuna as grantor, records a failed attempt becoming fortunate through an existing collateral cause, and lists the outcome-altering ring as a separate prize candidate.",
     "reveals": [
       "K03",
       "K04",
@@ -238,7 +238,7 @@
     },
     "minutes": 10,
     "sourceKey": "Gerald's luck memoir",
-    "evidence": "Written memoir describes Larry accidentally rescuing Fortuna and losing employer property.",
+    "evidence": "Written memoir describes Larry accidentally rescuing Fortuna and losing employer property. Gerald's accompanying written memoir notes that the blessing covers Larry's immediate purpose, not the employer's prize, and identifies the fireplace sword and improbable-travel boots as separate leads.",
     "reveals": [
       "K03",
       "K18",
@@ -340,7 +340,7 @@
     },
     "minutes": 10,
     "sourceKey": "Probability poster",
-    "evidence": "Sealed-box experiment demonstrates finite outcomes, internal jumps and contract suppression.",
+    "evidence": "Sealed-box experiment demonstrates finite outcomes, internal jumps and contract suppression. The public experiment pamphlet explains that designated suppressors and valid contract revocation affect divine blessings, whereas ordinary dispelling does not.",
     "reveals": [
       "K04",
       "K06",
@@ -404,7 +404,7 @@
     },
     "minutes": 10,
     "sourceKey": "Toy receipt",
-    "evidence": "Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked.",
+    "evidence": "Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked. The existing workshop display also identifies the questionable engineering manual and magical hammer; neither is acquired by reading the receipt.",
     "reveals": [
       "K05",
       "O04",
@@ -538,7 +538,7 @@
     },
     "minutes": 15,
     "sourceKey": "Divine charter",
-    "evidence": "Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged.",
+    "evidence": "Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling.",
     "reveals": [
       "K07",
       "K08",
@@ -571,7 +571,7 @@
     },
     "minutes": 10,
     "sourceKey": "Chicken certificate",
-    "evidence": "Exhibition certificate proves chicken won duel and legal appointment confers authority.",
+    "evidence": "Exhibition certificate proves chicken won duel and legal appointment confers authority. The accompanying appointment-law annotation explains designated artifact suppression, valid contract revocation, and why ordinary dispelling is insufficient; it distinguishes divine status from Celestial type. The exhibition account identifies the cult rumor as a social dispute, not evidence of a real conspiracy.",
     "reveals": [
       "K07",
       "K14",
@@ -673,7 +673,7 @@
     },
     "minutes": 10,
     "sourceKey": "Shrine voice or illuminated inscription",
-    "evidence": "Aletheia identifies siphon, original distribution design and dual victory conditions.",
+    "evidence": "Aletheia identifies siphon, original distribution design and dual victory conditions. Aletheia identifies Malachar as the siphon operator, notes finite compatible sink capacity, and explains that the safeguard must actually be disengaged after shutdown and safe disposal.",
     "reveals": [
       "K09",
       "K11",
@@ -776,7 +776,7 @@
     },
     "minutes": 10,
     "sourceKey": "Vesper warning",
-    "evidence": "Deity names anchors, stored energy and permanence after safeguard disengages.",
+    "evidence": "Deity names anchors, stored energy and permanence after safeguard disengages. The explanation explicitly distinguishes operator death from stored energy removal and names source isolation, safe disposition, and safeguard release as separate requirements.",
     "reveals": [
       "K10",
       "K12",
@@ -847,7 +847,7 @@
     },
     "minutes": 15,
     "sourceKey": "Operator-death portrait plates",
-    "evidence": "Compare artist's two hypothetical plates: dead operator and full vessel still cause collapse.",
+    "evidence": "Compare artist's two hypothetical plates: dead operator and full vessel still cause collapse. The annotated safe hypothetical plate identifies source isolation, sufficient compatible disposal, and safeguard release as the required sequence; the plates are conditional illustrations rather than fixed prophecy.",
     "reveals": [
       "K12",
       "K26",
@@ -914,7 +914,7 @@
     },
     "minutes": 15,
     "sourceKey": "Historic distribution register",
-    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged.",
+    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose.",
     "reveals": [
       "K10",
       "K11",
@@ -1018,7 +1018,7 @@
     },
     "minutes": 15,
     "sourceKey": "Feed history copy",
-    "evidence": "Independent feeding history records divine residue consumption and toy cue; no capacity promise.",
+    "evidence": "Independent feeding history records divine residue consumption and toy cue; no capacity promise. The feed-history copy includes the existing workshop-to-feed-store service-gate notation; the notation grants route knowledge, not feed-store permission.",
     "reveals": [
       "K16",
       "K05",
@@ -1140,7 +1140,7 @@
     },
     "minutes": 10,
     "sourceKey": "Repair schematic",
-    "evidence": "Mechanic's duplicate identifies faulty regulator and cutoff.",
+    "evidence": "Mechanic's duplicate identifies faulty regulator and cutoff. The mechanic's existing display identifies the questionable engineering manual and magical hammer as separate workshop leads, not automatically transferred items.",
     "reveals": [
       "K17",
       "O26",
@@ -1420,7 +1420,7 @@
     },
     "minutes": 10,
     "sourceKey": "Fireworks permit",
-    "evidence": "Public warning lists 11:00 display and cancellation authority.",
+    "evidence": "Public warning lists 11:00 display and cancellation authority. The warning identifies Kevin's trained response and documented panic at loud noise, and explicitly distinguishes the 11:00 display from deliberate hostility.",
     "reveals": [
       "K23"
     ],
@@ -1450,7 +1450,7 @@
     },
     "minutes": 5,
     "sourceKey": "Wobbling table",
-    "evidence": "Marked tarnished coin under table; replacement acceptable.",
+    "evidence": "Marked tarnished coin under table; replacement acceptable. The innkeeper identifies her unusual eviction broom during the same interaction if actually available; if she is absent or the broom cannot be observed, grant K24 only and use CL-80 for O12.",
     "reveals": [
       "K24",
       "O12"
@@ -1515,7 +1515,7 @@
     },
     "minutes": 10,
     "sourceKey": "Relic receipt",
-    "evidence": "Independent temple receipt identifies coin suppression purpose and inn destination.",
+    "evidence": "Independent temple receipt identifies coin suppression purpose and inn destination. The temple receipt's explanatory entry identifies the coin as the tarnished table shim, distinguishes authorized revocation from ordinary dispelling, and identifies designated suppression as temporary unless a connection is severed.",
     "reveals": [
       "K24",
       "K07"
@@ -1702,7 +1702,7 @@
     },
     "minutes": 10,
     "sourceKey": "Execution relic precedent",
-    "evidence": "Case study: suppression permits execution but restoration may remain active.",
+    "evidence": "Case study: suppression permits execution but restoration may remain active. The case-study margin records that execution requires a hit and can be prevented by Death Ward or designated divine protection; restoration is a separate connection.",
     "reveals": [
       "K28"
     ],
@@ -1893,7 +1893,7 @@
     },
     "minutes": 10,
     "sourceKey": "Trouser curse demo",
-    "evidence": "Shears sever customer's supernatural curse; armor measurements visible.",
+    "evidence": "Shears sever customer's supernatural curse; armor measurements visible. The tailor's explanation distinguishes designated blessing suppression and genuine contract revocation from ordinary dispelling. The demonstrated curse is not itself proof that arbitrary magic can sever every divine effect.",
     "reveals": [
       "O16",
       "K07"
@@ -2332,7 +2332,7 @@
     },
     "minutes": 10,
     "sourceKey": "Deputy duty card",
-    "evidence": "Lunch does not remove ordinary gate access requirements.",
+    "evidence": "Lunch does not remove ordinary gate access requirements. The handover notice cites the authenticated inspection and lunch clauses binding Reginald's armor.",
     "reveals": [
       "O53",
       "K02"
@@ -2702,7 +2702,7 @@
     },
     "minutes": 10,
     "sourceKey": "Priest appendix",
-    "evidence": "Stop dangerous flow and safely discharge energy; capacity not assumed.",
+    "evidence": "Stop dangerous flow and safely discharge energy; capacity not assumed. The manuscript's shutdown note explicitly requires safeguard release only after the source is isolated and all stored energy safely resolved.",
     "reveals": [
       "K26",
       "K13"
@@ -2733,7 +2733,7 @@
     },
     "minutes": 10,
     "sourceKey": "Historical sink case",
-    "evidence": "Cosmic animal eats exposed energy; dose must be established.",
+    "evidence": "Cosmic animal eats exposed energy; dose must be established. The cosmic-animal case identifies Kevin, with exposure and finite capacity requiring verification.",
     "reveals": [
       "K16"
     ],
@@ -2789,7 +2789,7 @@
     },
     "minutes": 10,
     "sourceKey": "Retired guard registry",
-    "evidence": "Signed permission/corrected contract permits access; deputy remains.",
+    "evidence": "Signed permission/corrected contract permits access; deputy remains. The signed permission copy also marks the existing old-guard postern between the tavern and public records; no additional travel edge.",
     "reveals": [
       "O09",
       "O03"

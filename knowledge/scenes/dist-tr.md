@@ -32,7 +32,7 @@ Reveals K22, O05, O52. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-59: Trouser curse demo
 Location LOC-TR-03; 10:20–18:00; 10 min.
 
-Shears sever customer's supernatural curse; armor measurements visible.
+Shears sever customer's supernatural curse; armor measurements visible. The tailor's explanation distinguishes designated blessing suppression and genuine contract revocation from ordinary dispelling. The demonstrated curse is not itself proof that arbitrary magic can sever every divine effect.
 
 Reveals O16, K07. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-40. Actors: NPC-tailor.
 

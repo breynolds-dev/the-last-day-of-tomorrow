@@ -4,14 +4,14 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-11: Probability poster
 Location LOC-AC-01; 06:40–18:00; 10 min.
 
-Sealed-box experiment demonstrates finite outcomes, internal jumps and contract suppression.
+Sealed-box experiment demonstrates finite outcomes, internal jumps and contract suppression. The public experiment pamphlet explains that designated suppressors and valid contract revocation affect divine blessings, whereas ordinary dispelling does not.
 
 Reveals K04, K06, K07, O54. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-20. Actors: NPC-scribe.
 
 ## CL-13: Toy receipt
 Location LOC-AC-07; 07:30–18:00; 10 min.
 
-Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked.
+Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked. The existing workshop display also identifies the questionable engineering manual and magical hammer; neither is acquired by reading the receipt.
 
 Reveals K05, O04, O50, O26, O31. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-24. Actors: NPC-mechanic.
 
@@ -32,7 +32,7 @@ Reveals K17. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-35: Repair schematic
 Location LOC-AC-07; 06:00–18:00; 10 min.
 
-Mechanic's duplicate identifies faulty regulator and cutoff.
+Mechanic's duplicate identifies faulty regulator and cutoff. The mechanic's existing display identifies the questionable engineering manual and magical hammer as separate workshop leads, not automatically transferred items.
 
 Reveals K17, O26, O31. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-mechanic.
 
@@ -74,6 +74,6 @@ Reveals O26, O31, O40. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-92: Public engineering lecture diagram
 Location LOC-AC-01; 06:00–18:00; 15 min.
 
-Four external anchor systems labelled Life, Form, Power, Rule; vessel remains charged when operator removed.
+Four external anchor systems labelled Life, Form, Power, Rule; vessel remains charged when operator removed. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.
 
 Reveals K10, K12. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.

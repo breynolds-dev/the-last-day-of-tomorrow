@@ -4,7 +4,7 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-07: Lottery ledger
 Location LOC-MK-06; 08:10–18:00; 10 min.
 
-Larry's signatures, blessing anniversary and real collateral accidents.
+Larry's signatures, blessing anniversary and real collateral accidents. The signed lottery notice identifies Fortuna as grantor, records a failed attempt becoming fortunate through an existing collateral cause, and lists the outcome-altering ring as a separate prize candidate.
 
 Reveals K03, K04, O23. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-26. Actors: NPC-bookmaker.
 
@@ -18,7 +18,7 @@ Reveals K04, K18, O44. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-18: Chicken certificate
 Location LOC-MK-04; 07:45–18:00; 10 min.
 
-Exhibition certificate proves chicken won duel and legal appointment confers authority.
+Exhibition certificate proves chicken won duel and legal appointment confers authority. The accompanying appointment-law annotation explains designated artifact suppression, valid contract revocation, and why ordinary dispelling is insufficient; it distinguishes divine status from Celestial type. The exhibition account identifies the cult rumor as a social dispute, not evidence of a real conspiracy.
 
 Reveals K07, K14, O56. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-25. Actors: NPC-archer.
 

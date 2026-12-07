@@ -11,7 +11,7 @@ Reveals K01, K15, K27. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-45: Wobbling table
 Location LOC-IN-01; 06:00–18:00; 5 min.
 
-Marked tarnished coin under table; replacement acceptable.
+Marked tarnished coin under table; replacement acceptable. The innkeeper identifies her unusual eviction broom during the same interaction if actually available; if she is absent or the broom cannot be observed, grant K24 only and use CL-80 for O12.
 
 Reveals K24, O12. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-brenda.
 
