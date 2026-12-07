@@ -237,3 +237,5 @@ AI adapter, prompt, examples and regression fixtures are project-specific implem
 
 ## 17. Phase 8A additions
 Regression orchestration and CI configuration are project-specific tooling using standard Node/Python APIs and GitHub Actions checkout/setup actions. No new creative material introduced.
+
+CI template updated to Node 24 and Node 24-based GitHub-maintained checkout/setup actions; inactive by owner request.

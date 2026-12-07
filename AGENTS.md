@@ -44,3 +44,5 @@ Checkpoint API: dm/runtime/checkpoints.mjs and checkpoints/runtime.md. Never aut
 Phase7D: use dm/ai/interface.mjs and system-prompt.md. Model proposes only; trusted human host approves exact current proposal separately. Never expose executeApproved as an agent tool. Player projection requires explicit fact allowlist and separate reviewed narration. Do not treat character budget as measured token savings.
 
 Regression gate: run node playtests/run-all.mjs; do not claim green status from historical fixtures or unexecuted runners. Record verified CI run and head SHA. Fix failures before release.
+
+Owner constraint: do not enable or trigger GitHub Actions; minutes exhausted. Keep CI configuration inactive outside .github/workflows until explicit permission. Target Node 24 and run regression locally where possible.
