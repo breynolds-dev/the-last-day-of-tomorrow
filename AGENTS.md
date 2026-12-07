@@ -18,3 +18,5 @@ Standard item canon: artifacts/standard/item-XX.json and matching Markdown, ITEM
 Conventional encounter canon: encounters/conventional/enc-XX.json and Markdown (ENC-09–18), fixed roster variant selected before first loop. Use pinned SRD references and official rules, no hidden reinforcement or mandatory combat. Track actual event and encounter state; maintain independent clue paths. Budget XP is not repeatable advancement.
 
 Quest canon: quests/false-leads/fl-XX.json and matching Markdown; index is compact. Follow actual Phase3 scene and Phase4 encounter/item records rather than granting rewards by quest completion. No duplicate costs, invented evidence or actor teleport. Preserve original FL IDs.
+
+Standalone quest canon: quests/standalone/sq-XX.json and matching Markdown (SQ-01–10). Local optional hooks, no forced events or duplicate artifacts. Keep quest rewards separate from existing CL handling and actual access; avoid double charging overlapping actions. Festival attractions should reuse existing contest/prize state.

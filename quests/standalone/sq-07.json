@@ -1,0 +1,54 @@
+{
+  "id": "SQ-07",
+  "name": "The Extremely Thorough Librarian",
+  "mandatory": false,
+  "status": "playable homebrew design; tabletop pending",
+  "hookLocation": "LOC-AR-02",
+  "actor": "NPC-librarian",
+  "hookWindow": {
+    "start": "06:00",
+    "end": "18:00"
+  },
+  "hook": "The archive assistant insists a book has not been returned because it is resting on the return desk at the wrong angle.",
+  "dialogue": "It is physically present. Administratively, it is still at large.",
+  "truth": "The assistant has two mundane return slips with transposed accession numbers. The overdue book used in ENC-07 is a separate object; do not create a second copy.",
+  "steps": [
+    {
+      "id": "SQ-07-1",
+      "action": "With actual visitor access, inspect the assistant's two slips and the ordinary shelf book. Match accession numbers to the title rather than the angle.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-07-2",
+      "action": "Return the ordinary book to the marked desk and correct the transposed entries with the assistant's consent. No check for matching printed numbers.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-07-3",
+      "action": "Ask for a receipt; assistant demonstrates how the restricted-loan ledger separately records holder and due time.",
+      "seconds": 300
+    }
+  ],
+  "alternatives": "If no visitor permit, use ENC-07 visitor or overdue return route first. If clerk unavailable, leave ordinary book on correct desk but signed receipt waits for actual staff; no fake permission.",
+  "failure": "Incorrect number prompts comparison again. Theft or forgery has ordinary consequences. No mandatory combat and no automatic restricted access.",
+  "reward": "Mundane return receipt and familiarity with loan procedure; assistant points to CL-30/76. Any restricted visit or item loan follows existing ENC-07 costs.",
+  "replay": "Known numbers can be matched and demonstrated in 5 min when actual book and staff present. No need to repeat for future loans unless desired.",
+  "clues": [
+    "CL-30",
+    "CL-76"
+  ],
+  "items": [
+    "ART-08",
+    "ART-09"
+  ],
+  "encounters": [
+    "ENC-07"
+  ],
+  "events": [
+    "EVT-54"
+  ],
+  "standardRefs": [],
+  "timing": "Listed local handling estimates only; actual travel, permissions, purchases, clue handling, rest and combat separate unless expressly included. Shared clock TL-03/04. No NPC teleport; actual availability and state govern. End time is latest hook start, not guaranteed completion; obey any explicit delivery deadline and collapse.",
+  "reset": "Physical state, payment, permits and prizes reset. Persistent knowledge only; no new permanent level, gift, or mastery rank merely for completion.",
+  "checkPolicy": "No mandatory successful roll for critical knowledge. Optional quest contest/repair rolls govern only actual task outcome. Existing CL scenes retain exact access, handling and no-roll core policy."
+}

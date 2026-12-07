@@ -1,0 +1,53 @@
+{
+  "id": "SQ-06",
+  "name": "Grappling Championships",
+  "mandatory": false,
+  "status": "playable homebrew design; tabletop pending",
+  "hookLocation": "LOC-MK-04",
+  "actor": "NPC-archer",
+  "hookWindow": {
+    "start": "08:00",
+    "end": "18:00"
+  },
+  "hook": "The festival judge announces the prestigious competition of moving a person exactly five feet against their wishes.",
+  "dialogue": "No punching, no fireballs, and absolutely no throwing the judge.",
+  "truth": "A voluntary wrestling exhibition uses actual 2024 grapple and shove rules, not opposed Athletics from the legacy edition.",
+  "steps": [
+    {
+      "id": "SQ-06-1",
+      "action": "Register a willing competitor, choose a nonmagical practice opponent or another willing PC, and review the rules. Entry 1 sp; ring 20 ft square, boundary visible.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-06-2",
+      "action": "Resolve up to three six-second rounds with standard initiative and Unarmed Strike Grapple/Shove options: target chooses Strength or Dexterity save against DC8+attacker Strength modifier+PB, size restrictions apply. To escape use standard grapple escape action/check. Win by legally moving opponent fully outside ring or retaining a grapple through the end of round three without leaving ring. If both qualify, draw.",
+      "seconds": 18
+    },
+    {
+      "id": "SQ-06-3",
+      "action": "Judge awards 5 gp to winner once per loop, or records a draw/loss. A practice opponent is a willing standard Gladiator using official stats, nonlethal grapples/shoves only, no weapon attacks; choose actual roster before entry.",
+      "seconds": 300
+    }
+  ],
+  "alternatives": "Another willing PC may serve as opponent for demonstration but cannot generate prize money from staged collusion. ART-17 allowed in an openly declared magical exhibition, prize unchanged; ordinary division disallows enhancement. Size and movement rules still apply.",
+  "failure": "Loss teaches actual escape and size limits; may practice without another paid prize attempt. No automatic injury or hostility; actual damage outside rules disqualifies.",
+  "reward": "5 gp once for legitimate win, normal CL-61 prize leads; Gloves and Brick still require their separate existing contests or purchase.",
+  "replay": "Contest result depends on actual rolls; no deterministic checkpoint for a prior lucky win. Practice can be skipped after learning mechanics.",
+  "clues": [
+    "CL-61"
+  ],
+  "items": [
+    "ART-17",
+    "ART-16"
+  ],
+  "encounters": [],
+  "events": [
+    "EVT-04"
+  ],
+  "standardRefs": [
+    "srd:2024:monsters:gladiator"
+  ],
+  "timing": "Listed local handling estimates only; actual travel, permissions, purchases, clue handling, rest and combat separate unless expressly included. Shared clock TL-03/04. No NPC teleport; actual availability and state govern. End time is latest hook start, not guaranteed completion; obey any explicit delivery deadline and collapse.",
+  "reset": "Physical state, payment, permits and prizes reset. Persistent knowledge only; no new permanent level, gift, or mastery rank merely for completion.",
+  "checkPolicy": "No mandatory successful roll for critical knowledge. Optional quest contest/repair rolls govern only actual task outcome. Existing CL scenes retain exact access, handling and no-roll core policy."
+}

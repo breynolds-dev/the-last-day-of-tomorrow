@@ -1,0 +1,50 @@
+{
+  "id": "SQ-01",
+  "name": "The Uncooperative Door",
+  "mandatory": false,
+  "status": "playable homebrew design; tabletop pending",
+  "hookLocation": "LOC-TR-04",
+  "actor": "NPC-cobbler",
+  "hookWindow": {
+    "start": "06:00",
+    "end": "18:00"
+  },
+  "hook": "A sample door outside the cobbler's shop refuses to open and loudly complains that nobody appreciates its hinges.",
+  "dialogue": "I am not locked. I am emotionally unavailable.",
+  "truth": "The cobbler bought a talking demonstration door with a mundane latch and a simple enchanted complaint routine. It is not a divine barrier or a new district entrance.",
+  "steps": [
+    {
+      "id": "SQ-01-1",
+      "action": "Inspect the freestanding door, hinges and placard. The placard identifies the correct release sequence: acknowledge the hinge, say please, lift latch.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-01-2",
+      "action": "Follow the sequence and open it. A character may instead use tools to align the latch; DC15 Dexterity with appropriate tools if attempting without the posted sequence.",
+      "seconds": 300
+    },
+    {
+      "id": "SQ-01-3",
+      "action": "Demonstrate to the cobbler how to operate it without damage. The door compliments the character's manners.",
+      "seconds": 300
+    }
+  ],
+  "alternatives": "Knock or a valid key works on the actual physical latch; the talking enchantment alone does not prevent opening. ART-26 works if its charge is spent on the actual lock. Breaking the prop ends the demonstration but requires restitution for actual damage. No roll needed for the posted sequence.",
+  "failure": "A failed repair leaves the latch unchanged and the placard readable. The door repeats its complaint, never traps the party or blocks access to other locations.",
+  "reward": "Cobbler pays 2 gp once this loop for an intact working demonstration and offers the normal ART-25/31 terms. No free artifact, legal authority, or universal door-opening bonus.",
+  "replay": "Known sequence, 5 min to operate and demonstrate if prop intact and cobbler present; payment once per loop. No repeatable mastery award.",
+  "clues": [
+    "CL-62"
+  ],
+  "items": [
+    "ART-25",
+    "ART-26",
+    "ART-31"
+  ],
+  "encounters": [],
+  "events": [],
+  "standardRefs": [],
+  "timing": "Listed local handling estimates only; actual travel, permissions, purchases, clue handling, rest and combat separate unless expressly included. Shared clock TL-03/04. No NPC teleport; actual availability and state govern. End time is latest hook start, not guaranteed completion; obey any explicit delivery deadline and collapse.",
+  "reset": "Physical state, payment, permits and prizes reset. Persistent knowledge only; no new permanent level, gift, or mastery rank merely for completion.",
+  "checkPolicy": "No mandatory successful roll for critical knowledge. Optional quest contest/repair rolls govern only actual task outcome. Existing CL scenes retain exact access, handling and no-roll core policy."
+}
