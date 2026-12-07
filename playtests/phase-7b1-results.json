@@ -1,0 +1,58 @@
+{
+  "status": "executed in JavaScript development harness; standalone Node runner pending",
+  "tests": [
+    {
+      "name": "morning notice blocks clock",
+      "pass": true
+    },
+    {
+      "name": "same-time intervention precedes event",
+      "pass": true
+    },
+    {
+      "name": "baseline DEU at16:21",
+      "pass": true
+    },
+    {
+      "name": "cold storage route and release",
+      "pass": true
+    },
+    {
+      "name": "normal deadline and reset persistent fact",
+      "pass": true
+    },
+    {
+      "name": "extended hard capacity",
+      "pass": true
+    },
+    {
+      "name": "individual death not reset, total death reset",
+      "pass": true
+    },
+    {
+      "name": "concurrent actors share clock",
+      "pass": true
+    },
+    {
+      "name": "protected flags cannot fabricate victory",
+      "pass": true
+    },
+    {
+      "name": "overload conditional bay state",
+      "pass": true
+    },
+    {
+      "name": "voluntary unanimous reset",
+      "pass": true
+    },
+    {
+      "name": "unsafe release fails",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "DM adjudication required for textual events",
+    "no automatic combat, item custody, NPC movement or full-world validation",
+    "caller protects baseline and confirms access/consent"
+  ]
+}

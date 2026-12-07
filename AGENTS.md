@@ -34,3 +34,5 @@ Narrative orchestration: campaign/README.md, campaign/sessions/ and campaign/rev
 Phase6D route templates are conditional, not guaranteed checkpoints. Graph distance does not prove access, combat survival, custody or consent. Re-run route-engine.mjs with actual control timestamps and verify actual state. Never claim full dynamic validation from conditional ledger tests.
 
 Phase7A: dm/reference.mjs provides local canonical lookup and optional generated directories. Generated data is derived, not live state or player-safe output. Read exact source and overrides; do not treat location lookup as access proof.
+
+Runtime foundation: dm/runtime/state.mjs. Only supported deterministic transitions are automatic. Textual event notices require actual DM adjudication; never mistake acknowledgment for damage/movement/custody effects. Preserve actual access and consent, protect morning baseline, no arbitrary state patch. See runtime README limitations.

@@ -16,3 +16,5 @@ Find returns compact matches (default20, max100). Show returns one canonical rec
 [At-table quick reference](quick-reference.md). Phase7B live state and Phase7C checkpoint management remain pending.
 
 Validation: repository schema samples inspected, standalone Node execution and complete record verification pending.
+
+[Runtime foundation](runtime/README.md) (Phase 7B.1): shared clock, event notices, energy and reset.
