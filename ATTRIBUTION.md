@@ -231,3 +231,6 @@ World transaction, save validation and local CLI code are project-specific imple
 
 ## 15. Phase 7C additions
 Checkpoint manager and regression fixtures are project-specific implementations of existing recipe mechanics. No new external creative source, copied code or artwork identified.
+
+## 16. Phase 7D additions
+AI adapter, prompt, examples and regression fixtures are project-specific implementations over existing campaign records. No new external creative sources, copied code or artwork identified.

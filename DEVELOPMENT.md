@@ -89,3 +89,6 @@ Transactional world edits, canonical NPC/item records, named PC resource pools, 
 
 ## Phase 7C — checkpoint management
 Versioned DM-attested recipe recording, prerequisite checks, parallel batches, conservative atomic replay, manual boundaries and cursor invalidation. Twelve stub-adapter tests executed; actual runtime integration and full route/tabletop validation pending. Next Phase7D AI-assisted DM integration.
+
+## Phase 7D — AI-assisted DM interface
+Model-agnostic private retrieval, compact state, player allowlist, structured proposal/approval adapter, prompt and examples. Eleven synthetic fixture tests passed; real runtime, model and full repository tests pending. Phase7 implementation complete at design/prototype level. Next Phase8 regression execution, consistency remediation and tabletop validation.

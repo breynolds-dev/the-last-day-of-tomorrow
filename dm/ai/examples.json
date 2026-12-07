@@ -1,0 +1,51 @@
+[
+  {
+    "id": "wait-01",
+    "loop": 1,
+    "expectedRevision": 3,
+    "kind": "advance",
+    "reason": "Wait six seconds after actual adjudication",
+    "refs": [
+      "TL-03"
+    ],
+    "payload": {
+      "target": 21606
+    }
+  },
+  {
+    "id": "cost-01",
+    "loop": 1,
+    "expectedRevision": 4,
+    "kind": "transaction",
+    "reason": "Record actual approved purchase cost",
+    "refs": [
+      "ART-01"
+    ],
+    "payload": {
+      "operations": [
+        {
+          "type": "resource",
+          "id": "PC1",
+          "key": "coins",
+          "delta": -1
+        }
+      ]
+    }
+  },
+  {
+    "id": "shutdown-01",
+    "loop": 2,
+    "expectedRevision": 91,
+    "kind": "schedule",
+    "reason": "Operate actual emergency disconnect after DM confirms access",
+    "refs": [
+      "I-12",
+      "LOC-CI-05"
+    ],
+    "payload": {
+      "actor": "PC1",
+      "type": "source-off",
+      "seconds": 60
+    }
+  }
+]
