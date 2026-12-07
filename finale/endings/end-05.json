@@ -1,0 +1,24 @@
+{
+  "id": "END-05",
+  "name": "Questionable Engineering",
+  "trigger": "contained + dispersed > 0",
+  "outlet": "contain or disperse",
+  "procedure": "Use existing cold-storage cells or grounding pylons. Inspect actual capacities, setup and isolation. Repair or alternative engineered sink only with measured compatibility, rate, finite capacity and durable safety under Phase6A; mundane gadgets do not magically absorb energy.",
+  "scene": "The needle falls toward zero. A last harmless shimmer passes through the conduit. Somewhere a small warning label peels off, and the world stubbornly continues to exist.",
+  "dialogue": "Mortimer (if alive and available): 'I would have done it more elegantly. Probably. Given several more universes.'",
+  "consequence": "Contained energy remains sealed; document cell balances and hand over safe maintenance instructions later. Grounded energy is inert. Neither automatically restores gods. No mandatory maintenance encounter before victory; future inspections are epilogue suggestions only.",
+  "epilogue": "The academy unveils a new exhibit entitled THINGS THAT DID NOT EXPLODE. Attendance is unprecedented.",
+  "clues": [
+    "CL-25",
+    "CL-27",
+    "CL-28",
+    "CL-92",
+    "CL-99"
+  ],
+  "encounters": [
+    "ENC-08"
+  ],
+  "mandatory": false,
+  "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+  "provenance": "Campaign-specific ending derived from existing campaign premise and Phase6A mechanics; no identified direct external narrative adaptation."
+}

@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "energyScale": "integer tenths of DEU",
+  "requiredVictory": {
+    "victory": true,
+    "sourceConnected": false,
+    "stored": 0,
+    "durable": true,
+    "safeguardDisengaged": true,
+    "conservation": "drawn=returned+contained+consumed+dispersed"
+  },
+  "contributionFields": [
+    "legalContribution",
+    "divineContribution",
+    "voluntaryCompliance"
+  ],
+  "malacharFields": [
+    "malacharStatus",
+    "pendingRestoration",
+    "effectiveLifeLink"
+  ],
+  "priority": [
+    "END-02",
+    "END-01",
+    "END-05",
+    "END-03",
+    "END-06",
+    "END-04",
+    "END-07",
+    "END-08"
+  ],
+  "mixedPrimary": "END-08",
+  "override": "any eligible primary, presentation only",
+  "rules": [
+    {
+      "id": "END-01",
+      "eligibility": "returned > 0 and all drawn energy returned"
+    },
+    {
+      "id": "END-02",
+      "eligibility": "consumed > 0"
+    },
+    {
+      "id": "END-03",
+      "eligibility": "effective legal suspension was recorded and complied with"
+    },
+    {
+      "id": "END-04",
+      "eligibility": "temporary divine status materially used during a completed finale operation"
+    },
+    {
+      "id": "END-05",
+      "eligibility": "contained + dispersed > 0"
+    },
+    {
+      "id": "END-06",
+      "eligibility": "Malachar voluntarily complied with shutdown before release"
+    },
+    {
+      "id": "END-07",
+      "eligibility": "malacharStatus=dead AND pendingRestoration=false AND effectiveLifeLink=false"
+    },
+    {
+      "id": "END-08",
+      "eligibility": "any valid release"
+    }
+  ]
+}

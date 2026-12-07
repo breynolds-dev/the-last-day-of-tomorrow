@@ -1,0 +1,21 @@
+{
+  "id": "END-01",
+  "name": "The Gods Have Their Jobs Back",
+  "trigger": "returned > 0 and all drawn energy returned",
+  "outlet": "return",
+  "procedure": "Use actual RETURN setup and original recipient channels; no required audience. Source can be shut down at either control. Complete release. No required Malachar disposition.",
+  "scene": "The empty shrine answers in a voice no longer fading. Across the city the gold on the statues runs backward into the stone. For the first time today, the bells ring without hesitation.",
+  "dialogue": "Aletheia (if alive or actually speaking through shrine): 'I remember my name. I remember yours. Thank you.'",
+  "consequence": "Original owners regain precisely what was stolen, not bonus power. Existing damage, deaths, contracts and political disputes remain. Restored gods may offer ordinary post-campaign assistance, not guaranteed resurrection or extra level.",
+  "epilogue": "The next morning, a divine official announces that the gods are once again accepting prayers. There is already a queue.",
+  "clues": [
+    "CL-21",
+    "CL-23",
+    "CL-25",
+    "CL-28"
+  ],
+  "encounters": [],
+  "mandatory": false,
+  "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+  "provenance": "Campaign-specific ending derived from existing campaign premise and Phase6A mechanics; no identified direct external narrative adaptation."
+}

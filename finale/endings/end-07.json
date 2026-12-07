@@ -1,0 +1,25 @@
+{
+  "id": "END-07",
+  "name": "How to Kill a God",
+  "trigger": "Malachar actually dead at release and no pending special restoration remains",
+  "outlet": "any",
+  "procedure": "Bypass/suppress/sever Form, defeat body by legal damage or Sword hit; resolve Life anchor before any pending restoration. Source shut independently, transfer and release. Conventional combat or artifacts both valid; no mandatory Bell/Sword combination.",
+  "scene": "The throne stands empty. Nothing in the machinery cares. The heroes finish the final operation themselves, and only then does the unbearable pressure in the air lift.",
+  "dialogue": "Tock, through interlock: 'You defeated a god. Then you did the difficult part.'",
+  "consequence": "No automatic destruction of soul or ordinary future resurrection immunity. If Life remains connected or pending return, use combat-contribution tag, not permanent defeat ending. Actual casualties remain. Killing did not empty the vessel.",
+  "epilogue": "The city debates what to do with the statues. The sculptors suggest a very substantial discount on replacement heads.",
+  "clues": [
+    "CL-24",
+    "CL-25",
+    "CL-26",
+    "CL-28",
+    "CL-53",
+    "CL-99"
+  ],
+  "encounters": [
+    "ENC-08"
+  ],
+  "mandatory": false,
+  "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+  "provenance": "Campaign-specific ending derived from existing campaign premise and Phase6A mechanics; no identified direct external narrative adaptation."
+}

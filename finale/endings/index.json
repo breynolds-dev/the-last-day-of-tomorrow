@@ -1,0 +1,66 @@
+[
+  {
+    "id": "END-01",
+    "name": "The Gods Have Their Jobs Back",
+    "trigger": "returned > 0 and all drawn energy returned",
+    "outlet": "return",
+    "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+    "file": "end-01.json"
+  },
+  {
+    "id": "END-02",
+    "name": "Kevin Is a Very Good Boy",
+    "trigger": "consumed > 0",
+    "outlet": "kevin",
+    "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+    "file": "end-02.json"
+  },
+  {
+    "id": "END-03",
+    "name": "The Divine Audit",
+    "trigger": "effective legal suspension was recorded and complied with",
+    "outlet": "any",
+    "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+    "file": "end-03.json"
+  },
+  {
+    "id": "END-04",
+    "name": "Management Restructuring",
+    "trigger": "temporary divine status materially used during a completed finale operation",
+    "outlet": "any",
+    "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+    "file": "end-04.json"
+  },
+  {
+    "id": "END-05",
+    "name": "Questionable Engineering",
+    "trigger": "contained + dispersed > 0",
+    "outlet": "contain or disperse",
+    "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+    "file": "end-05.json"
+  },
+  {
+    "id": "END-06",
+    "name": "A Lesson in Humility",
+    "trigger": "Malachar voluntarily complied with shutdown before release",
+    "outlet": "any",
+    "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+    "file": "end-06.json"
+  },
+  {
+    "id": "END-07",
+    "name": "How to Kill a God",
+    "trigger": "Malachar actually dead at release and no pending special restoration remains",
+    "outlet": "any",
+    "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+    "file": "end-07.json"
+  },
+  {
+    "id": "END-08",
+    "name": "Just Another Tuesday",
+    "trigger": "valid release; fallback or multiple nonzero outlet categories",
+    "outlet": "hybrid",
+    "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
+    "file": "end-08.json"
+  }
+]

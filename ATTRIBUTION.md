@@ -210,3 +210,6 @@ FEST-01–15 are campaign-specific festival activity designs based on the existi
 
 ## 8. Phase 6A additions
 Divine energy units (DEU), numeric accumulation/capacity/transfer rates, source controls, four outlet designs and safeguard interlock are newly developed campaign-specific homebrew. General conservation/resource-routing puzzle concepts and earlier time-loop inspirations apply; no newly consulted external narrative source or direct published puzzle adaptation identified. Existing Kevin/Tarrasque and Malachar mechanical inspirations retain earlier credit. No third-party artwork or text introduced. See [energy mechanics](finale/energy-mechanics.md). Classification is not originality clearance.
+
+## 9. Phase 6B additions
+END-01–08 ending modules, original distribution charter suspension procedure, selection rules and epilogue dialogue are campaign-specific developments of existing Everwick premise, DEU mechanics and prior thematic inspirations. No new external narrative source, published puzzle adaptation or artwork identified. Existing SRD creature and spell references retain prior attribution. See [ending registry](finale/endings/README.md) and [authority](finale/authority.md). Retrospective classification, not originality clearance.
