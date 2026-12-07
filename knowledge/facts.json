@@ -314,7 +314,7 @@
   {
     "id": "O12",
     "statement": "Brenda owns unusual broom",
-    "use": "PLACE-12",
+    "use": "ART-12 (placement PLACE-12)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -322,7 +322,7 @@
   {
     "id": "O13",
     "statement": "Cabbage bag seems inexhaustible",
-    "use": "PLACE-13",
+    "use": "ART-13 (placement PLACE-13)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -393,16 +393,16 @@
   },
   {
     "id": "O22",
-    "statement": "Clockmaker has possible deadline extension hourglass",
-    "use": "PLACE-22",
+    "statement": "Clockmaker has deadline extension hourglass",
+    "use": "ART-22 (placement PLACE-22)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
   },
   {
     "id": "O23",
-    "statement": "Lottery has possible outcome-altering ring",
-    "use": "PLACE-23",
+    "statement": "Lottery has outcome-altering ring",
+    "use": "ART-23 (placement PLACE-23)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -410,7 +410,7 @@
   {
     "id": "O24",
     "statement": "Strength contest features powerful gloves",
-    "use": "PLACE-17",
+    "use": "ART-17 (placement PLACE-17)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -418,7 +418,7 @@
   {
     "id": "O25",
     "statement": "Auction catalog lists suspicious shield",
-    "use": "PLACE-18",
+    "use": "ART-18 (placement PLACE-18)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -426,7 +426,7 @@
   {
     "id": "O26",
     "statement": "Workshop has questionable engineering manual",
-    "use": "PLACE-30",
+    "use": "ART-30 (placement PLACE-30)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -434,7 +434,7 @@
   {
     "id": "O27",
     "statement": "Cobbler has unusually stable stick",
-    "use": "PLACE-25",
+    "use": "ART-25 (placement PLACE-25)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -442,15 +442,15 @@
   {
     "id": "O28",
     "statement": "Fey collects left shoes and mismatched sock",
-    "use": "PLACE-31",
+    "use": "ART-31 (placement PLACE-31)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
   },
   {
     "id": "O29",
-    "statement": "Laundry has possible returning sock",
-    "use": "PLACE-15",
+    "statement": "Laundry has returning sock",
+    "use": "ART-15 (placement PLACE-15)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -458,15 +458,15 @@
   {
     "id": "O30",
     "statement": "Archive stacks have unusual exit sign",
-    "use": "PLACE-27",
+    "use": "ART-27 (placement PLACE-27)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
   },
   {
     "id": "O31",
-    "statement": "Workshop hammer may be magical",
-    "use": "PLACE-20",
+    "statement": "Workshop hammer is magical",
+    "use": "ART-20 (placement PLACE-20)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -474,7 +474,7 @@
   {
     "id": "O32",
     "statement": "Cooking tent has unusual spoon",
-    "use": "PLACE-29",
+    "use": "ART-29 (placement PLACE-29)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -482,7 +482,7 @@
   {
     "id": "O33",
     "statement": "Disgraced wizards have attention-deflecting hat",
-    "use": "PLACE-28",
+    "use": "ART-28 (placement PLACE-28)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -490,7 +490,7 @@
   {
     "id": "O34",
     "statement": "Records desk has unusually official clipboard",
-    "use": "PLACE-14",
+    "use": "ART-14 (placement PLACE-14)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -498,7 +498,7 @@
   {
     "id": "O35",
     "statement": "Audit desk has strange refund receipt",
-    "use": "PLACE-21",
+    "use": "ART-21 (placement PLACE-21)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -506,23 +506,23 @@
   {
     "id": "O36",
     "statement": "Gerald has boots linked to improbable travel",
-    "use": "PLACE-19",
+    "use": "ART-19 (placement PLACE-19)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
   },
   {
     "id": "O37",
-    "statement": "Probability lab has duplication potion candidate",
-    "use": "PLACE-24",
+    "statement": "Probability lab has duplication potion",
+    "use": "ART-24 (placement PLACE-24)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
   },
   {
     "id": "O38",
-    "statement": "Auction puzzle box displays possible universal key",
-    "use": "PLACE-26",
+    "statement": "Auction puzzle box displays universal key",
+    "use": "ART-26 (placement PLACE-26)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -530,7 +530,7 @@
   {
     "id": "O39",
     "statement": "Melee prize includes suspiciously accurate brick",
-    "use": "PLACE-16",
+    "use": "ART-16 (placement PLACE-16)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"

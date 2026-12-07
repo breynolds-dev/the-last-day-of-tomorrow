@@ -1,0 +1,36 @@
+{
+  "id": "ART-25",
+  "placementId": "PLACE-25",
+  "name": "Stick of Absolute Stability",
+  "type": "Wondrous item (stick)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action set stick against solid surface; touch again with Magic action to deactivate",
+  "range": "Touch",
+  "targets": "Stick and one unattended nonliving mundane object up to500 lb in contact",
+  "duration": "Up to10 minutes",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.",
+  "effect": "Fix stick and chosen object in place relative to local ground; no forced movement by ordinary force for duration, supports up to10,000 lb additional load before deactivating. Can brace doors, block cart or create fixed support. Object may still be damaged/destroyed; if contact broken or object destroyed stick remains fixed. Stick AC15 HP15, ordinary damage immunity to Poison/Psychic; destruction ends effect.",
+  "limits": "Cannot target living, worn/carried or magical/divine objects, hold entire structure beyond load limit, cancel existing momentum retroactively, prevent teleportation, or move anchor/control by declaring it fixed. Excess load deactivates immediately; actual falling/movement resumes. Activation charge spent even if deactivated early. Deactivation not recharge.",
+  "acquisition": "LOC-TR-04: Cobbler shows stable stick from06:00; return missing mundane shoe or pay 3 gp deposit (5 min), loan5 min. No need to solve fey mystery.",
+  "clues": [
+    "CL-62"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-02",
+    "ENC-03"
+  ],
+  "flavor": "An ordinary stick that refuses to budge. It has strong opinions about gravity.",
+  "tests": [
+    "Brace real door/cart without invented immunity.",
+    "Overload above limit ends effect.",
+    "Cannot fix a creature or divine anchor.",
+    "Destroy stick ends support."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

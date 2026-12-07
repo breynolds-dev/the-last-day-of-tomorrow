@@ -1,0 +1,35 @@
+{
+  "id": "ART-15",
+  "placementId": "PLACE-15",
+  "name": "Sock of Returning",
+  "type": "Wondrous item (sock)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Bonus Action while sock held or worn; designate self as owner; later recall with Bonus Action",
+  "range": "Within bounded world",
+  "targets": "The sock and one small mundane nonliving object tucked inside (≤1 lb)",
+  "duration": "Instantaneous per recall",
+  "charges": 3,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.",
+  "effect": "First designation is free once per loop (Bonus Action, no charge). Owner can recall sock to empty hand or adjacent unoccupied space, including from locked mundane container. Each recall consumes charge; contents travel only if completely enclosed and within weight limit. Owner and other creatures do not travel. Other Left Sock ART-31 is separate.",
+  "limits": "Cannot carry other artifacts or magic items, living creatures, worn/held objects belonging to unwilling creature, divine documents or energy. If sock is held by another unwilling creature or within antimagic, recall fails without expenditure; notify owner. No remote sensing, cannot recall through temporal boundary. Owner cannot be changed until reset.",
+  "acquisition": "LOC-TR-02: Laundry leader shows returning sock after06:30; return one misplaced ordinary sock from public dispatch basket (5 min), loan handoff5 min. Or pay 2 gp deposit after06:30 (5 min).",
+  "clues": [
+    "CL-15",
+    "CL-77"
+  ],
+  "encounters": [
+    "ENC-02"
+  ],
+  "flavor": "A single blue sock. It has never been lost for more than a few seconds.",
+  "tests": [
+    "Recall sock from ordinary closed drawer.",
+    "Unwilling holder prevents recall.",
+    "No artifact smuggling.",
+    "Owner designation does not replenish three charges."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

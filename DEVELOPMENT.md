@@ -1,5 +1,5 @@
 # Development roadmap
-Status: Phase 4B.1 core artifacts designed; static references checked; not playtested.
+Status: Phase 4B.2 additional artifacts designed; static references checked; not playtested.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
@@ -9,7 +9,7 @@ Status: Phase 4B.1 core artifacts designed; static references checked; not playt
 | F05 SRD validation | none | verify 2024 endpoints, creature XP, spells, item rules, attribution | partial: pinned data and indexes available; official record audit pending |
 | F06 Districts | F03,F04 | travel times, locations, NPC schedules and entrances | design complete; scene feasibility pending |
 | F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8/8 major encounters designed; conventional combat and playtest pending |
-| F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | 11/36 item placements defined; playtest pending |
+| F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | 31/36 item placements defined; playtest pending |
 | F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | pending |
 | F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | pending |
 | F11 DM/player aids | F01–F10 | runnable session guide, trackers, spoiler-free handouts | pending |
@@ -44,3 +44,6 @@ ENC-06 Executioner, ENC-07 Archivist, ENC-08 Malachar designed. All eight major 
 
 ## Phase 4B.1 — core artifacts
 ART-01–11 fully specified in individual JSON and Markdown; player cards, acquisition costs, explicit effects, exceptions and acceptance cases. Static references passed. New Chair HP precedence and victory expiry, scoped Shears/Bell/Quill and Phoenix rules are provisional homebrew decisions. Phase4B.2 remaining20 homebrew candidates, Phase4B.3 five standard items; official SRD audit and tabletop pending.
+
+## Phase 4B.2 — additional artifacts
+ART-12–31 specified in individual JSON and Markdown with original PLACE aliases preserved, player cards and acceptance scenarios. Static references passed; custom balance and tabletop pending. Next Phase4B.3 five standard SRD items with official verification, then conventional combat Phase4C. Energy ledger remains Phase6.

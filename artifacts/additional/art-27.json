@@ -1,0 +1,37 @@
+{
+  "id": "ART-27",
+  "placementId": "PLACE-27",
+  "name": "Emergency Exit Sign",
+  "type": "Wondrous item (sign)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action affix to an interior wall",
+  "range": "Touch wall",
+  "targets": "One temporary one-way doorway to nearest accessible exterior space of same location",
+  "duration": "1 minute",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.",
+  "effect": "Create 5-ft-wide, 10-ft-high magical passage through up to20 ft of non-divine mundane wall into actual nearest safe exterior space of same building/scene within60 ft. Up to six willing Medium or smaller creatures per activation may use their normal movement through passage; carried gear travels. Passage closes on sixth traversal or expiry. If no valid exterior exists, no activation/charge. Show destination before traversal.",
+  "limits": "Cannot create new destination, escape temporal boundary, enter Citadel early, cross inaccessible divine barrier, move Kevin, force unwilling creatures, or act as portal across districts. Does not grant authorization. No cutting damage from closing; creatures crossing are placed on destination side if traversal completed, otherwise origin. Actual current wall/space governs.",
+  "acquisition": "LOC-AR-05: AR-05 landing: read service map CL-49; ask archive assistant/reception for obsolete safety sign (5 min request, 5 min handoff; ordinary access or authorized supervised loan). Portal discovery gives physical access, not ownership.",
+  "clues": [
+    "CL-49"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-02",
+    "ENC-04",
+    "ENC-07"
+  ],
+  "flavor": "A glowing green sign reading 'EXIT, PROBABLY.'",
+  "tests": [
+    "Creates actual nearby exterior exit only.",
+    "No safe exterior means no charge spent.",
+    "Six willing travelers maximum.",
+    "No cross-district or boundary escape."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

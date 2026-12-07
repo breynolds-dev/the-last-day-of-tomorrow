@@ -1,0 +1,40 @@
+{
+  "id": "ART-18",
+  "placementId": "PLACE-18",
+  "name": "Shield of Return to Sender",
+  "type": "Armor (shield)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "Required, standard attunement",
+  "activation": "Reaction when hit by a visible creature's attack roll while wielding shield",
+  "range": "Self; original attacker must be visible within original attack range and clear path",
+  "targets": "One triggering attack roll",
+  "duration": "Instantaneous",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.",
+  "effect": "Negate triggering attack's hit effects against wielder and redirect to original attacker using original total attack roll compared with attacker's AC. On redirected hit apply original attack damage and target-appropriate effects; original attacker remains source for damage, saves and concentration. No new attack roll. Includes ranged spell attacks but not spells without attack rolls. Shield provides normal +2 AC while wielded.",
+  "limits": "Cannot reflect area/save-only spells, Magic Missile, instant-death effects without attack roll, environmental incidents or attacks with no legal redirected path. Cannot reflect a reflected attack (one redirection maximum). Charge spent on valid reaction even if redirected attack misses. Normal reaction availability. If redirected spell hits Kevin, Magical Appetite applies if appropriate. No divine bypass.",
+  "acquisition": "LOC-MK-07: Auction08:30–10:30: buy for 75 gp (5 min) or offer comparable genuine magic item (10 min, merchant consent); after auction, merchant retains unsold shield at stall, actual sale tracked. Attunement separate.",
+  "clues": [
+    "CL-46",
+    "CL-75"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-03",
+    "ENC-04",
+    "ENC-05",
+    "ENC-06",
+    "ENC-08"
+  ],
+  "flavor": "A polished shield with a little return-address label.",
+  "tests": [
+    "Redirect original roll once, compare attacker AC.",
+    "No reflection of Slaying Bow or Fireball.",
+    "No recursive shield loops.",
+    "Reaction spent and charge consumed even on redirected miss."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

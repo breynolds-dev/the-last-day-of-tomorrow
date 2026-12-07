@@ -1,0 +1,36 @@
+{
+  "id": "ART-22",
+  "placementId": "PLACE-22",
+  "name": "Hourglass of Procrastination",
+  "type": "Wondrous item (hourglass)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action turn while holding before actual deadline",
+  "range": "Bounded world clock",
+  "targets": "Current loop collapse deadline",
+  "duration": "Until extended deadline or victory",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Activation requires legal Magic action; completed deadline extension is foundational world-state change, not suppressible.",
+  "effect": "I-14: set deadline-extended and change collapse deadline from18:00 to18:30 once per loop. EVT-14/15 default collapse cues skipped, EVT-66/67 extended cues enabled. No shift to any other event, artifact timer, spell duration or NPC schedule. Actual stored energy still dangerous; Phase6 ledger must account for additional time.",
+  "limits": "Cannot activate at18:00 after deadline priority triggers reset. Does not prevent total party death, voluntary reset, or actual destruction of reality. No second extension, no charge restoration, no slowing external time. Already completed extension persists through ordinary antimagic; victory ends loop normally.",
+  "acquisition": "LOC-OL-03: Clockmaker shelf06:00: explain safeguard or demonstrate clock discrepancy (CL-50/72), request loan10 min, handoff5 min; no check. Alternative buy for 20 gp (5 min) with ordinary consent.",
+  "clues": [
+    "CL-02",
+    "CL-50",
+    "CL-72"
+  ],
+  "encounters": [
+    "ENC-08"
+  ],
+  "flavor": "Sand falls upward. The inscription reads 'FIVE MORE MINUTES' despite granting thirty.",
+  "tests": [
+    "17:59 activation extends to18:30.",
+    "No change to 11:00 fireworks or 16:00 gateway.",
+    "At exact original deadline new activation too late.",
+    "Cannot prevent total party death."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

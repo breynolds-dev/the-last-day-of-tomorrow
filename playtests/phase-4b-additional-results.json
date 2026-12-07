@@ -1,0 +1,15 @@
+{
+  "status": "static reference checks executed; tabletop pending",
+  "errors": [],
+  "items": 20,
+  "itemTests": 80,
+  "crossItemCases": 12,
+  "checks": [
+    "unique artifact IDs",
+    "placement alias and names",
+    "location and clue references",
+    "encounter IDs",
+    "deadline event and intervention IDs",
+    "charges and tests present"
+  ]
+}
