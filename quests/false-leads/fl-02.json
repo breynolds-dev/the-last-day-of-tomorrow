@@ -1,0 +1,69 @@
+{
+  "id": "FL-02",
+  "name": "King Is a Mimic",
+  "truth": "Enchanted dentures",
+  "sceneIds": [
+    "CL-67",
+    "CL-39"
+  ],
+  "knowledge": [
+    "O45",
+    "K19"
+  ],
+  "sequence": "Observe noises, consult dentist, show service card.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A courtier swears the king's mouth snapped shut on a silver spoon. Surely the monarch has been replaced.",
+  "hookLocation": "LOC-CR-01",
+  "actor": "NPC-dentist",
+  "dialogue": "Dentist: 'His Majesty has a bite problem. Not a succession problem.'",
+  "truthEvidence": "The service card identifies animated dentures, not a shapeshifter; the spoon is bent because the enchantment misfires.",
+  "beats": [
+    {
+      "id": "CL-67",
+      "location": "LOC-CR-01",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Enchanted dentures explain jaw noises, not shapeshifter.",
+      "grants": [
+        "O45"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-39",
+      "location": "LOC-MK-08",
+      "window": {
+        "start": "09:10",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Signed reward notice lists exempt class, mistaken beneficiary and resignation.",
+      "grants": [
+        "K19",
+        "K21"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Offer to deliver the service card to a royal attendant (5 min at forecourt); the attendant thanks them and points to the signed reward notice at the stage after 09:10.",
+  "failure": "An accusation causes ordinary embarrassment, not an automatic arrest; the dentist's copy remains public. Detect Magic can reveal enchantment but not identity by itself.",
+  "reward": "Benign introduction and actual reward-contract evidence, not a signed treasury pass.",
+  "replay": "Known service card can be retrieved again; any appointment or correction must be reacquired.",
+  "encounters": [
+    "ENC-04"
+  ],
+  "items": [],
+  "baseInvestigationMinutes": 20,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

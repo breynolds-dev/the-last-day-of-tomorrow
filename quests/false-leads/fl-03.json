@@ -1,0 +1,71 @@
+{
+  "id": "FL-03",
+  "name": "End Is Nigh",
+  "truth": "Bernard's predictions nonsense; old manuscript genuine",
+  "sceneIds": [
+    "CL-22",
+    "CL-85"
+  ],
+  "knowledge": [
+    "O49",
+    "K11",
+    "K12"
+  ],
+  "sequence": "Date manuscript and separate author from salesman.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "Bernard has predicted the end of the world in twenty-seven different ways. Today's pamphlet includes an alarming amount of cheese.",
+  "hookLocation": "LOC-OL-07",
+  "actor": "NPC-bernard",
+  "dialogue": "Bernard: 'I have never been wrong about the world ending eventually.'",
+  "truthEvidence": "Compare the ancient priest's manuscript with Bernard's freshly printed prophecy; handwriting and dates establish different authors.",
+  "beats": [
+    {
+      "id": "CL-22",
+      "location": "LOC-OL-07",
+      "window": {
+        "start": "07:00",
+        "end": "18:00"
+      },
+      "minutes": 15,
+      "evidence": "Free reading copy by old priest names Ambition, vessel and danger after operator's death.",
+      "grants": [
+        "K09",
+        "K11",
+        "K12",
+        "O49"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-85",
+      "location": "LOC-OL-07",
+      "window": {
+        "start": "07:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Stop dangerous flow and safely discharge energy; capacity not assumed.",
+      "grants": [
+        "K26",
+        "K13"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Arrange the manuscript and appendix in chronological order; ask Bernard to read the title aloud (5 min optional). The authentic document is genuinely alarming.",
+  "failure": "If the players ridicule Bernard or leave, the free copies remain; never require believing a prophecy to get the factual evidence.",
+  "reward": "K09/K11/K12/K26 as actually revealed by CL-22/85; no guarantee of a safe sink.",
+  "replay": "Re-read only if needed; knowledge persists, manuscript custody does not.",
+  "encounters": [],
+  "items": [],
+  "baseInvestigationMinutes": 25,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

@@ -1,0 +1,76 @@
+{
+  "id": "FL-14",
+  "name": "Mysterious Sandwich",
+  "truth": "Unusual cooking recipe",
+  "sceneIds": [
+    "CL-58",
+    "CL-90"
+  ],
+  "knowledge": [
+    "O15",
+    "O32"
+  ],
+  "sequence": "Read schedule, inspect utensils, negotiate for prize.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A cook guards one sandwich more carefully than the royal treasury guards its gold.",
+  "hookLocation": "LOC-MK-05",
+  "actor": "NPC-cook",
+  "dialogue": "Nana: 'It is perfectly safe to eat. That is literally the point.'",
+  "truthEvidence": "Recipe card identifies a limited invulnerability effect and actual noon consumption schedule.",
+  "beats": [
+    {
+      "id": "CL-58",
+      "location": "LOC-MK-05",
+      "window": {
+        "start": "07:05",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Sandwich made 07:05, eaten noon if unclaimed; spoon and decanter listed.",
+      "grants": [
+        "O15",
+        "O32",
+        "O41"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-90",
+      "location": "LOC-MK-05",
+      "window": {
+        "start": "07:00",
+        "end": "18:00"
+      },
+      "minutes": 5,
+      "evidence": "Spoon and decanter candidates; commercial cheese rivalry.",
+      "grants": [
+        "O32",
+        "O41",
+        "O48"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Inspect recipe and utensils; buy or compete under ART-10 rules before noon. Ordinary sandwich for Larry is distinct. If interested, request Spoon or Decanter through their own acquisition terms.",
+  "failure": "After noon the unclaimed artifact is consumed; no replacement or refund. Recipe remains accessible; return next loop.",
+  "reward": "O15/O32 and actual item only if acquired; no extra magical sandwich.",
+  "replay": "Repeat actual purchase/contest before noon; no replay of failed roll or consumed item.",
+  "encounters": [
+    "ENC-02"
+  ],
+  "items": [
+    "ART-10",
+    "ART-29",
+    "ITEM-34"
+  ],
+  "baseInvestigationMinutes": 15,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

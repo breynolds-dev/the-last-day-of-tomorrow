@@ -1,0 +1,77 @@
+{
+  "id": "FL-01",
+  "name": "Missing Sock Brotherhood",
+  "truth": "Illegal delivery cooperative, not cult",
+  "sceneIds": [
+    "CL-15",
+    "CL-77"
+  ],
+  "knowledge": [
+    "O02",
+    "O29"
+  ],
+  "sequence": "Compare dispatch log and sock demo; negotiate workshop tour.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A damp sock appears in a sealed laundry basket. A customer whispers that the Brotherhood has begun its sacrifices.",
+  "hookLocation": "LOC-TR-02",
+  "actor": "NPC-launderer",
+  "dialogue": "Sister Rinse: 'We do not worship socks. We invoice them.'",
+  "truthEvidence": "A suspicious triangular mark is a delivery destination symbol, not a cult sigil.",
+  "beats": [
+    {
+      "id": "CL-15",
+      "location": "LOC-TR-02",
+      "window": {
+        "start": "06:30",
+        "end": "18:00"
+      },
+      "minutes": 15,
+      "evidence": "Dispatch records internal jumps, failed outer destinations and tunnel map.",
+      "grants": [
+        "K06",
+        "K15",
+        "O02",
+        "O29",
+        "O42"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-77",
+      "location": "LOC-TR-02",
+      "window": {
+        "start": "06:30",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Returning sock and disposal container; not cult; map shown.",
+      "grants": [
+        "O29",
+        "O42",
+        "O02"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Ask for a public dispatch demonstration; offer to sort a parcel for five minutes. The guild reveals its unauthorized transport business, then offers the normal tour.",
+  "failure": "If accused publicly, Rinse denies wrongdoing and points to the public ledger; if ENC-09 activates, use its evacuation/shutdown options, not a forced fight.",
+  "reward": "The guild's route map and normal loan options for ART-15 and ITEM-35; learn route, not permanent possession.",
+  "replay": "Walk away with dispatch knowledge; repeat the actual five-minute sorting favor if needed for a loan.",
+  "encounters": [
+    "ENC-09"
+  ],
+  "items": [
+    "ART-15",
+    "ITEM-35"
+  ],
+  "baseInvestigationMinutes": 25,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

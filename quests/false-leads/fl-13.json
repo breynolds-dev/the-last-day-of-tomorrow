@@ -1,0 +1,72 @@
+{
+  "id": "FL-13",
+  "name": "Mayor's Evil Twin",
+  "truth": "Voluntary duplicate attends meetings",
+  "sceneIds": [
+    "CL-68",
+    "CL-17"
+  ],
+  "knowledge": [
+    "O46",
+    "K14"
+  ],
+  "sequence": "Read minutes and authority charter.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A citizen reports seeing the mayor attend two painfully boring meetings at once.",
+  "hookLocation": "LOC-CR-04",
+  "actor": "NPC-clerk",
+  "dialogue": "Tamsin: 'The duplicate volunteered. Honestly, that is the suspicious part.'",
+  "truthEvidence": "Minutes establish a consensual duplicate arrangement; identity and legal authority are separate.",
+  "beats": [
+    {
+      "id": "CL-68",
+      "location": "LOC-CR-04",
+      "window": {
+        "start": "08:40",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Duplicate mayor attends by agreement; civic secret unrelated.",
+      "grants": [
+        "O46"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-17",
+      "location": "LOC-TE-04",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 15,
+      "evidence": "Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity.",
+      "grants": [
+        "K07",
+        "K08",
+        "K14",
+        "K21"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Read council minutes and compare with public charter at Hall of Divine Law. Ask a clerk to explain who may sign official orders (5 min optional).",
+  "failure": "Exposure embarrasses the mayor, not the apocalypse. If magic reveals a duplicate, it does not automatically prove malicious intent.",
+  "reward": "O46/K14 and conceptual authority distinction; no duplicate's signature automatically authentic.",
+  "replay": "Knowledge retained, actual authorization still requires valid issuer.",
+  "encounters": [
+    "ENC-06",
+    "ENC-07"
+  ],
+  "items": [],
+  "baseInvestigationMinutes": 25,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

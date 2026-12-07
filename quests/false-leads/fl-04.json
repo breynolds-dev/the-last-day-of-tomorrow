@@ -1,0 +1,69 @@
+{
+  "id": "FL-04",
+  "name": "Cheese Conspiracy",
+  "truth": "Commercial rivalry",
+  "sceneIds": [
+    "CL-70",
+    "CL-27"
+  ],
+  "knowledge": [
+    "O48",
+    "K13"
+  ],
+  "sequence": "Compare menus and watch absorption test.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "Two cheesemakers accuse each other of practicing forbidden dairy magic. One displays a cheese wheel with a suspicious bite taken out of it.",
+  "hookLocation": "LOC-MK-05",
+  "actor": "NPC-cheese",
+  "dialogue": "Cheesemaker: 'It's not a cult. It's a competitive market with extremely aggressive samples.'",
+  "truthEvidence": "Invoices show ordinary rivalry. The separate absorption experiment really does absorb a finite amount of magic.",
+  "beats": [
+    {
+      "id": "CL-70",
+      "location": "LOC-MK-05",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Competing menus and invoices; commercial rivalry, cellar test invitation.",
+      "grants": [
+        "O48"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-27",
+      "location": "LOC-TR-05",
+      "window": {
+        "start": "11:10",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Cheesemaker demonstrates absorption at cellar threshold; finite capacity matters; rivalry commercial.",
+      "grants": [
+        "K13",
+        "O48"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Compare menus and invite both vendors to a public threshold test. At 11:10 observe the legitimate sample; if the spoiled batch escapes, use ENC-10 separately.",
+  "failure": "A failed taste test or bad accusation doesn't invalidate invoices. If test canceled or unsafe, reschedule a real demonstration with existing sample or use CL-28/85 for K13.",
+  "reward": "Finite absorption principle and a cooperative research contact, not a certified finale capacity.",
+  "replay": "Preventing the ooze release does not automatically complete the research; obtain actual observation or another source.",
+  "encounters": [
+    "ENC-10"
+  ],
+  "items": [],
+  "baseInvestigationMinutes": 20,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

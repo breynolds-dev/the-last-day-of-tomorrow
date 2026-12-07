@@ -1,0 +1,93 @@
+{
+  "id": "FL-20",
+  "name": "Festival Fireworks",
+  "truth": "Caretaker wants to protect Kevin",
+  "sceneIds": [
+    "CL-44",
+    "CL-12",
+    "CL-13"
+  ],
+  "knowledge": [
+    "K23",
+    "K05",
+    "O04"
+  ],
+  "sequence": "Read permit, care board and toy receipt.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A caretaker is caught trying to interfere with the fireworks display. The technician calls it sabotage; she calls it basic pet care.",
+  "hookLocation": "LOC-SA-04",
+  "actor": "NPC-margaret",
+  "dialogue": "Margaret: 'Would you set off fireworks next to a mountain that has teeth?'",
+  "truthEvidence": "Safety notice and misdelivery receipt establish the true escape cause and toy route.",
+  "beats": [
+    {
+      "id": "CL-44",
+      "location": "LOC-SA-04",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Public warning lists 11:00 display and cancellation authority.",
+      "grants": [
+        "K23"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-12",
+      "location": "LOC-SA-01",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Public board gives toy, trained cue and fireworks warning.",
+      "grants": [
+        "K05",
+        "K23"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-13",
+      "location": "LOC-AC-07",
+      "window": {
+        "start": "07:30",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked.",
+      "grants": [
+        "K05",
+        "O04",
+        "O50",
+        "O26",
+        "O31"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Read permit and care board, retrieve toy via ENC-03 K-A or cancel display via K-B before11:00. If late, locate actual escaped Kevin and calm him using encounter rules.",
+  "failure": "Failed cancellation doesn't force battle. Return toy after escape at actual location; renewed attack may clear calm. No automatic recruitment.",
+  "reward": "K23/K05/O04, actual prevention or calm only when performed.",
+  "replay": "Reacquire toy/permission and cancel display again as appropriate; no perpetual calm flag.",
+  "encounters": [
+    "ENC-03"
+  ],
+  "items": [
+    "ART-05"
+  ],
+  "baseInvestigationMinutes": 30,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

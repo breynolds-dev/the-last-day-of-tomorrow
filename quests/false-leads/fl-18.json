@@ -1,0 +1,91 @@
+{
+  "id": "FL-18",
+  "name": "World's Worst Assassin",
+  "truth": "Nils targets wrong diplomat",
+  "sceneIds": [
+    "CL-10",
+    "CL-66",
+    "CL-36"
+  ],
+  "knowledge": [
+    "O44",
+    "K04",
+    "K18"
+  ],
+  "sequence": "Inspect failure, sketch and prize rules.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "An assassin misses Larry and somehow injures a sign. Larry apologizes for standing in the wrong place.",
+  "hookLocation": "LOC-MK-02",
+  "actor": "NPC-assassin",
+  "dialogue": "Nils: 'I was promised a diplomat. This man is aggressively not diplomatic.'",
+  "truthEvidence": "Actual incident traces and sketch show wrong identity and finite causal luck; Pell's attack is unrelated.",
+  "beats": [
+    {
+      "id": "CL-10",
+      "location": "LOC-MK-02",
+      "window": {
+        "start": "08:20",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Broken sign and witnesses show real causes and mistaken diplomat target.",
+      "grants": [
+        "K04",
+        "K18",
+        "O44"
+      ],
+      "requiresFlags": [],
+      "special": "ambush",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-66",
+      "location": "LOC-OL-02",
+      "window": {
+        "start": "10:30",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Nils's discarded target sketch and confession identify wrong diplomat; no link to Pell.",
+      "grants": [
+        "O44",
+        "K04"
+      ],
+      "requiresFlags": [],
+      "special": "ambush",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-36",
+      "location": "LOC-MK-02",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Winner receives prize; steward may reassign Larry; blessing is personal.",
+      "grants": [
+        "K18"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Observe only an actual ambush, compare traces, then follow Nils's real location or inspect discarded sketch after10:30. Read prize rules for nonviolent solution.",
+  "failure": "If Larry diverted before both attempts, no invented traces or confession scene; use CL-07/09/11/36 for luck and duty. Wrong-target evidence can be unavailable this loop; optional mystery may remain unresolved.",
+  "reward": "K04/K18/O44 only as supported by actual evidence; no need to fight Larry.",
+  "replay": "Retain facts, not the state of sign/cups or guard assignment.",
+  "encounters": [
+    "ENC-02"
+  ],
+  "items": [
+    "ART-01"
+  ],
+  "baseInvestigationMinutes": 30,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

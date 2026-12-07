@@ -1,0 +1,74 @@
+{
+  "id": "FL-08",
+  "name": "Missing Left Shoes",
+  "truth": "Fey fashion collector",
+  "sceneIds": [
+    "CL-62",
+    "CL-47"
+  ],
+  "knowledge": [
+    "O28",
+    "K24"
+  ],
+  "sequence": "Return stray shoe; fey points to relic receipt.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A cobbler's customers have all lost exactly their left shoes. The right shoes are arranged in a neat and insulting pile.",
+  "hookLocation": "LOC-TR-04",
+  "actor": "NPC-fey",
+  "dialogue": "Fey: 'Right shoes? What kind of monster do you take me for?'",
+  "truthEvidence": "The collector values left shoes for fashion; no sacrifice or divine conspiracy.",
+  "beats": [
+    {
+      "id": "CL-62",
+      "location": "LOC-TR-04",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Stable stick and mismatched sock; fey collects shoes rather than souls.",
+      "grants": [
+        "O27",
+        "O28"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-47",
+      "location": "LOC-TE-02",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Independent temple receipt identifies coin suppression purpose and inn destination.",
+      "grants": [
+        "K24",
+        "K07"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Retrieve an ordinary stray left shoe from the cobbler with consent (5 min). Offer it to the fey; it directs them to Fortuna's receipt. If seeking the Other Left Sock use ART-31's actual exchange rules instead of charging twice for the same favor.",
+  "failure": "The fey refuses threats and may hide; public relic receipt remains independent. No compelled artifact transfer.",
+  "reward": "Coin lead plus actual possibility of ART-31 exchange; no free Coin.",
+  "replay": "Repeat the physical exchange only if seeking the item again; knowledge persists.",
+  "encounters": [
+    "ENC-02"
+  ],
+  "items": [
+    "ART-31",
+    "ART-25",
+    "ART-01"
+  ],
+  "baseInvestigationMinutes": 20,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

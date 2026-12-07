@@ -1,0 +1,73 @@
+{
+  "id": "FL-17",
+  "name": "Library Murder",
+  "truth": "Staged mystery competition",
+  "sceneIds": [
+    "CL-43",
+    "CL-69"
+  ],
+  "knowledge": [
+    "O47",
+    "O52"
+  ],
+  "sequence": "Read poster and overdue return procedure.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A sign announces a murder in the archives. Below it, someone has written 'NO ACTUAL MURDERING, PLEASE.'",
+  "hookLocation": "LOC-AR-01",
+  "actor": "NPC-clerk47",
+  "dialogue": "Clerk 47: 'The victim is late for his own reenactment. Again.'",
+  "truthEvidence": "A staged contest advertises an overdue book prize; the return route is also posted outside the portal.",
+  "beats": [
+    {
+      "id": "CL-43",
+      "location": "LOC-TR-06",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "City-side sign gives visitor application and overdue-book route; staff areas restricted.",
+      "grants": [
+        "K22",
+        "O05",
+        "O52"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-69",
+      "location": "LOC-AR-01",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Staged murder contest; overdue book prize location.",
+      "grants": [
+        "O47",
+        "O52"
+      ],
+      "requiresFlags": [
+        "archive-permit"
+      ],
+      "special": "",
+      "access": "Visitor permit; public reception/research only."
+    }
+  ],
+  "action": "Read CL-43 first if no permit. Retrieve actual overdue book from AR-05 return basket and use ENC-07 C3 for visitor permission. Then read CL-69 and solve the staged mystery by identifying the fictional culprit from the poster (5 min optional; no actual corpse).",
+  "failure": "No permit is needed to read city-side sign or return book. If poster unavailable, book return still works. No murder accusation triggers automatic combat.",
+  "reward": "O47/O52 and actual visitor access if returned; restricted loan separate.",
+  "replay": "Return book again after reset; don't carry permission between loops.",
+  "encounters": [
+    "ENC-07"
+  ],
+  "items": [],
+  "baseInvestigationMinutes": 20,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}
