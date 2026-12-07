@@ -34,3 +34,5 @@ EX-24 (ART-12–31): item-specific compulsion, physical manipulation, dice repla
 
 
 EX-25 (ITEM-33/35): standard planar item effects cannot cross temporal boundary. Successful escape/displacement uses bounded landing or nearest safe space outside effect area in same district, retaining ordinary destruction/damage and shared clock. Portable Hole antimagic suppresses access without deleting occupants; time continues. Staff overflow damage uses pre-absorption stored count (provisional adjudication). Reveal constraints before voluntary use. Reset restores morning state; actual final state persists. See standard records and acceptance tests.
+
+EX-26: Divine energy ledger, finite built-in outlets, actual source disconnect and safeguard interlock. Hard capacity1250 DEU; no arbitrary energy sinks, no mandatory artifact or NPC. Kevin regulated consumption and landing apron. See [Phase6A](../finale/energy-mechanics.md) and acceptance cases.

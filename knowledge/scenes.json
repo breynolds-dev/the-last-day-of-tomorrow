@@ -741,7 +741,7 @@
     },
     "minutes": 15,
     "sourceKey": "Pell public dossier",
-    "evidence": "Duplicate deposited 09:45 describes siphon, four systems and distribution; survives attack.",
+    "evidence": "Duplicate deposited 09:45 describes siphon, four systems and distribution; survives attack. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.",
     "reveals": [
       "K09",
       "K10",
@@ -811,7 +811,7 @@
     },
     "minutes": 20,
     "sourceKey": "Archive plans",
-    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure.",
+    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.",
     "reveals": [
       "K10",
       "K11",
@@ -914,7 +914,7 @@
     },
     "minutes": 15,
     "sourceKey": "Historic distribution register",
-    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state.",
+    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.",
     "reveals": [
       "K10",
       "K11",
@@ -2907,7 +2907,7 @@
     },
     "minutes": 15,
     "sourceKey": "Public engineering lecture diagram",
-    "evidence": "Four external anchor systems labelled Life, Form, Power, Rule; vessel remains charged when operator removed.",
+    "evidence": "Four external anchor systems labelled Life, Form, Power, Rule; vessel remains charged when operator removed. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.",
     "reveals": [
       "K10",
       "K12"
@@ -3108,7 +3108,7 @@
     },
     "minutes": 10,
     "sourceKey": "Observatory energy failsafe card",
-    "evidence": "Full vessel remains dangerous after operator death; discharge before sunset.",
+    "evidence": "Full vessel remains dangerous after operator death; discharge before sunset. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.",
     "reveals": [
       "K12"
     ],
