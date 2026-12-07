@@ -28,3 +28,5 @@ Reset is a boundary, not automatic advance into next loop. reset(state,ctx) rest
 Next 7B.2: transactional state operations, actual item custody, NPC positions/overrides, full adjudication queue, immutable snapshot/save validation, resource deltas and state CLI. Phase7C checkpoint replay and 7D AI interface follow. No new mechanics or content introduced.
 
 [Phase7B.2 world state and persistence](world-state.md) adds transaction and save APIs, frozen baseline and explicit resource/custody tracking. The limitations of event adjudication and contextual action verification remain.
+
+[Checkpoint manager](../../checkpoints/runtime.md) supports versioned recipes, preflight and restricted batch replay.

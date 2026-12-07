@@ -228,3 +228,6 @@ Runtime clock, event notice queue, energy integration and reset code are project
 
 ## 14. Phase 7B.2 additions
 World transaction, save validation and local CLI code are project-specific implementations of existing campaign mechanics. No newly identified external source or copied code; Node standard library APIs used. No creative content added.
+
+## 15. Phase 7C additions
+Checkpoint manager and regression fixtures are project-specific implementations of existing recipe mechanics. No new external creative source, copied code or artwork identified.

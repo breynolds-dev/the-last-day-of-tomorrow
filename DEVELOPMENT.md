@@ -86,3 +86,6 @@ Shared clock, guarded event notices, simultaneous task completion, integer energ
 
 ## Phase 7B.2 — world state and persistence
 Transactional world edits, canonical NPC/item records, named PC resource pools, effect markers, frozen baseline, integrity-checked saves and local CLI. Nine pure JS fixture tests executed; standalone Node integration/persistence tests pending. No autonomous NPC schedule or combat simulation. Next Phase7C checkpoint management.
+
+## Phase 7C — checkpoint management
+Versioned DM-attested recipe recording, prerequisite checks, parallel batches, conservative atomic replay, manual boundaries and cursor invalidation. Twelve stub-adapter tests executed; actual runtime integration and full route/tabletop validation pending. Next Phase7D AI-assisted DM integration.
