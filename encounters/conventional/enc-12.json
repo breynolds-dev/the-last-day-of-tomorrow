@@ -1,0 +1,93 @@
+{
+  "id": "ENC-12",
+  "name": "Furniture With Trust Issues",
+  "location": "LOC-MK-03",
+  "event": "EVT-21",
+  "time": "07:00",
+  "variants": [
+    {
+      "id": "light",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:mimic",
+          "count": 4,
+          "name": "Mimic",
+          "ac": [
+            12
+          ],
+          "hp": 58,
+          "cr": 2,
+          "xpEach": 450
+        }
+      ],
+      "xp": 1800,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "standard",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:mimic",
+          "count": 8,
+          "name": "Mimic",
+          "ac": [
+            12
+          ],
+          "hp": 58,
+          "cr": 2,
+          "xpEach": 450
+        }
+      ],
+      "xp": 3600,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "heavy",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:mimic",
+          "count": 12,
+          "name": "Mimic",
+          "ac": [
+            12
+          ],
+          "hp": 58,
+          "cr": 2,
+          "xpEach": 450
+        }
+      ],
+      "xp": 5400,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    }
+  ],
+  "hook": "A carnival bench objects to being sat upon. So does a second bench.",
+  "trigger": "A troupe's imported mimic props are present from opening; attacks begin only if handled or hungry mimics actually approach. They are not linked to the king's dentures.",
+  "map": "60×50 ft midway; public exits south and east; props at x15/30/45 y20/35; visible vendor counter north. Baseline four mimics occupy four specified props: benches (15,20),(45,20), chest (30,35), stool (15,35). Extra variants add declared props before entry.",
+  "alternate": "Vendor has ordinary feed bucket; provide one portion per actual mimic and allow feeding away from public lane (5 min preparation, actual interaction). If hostility continues, withdraw/cordon or fight. No invented automatic domestication.",
+  "reward": "Carnival stays open after actual cleanup; Duck acquisition unaffected except actual closure/delay.",
+  "facts": [
+    "O14"
+  ],
+  "clues": [
+    "CL-57"
+  ],
+  "note": "Mimic adhesive and detection follow official block; no forced surprise.",
+  "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
+  "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
+  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+}

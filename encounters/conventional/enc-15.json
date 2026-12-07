@@ -1,0 +1,128 @@
+{
+  "id": "ENC-15",
+  "name": "Academy Security Malfunction",
+  "location": "LOC-AC-05",
+  "event": "EVT-52",
+  "time": "13:30",
+  "variants": [
+    {
+      "id": "light",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:shield-guardian",
+          "count": 1,
+          "name": "Shield Guardian",
+          "ac": [
+            17
+          ],
+          "hp": 142,
+          "cr": 7,
+          "xpEach": 2900
+        },
+        {
+          "ref": "srd:2024:monsters:flesh-golem",
+          "count": 1,
+          "name": "Flesh Golem",
+          "ac": [
+            9
+          ],
+          "hp": 127,
+          "cr": 5,
+          "xpEach": 1800
+        }
+      ],
+      "xp": 4700,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "standard",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:shield-guardian",
+          "count": 2,
+          "name": "Shield Guardian",
+          "ac": [
+            17
+          ],
+          "hp": 142,
+          "cr": 7,
+          "xpEach": 2900
+        },
+        {
+          "ref": "srd:2024:monsters:flesh-golem",
+          "count": 2,
+          "name": "Flesh Golem",
+          "ac": [
+            9
+          ],
+          "hp": 127,
+          "cr": 5,
+          "xpEach": 1800
+        }
+      ],
+      "xp": 9400,
+      "budgets": {
+        "3": "high",
+        "4": "moderate",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "heavy",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:shield-guardian",
+          "count": 3,
+          "name": "Shield Guardian",
+          "ac": [
+            17
+          ],
+          "hp": 142,
+          "cr": 7,
+          "xpEach": 2900
+        },
+        {
+          "ref": "srd:2024:monsters:flesh-golem",
+          "count": 2,
+          "name": "Flesh Golem",
+          "ac": [
+            9
+          ],
+          "hp": 127,
+          "cr": 5,
+          "xpEach": 1800
+        }
+      ],
+      "xp": 12300,
+      "budgets": {
+        "3": "high",
+        "4": "high",
+        "5": "moderate",
+        "6": "moderate"
+      }
+    }
+  ],
+  "hook": "The security system identifies the laboratory as an unauthorized laboratory.",
+  "trigger": "Probability test sends a false intrusion signal to basement constructs if actual apparatus is active; they defend marked doorway. Does not activate or disable Mortimer restoration devices.",
+  "map": "60×50 ft basement; stairs south, laundry route west, device M1 north; control panel (45,25), constructs at (25,30),(35,30); additional variants at north door; machinery gives cover.",
+  "alternate": "Staff can issue genuine maintenance stop at panel (two Utilize actions within5 ft; open panel and reset switch), if authorized or actual physical access obtained. This homebrew command affects assigned security constructs only. Ordinary guardian amulets held by security supervisor; no free control by theft unless actual item rules met.",
+  "reward": "Basement access and M1 remain separate; workshop and public research available elsewhere.",
+  "facts": [
+    "K20"
+  ],
+  "clues": [
+    "CL-40",
+    "CL-41",
+    "CL-42"
+  ],
+  "note": "No extra standard guardian stored spell unless DM records exact spell and counts difficulty caveat before loop.",
+  "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
+  "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
+  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+}

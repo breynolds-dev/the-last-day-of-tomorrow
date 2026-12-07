@@ -32,3 +32,6 @@ Phase 4A batch 2: [overrides](batch2-overrides.md) supersede older toy-returned 
 
 
 Phase 4A celestial batch: [overrides](celestial-overrides.md) govern individual title/immunity, actual mandate and anchor states. I-12/I-13 remain separate objectives.
+
+
+Phase 4C: [optional combat hooks](conventional-combat.md) follow actual event conditions; encounter-local resolved state is tracked separately from intervention flags.

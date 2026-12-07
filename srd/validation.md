@@ -28,3 +28,6 @@ Official SRD PDF inspected directly; printed page numbers below. Names and rarit
 | Gem of Seeing | 223 | category, rarity, attunement, charges, activation, range, duration, dawn recharge |
 
 [Campaign records](../artifacts/standard/README.md) separate official mechanics from acquisition, snapshot, planar boundary and overflow adjudication. Gem of Seeing dawn recovery is 1d3; Portable Hole air is one hour divided by breathing occupants (not legacy ten minutes). Staff last-charge recovery on natural20 does not imply destruction on natural1. Existing attribution retained. Live REST parity remains unverified.
+
+## Phase 4C conventional rosters
+Pinned 2024 monster index names, CR, AC, HP and XP used for ENC-09–18; sums checked for all30 roster variants. Not an independent official stat-block audit. Use official SRD for complete mechanics; remaining trait verification pending. Encounter XP classification uses existing 2024 per-PC budget, no multiplier.

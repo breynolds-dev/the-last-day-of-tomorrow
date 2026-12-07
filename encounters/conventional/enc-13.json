@@ -1,0 +1,150 @@
+{
+  "id": "ENC-13",
+  "name": "The Uncooperative Dead",
+  "location": "LOC-OL-05",
+  "event": "EVT-42",
+  "time": "10:45",
+  "variants": [
+    {
+      "id": "light",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:mage",
+          "count": 1,
+          "name": "Mage",
+          "ac": [
+            15
+          ],
+          "hp": 81,
+          "cr": 6,
+          "xpEach": 2300
+        },
+        {
+          "ref": "srd:2024:monsters:wight",
+          "count": 4,
+          "name": "Wight",
+          "ac": [
+            14
+          ],
+          "hp": 82,
+          "cr": 3,
+          "xpEach": 700
+        }
+      ],
+      "xp": 5100,
+      "budgets": {
+        "3": "low or below",
+        "4": "low or below",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "standard",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:mage",
+          "count": 1,
+          "name": "Mage",
+          "ac": [
+            15
+          ],
+          "hp": 81,
+          "cr": 6,
+          "xpEach": 2300
+        },
+        {
+          "ref": "srd:2024:monsters:wight",
+          "count": 6,
+          "name": "Wight",
+          "ac": [
+            14
+          ],
+          "hp": 82,
+          "cr": 3,
+          "xpEach": 700
+        },
+        {
+          "ref": "srd:2024:monsters:wraith",
+          "count": 1,
+          "name": "Wraith",
+          "ac": [
+            13
+          ],
+          "hp": 67,
+          "cr": 5,
+          "xpEach": 1800
+        }
+      ],
+      "xp": 8300,
+      "budgets": {
+        "3": "moderate",
+        "4": "moderate",
+        "5": "low or below",
+        "6": "low or below"
+      }
+    },
+    {
+      "id": "heavy",
+      "roster": [
+        {
+          "ref": "srd:2024:monsters:mage",
+          "count": 2,
+          "name": "Mage",
+          "ac": [
+            15
+          ],
+          "hp": 81,
+          "cr": 6,
+          "xpEach": 2300
+        },
+        {
+          "ref": "srd:2024:monsters:wight",
+          "count": 8,
+          "name": "Wight",
+          "ac": [
+            14
+          ],
+          "hp": 82,
+          "cr": 3,
+          "xpEach": 700
+        },
+        {
+          "ref": "srd:2024:monsters:wraith",
+          "count": 1,
+          "name": "Wraith",
+          "ac": [
+            13
+          ],
+          "hp": 67,
+          "cr": 5,
+          "xpEach": 1800
+        }
+      ],
+      "xp": 12000,
+      "budgets": {
+        "3": "high",
+        "4": "high",
+        "5": "moderate",
+        "6": "moderate"
+      }
+    }
+  ],
+  "hook": "An amateur necromancer's historical reenactment has forgotten to stop being historical.",
+  "trigger": "A visiting mage animates an actual set of hired undead performers that break containment during meeting; mage is a hostile panicked controller only if attacks begin, may surrender. No link to Mortimer's resurrection network.",
+  "map": "60×40 ft cellar; stairs south; stage north; chalk circle (30,25), barrels (10,15),(50,15); undead within circle, mage north; second mage if variant east. Public exit remains open.",
+  "alternate": "Persuade mage to surrender and stop issuing hostile orders; does not automatically destroy independently acting undead. Evacuate meeting, barricade actual stairs, negotiate with intelligent undead if willing, or fight. If players prevent ceremony beforehand, no release.",
+  "reward": "Wizard invitation and CL-63 available outside cellar through ordinary conversation; no mandatory encounter for chicken credentials.",
+  "facts": [
+    "K14",
+    "O56"
+  ],
+  "clues": [
+    "CL-18",
+    "CL-63"
+  ],
+  "note": "Mage/wight/wraith use official actions only, no invented summoning.",
+  "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
+  "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
+  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+}

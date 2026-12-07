@@ -80,3 +80,6 @@ Phase 4A batch 2: [overrides](batch2-overrides.md) clarify EVT-03/07/28/34 and a
 
 
 Phase 4A celestial batch: [overrides](celestial-overrides.md) clarify EVT-08/10/13/61/62 and individual eligibility.
+
+
+Phase 4C optional combat hooks: [conventional combat](conventional-combat.md). Existing event timing unchanged; actual conditional scenes are not automatic encounters.
