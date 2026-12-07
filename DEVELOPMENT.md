@@ -1,5 +1,5 @@
 # Development roadmap
-Status: Phase 6C campaign narrative designed; static references checked; not playtested.
+Status: Phase 6D conditional route calculations complete; full world and tabletop validation pending.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
@@ -11,7 +11,7 @@ Status: Phase 6C campaign narrative designed; static references checked; not pla
 | F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8 major and 10 conventional encounters designed; official trait audit and playtest pending |
 | F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | 36/36 item placements defined; playtest pending |
 | F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | 30 optional quests and 15 attractions designed; playtest pending |
-| F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | 6A–6C mechanics, endings and narrative complete; route validation pending |
+| F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | 6A–6D design complete; conditional routes checked; tactical/world validation pending |
 | F11 DM/player aids | F01–F10 | runnable session guide, trackers, spoiler-free handouts | pending |
 | F12 Playtest | F11 | test route timing, party death, artifact exploits, Larry, alternate endings | pending |
 Phase 1 references: [loop](rules/time-loop.md), [death](rules/death-and-resurrection.md), [divine laws](rules/divine-laws.md), [artifacts](rules/artifact-interactions.md), [spells](rules/spell-interactions.md), [exceptions](rules/campaign-exceptions.md), [mastery](progression/mastery.md), [gifts](progression/temporal-gifts.md), [checkpoints](checkpoints/mechanics.md), [validation](srd/validation.md), [acceptance cases](playtests/phase-1.md).
@@ -74,3 +74,6 @@ Eight END modules, scoped divine authority/negotiation procedure, deterministic 
 
 ## Phase 6C — campaign narrative
 Six flexible session guides, seven revelation themes, opening/reset/ending motifs, Tock dialogue, table procedure and spoiler-light player introduction. Static references checked, 15 manual acceptance cases pending. No new mandatory narrative gates. Attribution updated. Next Phase6D full-day routes/checkpoint validation.
+
+## Phase 6D — conditional route validation
+Eight schedules checked against travel graph, clue windows and integer energy ledger; four sensitivity calculations. Corrected Kevin arrival timing. No certified deterministic checkpoint, full world-state simulation or tabletop proof. Next Phase7 DM tools and trackers, then Phase8 playtesting and remediation. Attribution updated.

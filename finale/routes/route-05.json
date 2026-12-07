@@ -1,0 +1,467 @@
+{
+  "id": "ROUTE-05",
+  "name": "Sword-assisted combat",
+  "groups": {
+    "A": {
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "time": 1060.1,
+      "location": "LOC-CI-05",
+      "flags": [
+        "citadel-open"
+      ],
+      "facts": [
+        "K28",
+        "O18",
+        "K10",
+        "K11",
+        "K13",
+        "K16",
+        "K26",
+        "K27"
+      ],
+      "items": []
+    }
+  },
+  "steps": [
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 360,
+      "end": 400,
+      "durationSeconds": 2400,
+      "location": "LOC-IN-02",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-IN-02",
+      "to": "LOC-OL-02",
+      "path": [
+        "LOC-IN-02",
+        "LOC-IN-01",
+        "LOC-OL-01",
+        "LOC-OL-02"
+      ],
+      "graphMinutes": 40,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "clue",
+      "ref": "CL-51",
+      "start": 400,
+      "end": 410,
+      "durationSeconds": 600,
+      "location": "LOC-OL-02",
+      "note": "Written warning: execution on hit, divine protection and Death Ward counter; external restoration independent.",
+      "grants": [
+        "K28",
+        "O18"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "loan",
+      "ref": "ART-04",
+      "start": 410,
+      "end": 420,
+      "durationSeconds": 600,
+      "location": "LOC-OL-02",
+      "note": "Genuine heroic need and safe handling agreement"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "retrieve",
+      "ref": "ART-04",
+      "start": 420,
+      "end": 421,
+      "durationSeconds": 60,
+      "location": "LOC-OL-02",
+      "note": "Actual sword from fireplace",
+      "item": "ART-04"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "attune",
+      "ref": "ART-04",
+      "start": 421,
+      "end": 481,
+      "durationSeconds": 3600,
+      "location": "LOC-OL-02",
+      "note": "One actual Short Rest, one free attunement slot; no other strenuous task"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 481,
+      "end": 521,
+      "durationSeconds": 2400,
+      "location": "LOC-OL-02",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-OL-02",
+      "to": "LOC-TE-04",
+      "path": [
+        "LOC-OL-02",
+        "LOC-OL-01",
+        "LOC-TE-01",
+        "LOC-TE-04"
+      ],
+      "graphMinutes": 40,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "clue",
+      "ref": "CL-28",
+      "start": 521,
+      "end": 536,
+      "durationSeconds": 900,
+      "location": "LOC-TE-04",
+      "note": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged.",
+      "grants": [
+        "K10",
+        "K11",
+        "K13",
+        "K16",
+        "K26",
+        "K27"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 536,
+      "end": 551,
+      "durationSeconds": 900,
+      "location": "LOC-TE-04",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-TE-04",
+      "to": "LOC-TE-07",
+      "path": [
+        "LOC-TE-04",
+        "LOC-TE-07"
+      ],
+      "graphMinutes": 15,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "wait",
+      "ref": "TL-03",
+      "start": 551,
+      "end": 960,
+      "durationSeconds": 24540,
+      "location": "LOC-TE-07",
+      "note": "Wait for EVT-12; no early entry"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 960,
+      "end": 965,
+      "durationSeconds": 300,
+      "location": "LOC-TE-07",
+      "note": "SC-09; extra minute only for Kevin full opening",
+      "from": "LOC-TE-07",
+      "to": "LOC-CI-01",
+      "path": [
+        "LOC-TE-07",
+        "LOC-CI-01"
+      ],
+      "graphMinutes": 5,
+      "extraMinutes": 0,
+      "flags": [
+        "citadel-open"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 965,
+      "end": 975,
+      "durationSeconds": 600,
+      "location": "LOC-CI-01",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-CI-01",
+      "to": "LOC-CI-03",
+      "path": [
+        "LOC-CI-01",
+        "LOC-CI-03"
+      ],
+      "graphMinutes": 10,
+      "extraMinutes": 0,
+      "flags": [
+        "citadel-open"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "combat allowance",
+      "ref": "ENC-08:F1/F2",
+      "start": 975,
+      "end": 985,
+      "durationSeconds": 600,
+      "location": "LOC-CI-03",
+      "note": "Conditional: actual Life and Form controls severed, survive interference"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 985,
+      "end": 1000,
+      "durationSeconds": 900,
+      "location": "LOC-CI-03",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-CI-03",
+      "to": "LOC-CI-04",
+      "path": [
+        "LOC-CI-03",
+        "LOC-CI-04"
+      ],
+      "graphMinutes": 15,
+      "extraMinutes": 0,
+      "flags": [
+        "citadel-open"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "combat allowance",
+      "ref": "ART-04",
+      "start": 1000,
+      "end": 1005,
+      "durationSeconds": 300,
+      "location": "LOC-CI-04",
+      "note": "Conditional: legal hit and execution, no Death Ward, no restoration; not simulated"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 1005,
+      "end": 1020,
+      "durationSeconds": 900,
+      "location": "LOC-CI-04",
+      "note": "Hub local edge; actual passage contested, optional ENC-17 may require detour",
+      "from": "LOC-CI-04",
+      "to": "LOC-CI-05",
+      "path": [
+        "LOC-CI-04",
+        "LOC-CI-05"
+      ],
+      "graphMinutes": 15,
+      "extraMinutes": 0,
+      "flags": [
+        "citadel-open"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "inspect",
+      "ref": "Phase6A",
+      "start": 1020,
+      "end": 1025,
+      "durationSeconds": 300,
+      "location": "LOC-CI-05",
+      "note": "Inspect actual console, verify safe controls"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "shutdown",
+      "ref": "I-12",
+      "start": 1025,
+      "end": 1026,
+      "durationSeconds": 60,
+      "location": "LOC-CI-05",
+      "note": "Emergency disconnect, two Utilize actions outside initiative"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "setup",
+      "ref": "Phase6A:contain",
+      "start": 1026,
+      "end": 1036,
+      "durationSeconds": 600,
+      "location": "LOC-CI-05",
+      "note": "Actual outlet setup"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "transfer",
+      "ref": "I-13",
+      "start": 1036,
+      "end": 1059.1,
+      "durationSeconds": 1386,
+      "location": "LOC-CI-05",
+      "note": "Continuous measured transfer; only when durable zero balance"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "release",
+      "ref": "TL-02",
+      "start": 1059.1,
+      "end": 1060.1,
+      "durationSeconds": 60,
+      "location": "LOC-CI-05",
+      "note": "Tock warning, consent, actual release"
+    }
+  ],
+  "risks": [
+    "Contested CI-05 access and hostile intervention not simulated. If sentinel blocks route, add actual detour or resolve encounter, recompute.",
+    "Not a deterministic combat recipe; actual dice, actions, anchor repair and survival can invalidate. If delayed, switch outlet or extend only if actually acquired."
+  ],
+  "assumptions": [
+    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release."
+  ],
+  "status": "conditional schedule and energy calculation; not full world simulation",
+  "energy": {
+    "inputs": {
+      "stop": 1026,
+      "setup": 1036,
+      "sink": "contain",
+      "deadline": 1080
+    },
+    "result": {
+      "victory": true,
+      "at": 63606,
+      "stored": 0,
+      "drawn": 9240,
+      "used": {
+        "contain": 9240
+      },
+      "overload": false
+    }
+  },
+  "endpoint": "17:40:06"
+}

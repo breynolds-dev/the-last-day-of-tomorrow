@@ -216,3 +216,6 @@ END-01–08 ending modules, original distribution charter suspension procedure, 
 
 ## 10. Phase 6C additions
 SES-01–06, revelation organization, opening/reset dialogue, Tock voice guidance and player introduction are newly drafted for this campaign, elaborating the existing festival/loop premise. Repeated morning motifs and escalating catastrophe retain documented broad time-loop inspirations (section 1); no new external narrative source, direct published scene adaptation, third-party art or dialogue identified. Session titles derive from existing design outline; no claim of unique phrases. See [campaign guide](campaign/README.md). Retrospective provenance, not originality clearance.
+
+## 11. Phase 6D additions
+Route schedules, graph and ledger regression code, and candidate checkpoint templates are project-specific implementations of existing campaign rules. No new outside narrative source or direct puzzle adaptation identified. No external code or artwork imported. Existing rules/data attribution unchanged.

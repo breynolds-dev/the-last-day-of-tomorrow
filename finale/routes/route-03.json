@@ -1,0 +1,527 @@
+{
+  "id": "ROUTE-03",
+  "name": "Kevin voluntary feeding",
+  "groups": {
+    "A": {
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "time": 1005.6,
+      "location": "LOC-CI-05",
+      "flags": [
+        "citadel-open"
+      ],
+      "facts": [
+        "K05",
+        "O04",
+        "O50",
+        "O26",
+        "O31",
+        "K23"
+      ],
+      "items": []
+    }
+  },
+  "steps": [
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 360,
+      "end": 415,
+      "durationSeconds": 3300,
+      "location": "LOC-IN-02",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-IN-02",
+      "to": "LOC-AC-07",
+      "path": [
+        "LOC-IN-02",
+        "LOC-IN-01",
+        "LOC-MK-01",
+        "LOC-AC-01",
+        "LOC-AC-07"
+      ],
+      "graphMinutes": 55,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "wait",
+      "ref": "TL-03",
+      "start": 415,
+      "end": 450,
+      "durationSeconds": 2100,
+      "location": "LOC-AC-07",
+      "note": "Wait for actual evidence window"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "clue",
+      "ref": "CL-13",
+      "start": 450,
+      "end": 460,
+      "durationSeconds": 600,
+      "location": "LOC-AC-07",
+      "note": "Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked.",
+      "grants": [
+        "K05",
+        "O04",
+        "O50",
+        "O26",
+        "O31"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "acquire",
+      "ref": "ENC-03:K-A",
+      "start": 460,
+      "end": 465,
+      "durationSeconds": 300,
+      "location": "LOC-AC-07",
+      "note": "Request actual toy after receipt",
+      "item": "Kevin toy"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 465,
+      "end": 500,
+      "durationSeconds": 2100,
+      "location": "LOC-AC-07",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-AC-07",
+      "to": "LOC-SA-02",
+      "path": [
+        "LOC-AC-07",
+        "LOC-AC-01",
+        "LOC-SA-01",
+        "LOC-SA-02"
+      ],
+      "graphMinutes": 35,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "deliver",
+      "ref": "ENC-03:K-A",
+      "start": 500,
+      "end": 505,
+      "durationSeconds": 300,
+      "location": "LOC-SA-02",
+      "note": "Return actual toy, cue; verify calm"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "recruit",
+      "ref": "ENC-03:K-G",
+      "start": 505,
+      "end": 515,
+      "durationSeconds": 600,
+      "location": "LOC-SA-02",
+      "note": "Caretaker agreement, teach signal"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "test",
+      "ref": "Phase6A:kevin",
+      "start": 515,
+      "end": 525,
+      "durationSeconds": 600,
+      "location": "LOC-SA-02",
+      "note": "Demonstrate compatibility with actual residue"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 525,
+      "end": 540,
+      "durationSeconds": 900,
+      "location": "LOC-SA-02",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-SA-02",
+      "to": "LOC-SA-04",
+      "path": [
+        "LOC-SA-02",
+        "LOC-SA-04"
+      ],
+      "graphMinutes": 15,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "clue",
+      "ref": "CL-44",
+      "start": 540,
+      "end": 550,
+      "durationSeconds": 600,
+      "location": "LOC-SA-04",
+      "note": "Public warning lists 11:00 display and cancellation authority.",
+      "grants": [
+        "K23"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "wait",
+      "ref": "TL-03",
+      "start": 550,
+      "end": 630,
+      "durationSeconds": 4800,
+      "location": "LOC-SA-04",
+      "note": "Margaret scheduled at fireworks field10:30"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "cancel",
+      "ref": "ENC-03:K-B",
+      "start": 630,
+      "end": 640,
+      "durationSeconds": 600,
+      "location": "LOC-SA-04",
+      "note": "Actual permit and documented caretaker objection; verify cancellation"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 640,
+      "end": 655,
+      "durationSeconds": 900,
+      "location": "LOC-SA-04",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-SA-04",
+      "to": "LOC-SA-02",
+      "path": [
+        "LOC-SA-04",
+        "LOC-SA-02"
+      ],
+      "graphMinutes": 15,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "escort",
+      "ref": "ENC-03:K-G",
+      "start": 655,
+      "end": 660,
+      "durationSeconds": 300,
+      "location": "LOC-SA-02",
+      "note": "Rejoin calm Kevin; actual handler agreement"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 660,
+      "end": 715,
+      "durationSeconds": 3300,
+      "location": "LOC-SA-02",
+      "note": "Walking graph; actual passage and safety required",
+      "from": "LOC-SA-02",
+      "to": "LOC-TE-07",
+      "path": [
+        "LOC-SA-02",
+        "LOC-SA-01",
+        "LOC-MK-01",
+        "LOC-TE-01",
+        "LOC-TE-07"
+      ],
+      "graphMinutes": 55,
+      "extraMinutes": 0,
+      "flags": []
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "wait",
+      "ref": "TL-03",
+      "start": 715,
+      "end": 960,
+      "durationSeconds": 14700,
+      "location": "LOC-TE-07",
+      "note": "Wait for EVT-12; no early entry"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 960,
+      "end": 966,
+      "durationSeconds": 360,
+      "location": "LOC-TE-07",
+      "note": "SC-09; extra minute only for Kevin full opening",
+      "from": "LOC-TE-07",
+      "to": "LOC-CI-01",
+      "path": [
+        "LOC-TE-07",
+        "LOC-CI-01"
+      ],
+      "graphMinutes": 5,
+      "extraMinutes": 1,
+      "flags": [
+        "citadel-open"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "handoff",
+      "ref": "Phase6A:kevin",
+      "start": 966,
+      "end": 967,
+      "durationSeconds": 60,
+      "location": "LOC-CI-01",
+      "note": "Leave Kevin at exterior apron with willing caretaker; establish communication"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "travel",
+      "ref": "world/travel.json",
+      "start": 967,
+      "end": 977,
+      "durationSeconds": 600,
+      "location": "LOC-CI-01",
+      "note": "Hub local edge; actual passage contested, optional ENC-17 may require detour",
+      "from": "LOC-CI-01",
+      "to": "LOC-CI-05",
+      "path": [
+        "LOC-CI-01",
+        "LOC-CI-05"
+      ],
+      "graphMinutes": 10,
+      "extraMinutes": 0,
+      "flags": [
+        "citadel-open"
+      ]
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "inspect",
+      "ref": "Phase6A",
+      "start": 977,
+      "end": 982,
+      "durationSeconds": 300,
+      "location": "LOC-CI-05",
+      "note": "Inspect actual console, verify safe controls"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "shutdown",
+      "ref": "I-12",
+      "start": 982,
+      "end": 983,
+      "durationSeconds": 60,
+      "location": "LOC-CI-05",
+      "note": "Emergency disconnect, two Utilize actions outside initiative"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "setup",
+      "ref": "Phase6A:kevin",
+      "start": 983,
+      "end": 988,
+      "durationSeconds": 300,
+      "location": "LOC-CI-05",
+      "note": "Actual outlet setup"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "transfer",
+      "ref": "I-13",
+      "start": 988,
+      "end": 1004.6,
+      "durationSeconds": 996,
+      "location": "LOC-CI-05",
+      "note": "Continuous measured transfer; only when durable zero balance"
+    },
+    {
+      "group": "A",
+      "actors": [
+        "PC1",
+        "PC2",
+        "PC3",
+        "PC4"
+      ],
+      "kind": "release",
+      "ref": "TL-02",
+      "start": 1004.6,
+      "end": 1005.6,
+      "durationSeconds": 60,
+      "location": "LOC-CI-05",
+      "note": "Tock warning, consent, actual release"
+    }
+  ],
+  "risks": [
+    "Contested CI-05 access and hostile intervention not simulated. If sentinel blocks route, add actual detour or resolve encounter, recompute.",
+    "Recruitment, voluntary following, Margaret's actual participation and safe Gargantuan route must be established. Public walking times are estimates for escort; not proof of size clearance. Never teleport Kevin."
+  ],
+  "assumptions": [
+    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release."
+  ],
+  "status": "conditional schedule and energy calculation; not full world simulation",
+  "energy": {
+    "inputs": {
+      "stop": 983,
+      "setup": 988,
+      "sink": "kevin",
+      "deadline": 1080
+    },
+    "result": {
+      "victory": true,
+      "at": 60336,
+      "stored": 0,
+      "drawn": 8260,
+      "used": {
+        "kevin": 8260
+      },
+      "overload": false
+    }
+  },
+  "endpoint": "16:45:36"
+}

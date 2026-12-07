@@ -1,0 +1,248 @@
+{
+  "status": "executed conditional graph, clue-window and integer ledger calculations; no full event/actor simulation or tabletop",
+  "errors": [],
+  "routes": [
+    {
+      "id": "ROUTE-01",
+      "inputs": {
+        "stop": 981,
+        "setup": 991,
+        "sink": "contain",
+        "deadline": 1080
+      },
+      "result": {
+        "victory": true,
+        "at": 60756,
+        "stored": 0,
+        "drawn": 8220,
+        "used": {
+          "contain": 8220
+        },
+        "overload": false
+      },
+      "endpoint": "16:52:36"
+    },
+    {
+      "id": "ROUTE-02",
+      "inputs": {
+        "stop": 981,
+        "setup": 991,
+        "sink": "return",
+        "deadline": 1080
+      },
+      "result": {
+        "victory": true,
+        "at": 61164,
+        "stored": 0,
+        "drawn": 8220,
+        "used": {
+          "return": 8220
+        },
+        "overload": false
+      },
+      "endpoint": "16:59:24"
+    },
+    {
+      "id": "ROUTE-03",
+      "inputs": {
+        "stop": 983,
+        "setup": 988,
+        "sink": "kevin",
+        "deadline": 1080
+      },
+      "result": {
+        "victory": true,
+        "at": 60336,
+        "stored": 0,
+        "drawn": 8260,
+        "used": {
+          "kevin": 8260
+        },
+        "overload": false
+      },
+      "endpoint": "16:45:36"
+    },
+    {
+      "id": "ROUTE-04",
+      "inputs": {
+        "stop": 1001,
+        "setup": 1011,
+        "sink": "return",
+        "deadline": 1080
+      },
+      "result": {
+        "victory": true,
+        "at": 62448,
+        "stored": 0,
+        "drawn": 8620,
+        "used": {
+          "return": 8620
+        },
+        "overload": false
+      },
+      "endpoint": "17:20:48"
+    },
+    {
+      "id": "ROUTE-05",
+      "inputs": {
+        "stop": 1026,
+        "setup": 1036,
+        "sink": "contain",
+        "deadline": 1080
+      },
+      "result": {
+        "victory": true,
+        "at": 63606,
+        "stored": 0,
+        "drawn": 9240,
+        "used": {
+          "contain": 9240
+        },
+        "overload": false
+      },
+      "endpoint": "17:40:06"
+    },
+    {
+      "id": "ROUTE-06",
+      "inputs": {
+        "stop": 986,
+        "setup": 1016,
+        "sink": "return",
+        "deadline": 1080
+      },
+      "result": {
+        "victory": true,
+        "at": 62688,
+        "stored": 0,
+        "drawn": 8320,
+        "used": {
+          "return": 8320
+        },
+        "overload": false
+      },
+      "endpoint": "17:24:48"
+    },
+    {
+      "id": "ROUTE-07",
+      "inputs": {
+        "stop": 981,
+        "setup": 991,
+        "sink": "disperse",
+        "deadline": 1080
+      },
+      "result": {
+        "victory": true,
+        "at": 61986,
+        "stored": 0,
+        "drawn": 8220,
+        "used": {
+          "disperse": 8220
+        },
+        "overload": false
+      },
+      "endpoint": "17:13:06"
+    },
+    {
+      "id": "ROUTE-08",
+      "inputs": {
+        "stop": 1050,
+        "setup": 1060,
+        "sink": "return",
+        "deadline": 1110
+      },
+      "result": {
+        "victory": true,
+        "at": 65700,
+        "stored": 0,
+        "drawn": 10200,
+        "used": {
+          "return": 10200
+        },
+        "overload": true
+      },
+      "endpoint": "18:15:00"
+    }
+  ],
+  "sensitivity": [
+    {
+      "name": "baseline ten-minute detour",
+      "inputs": {
+        "stop": 991,
+        "setup": 1001,
+        "sink": "contain"
+      },
+      "result": {
+        "victory": true,
+        "at": 61386,
+        "stored": 0,
+        "drawn": 8420,
+        "used": {
+          "contain": 8420
+        },
+        "overload": false
+      }
+    },
+    {
+      "name": "late route without extension",
+      "inputs": {
+        "stop": 1050,
+        "setup": 1060,
+        "sink": "return"
+      },
+      "result": {
+        "victory": false,
+        "reason": "deadline",
+        "at": 64800,
+        "stored": 4200,
+        "drawn": 10200,
+        "used": {
+          "return": 6000
+        },
+        "overload": true
+      }
+    },
+    {
+      "name": "late route with insufficient cold storage",
+      "inputs": {
+        "stop": 1050,
+        "setup": 1060,
+        "sink": "contain",
+        "deadline": 1110
+      },
+      "result": {
+        "victory": false,
+        "reason": "deadline",
+        "at": 66600,
+        "stored": 200,
+        "drawn": 10200,
+        "used": {
+          "contain": 10000
+        },
+        "overload": true
+      }
+    },
+    {
+      "name": "no intervention extended",
+      "inputs": {
+        "stop": -1,
+        "setup": -1,
+        "sink": "return",
+        "deadline": 1110
+      },
+      "result": {
+        "victory": false,
+        "reason": "hard capacity",
+        "at": 66456,
+        "stored": 12504,
+        "drawn": 12504,
+        "used": {},
+        "overload": true
+      }
+    }
+  ],
+  "limitations": [
+    "NPC availability manually reasoned, not dynamically validated",
+    "contested access, combat, consent, custody and resource costs not simulated",
+    "shortest paths use abstract local travel"
+  ]
+}
