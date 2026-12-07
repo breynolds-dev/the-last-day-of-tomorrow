@@ -225,3 +225,6 @@ DM reference lookup, directory generator and quick-reference guide are project-s
 
 ## 13. Phase 7B.1 additions
 Runtime clock, event notice queue, energy integration and reset code are project-specific implementations of established campaign rules. No external narrative source or copied code identified. No new gameplay mechanics intended.
+
+## 14. Phase 7B.2 additions
+World transaction, save validation and local CLI code are project-specific implementations of existing campaign mechanics. No newly identified external source or copied code; Node standard library APIs used. No creative content added.

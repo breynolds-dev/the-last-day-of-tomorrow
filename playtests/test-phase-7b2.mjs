@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {registry,initializeWorld,applyWorldTransaction} from '../dm/runtime/world.mjs';
+import {createRuntime,voluntaryReset,reset} from '../dm/runtime/state.mjs';
+import {encodeSave,decodeSave} from '../dm/runtime/persistence.mjs';
+const read=p=>JSON.parse(readFileSync(new URL('../'+p,import.meta.url),'utf8'));
+const ctx={config:read('finale/energy-config.json'),events:read('timeline/events.json'),allowedFlags:read('world/travel.json').flags};
+const reg=registry({placements:read('artifacts/placements.json'),npcs:read('npcs/schedules.json'),locations:read('world/locations.json'),facts:read('knowledge/facts.json')});
+const baseline=initializeWorld([1,2,3].map(n=>({id:'PC'+n,hp:50,maxHp:50,dead:false,resources:{slot3:{current:2,max:2}}})),reg);
+const s=createRuntime({...ctx,baseline});
+const tx=operations=>applyWorldTransaction(s,{dmApproved:true,evidence:'fixture',expectedRevision:s.revision,operations},reg);
+const before=JSON.stringify(s);assert.throws(()=>tx([{type:'pc-health',id:'PC1',hp:1,dead:false},{type:'resource',id:'PC1',key:'slot3',delta:-3}]));assert.equal(JSON.stringify(s),before);
+tx([{type:'fact',id:'K01'},{type:'item-verify',id:'ART-01',status:'held',holder:'PC1',charges:1,maxCharges:1}]);
+const raw=encodeSave(s,ctx,reg);const loaded=decodeSave(raw,ctx,reg);assert.deepEqual(loaded,s);assert.ok(Object.isFrozen(loaded.baseline.pcs));
+const tampered=JSON.parse(raw);tampered.state.world.pcs[0].hp=0;assert.throws(()=>decodeSave(JSON.stringify(tampered),ctx,reg));
+voluntaryReset(loaded,baseline.pcs.map(p=>p.id));reset(loaded,ctx);assert.equal(loaded.world.items['ART-01'].status,'unverified');assert.ok(loaded.persistent.facts.includes('K01'));console.log('World transaction, save integrity and reset regressions passed');

@@ -83,3 +83,6 @@ Read-only Node CLI and quick reference implemented; local index/directory genera
 
 ## Phase 7B.1 — runtime foundation
 Shared clock, guarded event notices, simultaneous task completion, integer energy ledger, explicit DM-approved controls, reset and victory lifecycle. 12 development fixture checks executed; standalone runner and full world simulation pending. Next 7B.2 actual custody/NPC/resource operations and durable save validation before 7C.
+
+## Phase 7B.2 — world state and persistence
+Transactional world edits, canonical NPC/item records, named PC resource pools, effect markers, frozen baseline, integrity-checked saves and local CLI. Nine pure JS fixture tests executed; standalone Node integration/persistence tests pending. No autonomous NPC schedule or combat simulation. Next Phase7C checkpoint management.
