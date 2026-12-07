@@ -1,0 +1,151 @@
+[
+  {
+    "id": "R01",
+    "title": "The day can repeat",
+    "facts": [
+      "K01",
+      "K15",
+      "K27"
+    ],
+    "candidateScenes": [
+      "CL-01",
+      "CL-02",
+      "CL-15",
+      "CL-16",
+      "CL-83"
+    ],
+    "delivery": "Let actual first reset establish repetition; earlier clock evidence may foreshadow. Explain retained memories and boundary when discovered. No deliberate compulsory death.",
+    "prompt": "What repeated exactly? Which thing did not carry over?",
+    "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
+  },
+  {
+    "id": "R02",
+    "title": "Rules are exploitable, not arbitrary",
+    "facts": [
+      "K02",
+      "K03",
+      "K04",
+      "K07",
+      "K18",
+      "K28"
+    ],
+    "candidateScenes": [
+      "CL-04",
+      "CL-07",
+      "CL-09",
+      "CL-11",
+      "CL-36",
+      "CL-51",
+      "CL-53"
+    ],
+    "delivery": "Show actual rule or causal incident; distinguish protection from invulnerability. Give actual telegraphs and permit alternate route. No hidden immunity after clever success.",
+    "prompt": "What condition makes that protection apply?",
+    "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
+  },
+  {
+    "id": "R03",
+    "title": "The city can change",
+    "facts": [
+      "K05",
+      "K06",
+      "K17",
+      "K19",
+      "K20",
+      "K23",
+      "K24"
+    ],
+    "candidateScenes": [
+      "CL-12",
+      "CL-13",
+      "CL-33",
+      "CL-37",
+      "CL-40",
+      "CL-43",
+      "CL-44",
+      "CL-45"
+    ],
+    "delivery": "Show actual prevented incident or altered NPC movement. Preserve independent consequences. Do not make every side quest secretly part of plot.",
+    "prompt": "What did you change, and what still happens?",
+    "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
+  },
+  {
+    "id": "R04",
+    "title": "Divine institutions are failing",
+    "facts": [
+      "K08",
+      "K14",
+      "K21",
+      "K22"
+    ],
+    "candidateScenes": [
+      "CL-17",
+      "CL-19",
+      "CL-18",
+      "CL-30",
+      "CL-39",
+      "CL-84"
+    ],
+    "delivery": "Explain valid scope, accepted titles, visitor versus restricted access. Ordinary bureaucratic tricks do not authenticate divine commands.",
+    "prompt": "Whose authority actually applies here?",
+    "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
+  },
+  {
+    "id": "R05",
+    "title": "Malachar and the original network",
+    "facts": [
+      "K09",
+      "K10",
+      "K11"
+    ],
+    "candidateScenes": [
+      "CL-21",
+      "CL-22",
+      "CL-23",
+      "CL-25",
+      "CL-28",
+      "CL-92"
+    ],
+    "delivery": "Name Malachar when evidence acquired; establish his ambition and mistaken premise without implying all unrelated disasters are his work.",
+    "prompt": "What was the device designed to do?",
+    "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
+  },
+  {
+    "id": "R06",
+    "title": "Death is not a shutdown",
+    "facts": [
+      "K12",
+      "K13",
+      "K16",
+      "K25",
+      "K26"
+    ],
+    "candidateScenes": [
+      "CL-25",
+      "CL-26",
+      "CL-28",
+      "CL-31",
+      "CL-48",
+      "CL-49",
+      "CL-92",
+      "CL-99"
+    ],
+    "delivery": "Actual ledger/diagram shows remaining energy, outlet capacity and release. Give facts without mandatory roll. No forced false victory.",
+    "prompt": "What remains to be done if he dies now?",
+    "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
+  },
+  {
+    "id": "R07",
+    "title": "Tomorrow is permanent",
+    "facts": [
+      "K27"
+    ],
+    "candidateScenes": [
+      "CL-02",
+      "CL-03",
+      "CL-28"
+    ],
+    "delivery": "Before actual release give Tock warning; list actual casualties, unresolved obligations and spent resources, never require perfect outcome.",
+    "prompt": "Is this the timeline you want to keep?",
+    "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
+  }
+]

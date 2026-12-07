@@ -213,3 +213,6 @@ Divine energy units (DEU), numeric accumulation/capacity/transfer rates, source 
 
 ## 9. Phase 6B additions
 END-01–08 ending modules, original distribution charter suspension procedure, selection rules and epilogue dialogue are campaign-specific developments of existing Everwick premise, DEU mechanics and prior thematic inspirations. No new external narrative source, published puzzle adaptation or artwork identified. Existing SRD creature and spell references retain prior attribution. See [ending registry](finale/endings/README.md) and [authority](finale/authority.md). Retrospective classification, not originality clearance.
+
+## 10. Phase 6C additions
+SES-01–06, revelation organization, opening/reset dialogue, Tock voice guidance and player introduction are newly drafted for this campaign, elaborating the existing festival/loop premise. Repeated morning motifs and escalating catastrophe retain documented broad time-loop inspirations (section 1); no new external narrative source, direct published scene adaptation, third-party art or dialogue identified. Session titles derive from existing design outline; no claim of unique phrases. See [campaign guide](campaign/README.md). Retrospective provenance, not originality clearance.

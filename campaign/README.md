@@ -1,0 +1,21 @@
+# The Last Day of Tomorrow — DM campaign guide
+For 3–6 level11 heroes (recommended4), six sessions suggested, expandable to eight. This guide is an orchestration layer over existing world, clue, encounter, artifact and finale canon, not replacement rules. No mandatory session/loop count, required puzzle order or required boss kill.
+
+## Before the first session
+- Agree on tone: absurd fantasy, escalating existential horror, repeated deaths, animal danger, and player control. Offer fade-to-black/skip options for repeated death, ask about boundaries, allow breaks. Never equate fictional reset with consent to distressing scenes.
+- Build 2024 PCs at level11; record immutable 06:00 snapshot under TL-01. Select conventional encounter variants before the first loop. Agree how to track shared time, split groups, normal rests, actual inventory and known facts. Explain time-loop mechanics as discovered (player-facing premise may disclose repetition if group prefers).
+- Give [festival program](../player-handouts/festival-program.md) and [opening brief](../player-handouts/campaign-intro.md), not DM clue matrices or ending files.
+- Prepare [opening/reset script](opening-and-resets.md), [revelation guide](revelations.md), [table procedure](running-the-campaign.md). Keep [timeline](../timeline/master.md), [travel](../world/travel.json), [knowledge](../knowledge/README.md), [encounters](../encounters/README.md) available.
+
+## Session structure
+- [SES-01 A Wonderful Day to Die](sessions/ses-01.md) — Establish the city and characters' ordinary relationships; let the first catastrophe emerge from actual events.
+- [SES-02 The Unluckiest Heroes Alive](sessions/ses-02.md) — Reward controlled experiments, observation and ordinary heroics.
+- [SES-03 Everything Is Probably Fine](sessions/ses-03.md) — Show that changing the morning genuinely changes later outcomes.
+- [SES-04 The Gods Must Be Incompetent](sessions/ses-04.md) — Transition from comic institutional problems to a real divine emergency.
+- [SES-05 How Not to Kill a God](sessions/ses-05.md) — Make the Citadel understandable as a physical system, not a mandatory boss fight.
+- [SES-06 The Perfectly Normal Apocalypse](sessions/ses-06.md) — Let the party choose which final timeline they want to preserve.
+
+Sessions7–8 are optional extension space: one investigation/reconciliation loop and one finale attempt, or whatever the group actually needs. Never make players spend an extra loop solely to reach a target session count. If victorious earlier, end or play voluntary epilogue. If not victorious after eight, agree whether to continue or close with an unresolved ending; no fabricated success.
+
+## Finale
+Use [energy rules](../finale/energy-mechanics.md), [authority](../finale/authority.md) and [ending modules](../finale/endings/README.md). Phase6D will validate example full-day routes, not constrain creative alternatives. No source/energy arithmetic changed by this guide.

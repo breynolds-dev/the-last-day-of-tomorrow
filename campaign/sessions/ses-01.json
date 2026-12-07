@@ -1,0 +1,41 @@
+{
+  "id": "SES-01",
+  "title": "A Wonderful Day to Die",
+  "goal": "Establish the city and characters' ordinary relationships; let the first catastrophe emerge from actual events.",
+  "opening": "Open at guest rooms 06:00. Offer breakfast, festival program, public routes and a choice of early activities. Show at most two nearby comic details before asking what each hero wants. Offer ceremony at09:00 only if actually reached.",
+  "beats": "FEST-13 carnival, FEST-15 ceremony, ENC-09 or ENC-12 for ordinary competence; CL-01, CL-07, CL-58 or CL-54 as relevant. At10:00 embassy anomaly, noon shadow, 13:00 gold tears and sunset only if actual witnesses or visible effects.",
+  "finish": "First actual reset (deadline, death, voluntary choice if already known, or destruction); Tock gives core reset explanation. If the party solves catastrophe in first loop, run release and ending instead. No scripted TPK.",
+  "debrief": "What repeated? What did each PC do? Which NPC or routine mattered? What is the next concrete experiment?",
+  "facts": [
+    "K01",
+    "K27"
+  ],
+  "events": [
+    "EVT-01",
+    "EVT-05",
+    "EVT-06",
+    "EVT-08",
+    "EVT-09",
+    "EVT-14",
+    "EVT-15"
+  ],
+  "scenes": [
+    "CL-01",
+    "CL-07",
+    "CL-58",
+    "CL-54"
+  ],
+  "encounters": [
+    "ENC-09",
+    "ENC-12"
+  ],
+  "suggestedRealMinutes": {
+    "recap": 10,
+    "planning": 15,
+    "play": 130,
+    "debrief": 15,
+    "break": 10
+  },
+  "mandatory": false,
+  "status": "DM pacing suggestion; no session gate"
+}

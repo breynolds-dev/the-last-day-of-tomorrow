@@ -1,0 +1,12 @@
+{
+  "status": "executed static reference checks only; narrative acceptance cases not tabletop executed",
+  "errors": [],
+  "sessions": 6,
+  "revelations": 7,
+  "manualCases": 15,
+  "checks": [
+    "session fact/event/scene IDs",
+    "encounter ID range",
+    "revelation fact/scene IDs"
+  ]
+}

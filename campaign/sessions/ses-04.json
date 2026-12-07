@@ -1,0 +1,48 @@
+{
+  "id": "SES-04",
+  "title": "The Gods Must Be Incompetent",
+  "goal": "Transition from comic institutional problems to a real divine emergency.",
+  "opening": "Use actual known evidence to name open questions; no unsolicited exposition of unknown solutions. If title accepted, actual Executioner pursuit begins noon and stage arrival12:25.",
+  "beats": "Public manuscript, dossier and charter establish Malachar and original network; shrine voices and gold tears corroborate; archive visitor/loans optional. Show individual title immunity/resignation if desired. At15:00 gods manifest where actually scheduled.",
+  "finish": "Understanding divine depletion earns second gift milestone only if actually established. Confirm that stopping a god is not the same as stopping machinery if evidence obtained. Early finale attempts welcome.",
+  "debrief": "Who is stealing energy? Why does authority matter? What is the distinction between source and storage?",
+  "facts": [
+    "K07",
+    "K08",
+    "K09",
+    "K11",
+    "K14",
+    "K21",
+    "K22"
+  ],
+  "events": [
+    "EVT-06",
+    "EVT-08",
+    "EVT-09",
+    "EVT-10",
+    "EVT-11",
+    "EVT-58"
+  ],
+  "scenes": [
+    "CL-17",
+    "CL-19",
+    "CL-21",
+    "CL-22",
+    "CL-23",
+    "CL-28",
+    "CL-30"
+  ],
+  "encounters": [
+    "ENC-06",
+    "ENC-07"
+  ],
+  "suggestedRealMinutes": {
+    "recap": 10,
+    "planning": 15,
+    "play": 130,
+    "debrief": 15,
+    "break": 10
+  },
+  "mandatory": false,
+  "status": "DM pacing suggestion; no session gate"
+}

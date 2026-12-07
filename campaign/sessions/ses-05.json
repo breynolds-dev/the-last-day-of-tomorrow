@@ -1,0 +1,48 @@
+{
+  "id": "SES-05",
+  "title": "How Not to Kill a God",
+  "goal": "Make the Citadel understandable as a physical system, not a mandatory boss fight.",
+  "opening": "Ask players whether they want reconnaissance, diplomacy, sabotage or direct resolution. Gateway opens16:00; no extra access gate based on session number.",
+  "beats": "Use actual Citadel access; ENC-17 optional security, ENC-08 four anchors, console diagram. Offer actual shutdown and outlets. If operator dies, show continued gauge only if actual stored balance/source warrant it. No forced failed attempt.",
+  "finish": "Understanding actual victory condition earns third gift milestone when established. If actual release succeeds, run ending now; otherwise record exact missing condition and possible next run.",
+  "debrief": "What are source state, stored balance, durable outlet, release condition? Which actual obstruction remains?",
+  "facts": [
+    "K10",
+    "K12",
+    "K13",
+    "K16",
+    "K25",
+    "K26",
+    "K28"
+  ],
+  "events": [
+    "EVT-12",
+    "EVT-60",
+    "EVT-61",
+    "EVT-62",
+    "EVT-13",
+    "EVT-63"
+  ],
+  "scenes": [
+    "CL-25",
+    "CL-28",
+    "CL-31",
+    "CL-53",
+    "CL-92",
+    "CL-99"
+  ],
+  "encounters": [
+    "ENC-08",
+    "ENC-17",
+    "ENC-18"
+  ],
+  "suggestedRealMinutes": {
+    "recap": 10,
+    "planning": 15,
+    "play": 130,
+    "debrief": 15,
+    "break": 10
+  },
+  "mandatory": false,
+  "status": "DM pacing suggestion; no session gate"
+}
