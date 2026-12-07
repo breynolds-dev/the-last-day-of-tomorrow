@@ -1,0 +1,73 @@
+{
+  "id": "FL-15",
+  "name": "Broken Clockmaker",
+  "truth": "Clocks measure dimensions",
+  "sceneIds": [
+    "CL-02",
+    "CL-50"
+  ],
+  "knowledge": [
+    "K15",
+    "K27",
+    "O22"
+  ],
+  "sequence": "Compare instruments and safeguards.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "Three clocks disagree about the hour, yet all agree that something terrible happens at sunset.",
+  "hookLocation": "LOC-OL-03",
+  "actor": "NPC-clockmaker",
+  "dialogue": "Orla: 'The clocks aren't broken. The universe is being very unprofessional.'",
+  "truthEvidence": "Instruments measure different dimensions; safeguard notes distinguish reset from final-state permanence.",
+  "beats": [
+    {
+      "id": "CL-02",
+      "location": "LOC-OL-03",
+      "window": {
+        "start": "10:15",
+        "end": "18:00"
+      },
+      "minutes": 15,
+      "evidence": "Compare repeated 18:00 readings and restored dawn; shelf hourglass candidate.",
+      "grants": [
+        "K01",
+        "K15",
+        "O22"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-50",
+      "location": "LOC-OL-03",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Both objectives and final-state permanence specified; hourglass candidate.",
+      "grants": [
+        "K27",
+        "K26",
+        "O22"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Read notes at any time, compare instruments after10:15, ask about the extension hourglass using ART-22 acquisition terms.",
+  "failure": "Smashing instruments doesn't stop time. Other boundary sources CL-15/16/83 remain; no mandatory proof by death.",
+  "reward": "K15/K27/O22; extension item only through real loan/purchase.",
+  "replay": "Clock readings repeat; extension must be activated each loop before deadline.",
+  "encounters": [],
+  "items": [
+    "ART-22"
+  ],
+  "baseInvestigationMinutes": 25,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

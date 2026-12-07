@@ -1,0 +1,77 @@
+{
+  "id": "FL-09",
+  "name": "Golden Chicken Cult",
+  "truth": "Disgraced wizards lost duel",
+  "sceneIds": [
+    "CL-18",
+    "CL-63"
+  ],
+  "knowledge": [
+    "O56",
+    "K14",
+    "O10"
+  ],
+  "sequence": "Read certificate, congratulate chicken, request invitation.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A group of robed wizards kneels before a chicken wearing a tiny wizard's hat.",
+  "hookLocation": "LOC-MK-04",
+  "actor": "NPC-wizard",
+  "dialogue": "Disgraced wizard: 'He beat us fairly. That is the humiliating part.'",
+  "truthEvidence": "A genuine duel certificate establishes a lawful appointment; the gathering is wounded professional pride.",
+  "beats": [
+    {
+      "id": "CL-18",
+      "location": "LOC-MK-04",
+      "window": {
+        "start": "07:45",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Exhibition certificate proves chicken won duel and legal appointment confers authority.",
+      "grants": [
+        "K07",
+        "K14",
+        "O56"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-63",
+      "location": "LOC-OL-05",
+      "window": {
+        "start": "10:30",
+        "end": "18:00"
+      },
+      "minutes": 15,
+      "evidence": "Ordinary invitation by congratulating chicken; passage, hat and appointment contract.",
+      "grants": [
+        "O10",
+        "O33",
+        "O56",
+        "K14"
+      ],
+      "requiresFlags": [],
+      "special": "invitation",
+      "access": "Ordinary invitation by congratulating chicken; no contest victory required."
+    }
+  ],
+  "action": "Inspect certificate after07:45, congratulate Cluckington, then request ordinary invitation at the cellar. At actual meeting observe the contract. If seeking archive credentials follow ENC-07 C4.",
+  "failure": "Mocking the wizards may close invitation until apology; public certificate remains. ENC-13 is separate and need not be fought to get invitation.",
+  "reward": "Divine appointment principle, passage and hat lead; no automatic deity tag.",
+  "replay": "Reacquire invitation and actual signed certificate when needed; route knowledge persists.",
+  "encounters": [
+    "ENC-07",
+    "ENC-13"
+  ],
+  "items": [
+    "ART-28"
+  ],
+  "baseInvestigationMinutes": 25,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

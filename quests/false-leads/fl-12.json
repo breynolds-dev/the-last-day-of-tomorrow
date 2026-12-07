@@ -1,0 +1,70 @@
+{
+  "id": "FL-12",
+  "name": "Cursed Portrait",
+  "truth": "Conditional prophetic pigment",
+  "sceneIds": [
+    "CL-26",
+    "CL-03"
+  ],
+  "knowledge": [
+    "K12",
+    "O55"
+  ],
+  "sequence": "Compare hypothetical plates and later image.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A painting depicts the heroes standing triumphantly over a dead god. In the next panel the city no longer exists.",
+  "hookLocation": "LOC-OL-04",
+  "actor": "NPC-painter",
+  "dialogue": "Ivo: 'I paint possibilities, not promises. Please stop asking for lottery numbers.'",
+  "truthEvidence": "Conditional plates distinguish operator death from stored energy; later dawn layer shows failed-day restoration.",
+  "beats": [
+    {
+      "id": "CL-26",
+      "location": "LOC-OL-04",
+      "window": {
+        "start": "10:10",
+        "end": "18:00"
+      },
+      "minutes": 15,
+      "evidence": "Compare artist's two hypothetical plates: dead operator and full vessel still cause collapse.",
+      "grants": [
+        "K12",
+        "K26",
+        "O55"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-03",
+      "location": "LOC-OL-04",
+      "window": {
+        "start": "13:15",
+        "end": "18:00"
+      },
+      "minutes": 15,
+      "evidence": "Ruined skyline followed by restored dawn; stable ending preserves surviving world.",
+      "grants": [
+        "K01",
+        "K27",
+        "O55"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Compare the operator-death plates at10:10; ask Ivo to label assumptions (5 min optional). Return after13:15 for cycle layers if desired.",
+  "failure": "If players destroy painting, other records remain. Do not present every imagined image as fixed future or reveal undiscovered endings.",
+  "reward": "K12/K26/O55 from actual plates, K01/K27 from later layers; no certainty of any proposed tactic.",
+  "replay": "Retain demonstrated facts; later portrait only reflects actual baseline/changed conditions as established.",
+  "encounters": [],
+  "items": [],
+  "baseInvestigationMinutes": 30,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

@@ -16,3 +16,5 @@ Additional item canon: artifacts/additional/art-XX.json and matching Markdown, c
 Standard item canon: artifacts/standard/item-XX.json and matching Markdown, ITEM-32–36 resolve original PLACE aliases. Use official SRD pages and preserve normal charge mechanics; explicitly label campaign overrides. Do not treat all standard items as once-per-loop artifacts.
 
 Conventional encounter canon: encounters/conventional/enc-XX.json and Markdown (ENC-09–18), fixed roster variant selected before first loop. Use pinned SRD references and official rules, no hidden reinforcement or mandatory combat. Track actual event and encounter state; maintain independent clue paths. Budget XP is not repeatable advancement.
+
+Quest canon: quests/false-leads/fl-XX.json and matching Markdown; index is compact. Follow actual Phase3 scene and Phase4 encounter/item records rather than granting rewards by quest completion. No duplicate costs, invented evidence or actor teleport. Preserve original FL IDs.

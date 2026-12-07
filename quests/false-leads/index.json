@@ -12,8 +12,18 @@
       "O29"
     ],
     "sequence": "Compare dispatch log and sock demo; negotiate workshop tour.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-TR-02",
+    "baseInvestigationMinutes": 25,
+    "encounters": [
+      "ENC-09"
+    ],
+    "items": [
+      "ART-15",
+      "ITEM-35"
+    ],
+    "file": "fl-01.json"
   },
   {
     "id": "FL-02",
@@ -28,8 +38,15 @@
       "K19"
     ],
     "sequence": "Observe noises, consult dentist, show service card.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-CR-01",
+    "baseInvestigationMinutes": 20,
+    "encounters": [
+      "ENC-04"
+    ],
+    "items": [],
+    "file": "fl-02.json"
   },
   {
     "id": "FL-03",
@@ -45,8 +62,13 @@
       "K12"
     ],
     "sequence": "Date manuscript and separate author from salesman.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-OL-07",
+    "baseInvestigationMinutes": 25,
+    "encounters": [],
+    "items": [],
+    "file": "fl-03.json"
   },
   {
     "id": "FL-04",
@@ -61,8 +83,15 @@
       "K13"
     ],
     "sequence": "Compare menus and watch absorption test.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-MK-05",
+    "baseInvestigationMinutes": 20,
+    "encounters": [
+      "ENC-10"
+    ],
+    "items": [],
+    "file": "fl-04.json"
   },
   {
     "id": "FL-05",
@@ -77,8 +106,18 @@
       "K09"
     ],
     "sequence": "Ask reception about missing servant, inspect appointment and public dossier.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-TE-07",
+    "baseInvestigationMinutes": 25,
+    "encounters": [
+      "ENC-14",
+      "ENC-06"
+    ],
+    "items": [
+      "ITEM-36"
+    ],
+    "file": "fl-05.json"
   },
   {
     "id": "FL-06",
@@ -95,8 +134,17 @@
       "O08"
     ],
     "sequence": "Inspect tiles, test tied object, read landing map.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-TR-06",
+    "baseInvestigationMinutes": 30,
+    "encounters": [
+      "ENC-07"
+    ],
+    "items": [
+      "ART-27"
+    ],
+    "file": "fl-06.json"
   },
   {
     "id": "FL-07",
@@ -112,8 +160,18 @@
       "O51"
     ],
     "sequence": "Compare challenge policy, invoices, contract.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-AC-07",
+    "baseInvestigationMinutes": 40,
+    "encounters": [
+      "ENC-05",
+      "ENC-15"
+    ],
+    "items": [
+      "ITEM-33"
+    ],
+    "file": "fl-07.json"
   },
   {
     "id": "FL-08",
@@ -128,8 +186,19 @@
       "K24"
     ],
     "sequence": "Return stray shoe; fey points to relic receipt.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-TR-04",
+    "baseInvestigationMinutes": 20,
+    "encounters": [
+      "ENC-02"
+    ],
+    "items": [
+      "ART-31",
+      "ART-25",
+      "ART-01"
+    ],
+    "file": "fl-08.json"
   },
   {
     "id": "FL-09",
@@ -145,8 +214,18 @@
       "O10"
     ],
     "sequence": "Read certificate, congratulate chicken, request invitation.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-MK-04",
+    "baseInvestigationMinutes": 25,
+    "encounters": [
+      "ENC-07",
+      "ENC-13"
+    ],
+    "items": [
+      "ART-28"
+    ],
+    "file": "fl-09.json"
   },
   {
     "id": "FL-10",
@@ -162,8 +241,18 @@
       "O23"
     ],
     "sequence": "Compare records and public blessing.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-MK-06",
+    "baseInvestigationMinutes": 25,
+    "encounters": [
+      "ENC-02"
+    ],
+    "items": [
+      "ART-23",
+      "ART-01"
+    ],
+    "file": "fl-10.json"
   },
   {
     "id": "FL-11",
@@ -179,8 +268,18 @@
       "O35"
     ],
     "sequence": "Compare ledgers and correction form; leverage mechanics Phase 4.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-CR-04",
+    "baseInvestigationMinutes": 30,
+    "encounters": [
+      "ENC-04"
+    ],
+    "items": [
+      "ART-02",
+      "ART-21"
+    ],
+    "file": "fl-11.json"
   },
   {
     "id": "FL-12",
@@ -195,8 +294,13 @@
       "O55"
     ],
     "sequence": "Compare hypothetical plates and later image.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-OL-04",
+    "baseInvestigationMinutes": 30,
+    "encounters": [],
+    "items": [],
+    "file": "fl-12.json"
   },
   {
     "id": "FL-13",
@@ -211,8 +315,16 @@
       "K14"
     ],
     "sequence": "Read minutes and authority charter.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-CR-04",
+    "baseInvestigationMinutes": 25,
+    "encounters": [
+      "ENC-06",
+      "ENC-07"
+    ],
+    "items": [],
+    "file": "fl-13.json"
   },
   {
     "id": "FL-14",
@@ -227,8 +339,19 @@
       "O32"
     ],
     "sequence": "Read schedule, inspect utensils, negotiate for prize.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-MK-05",
+    "baseInvestigationMinutes": 15,
+    "encounters": [
+      "ENC-02"
+    ],
+    "items": [
+      "ART-10",
+      "ART-29",
+      "ITEM-34"
+    ],
+    "file": "fl-14.json"
   },
   {
     "id": "FL-15",
@@ -244,8 +367,15 @@
       "O22"
     ],
     "sequence": "Compare instruments and safeguards.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-OL-03",
+    "baseInvestigationMinutes": 25,
+    "encounters": [],
+    "items": [
+      "ART-22"
+    ],
+    "file": "fl-15.json"
   },
   {
     "id": "FL-16",
@@ -261,24 +391,42 @@
       "O38"
     ],
     "sequence": "Review disposal ledger and catalog.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-MK-07",
+    "baseInvestigationMinutes": 20,
+    "encounters": [
+      "ENC-02"
+    ],
+    "items": [
+      "ART-01",
+      "ART-18",
+      "ART-26"
+    ],
+    "file": "fl-16.json"
   },
   {
     "id": "FL-17",
     "name": "Library Murder",
     "truth": "Staged mystery competition",
     "sceneIds": [
-      "CL-69",
-      "CL-43"
+      "CL-43",
+      "CL-69"
     ],
     "knowledge": [
       "O47",
       "O52"
     ],
     "sequence": "Read poster and overdue return procedure.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-AR-01",
+    "baseInvestigationMinutes": 20,
+    "encounters": [
+      "ENC-07"
+    ],
+    "items": [],
+    "file": "fl-17.json"
   },
   {
     "id": "FL-18",
@@ -295,8 +443,17 @@
       "K18"
     ],
     "sequence": "Inspect failure, sketch and prize rules.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-MK-02",
+    "baseInvestigationMinutes": 30,
+    "encounters": [
+      "ENC-02"
+    ],
+    "items": [
+      "ART-01"
+    ],
+    "file": "fl-18.json"
   },
   {
     "id": "FL-19",
@@ -311,8 +468,13 @@
       "K13"
     ],
     "sequence": "Listen to shrine and inspect gold tears.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-TE-05",
+    "baseInvestigationMinutes": 20,
+    "encounters": [],
+    "items": [],
+    "file": "fl-19.json"
   },
   {
     "id": "FL-20",
@@ -329,7 +491,16 @@
       "O04"
     ],
     "sequence": "Read permit, care board and toy receipt.",
-    "status": "optional investigation outline; full quest scenes Phase 5",
-    "mandatory": false
+    "status": "playable quest design; tabletop pending",
+    "mandatory": false,
+    "hookLocation": "LOC-SA-04",
+    "baseInvestigationMinutes": 30,
+    "encounters": [
+      "ENC-03"
+    ],
+    "items": [
+      "ART-05"
+    ],
+    "file": "fl-20.json"
   }
 ]

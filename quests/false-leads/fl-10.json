@@ -1,0 +1,77 @@
+{
+  "id": "FL-10",
+  "name": "Impossible Lottery",
+  "truth": "Larry blessed, not rigged tickets",
+  "sceneIds": [
+    "CL-07",
+    "CL-09"
+  ],
+  "knowledge": [
+    "K03",
+    "K04",
+    "O23"
+  ],
+  "sequence": "Compare records and public blessing.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "Every ticket Larry touches seems to win, including one that was accidentally used as a napkin.",
+  "hookLocation": "LOC-MK-06",
+  "actor": "NPC-bookmaker",
+  "dialogue": "Pip Odds: 'I have checked the tickets. I am now considering checking the laws of nature.'",
+  "truthEvidence": "Signed ledger and blessing docket distinguish real causal luck from ticket fraud.",
+  "beats": [
+    {
+      "id": "CL-07",
+      "location": "LOC-MK-06",
+      "window": {
+        "start": "08:10",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Larry's signatures, blessing anniversary and real collateral accidents.",
+      "grants": [
+        "K03",
+        "K04",
+        "O23"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-09",
+      "location": "LOC-TE-02",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 15,
+      "evidence": "Public blessing docket names Larry, finite causal outcomes, immediate intent, suppression and revocation.",
+      "grants": [
+        "K03",
+        "K04",
+        "K07",
+        "K18"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    }
+  ],
+  "action": "Compare ledger with temple docket. Ask Pip to demonstrate a mundane draw (5 min optional; actual randomness, no forced result). Observe Larry only if present; no need to attack him.",
+  "failure": "Losing a bet is ordinary loss; no essential clue gated by winning. If ledger destroyed, temple and academy sources remain.",
+  "reward": "K03/K04/O23 and normal ART-23 purchase or contest option.",
+  "replay": "No replay of lucky rolls; verified facts remain.",
+  "encounters": [
+    "ENC-02"
+  ],
+  "items": [
+    "ART-23",
+    "ART-01"
+  ],
+  "baseInvestigationMinutes": 25,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

@@ -1,0 +1,97 @@
+{
+  "id": "FL-06",
+  "name": "Haunted Outhouse",
+  "truth": "Planar plumbing malfunction",
+  "sceneIds": [
+    "CL-16",
+    "CL-43",
+    "CL-49"
+  ],
+  "knowledge": [
+    "O05",
+    "O06",
+    "O08"
+  ],
+  "sequence": "Inspect tiles, test tied object, read landing map.",
+  "status": "playable quest design; tabletop pending",
+  "mandatory": false,
+  "hook": "A voice from a public convenience complains that someone has flushed a library book into the wrong dimension.",
+  "hookLocation": "LOC-TR-06",
+  "actor": null,
+  "dialogue": "A muffled archive assistant: 'Please stop returning things through the plumbing.'",
+  "truthEvidence": "A tied object demonstrates a local planar connection, not a haunting.",
+  "beats": [
+    {
+      "id": "CL-16",
+      "location": "LOC-TR-06",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Tied mundane object reaches archive landing and returns; outer branch folds back.",
+      "grants": [
+        "K06",
+        "K15",
+        "O05"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-43",
+      "location": "LOC-TR-06",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "City-side sign gives visitor application and overdue-book route; staff areas restricted.",
+      "grants": [
+        "K22",
+        "O05",
+        "O52"
+      ],
+      "requiresFlags": [],
+      "special": "",
+      "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
+    },
+    {
+      "id": "CL-49",
+      "location": "LOC-AR-05",
+      "window": {
+        "start": "06:00",
+        "end": "18:00"
+      },
+      "minutes": 10,
+      "evidence": "Posted landing map gives bridge timing, stair and exit sign.",
+      "grants": [
+        "K25",
+        "O06",
+        "O08",
+        "O30"
+      ],
+      "requiresFlags": [
+        "outhouse-portal"
+      ],
+      "special": "",
+      "access": "Map visible from portal landing, no staff entry."
+    }
+  ],
+  "action": "Test the portal using CL-16, read the city-side return sign, traverse the actual shortcut to AR-05 and inspect its map. Do not cross staff-only doors without permission.",
+  "failure": "If the portal is blocked, use embassy visitor route; no mandatory crossing, and no teleport outside the boundary.",
+  "reward": "O05/O06/O08 and physical shortcut access; separate visitor permit/loan remains necessary.",
+  "replay": "Known route can be used again when actual portal is available, not an automatic grant of staff status.",
+  "encounters": [
+    "ENC-07"
+  ],
+  "items": [
+    "ART-27"
+  ],
+  "baseInvestigationMinutes": 30,
+  "timing": "Sum of listed clue handling times only; travel, waiting, optional conversation, acquisition, permissions and combat separate. Skip already-known scenes unless actual evidence needed.",
+  "checkPolicy": "Core clue handling follows Phase 3 no-roll policy; optional relevant DC15 check may shorten listed handling by five minutes or add flavor. Use encounter/item checks for actual challenges; no duplicate charge for same action.",
+  "completion": "Record mystery resolved only when actual explanation established. Reward only facts observed and state changes performed. No mandatory quest-completion gate, repeatable XP or extra mastery for rereading.",
+  "reset": "Knowledge persists; physical evidence, permission, NPC state and items reset per TL-01."
+}

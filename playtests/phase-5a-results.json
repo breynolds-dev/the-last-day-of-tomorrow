@@ -1,0 +1,15 @@
+{
+  "status": "static reference and original knowledge coverage checks executed; tabletop and multi-scene route timing pending",
+  "errors": [],
+  "quests": 20,
+  "beats": 45,
+  "acceptanceScenarios": 85,
+  "checks": [
+    "hook locations",
+    "named NPC IDs",
+    "scene IDs",
+    "original scene preservation",
+    "original reward coverage",
+    "item aliases"
+  ]
+}

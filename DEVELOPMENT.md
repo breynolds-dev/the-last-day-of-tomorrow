@@ -1,5 +1,5 @@
 # Development roadmap
-Status: Phase 4 encounter and artifact design complete; conventional roster checks passed; not playtested.
+Status: Phase 5A mystery quests designed; static references checked; not playtested.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
@@ -10,7 +10,7 @@ Status: Phase 4 encounter and artifact design complete; conventional roster chec
 | F06 Districts | F03,F04 | travel times, locations, NPC schedules and entrances | design complete; scene feasibility pending |
 | F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8 major and 10 conventional encounters designed; official trait audit and playtest pending |
 | F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | 36/36 item placements defined; playtest pending |
-| F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | pending |
+| F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | 20 mystery quests designed; additional quests and attractions pending |
 | F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | pending |
 | F11 DM/player aids | F01–F10 | runnable session guide, trackers, spoiler-free handouts | pending |
 | F12 Playtest | F11 | test route timing, party death, artifact exploits, Larry, alternate endings | pending |
@@ -53,3 +53,6 @@ All five standard SRD items defined, official entries audited and names/rarities
 
 ## Phase 4C — conventional combat
 Ten optional encounters ENC-09–18, 30 fixed roster variants; event hooks, tactical scenes, alternatives and consequences. Pinned XP and references checked, official trait audit and tabletop pending. Phase4 design complete. Next Phase5 quests and festival (25–35 quests,12–16 attractions), then Phase6 finale.
+
+## Phase 5A — mysteries and rabbit holes
+All20 FL outlines expanded into individual JSON and Markdown quest designs with hooks, dialogue, existing timed clue beats, concrete resolution, failure, rewards and replay. Static references and original reward coverage checked; actual multi-scene routes and tabletop pending. Next Phase5B additional standalone quests, then Phase5C festival attractions.
