@@ -222,3 +222,6 @@ Route schedules, graph and ledger regression code, and candidate checkpoint temp
 
 ## 12. Phase 7A additions
 DM reference lookup, directory generator and quick-reference guide are project-specific tools over existing attributed records. No newly identified external creative source, copied code or artwork. No gameplay mechanics changed.
+
+## 13. Phase 7B.1 additions
+Runtime clock, event notice queue, energy integration and reset code are project-specific implementations of established campaign rules. No external narrative source or copied code identified. No new gameplay mechanics intended.

@@ -80,3 +80,6 @@ Eight schedules checked against travel graph, clue windows and integer energy le
 
 ## Phase 7A — DM references
 Read-only Node CLI and quick reference implemented; local index/directory generator and regression runner provided. Complete standalone execution pending. Next 7B runtime state, 7C checkpoints, 7D AI retrieval integration.
+
+## Phase 7B.1 — runtime foundation
+Shared clock, guarded event notices, simultaneous task completion, integer energy ledger, explicit DM-approved controls, reset and victory lifecycle. 12 development fixture checks executed; standalone runner and full world simulation pending. Next 7B.2 actual custody/NPC/resource operations and durable save validation before 7C.

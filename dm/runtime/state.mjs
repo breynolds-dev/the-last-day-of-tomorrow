@@ -1,0 +1,124 @@
+export function seconds(hhmm){if(!/^\d\d:\d\d$/.test(hhmm))throw Error("Invalid time");const [h,m]=hhmm.split(":").map(Number);if(h>23||m>59)throw Error("Invalid time");return h*3600+m*60}
+
+function copy(x){return JSON.parse(JSON.stringify(x))}
+
+function check(ok,message){if(!ok)throw Error(message)}
+
+export function createRuntime({config,events,allowedFlags,baseline,persistent={}}){
+ check(Array.isArray(allowedFlags)&&Array.isArray(events),"Missing campaign configuration");
+ check(baseline&&Array.isArray(baseline.pcs)&&baseline.pcs.length>=3&&baseline.pcs.length<=6,"Provide 3–6 actual PC records");
+ check(new Set(baseline.pcs.map(p=>p.id)).size===baseline.pcs.length&&baseline.pcs.every(p=>typeof p.id==="string"&&p.id&&Number.isInteger(p.hp)&&Number.isInteger(p.maxHp)&&p.hp>=0&&p.hp<=p.maxHp&&typeof p.dead==="boolean"&&(!p.dead||p.hp===0)),"Invalid PC baseline");
+ const initialFlags=baseline.flags??["seal-intact"];
+ check(initialFlags.every(f=>allowedFlags.includes(f)&&!["victory","deadline-extended","ritual-stopped","energy-safe"].includes(f)),"Invalid morning flags");
+ const morning=copy({...baseline,flags:[...new Set(initialFlags)]});
+ const durable=copy({facts:[],notes:[],mastery:{},gifts:{},permanentLevels:{},recipes:[],...persistent});
+ const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:morning,world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],decisions:[],log:[],history:[],status:"active",revision:0};
+ s.energy.transfer=null;
+ processBoundary(s,{config,events,allowedFlags});
+ return s
+}
+
+function flag(s,name,value){const f=new Set(s.world.flags);value?f.add(name):f.delete(name);s.world.flags=[...f].sort()}
+
+function log(s,type,details={}){s.log.push({clock:s.clock,type,...copy(details)})}
+
+export function safe(s){return !s.energy.sourceConnected&&s.energy.stored===0&&s.durable}
+
+function synchronize(s){flag(s,"ritual-stopped",!s.energy.sourceConnected);flag(s,"energy-safe",safe(s));flag(s,"victory",s.status==="victory")}
+
+export function assertEnergy(s){
+ const e=s.energy;for(const k of ["drawn","stored","returned","contained","consumed","dispersed"])check(Number.isInteger(e[k])&&e[k]>=0,"Invalid energy "+k);
+ check(e.drawn===e.stored+e.returned+e.contained+e.consumed+e.dispersed,"Energy conservation violated")
+}
+
+function flow(s,config){
+ const e=s.energy;if(s.status!=="active")return;
+ const band=config.flow.find(b=>s.clock>=seconds(b.from)&&s.clock<seconds(b.until));
+ const incoming=e.sourceConnected?(band?.perMinute??0):0;e.stored+=incoming;e.drawn+=incoming;
+ if(e.transfer&&s.sinkEnabled[e.transfer]){
+ const spec=config.sinks.find(x=>x.id===e.transfer),key={return:"returned",contain:"contained",kevin:"consumed",disperse:"dispersed"}[spec.id];
+ const n=Math.min(e.stored,spec.perMinute,Math.max(0,s.sinkCapacity[spec.id]-e[key]));e[key]+=n;e.stored-=n;
+ if(e[key]>=s.sinkCapacity[spec.id])e.transfer=null;
+ }
+ assertEnergy(s)
+}
+
+function requestReset(s,reason){s.status="reset-required";s.resetReason=reason;log(s,"reset-required",{reason});s.pending=[]}
+
+function applyCompletion(s,a,ctx){
+ const {config,allowedFlags}=ctx;
+ const pc=s.world.pcs.find(p=>p.id===a.actor);
+ if(!pc||pc.dead){log(s,"action-invalidated",{id:a.id,reason:"actor unavailable"});return}
+ if(a.type==="source-off"){s.energy.sourceConnected=false;}
+ else if(a.type==="source-on"){s.energy.sourceConnected=true;}
+ else if(a.type==="outlet"){if(!s.sinkEnabled[a.sink]){log(s,"action-invalidated",{id:a.id,reason:"outlet unavailable"});return}s.energy.transfer=a.sink;}
+ else if(a.type==="stop-outlet"){s.energy.transfer=null;}
+ else if(a.type==="extension"){if(s.world.flags.includes("deadline-extended")||s.clock>=s.deadline){log(s,"action-invalidated",{id:a.id,reason:"extension unavailable"});return}flag(s,"deadline-extended",true);s.deadline=seconds(config.clock.extendedDeadline);}
+ else if(a.type==="release"){if(!safe(s)){log(s,"action-invalidated",{id:a.id,reason:"unsafe ledger"});return}s.status="victory";s.energy.safeguardDisengaged=true;s.pending=[];log(s,"victory");}
+ else if(a.type==="flags"){for(const f of a.set??[])flag(s,f,true);for(const f of a.clear??[])flag(s,f,false);}
+ else if(a.type==="note"){/* completed externally adjudicated task; log only */}
+ synchronize(s);log(s,"action-complete",{id:a.id,action:a.type,evidence:a.evidence})
+}
+
+function processBoundary(s,ctx){
+ if(s.status!=="active")return;
+ if(s.energy.stored>ctx.config.thresholds.hardCapacity*10){requestReset(s,"hard-capacity");return}
+ const due=s.pending.filter(a=>a.end===s.clock);s.pending=s.pending.filter(a=>a.end!==s.clock);
+ for(const a of due){if(s.status!=="active")break;applyCompletion(s,a,ctx)}
+ if(s.status!=="active")return;
+ for(const e of ctx.events.filter(e=>seconds(e.time)===s.clock&&!s.eventsDone.includes(e.id))){
+ const pass=e.guard.all.every(f=>s.world.flags.includes(f))&&e.guard.none.every(f=>!s.world.flags.includes(f));
+ const outcome=pass?e.onTrue:e.onFalse;
+ s.eventsDone.push(e.id);
+ if(pass){for(const f of outcome.set??[])flag(s,f,true);for(const f of outcome.clear??[])flag(s,f,false)}
+ if(e.id==="EVT-63"&&pass&&s.energy.sourceConnected&&s.energy.stored>=ctx.config.thresholds.overloadAt1715*10&&s.baysOpen)s.energy.overloadReleased=true;
+ // Text outcomes are notices for the DM, never automatic damage, movement, or inventory edits.
+ log(s,"event",{id:e.id,guardPassed:pass,outcome:outcome.outcome});
+ if(pass&&!["EVT-12","EVT-13","EVT-15","EVT-67"].includes(e.id))s.decisions.push({id:e.id,clock:s.clock,outcome:outcome.outcome});
+ }
+ synchronize(s);
+ if(s.clock>=s.deadline)requestReset(s,"deadline");
+}
+
+export function schedule(s,action,ctx){
+ check(s.status==="active","Loop is not active");
+ check(!s.decisions.length,"Resolve outstanding event notices first");
+ const a=copy(action);check(typeof a.id==="string"&&a.id&&!s.pending.some(p=>p.id===a.id)&&!s.log.some(l=>l.id===a.id&&l.type==="action-scheduled"),"Unique action ID required");
+ check(s.world.pcs.some(p=>p.id===a.actor&&!p.dead),"Living actor required");
+ check(!s.pending.some(p=>p.actor===a.actor),"Actor already occupied");
+ check(typeof a.evidence==="string"&&a.evidence.trim()&&a.dmApproved===true,"DM-approved actual access and prerequisites required");
+ check(Number.isInteger(a.seconds)&&a.seconds>0&&a.seconds%6===0,"Duration must be positive multiple of six seconds");
+ const supported=["source-off","source-on","outlet","stop-outlet","extension","release","flags","note"];check(supported.includes(a.type),"Unknown action");
+ if(a.type==="source-off")check(a.seconds>=12,"Two Utilize actions required; outside combat use 60 seconds");
+ if(a.type==="source-on")check(a.seconds>=24,"Four Utilize actions required");
+ if(a.type==="outlet"){const spec=ctx.config.sinks.find(x=>x.id===a.sink);check(spec&&a.seconds>=spec.setupMinutes*60,"Full outlet setup required");}
+ if(a.type==="release")check(a.consent===true&&a.warned===true,"Consent and Tock warning required");
+ if(a.type==="extension")check(a.itemVerified===true,"Actual charged Hourglass required");
+ if(["source-off","source-on","release","outlet","stop-outlet"].includes(a.type))check(!s.pending.some(p=>["source-off","source-on","release","outlet","stop-outlet"].includes(p.type)),"Only one pending control operation in this foundation");
+ if(a.type==="flags"){for(const f of [...(a.set??[]),...(a.clear??[])])check(ctx.allowedFlags.includes(f)&&!["victory","ritual-stopped","energy-safe","deadline-extended","citadel-open"].includes(f),"Protected or unknown flag "+f)}
+ a.start=s.clock;a.end=s.clock+a.seconds;s.pending.push(a);log(s,"action-scheduled",{id:a.id,action:a.type,actor:a.actor,end:a.end});s.revision++;return s
+}
+
+export function advance(s,target,ctx){
+ check(s.status==="active","Loop is not active");check(!s.decisions.length,"Resolve outstanding event notices first");check(Number.isInteger(target)&&target>=s.clock&&(target-s.clock)%6===0,"Target must be on six-second grid");
+ while(s.clock<target&&s.status==="active"&&!s.decisions.length){flow(s,ctx.config);s.clock+=6;processBoundary(s,ctx);assertEnergy(s)}
+ s.revision++;return s
+}
+
+export function acknowledge(s,id,note){check(s.decisions.some(d=>d.id===id),"No such pending event");check(typeof note==="string"&&note.trim(),"Actual adjudication note required");s.decisions=s.decisions.filter(d=>d.id!==id);log(s,"event-adjudicated",{id,note});s.revision++;return s}
+
+export function adjudicate(s,change,ctx){
+ check(s.status==="active","Loop is not active");check(change.dmApproved===true&&typeof change.evidence==="string"&&change.evidence.trim(),"Explicit DM adjudication required");
+ // Transactional edits only to explicitly supported state fields.
+ const next=copy(s);
+ if(change.pc){const p=next.world.pcs.find(p=>p.id===change.pc.id);check(p,"Unknown PC");const {hp,dead}=change.pc;check(Number.isInteger(hp)&&hp>=0&&hp<=p.maxHp&&typeof dead==="boolean"&&(!dead||hp===0),"Invalid HP/death");p.hp=hp;p.dead=dead;if(dead)next.pending=next.pending.filter(a=>a.actor!==p.id)}
+ if(change.sink){const {id,enabled,capacity}=change.sink;const spec=ctx.config.sinks.find(x=>x.id===id);check(spec&&typeof enabled==="boolean"&&Number.isInteger(capacity)&&capacity>=0&&capacity<=spec.capacity*10,"Invalid outlet edit");const key={return:"returned",contain:"contained",kevin:"consumed",disperse:"dispersed"}[id];check(capacity>=next.energy[key],"Filled sink breach requires explicit separate adjudication; unsupported in v1");next.sinkEnabled[id]=enabled;next.sinkCapacity[id]=capacity;if(!enabled&&next.energy.transfer===id)next.energy.transfer=null;}
+ if(change.baysOpen!==undefined){check(typeof change.baysOpen==="boolean","Invalid bay state");next.baysOpen=change.baysOpen}
+ if(change.durable!==undefined){check(typeof change.durable==="boolean","Invalid durability");next.durable=change.durable}
+ if(change.fact!==undefined){check(typeof change.fact==="string"&&/^[KO]\d\d$/.test(change.fact),"Invalid fact ID syntax");if(!next.persistent.facts.includes(change.fact))next.persistent.facts.push(change.fact)}
+ synchronize(next);if(next.world.pcs.every(p=>p.dead))requestReset(next,"total-party-death");log(next,"dm-adjudication",{change});next.revision++;Object.assign(s,next);return s
+}
+
+export function voluntaryReset(s,consentingIds,{combatTurnComplete=false,inCombat=false}={}){check(s.status==="active","Loop is not active");check(s.world.pcs.every(p=>consentingIds.includes(p.id)),"Unanimous consent required, including Echo players");check(!inCombat||combatTurnComplete,"Wait for end of current turn");requestReset(s,"voluntary");s.revision++;return s}
+
+export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}
