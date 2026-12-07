@@ -1,0 +1,42 @@
+{
+  "status": "executed static placement, clue, unique ID, rarity/name and attribution presence checks; official entry inspection performed; tabletop not executed",
+  "errors": [],
+  "items": 5,
+  "itemTests": 23,
+  "crossItemTests": 4,
+  "officialPages": [
+    {
+      "id": "ITEM-32",
+      "pages": [
+        227
+      ]
+    },
+    {
+      "id": "ITEM-33",
+      "pages": [
+        246,
+        247
+      ]
+    },
+    {
+      "id": "ITEM-34",
+      "pages": [
+        217
+      ]
+    },
+    {
+      "id": "ITEM-35",
+      "pages": [
+        234,
+        235
+      ]
+    },
+    {
+      "id": "ITEM-36",
+      "pages": [
+        223
+      ]
+    }
+  ],
+  "fullUpstreamParity": false
+}

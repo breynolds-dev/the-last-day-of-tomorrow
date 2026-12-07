@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ITEM-32",
+    "placementId": "PLACE-32",
+    "name": "Immovable Rod",
+    "srdRef": "srd:2024:magic-items:immovable-rod",
+    "rarity": "Uncommon",
+    "attunement": "None",
+    "pages": [
+      227
+    ],
+    "file": "item-32.json"
+  },
+  {
+    "id": "ITEM-33",
+    "placementId": "PLACE-33",
+    "name": "Staff of the Magi",
+    "srdRef": "srd:2024:magic-items:staff-of-the-magi",
+    "rarity": "Legendary",
+    "attunement": "Sorcerer, Warlock or Wizard",
+    "pages": [
+      246,
+      247
+    ],
+    "file": "item-33.json"
+  },
+  {
+    "id": "ITEM-34",
+    "placementId": "PLACE-34",
+    "name": "Decanter of Endless Water",
+    "srdRef": "srd:2024:magic-items:decanter-of-endless-water",
+    "rarity": "Uncommon",
+    "attunement": "None",
+    "pages": [
+      217
+    ],
+    "file": "item-34.json"
+  },
+  {
+    "id": "ITEM-35",
+    "placementId": "PLACE-35",
+    "name": "Portable Hole",
+    "srdRef": "srd:2024:magic-items:portable-hole",
+    "rarity": "Rare",
+    "attunement": "None",
+    "pages": [
+      234,
+      235
+    ],
+    "file": "item-35.json"
+  },
+  {
+    "id": "ITEM-36",
+    "placementId": "PLACE-36",
+    "name": "Gem of Seeing",
+    "srdRef": "srd:2024:magic-items:gem-of-seeing",
+    "rarity": "Rare",
+    "attunement": "Required",
+    "pages": [
+      223
+    ],
+    "file": "item-36.json"
+  }
+]

@@ -31,3 +31,6 @@ EX-20 (ART-06): temporary divine status, fixed HP/AC/flight, explicit Crown prec
 
 
 EX-24 (ART-12–31): item-specific compulsion, physical manipulation, dice replacement, ability-score replacement, duplication, transport, deadline extension and refund effects. Scope, counters, timers, reset and tests in individual records; no duplicate benefits, false authentication or temporal/energy bypass. ART-22 implements existing TL-02 extension, not a second extension mechanic. See Phase4B.2 acceptance cases.
+
+
+EX-25 (ITEM-33/35): standard planar item effects cannot cross temporal boundary. Successful escape/displacement uses bounded landing or nearest safe space outside effect area in same district, retaining ordinary destruction/damage and shared clock. Portable Hole antimagic suppresses access without deleting occupants; time continues. Staff overflow damage uses pre-absorption stored count (provisional adjudication). Reveal constraints before voluntary use. Reset restores morning state; actual final state persists. See standard records and acceptance tests.

@@ -26,7 +26,7 @@
       "gitBlobSha": "5439c128e3289932a2ca04ac84a79e26e9d7e403",
       "count": 277,
       "index": "index/magic-items.json",
-      "status": "parsed; factual index; not fully SRD-audited"
+      "status": "parsed factual index; five campaign item entries audited against official SRD 5.2.1; full dataset parity not certified"
     },
     "equipment": {
       "path": "packages/5e-database/src/2024/en/5e-SRD-Equipment.json",
@@ -78,5 +78,5 @@
       "status": "parsed; factual index; not fully SRD-audited"
     }
   },
-  "officialVerification": "partial; see validation.md"
+  "officialVerification": "partial; five standard campaign magic items audited, creature baseline checks; see validation.md"
 }

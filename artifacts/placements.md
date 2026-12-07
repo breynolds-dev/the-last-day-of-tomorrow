@@ -1,5 +1,5 @@
-# Artifact placement registry
-Canonical [placements.json](placements.json). ART-01–11 in [core](core/README.md); ART-12–31 in [additional](additional/README.md), with original PLACE-12–31 IDs retained as aliases for knowledge references. PLACE-32–36 standard SRD candidates remain pending. Each actual object has one location/holder; access and discovery are separate.
+# Artifact and magic item placement registry
+Canonical [placements.json](placements.json). All36 placements defined. ART-01–11 [core](core/README.md), ART-12–31 [additional](additional/README.md), ITEM-32–36 [standard](standard/README.md). PLACE aliases identify the same object, not duplicates.
 
 | ID | Item | Location | Window | Acquisition |
 |---|---|---|---|---|
@@ -34,8 +34,8 @@ Canonical [placements.json](placements.json). ART-01–11 in [core](core/README.
 | PLACE-29 → ART-29 | Spoon of Insatiable Hunger | LOC-MK-05 | subject to scene access | Cooking tent from07:00, Nana loans spoon after tasting mundane dish (5 min) or sells for 8 gp (5 min). Not the invulnerability sandwich. |
 | PLACE-30 → ART-30 | Manual of Questionable Engineering | LOC-AC-07 | subject to scene access | Workshop from06:00: request surplus manual (5 min) and assist with simple repair (10 min), or purchase 10 gp (5 min). Materials for construction separate. |
 | PLACE-31 → ART-31 | Other Left Sock | LOC-TR-04 | subject to scene access | Fey alley from06:00: return one ordinary stray left shoe (available at cobbler counter, 5 min request) to fey and negotiate exchange (10 min, no check for genuine offer); alternative 5 gp and a mundane left sock (5 min). |
-| PLACE-32 | Immovable Rod | LOC-IN-04 | subject to scene access | Bakery doorstop |
-| PLACE-33 | Staff of the Magi | LOC-AC-04 | subject to scene access | Curtain rod |
-| PLACE-34 | Decanter of Endless Water | LOC-MK-05 | subject to scene access | Lemonade stand |
-| PLACE-35 | Portable Hole | LOC-TR-02 | subject to scene access | Laundry disposal |
-| PLACE-36 | Gem of Seeing | LOC-MK-06 | subject to scene access | Fortune teller spectacles |
+| PLACE-32 → ITEM-32 | Immovable Rod | LOC-IN-04 | 06:20–18:00, unless actually moved or acquired | Bakery opens06:20; supply ordinary door wedge or pay 1 gp for replacement (5 min), then request loan (5 min). Baker shows button. Retrieve actual rod; leave door supported. |
+| PLACE-33 → ITEM-33 | Staff of the Magi | LOC-AC-04 | 06:00–18:00 subject to office access and actual holder; ordinary office appointment after07:20 | After Mortimer's actual office access per ENC-05, ask for curtain-rod loan for credible research or heroic need (10 min); replace with ordinary curtain rod (1 gp, 5 min). Actual staff at office; no forced chess victory or theft. Mortimer unattuned at morning; starts50 charges. Standard attunement separately. |
+| PLACE-34 → ITEM-34 | Decanter of Endless Water | LOC-MK-05 | 07:00–18:00 subject to actual custody | Lemonade vendor from07:00: provide replacement water barrel or buy remaining day's water supply for 3 gp (5 min); negotiate loan5 min. Vendor pours actual water into cups; item does not generate lemonade. |
+| PLACE-35 → ITEM-35 | Portable Hole | LOC-TR-02 | 06:30–18:00 subject to actual custody | Laundry dispatch06:30: assist sorting one mundane parcel (5 min), offer replacement ordinary laundry hamper or 5 gp deposit (5 min), request loan (5 min). Demonstrate folding without trapping staff. Morning contents: three ordinary mismatched socks, no creatures, no second artifact. |
+| PLACE-36 → ITEM-36 | Gem of Seeing | LOC-MK-06 | 08:10–18:00 subject to actual custody | Fortune teller from08:10: request loan of removable gemstone lens from spectacles for genuine investigation (10 min), leave 10 gp deposit or perform one public fortune-reading errand (10 min). Ordinary frame remains with owner. Gem unattuned at morning, three charges. Standard attunement separate. |

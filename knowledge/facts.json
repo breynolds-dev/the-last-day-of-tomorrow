@@ -306,7 +306,7 @@
   {
     "id": "O11",
     "statement": "Bakery doorstop may be Immovable Rod",
-    "use": "PLACE-32",
+    "use": "ITEM-32 (placement PLACE-32)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -538,7 +538,7 @@
   {
     "id": "O40",
     "statement": "Mortimer's curtain rod may be magic staff",
-    "use": "PLACE-33",
+    "use": "ITEM-33 (placement PLACE-33)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -546,7 +546,7 @@
   {
     "id": "O41",
     "statement": "Lemonade stand uses inexhaustible decanter",
-    "use": "PLACE-34",
+    "use": "ITEM-34 (placement PLACE-34)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -554,7 +554,7 @@
   {
     "id": "O42",
     "statement": "Laundry disposal may be Portable Hole",
-    "use": "PLACE-35",
+    "use": "ITEM-35 (placement PLACE-35)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"
@@ -562,7 +562,7 @@
   {
     "id": "O43",
     "statement": "Fortune teller wears unusual spectacles",
-    "use": "PLACE-36",
+    "use": "ITEM-36 (placement PLACE-36)",
     "category": "optional",
     "requiresFacts": [],
     "retention": "persistent knowledge"

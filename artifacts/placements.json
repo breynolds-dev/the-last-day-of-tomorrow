@@ -271,40 +271,45 @@
     "id": "PLACE-32",
     "name": "Immovable Rod",
     "location": "LOC-IN-04",
-    "window": "subject to scene access",
-    "method": "Bakery doorstop",
-    "status": "candidate placement; not yet canonical item rules"
+    "window": "06:20–18:00, unless actually moved or acquired",
+    "method": "Bakery opens06:20; supply ordinary door wedge or pay 1 gp for replacement (5 min), then request loan (5 min). Baker shows button. Retrieve actual rod; leave door supported.",
+    "status": "standard SRD 5.2.1 item; placement defined; playtest pending",
+    "itemId": "ITEM-32"
   },
   {
     "id": "PLACE-33",
     "name": "Staff of the Magi",
     "location": "LOC-AC-04",
-    "window": "subject to scene access",
-    "method": "Curtain rod",
-    "status": "candidate placement; not yet canonical item rules"
+    "window": "06:00–18:00 subject to office access and actual holder; ordinary office appointment after07:20",
+    "method": "After Mortimer's actual office access per ENC-05, ask for curtain-rod loan for credible research or heroic need (10 min); replace with ordinary curtain rod (1 gp, 5 min). Actual staff at office; no forced chess victory or theft. Mortimer unattuned at morning; starts50 charges. Standard attunement separately.",
+    "status": "standard SRD 5.2.1 item; placement defined; playtest pending",
+    "itemId": "ITEM-33"
   },
   {
     "id": "PLACE-34",
     "name": "Decanter of Endless Water",
     "location": "LOC-MK-05",
-    "window": "subject to scene access",
-    "method": "Lemonade stand",
-    "status": "candidate placement; not yet canonical item rules"
+    "window": "07:00–18:00 subject to actual custody",
+    "method": "Lemonade vendor from07:00: provide replacement water barrel or buy remaining day's water supply for 3 gp (5 min); negotiate loan5 min. Vendor pours actual water into cups; item does not generate lemonade.",
+    "status": "standard SRD 5.2.1 item; placement defined; playtest pending",
+    "itemId": "ITEM-34"
   },
   {
     "id": "PLACE-35",
     "name": "Portable Hole",
     "location": "LOC-TR-02",
-    "window": "subject to scene access",
-    "method": "Laundry disposal",
-    "status": "candidate placement; not yet canonical item rules"
+    "window": "06:30–18:00 subject to actual custody",
+    "method": "Laundry dispatch06:30: assist sorting one mundane parcel (5 min), offer replacement ordinary laundry hamper or 5 gp deposit (5 min), request loan (5 min). Demonstrate folding without trapping staff. Morning contents: three ordinary mismatched socks, no creatures, no second artifact.",
+    "status": "standard SRD 5.2.1 item; placement defined; playtest pending",
+    "itemId": "ITEM-35"
   },
   {
     "id": "PLACE-36",
     "name": "Gem of Seeing",
     "location": "LOC-MK-06",
-    "window": "subject to scene access",
-    "method": "Fortune teller spectacles",
-    "status": "candidate placement; not yet canonical item rules"
+    "window": "08:10–18:00 subject to actual custody",
+    "method": "Fortune teller from08:10: request loan of removable gemstone lens from spectacles for genuine investigation (10 min), leave 10 gp deposit or perform one public fortune-reading errand (10 min). Ordinary frame remains with owner. Gem unattuned at morning, three charges. Standard attunement separate.",
+    "status": "standard SRD 5.2.1 item; placement defined; playtest pending",
+    "itemId": "ITEM-36"
   }
 ]

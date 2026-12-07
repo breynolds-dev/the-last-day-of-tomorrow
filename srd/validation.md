@@ -15,3 +15,16 @@ Other records are imported, not independently audited. No creature trait or spel
 - Run local sync/validate --full and Python tests in network-enabled environment; not executed in this chat. GitHub JSON parsing and duplicate/count checks were executed during integration.
 ## Prior encounter budgeting
 Official 2024 Basic Rules DM toolbox: https://www.dndbeyond.com/sources/dnd/br-2024/dms-toolbox . Level 11 per PC budgets Low 1900, Moderate 2900, High 4100; four PCs 7600/11600/16400. No monster-count multiplier. Verify encounter rosters with index XP before publishing.
+
+## Phase 4B.3 — five item entries audited (2026-12-06)
+Official SRD PDF inspected directly; printed page numbers below. Names and rarity matched existing pinned factual index; selected mechanics checked against official entries, not full upstream record parity. Full standard spell text and other item records remain unaudited.
+
+| Item | Official pages | Verified fields |
+|---|---|---|
+| Immovable Rod | 227 | category, rarity, attunement, activation, load, movement DC and distance |
+| Staff of the Magi | 246–247 | category, rarity, class attunement, 50 charges, attack bonuses, save Advantage, absorption trigger, spell charge table, dawn and last-charge recovery, retributive strike |
+| Decanter of Endless Water | 217 | category, rarity, activation, water modes and amounts, flow duration, line dimensions, save/damage/condition, object mass limit |
+| Portable Hole | 234–235 | category, rarity, activation, dimensions, escape action/DC/distance, air, nested-space destruction and gate range |
+| Gem of Seeing | 223 | category, rarity, attunement, charges, activation, range, duration, dawn recharge |
+
+[Campaign records](../artifacts/standard/README.md) separate official mechanics from acquisition, snapshot, planar boundary and overflow adjudication. Gem of Seeing dawn recovery is 1d3; Portable Hole air is one hour divided by breathing occupants (not legacy ten minutes). Staff last-charge recovery on natural20 does not imply destruction on natural1. Existing attribution retained. Live REST parity remains unverified.
