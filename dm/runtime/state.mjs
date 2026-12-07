@@ -1,3 +1,5 @@
+import {freeze, expireEffects} from "./world.mjs";
+
 export function seconds(hhmm){if(!/^\d\d:\d\d$/.test(hhmm))throw Error("Invalid time");const [h,m]=hhmm.split(":").map(Number);if(h>23||m>59)throw Error("Invalid time");return h*3600+m*60}
 
 function copy(x){return JSON.parse(JSON.stringify(x))}
@@ -12,7 +14,7 @@ export function createRuntime({config,events,allowedFlags,baseline,persistent={}
  check(initialFlags.every(f=>allowedFlags.includes(f)&&!["victory","deadline-extended","ritual-stopped","energy-safe"].includes(f)),"Invalid morning flags");
  const morning=copy({...baseline,flags:[...new Set(initialFlags)]});
  const durable=copy({facts:[],notes:[],mastery:{},gifts:{},permanentLevels:{},recipes:[],...persistent});
- const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:morning,world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],decisions:[],log:[],history:[],status:"active",revision:0};
+ const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],decisions:[],log:[],history:[],status:"active",revision:0};
  s.energy.transfer=null;
  processBoundary(s,{config,events,allowedFlags});
  return s
@@ -101,7 +103,7 @@ export function schedule(s,action,ctx){
 
 export function advance(s,target,ctx){
  check(s.status==="active","Loop is not active");check(!s.decisions.length,"Resolve outstanding event notices first");check(Number.isInteger(target)&&target>=s.clock&&(target-s.clock)%6===0,"Target must be on six-second grid");
- while(s.clock<target&&s.status==="active"&&!s.decisions.length){flow(s,ctx.config);s.clock+=6;processBoundary(s,ctx);assertEnergy(s)}
+ while(s.clock<target&&s.status==="active"&&!s.decisions.length){flow(s,ctx.config);s.clock+=6;if(s.world.pcs.every(p=>Array.isArray(p.effects)))expireEffects(s);processBoundary(s,ctx);assertEnergy(s)}
  s.revision++;return s
 }
 
@@ -116,7 +118,7 @@ export function adjudicate(s,change,ctx){
  if(change.baysOpen!==undefined){check(typeof change.baysOpen==="boolean","Invalid bay state");next.baysOpen=change.baysOpen}
  if(change.durable!==undefined){check(typeof change.durable==="boolean","Invalid durability");next.durable=change.durable}
  if(change.fact!==undefined){check(typeof change.fact==="string"&&/^[KO]\d\d$/.test(change.fact),"Invalid fact ID syntax");if(!next.persistent.facts.includes(change.fact))next.persistent.facts.push(change.fact)}
- synchronize(next);if(next.world.pcs.every(p=>p.dead))requestReset(next,"total-party-death");log(next,"dm-adjudication",{change});next.revision++;Object.assign(s,next);return s
+ synchronize(next);if(next.world.pcs.every(p=>p.dead))requestReset(next,"total-party-death");log(next,"dm-adjudication",{change});next.revision++;next.baseline=freeze(s.baseline);Object.assign(s,next);return s
 }
 
 export function voluntaryReset(s,consentingIds,{combatTurnComplete=false,inCombat=false}={}){check(s.status==="active","Loop is not active");check(s.world.pcs.every(p=>consentingIds.includes(p.id)),"Unanimous consent required, including Echo players");check(!inCombat||combatTurnComplete,"Wait for end of current turn");requestReset(s,"voluntary");s.revision++;return s}

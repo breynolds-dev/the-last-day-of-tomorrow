@@ -1,0 +1,45 @@
+{
+  "status": "Executed in development JS harness; Node filesystem and integration runner not executed",
+  "tests": [
+    {
+      "name": "canonical registries populated without assuming item availability",
+      "pass": true
+    },
+    {
+      "name": "transaction rollback on resource underflow",
+      "pass": true
+    },
+    {
+      "name": "stale revision rejected",
+      "pass": true
+    },
+    {
+      "name": "actual unique item transfer and no duplicate pickup",
+      "pass": true
+    },
+    {
+      "name": "retired item cannot be reacquired",
+      "pass": true
+    },
+    {
+      "name": "simultaneous deaths and revival resolve before reset",
+      "pass": true
+    },
+    {
+      "name": "NPC movement and override recorded; baseline untouched",
+      "pass": true
+    },
+    {
+      "name": "unknown fact and location rejected",
+      "pass": true
+    },
+    {
+      "name": "timed effect expiry",
+      "pass": true
+    }
+  ],
+  "counts": {
+    "npcs": 57,
+    "items": 36
+  }
+}

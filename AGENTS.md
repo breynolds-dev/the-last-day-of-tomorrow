@@ -36,3 +36,5 @@ Phase6D route templates are conditional, not guaranteed checkpoints. Graph dista
 Phase7A: dm/reference.mjs provides local canonical lookup and optional generated directories. Generated data is derived, not live state or player-safe output. Read exact source and overrides; do not treat location lookup as access proof.
 
 Runtime foundation: dm/runtime/state.mjs. Only supported deterministic transitions are automatic. Textual event notices require actual DM adjudication; never mistake acknowledgment for damage/movement/custody effects. Preserve actual access and consent, protect morning baseline, no arbitrary state patch. See runtime README limitations.
+
+Use dm/runtime/world.mjs transactions with actual DM evidence and expected revision for simultaneous effects and custody. Save files are private, single-writer and not authenticated against malicious changes; do not commit them. Never infer verified item existence from placement. See runtime/world-state.md.
