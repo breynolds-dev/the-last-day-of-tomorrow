@@ -1,5 +1,5 @@
 # Development roadmap
-Status: Phase 5B thirty optional quests designed; static references checked; not playtested.
+Status: Phase 5 quest and festival design complete; static references checked; not playtested.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
 | F01 Loop rules | none | reset, death, echoes, clock, replay, resources, gifts and mastery defined | design complete; tests pending |
@@ -10,7 +10,7 @@ Status: Phase 5B thirty optional quests designed; static references checked; not
 | F06 Districts | F03,F04 | travel times, locations, NPC schedules and entrances | design complete; scene feasibility pending |
 | F07 Encounters | F02,F05,F06 | stat blocks, telegraphs, 3+ solutions, failure clues, mastery scripts | 8 major and 10 conventional encounters designed; official trait audit and playtest pending |
 | F08 Artifacts | F02,F05,F06 | activation, targeting, limits, attunement, acquisition and interactions | 36/36 item placements defined; playtest pending |
-| F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | 30 optional quests designed; festival attractions pending |
+| F09 Quests and festival | F04,F06 | 25–35 optional quests, 12–16 attractions, clue redundancy | 30 optional quests and 15 attractions designed; playtest pending |
 | F10 Finale | F02,F04,F07,F08 | independent boss and catastrophe objectives, multiple valid endings | pending |
 | F11 DM/player aids | F01–F10 | runnable session guide, trackers, spoiler-free handouts | pending |
 | F12 Playtest | F11 | test route timing, party death, artifact exploits, Larry, alternate endings | pending |
@@ -62,3 +62,6 @@ Ten SQ-01–10 playable designs, 30 local steps, existing clues and items, actua
 
 ## Provenance review — before Phase 5C
 Added [creative attribution register](ATTRIBUTION.md) for documented inspirations, reference adventure, SRD and pinned data, and campaign-specific NPC/quest/item inventory. Retrospective and not an exhaustive originality or rights audit. Future source additions must update register in same PR. Phase5C unchanged/pending.
+
+## Phase 5C — festival attractions
+15 FEST-01–15 designs, shared activity ledger, spoiler-light visitor program, participation costs, rewards and actual timeline constraints. Static references checked; tabletop and route timing pending. Creative provenance updated. Phase5 design complete. Next Phase6 main story and finale: quantitative catastrophe ledger, viable routes, endings, session pacing and safeguard disengagement.

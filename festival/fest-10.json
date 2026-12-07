@@ -1,0 +1,41 @@
+{
+  "id": "FEST-10",
+  "name": "Exotic Pet Show",
+  "location": "LOC-SA-05",
+  "actor": "NPC-handler",
+  "window": {
+    "start": "08:00",
+    "end": "10:15"
+  },
+  "hook": "A placard lists 'house-trained' and 'capable of eating a minor god' on adjacent lines.",
+  "premise": "Public pet ring placard; feed clerk is at SA-03, not automatically present. Read public notice without actor; actual staff interaction only at actual position.",
+  "procedure": "Inspect CL-32 at pet ring10 min. Optional show at public viewing rail SA-02 with Margaret if actually present: ENC-03 K-C supervised demonstration10 min, same action not additional cost. No entering enclosure without permission. Return toy/cancel fireworks via existing ENC-03 routes.",
+  "reward": "Actual care knowledge and toy/cue leads; no automatic calm, recruitment or energy capacity.",
+  "failure": "If Margaret absent or Kevin panicked, use public CL-12/31 and actual location. Close unsafe show, no forced fight.",
+  "clues": [
+    "CL-12",
+    "CL-14",
+    "CL-32",
+    "CL-87"
+  ],
+  "items": [
+    "ART-05"
+  ],
+  "events": [
+    "EVT-27",
+    "EVT-07",
+    "EVT-28"
+  ],
+  "encounters": [
+    "ENC-03"
+  ],
+  "quests": [
+    "FL-20"
+  ],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

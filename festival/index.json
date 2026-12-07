@@ -1,0 +1,352 @@
+[
+  {
+    "id": "FEST-01",
+    "name": "Grand Melee Tournament",
+    "location": "LOC-MK-04",
+    "actor": "NPC-archer",
+    "window": {
+      "start": "08:00",
+      "end": "17:30"
+    },
+    "items": [],
+    "events": [
+      "EVT-04"
+    ],
+    "quests": [],
+    "encounters": [],
+    "status": "playable design; tabletop pending",
+    "file": "fest-01.json"
+  },
+  {
+    "id": "FEST-02",
+    "name": "Archery Competition",
+    "location": "LOC-MK-02",
+    "actor": "NPC-larry",
+    "window": {
+      "start": "08:00",
+      "end": "09:00"
+    },
+    "items": [],
+    "events": [
+      "EVT-04"
+    ],
+    "quests": [],
+    "encounters": [
+      "ENC-02"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-02.json"
+  },
+  {
+    "id": "FEST-03",
+    "name": "Champion's Relay",
+    "location": "LOC-MK-02",
+    "actor": "NPC-larry",
+    "window": {
+      "start": "08:00",
+      "end": "17:30"
+    },
+    "items": [],
+    "events": [
+      "EVT-04",
+      "EVT-29",
+      "EVT-35"
+    ],
+    "quests": [
+      "FL-10",
+      "FL-18"
+    ],
+    "encounters": [
+      "ENC-02"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-03.json"
+  },
+  {
+    "id": "FEST-04",
+    "name": "Strength Championships",
+    "location": "LOC-MK-04",
+    "actor": "NPC-archer",
+    "window": {
+      "start": "08:00",
+      "end": "17:30"
+    },
+    "items": [
+      "ART-16",
+      "ART-17"
+    ],
+    "events": [
+      "EVT-04"
+    ],
+    "quests": [],
+    "encounters": [],
+    "status": "playable design; tabletop pending",
+    "file": "fest-04.json"
+  },
+  {
+    "id": "FEST-05",
+    "name": "Grappling Championships",
+    "location": "LOC-MK-04",
+    "actor": "NPC-archer",
+    "window": {
+      "start": "08:00",
+      "end": "17:30"
+    },
+    "items": [
+      "ART-17"
+    ],
+    "events": [
+      "EVT-04"
+    ],
+    "quests": [
+      "SQ-06"
+    ],
+    "encounters": [],
+    "status": "playable design; tabletop pending",
+    "file": "fest-05.json"
+  },
+  {
+    "id": "FEST-06",
+    "name": "Royal Cooking Competition",
+    "location": "LOC-MK-05",
+    "actor": "NPC-cook",
+    "window": {
+      "start": "07:05",
+      "end": "12:00"
+    },
+    "items": [
+      "ART-10",
+      "ART-29",
+      "ITEM-34"
+    ],
+    "events": [
+      "EVT-22",
+      "EVT-48"
+    ],
+    "quests": [
+      "FL-14"
+    ],
+    "encounters": [
+      "ENC-02"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-06.json"
+  },
+  {
+    "id": "FEST-07",
+    "name": "Competitive Cheese Exhibition",
+    "location": "LOC-MK-05",
+    "actor": "NPC-cook",
+    "window": {
+      "start": "07:00",
+      "end": "17:30"
+    },
+    "items": [],
+    "events": [
+      "EVT-43"
+    ],
+    "quests": [
+      "FL-04"
+    ],
+    "encounters": [
+      "ENC-10"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-07.json"
+  },
+  {
+    "id": "FEST-08",
+    "name": "Impossible Lottery and Fortune Booth",
+    "location": "LOC-MK-06",
+    "actor": "NPC-bookmaker",
+    "window": {
+      "start": "08:10",
+      "end": "17:30"
+    },
+    "items": [
+      "ART-23",
+      "ITEM-36"
+    ],
+    "events": [
+      "EVT-26"
+    ],
+    "quests": [
+      "FL-10"
+    ],
+    "encounters": [
+      "ENC-02"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-08.json"
+  },
+  {
+    "id": "FEST-09",
+    "name": "Familiar Exhibition",
+    "location": "LOC-MK-04",
+    "actor": "NPC-archer",
+    "window": {
+      "start": "07:45",
+      "end": "08:15"
+    },
+    "items": [],
+    "events": [
+      "EVT-25"
+    ],
+    "quests": [
+      "SQ-09",
+      "FL-09"
+    ],
+    "encounters": [
+      "ENC-07"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-09.json"
+  },
+  {
+    "id": "FEST-10",
+    "name": "Exotic Pet Show",
+    "location": "LOC-SA-05",
+    "actor": "NPC-handler",
+    "window": {
+      "start": "08:00",
+      "end": "10:15"
+    },
+    "items": [
+      "ART-05"
+    ],
+    "events": [
+      "EVT-27",
+      "EVT-07",
+      "EVT-28"
+    ],
+    "quests": [
+      "FL-20"
+    ],
+    "encounters": [
+      "ENC-03"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-10.json"
+  },
+  {
+    "id": "FEST-11",
+    "name": "Academy Magical Demonstrations",
+    "location": "LOC-AC-02",
+    "actor": "NPC-fizzlewick",
+    "window": {
+      "start": "07:00",
+      "end": "07:15"
+    },
+    "items": [
+      "ART-03",
+      "ART-24"
+    ],
+    "events": [
+      "EVT-02",
+      "EVT-23",
+      "EVT-03",
+      "EVT-52"
+    ],
+    "quests": [],
+    "encounters": [
+      "ENC-05",
+      "ENC-11",
+      "ENC-02"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-11.json"
+  },
+  {
+    "id": "FEST-12",
+    "name": "Antiquities Auction",
+    "location": "LOC-MK-07",
+    "actor": "NPC-auction",
+    "window": {
+      "start": "08:30",
+      "end": "10:30"
+    },
+    "items": [
+      "ART-18",
+      "ART-26"
+    ],
+    "events": [
+      "EVT-30"
+    ],
+    "quests": [
+      "FL-16"
+    ],
+    "encounters": [],
+    "status": "playable design; tabletop pending",
+    "file": "fest-12.json"
+  },
+  {
+    "id": "FEST-13",
+    "name": "Carnival Games",
+    "location": "LOC-MK-03",
+    "actor": "NPC-carnival",
+    "window": {
+      "start": "07:00",
+      "end": "17:30"
+    },
+    "items": [
+      "ART-05"
+    ],
+    "events": [
+      "EVT-21"
+    ],
+    "quests": [],
+    "encounters": [
+      "ENC-12"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-13.json"
+  },
+  {
+    "id": "FEST-14",
+    "name": "Celestial Puzzle Box",
+    "location": "LOC-MK-07",
+    "actor": "NPC-merchant",
+    "window": {
+      "start": "08:30",
+      "end": "10:30"
+    },
+    "items": [
+      "ART-26"
+    ],
+    "events": [
+      "EVT-30"
+    ],
+    "quests": [
+      "FL-16"
+    ],
+    "encounters": [],
+    "status": "playable design; tabletop pending",
+    "file": "fest-14.json"
+  },
+  {
+    "id": "FEST-15",
+    "name": "Royal Ceremony and Feast",
+    "location": "LOC-MK-08",
+    "actor": "NPC-herald",
+    "window": {
+      "start": "09:00",
+      "end": "09:10"
+    },
+    "items": [],
+    "events": [
+      "EVT-05",
+      "EVT-33",
+      "EVT-46",
+      "EVT-47",
+      "EVT-48"
+    ],
+    "quests": [],
+    "encounters": [
+      "ENC-01",
+      "ENC-04",
+      "ENC-06"
+    ],
+    "status": "playable design; tabletop pending",
+    "file": "fest-15.json"
+  }
+]

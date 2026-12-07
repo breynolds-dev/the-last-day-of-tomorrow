@@ -1,0 +1,33 @@
+{
+  "id": "FEST-02",
+  "name": "Archery Competition",
+  "location": "LOC-MK-02",
+  "actor": "NPC-larry",
+  "window": {
+    "start": "08:00",
+    "end": "09:00"
+  },
+  "hook": "Larry holds the bow backwards. 'I have been told this is technically against the rules.'",
+  "premise": "Public archery lane adjacent to prize pavilion, distinct from actual guard post. Larry demonstrates only while actually present and available.",
+  "procedure": "Register with steward (5 min, 1 sp). Shoot three mundane arrows at AC15 stationary targets 60 ft away, standard ranged weapon attacks, normal proficiency/range. Three shots take 18 seconds; 2+ hits wins a ribbon. Observe Larry's separate demonstration if present (5 min); any fortunate result requires actual causal branch per ENC-02. No automatic natural20 or invented hazards.",
+  "reward": "Mundane ribbon, 2 gp once for qualifying participant; observation may reveal actual luck insight, not automatic K04.",
+  "failure": "If Larry diverted, steward runs ordinary event; no fabricated demonstration. No Grand Prize transfer; use FEST-03.",
+  "clues": [
+    "CL-07",
+    "CL-36"
+  ],
+  "items": [],
+  "events": [
+    "EVT-04"
+  ],
+  "encounters": [
+    "ENC-02"
+  ],
+  "quests": [],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

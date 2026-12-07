@@ -1,0 +1,35 @@
+{
+  "id": "FEST-07",
+  "name": "Competitive Cheese Exhibition",
+  "location": "LOC-MK-05",
+  "actor": "NPC-cook",
+  "window": {
+    "start": "07:00",
+    "end": "17:30"
+  },
+  "hook": "Two menus describe the rival cheese as 'technically a building material.'",
+  "premise": "Festival tasting stall staffed by actual Nana; cheesemaker remains at LOC-TR-05. No actor relocation.",
+  "procedure": "Compare displayed menus (CL-70 uses its own10 min). Optional tasting and judging5 min, free; describe flavor and select preferred ordinary cheese. For absorption research travel to cellar and use CL-27 after11:10; actual legitimate sample separate from spoiled ooze batch.",
+  "reward": "Mundane sample if vendor agrees, invitation/lead to actual test. No automatic K13 or energy capacity.",
+  "failure": "If ooze encounter activates, actual containment/evacuation applies at cellar; tasting remains separate unless actual closure. No mandatory fight.",
+  "clues": [
+    "CL-70",
+    "CL-27"
+  ],
+  "items": [],
+  "events": [
+    "EVT-43"
+  ],
+  "encounters": [
+    "ENC-10"
+  ],
+  "quests": [
+    "FL-04"
+  ],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

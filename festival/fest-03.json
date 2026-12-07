@@ -1,0 +1,38 @@
+{
+  "id": "FEST-03",
+  "name": "Champion's Relay",
+  "location": "LOC-MK-02",
+  "actor": "NPC-larry",
+  "window": {
+    "start": "08:00",
+    "end": "17:30"
+  },
+  "hook": "Larry asks whether a relay can be completed in exchange for a sandwich.",
+  "premise": "Shared ENC-02 L2 contest; not a second championship, prize or voucher.",
+  "procedure": "Use ENC-02 L2 exactly: genuine sandwich 1 sp or existing food, explain5 min, register5 min, observe5 min; resolve actual competition. Voluntary nomination on win; if loss, duty-deputy option5 min and steward approval. Do not invent a forced win or deterministic roll. Actual 30-ft course and cup custody govern.",
+  "reward": "One actual cup and escorted royal service voucher under ENC-02; no treasury permission or second cup. Record duty change only on actual reassignment.",
+  "failure": "If Larry absent, use actual steward deputy/duty procedure or defer. Nomination does not require harming Larry. Do not replay lucky outcomes as automatic.",
+  "clues": [
+    "CL-36",
+    "CL-97"
+  ],
+  "items": [],
+  "events": [
+    "EVT-04",
+    "EVT-29",
+    "EVT-35"
+  ],
+  "encounters": [
+    "ENC-02"
+  ],
+  "quests": [
+    "FL-10",
+    "FL-18"
+  ],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

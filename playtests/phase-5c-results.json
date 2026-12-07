@@ -1,0 +1,15 @@
+{
+  "status": "static references checked; tabletop, route feasibility and standard trait audit pending",
+  "errors": [],
+  "attractions": 15,
+  "sharedActivityGroups": 13,
+  "acceptanceScenarios": 70,
+  "checks": [
+    "unique festival IDs",
+    "location/actor IDs",
+    "clue/item/event IDs",
+    "quest and encounter ID references",
+    "standard creature index",
+    "shared festival references"
+  ]
+}

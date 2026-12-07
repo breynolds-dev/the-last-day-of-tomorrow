@@ -1,0 +1,32 @@
+{
+  "id": "FEST-01",
+  "name": "Grand Melee Tournament",
+  "location": "LOC-MK-04",
+  "actor": "NPC-archer",
+  "window": {
+    "start": "08:00",
+    "end": "17:30"
+  },
+  "hook": "The judge holds up a wooden sword. 'Please remember: the medical tent is decorative.'",
+  "premise": "A voluntary three-exchange exhibition with padded weapons, not a lethal battle.",
+  "procedure": "Register (5 min, 1 sp). Choose ordinary or declared magic division. Three exchanges (6 seconds each); each participant makes one ordinary melee weapon attack against the other's actual AC. Use normal initiative; no damage or hit-triggered item effect, only score a legal hit. Opponent uses pinned Gladiator AC and attack modifier with a mundane practice weapon (use actual official proficiency/Strength, no invented multiattack). More hits wins; tie is draw. Settle (5 min).",
+  "reward": "5 gp once per loop for legitimate win; no artifact prize. Practice free without payment.",
+  "failure": "Withdraw at any time; dangerous magic disqualifies. Failure does not gate anything. Brick contest FEST-04 separate.",
+  "clues": [
+    "CL-61"
+  ],
+  "items": [],
+  "events": [
+    "EVT-04"
+  ],
+  "encounters": [],
+  "quests": [],
+  "standardRefs": [
+    "srd:2024:monsters:gladiator"
+  ],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "FEST-06",
+  "name": "Royal Cooking Competition",
+  "location": "LOC-MK-05",
+  "actor": "NPC-cook",
+  "window": {
+    "start": "07:05",
+    "end": "12:00"
+  },
+  "hook": "Nana tastes a spoonful and says, 'This one is legally indestructible.'",
+  "premise": "Existing ART-10 acquisition challenge, not a new sandwich or royal kitchen access.",
+  "procedure": "Use ART-10: choose relevant cooking tool/ability, DC15, 10 min challenge; if successful and actual sandwich unclaimed, award it. Purchase 2 gp/5 min alternative. Optional mundane food tasting5 min, no extra required roll. Complete before actual noon consumption; TL-03 tie priority applies. Ordinary Larry sandwich costs1 sp.",
+  "reward": "One actual ART-10. Spoon and Decanter separate acquisition terms; no duplicate prize.",
+  "failure": "If consumed at noon, no substitute; ordinary contest for flavor only. Failed check allows purchase before deadline. Nana's actual state governs.",
+  "clues": [
+    "CL-58",
+    "CL-90"
+  ],
+  "items": [
+    "ART-10",
+    "ART-29",
+    "ITEM-34"
+  ],
+  "events": [
+    "EVT-22",
+    "EVT-48"
+  ],
+  "encounters": [
+    "ENC-02"
+  ],
+  "quests": [
+    "FL-14"
+  ],
+  "standardRefs": [],
+  "mandatory": false,
+  "status": "playable design; tabletop pending",
+  "timing": "Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.",
+  "reset": "Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.",
+  "provenance": "Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation."
+}

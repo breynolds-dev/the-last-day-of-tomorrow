@@ -83,3 +83,6 @@ Phase 4A celestial batch: [overrides](celestial-overrides.md) clarify EVT-08/10/
 
 
 Phase 4C optional combat hooks: [conventional combat](conventional-combat.md). Existing event timing unchanged; actual conditional scenes are not automatic encounters.
+
+
+Phase5C: [festival activity windows](../festival/README.md) overlay existing events; no event timestamps changed. Optional activities use actual participation, actor availability and shared prize state.
