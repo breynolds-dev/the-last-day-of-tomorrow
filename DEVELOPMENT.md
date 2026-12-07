@@ -59,3 +59,6 @@ All20 FL outlines expanded into individual JSON and Markdown quest designs with 
 
 ## Phase 5B — standalone quests
 Ten SQ-01–10 playable designs, 30 local steps, existing clues and items, actual actor/access conditions, alternative resolutions, failure, rewards and replay. No new critical gates or artifact instances. Static references passed; route timing and tabletop pending. Next Phase5C festival attractions, then Phase6 story and finale.
+
+## Provenance review — before Phase 5C
+Added [creative attribution register](ATTRIBUTION.md) for documented inspirations, reference adventure, SRD and pinned data, and campaign-specific NPC/quest/item inventory. Retrospective and not an exhaustive originality or rights audit. Future source additions must update register in same PR. Phase5C unchanged/pending.
