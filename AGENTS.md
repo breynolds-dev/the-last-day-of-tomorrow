@@ -32,3 +32,5 @@ Ending canon: finale/endings/ individual END-01–08 records, selection-schema a
 Narrative orchestration: campaign/README.md, campaign/sessions/ and campaign/revelations.json. Session guides are suggestions, not gating rules. Use actual state, travel, clue grants, actor presence and release; no forced reset or scripted failure. Read only relevant scene records. Maintain spoiler-safe handouts and attribution.
 
 Phase6D route templates are conditional, not guaranteed checkpoints. Graph distance does not prove access, combat survival, custody or consent. Re-run route-engine.mjs with actual control timestamps and verify actual state. Never claim full dynamic validation from conditional ledger tests.
+
+Phase7A: dm/reference.mjs provides local canonical lookup and optional generated directories. Generated data is derived, not live state or player-safe output. Read exact source and overrides; do not treat location lookup as access proof.
