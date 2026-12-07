@@ -1,0 +1,196 @@
+[
+  {
+    "id": "SES-01",
+    "title": "A Wonderful Day to Die",
+    "goal": "Establish the city and characters' ordinary relationships; let the first catastrophe emerge from actual events.",
+    "facts": [
+      "K01",
+      "K27"
+    ],
+    "events": [
+      "EVT-01",
+      "EVT-05",
+      "EVT-06",
+      "EVT-08",
+      "EVT-09",
+      "EVT-14",
+      "EVT-15"
+    ],
+    "scenes": [
+      "CL-01",
+      "CL-07",
+      "CL-58",
+      "CL-54"
+    ],
+    "encounters": [
+      "ENC-09",
+      "ENC-12"
+    ],
+    "file": "ses-01.json"
+  },
+  {
+    "id": "SES-02",
+    "title": "The Unluckiest Heroes Alive",
+    "goal": "Reward controlled experiments, observation and ordinary heroics.",
+    "facts": [
+      "K02",
+      "K03",
+      "K04",
+      "K18",
+      "K24"
+    ],
+    "events": [
+      "EVT-04",
+      "EVT-29",
+      "EVT-31",
+      "EVT-35",
+      "EVT-47"
+    ],
+    "scenes": [
+      "CL-04",
+      "CL-07",
+      "CL-09",
+      "CL-11",
+      "CL-36",
+      "CL-45",
+      "CL-47"
+    ],
+    "encounters": [
+      "ENC-01",
+      "ENC-02"
+    ],
+    "file": "ses-02.json"
+  },
+  {
+    "id": "SES-03",
+    "title": "Everything Is Probably Fine",
+    "goal": "Show that changing the morning genuinely changes later outcomes.",
+    "facts": [
+      "K05",
+      "K06",
+      "K17",
+      "K19",
+      "K20",
+      "K23"
+    ],
+    "events": [
+      "EVT-03",
+      "EVT-24",
+      "EVT-34",
+      "EVT-07",
+      "EVT-28",
+      "EVT-38"
+    ],
+    "scenes": [
+      "CL-12",
+      "CL-13",
+      "CL-33",
+      "CL-37",
+      "CL-40",
+      "CL-43",
+      "CL-44"
+    ],
+    "encounters": [
+      "ENC-03",
+      "ENC-04",
+      "ENC-05"
+    ],
+    "file": "ses-03.json"
+  },
+  {
+    "id": "SES-04",
+    "title": "The Gods Must Be Incompetent",
+    "goal": "Transition from comic institutional problems to a real divine emergency.",
+    "facts": [
+      "K07",
+      "K08",
+      "K09",
+      "K11",
+      "K14",
+      "K21",
+      "K22"
+    ],
+    "events": [
+      "EVT-06",
+      "EVT-08",
+      "EVT-09",
+      "EVT-10",
+      "EVT-11",
+      "EVT-58"
+    ],
+    "scenes": [
+      "CL-17",
+      "CL-19",
+      "CL-21",
+      "CL-22",
+      "CL-23",
+      "CL-28",
+      "CL-30"
+    ],
+    "encounters": [
+      "ENC-06",
+      "ENC-07"
+    ],
+    "file": "ses-04.json"
+  },
+  {
+    "id": "SES-05",
+    "title": "How Not to Kill a God",
+    "goal": "Make the Citadel understandable as a physical system, not a mandatory boss fight.",
+    "facts": [
+      "K10",
+      "K12",
+      "K13",
+      "K16",
+      "K25",
+      "K26",
+      "K28"
+    ],
+    "events": [
+      "EVT-12",
+      "EVT-60",
+      "EVT-61",
+      "EVT-62",
+      "EVT-13",
+      "EVT-63"
+    ],
+    "scenes": [
+      "CL-25",
+      "CL-28",
+      "CL-31",
+      "CL-53",
+      "CL-92",
+      "CL-99"
+    ],
+    "encounters": [
+      "ENC-08",
+      "ENC-17",
+      "ENC-18"
+    ],
+    "file": "ses-05.json"
+  },
+  {
+    "id": "SES-06",
+    "title": "The Perfectly Normal Apocalypse",
+    "goal": "Let the party choose which final timeline they want to preserve.",
+    "facts": [
+      "K26",
+      "K27"
+    ],
+    "events": [
+      "EVT-12",
+      "EVT-13",
+      "EVT-63",
+      "EVT-14",
+      "EVT-15"
+    ],
+    "scenes": [
+      "CL-28",
+      "CL-99"
+    ],
+    "encounters": [
+      "ENC-08"
+    ],
+    "file": "ses-06.json"
+  }
+]

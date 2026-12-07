@@ -1,0 +1,16 @@
+# Narrative acceptance cases (manual, not executed)
+- First scene begins guest rooms; breakfast requires actual travel.
+- First loop can succeed without forced reset.
+- First actual reset preserves only persistent ledger; no Long Rest trigger.
+- Earlier discovered truth is not withheld for session pacing.
+- Missing or dead speaker never appears by script.
+- Prevented event does not produce its original cue/evidence.
+- Session break preserves exact active state.
+- Split-party conversation does not duplicate time or teleport information.
+- Gift milestones require actual knowledge/route, not session count.
+- Early victory uses real release and actual ending, no required extra session.
+- Unresolved session8 does not fabricate victory.
+- Epilogue references actual survivors and next morning only.
+- Player declines title; no forced pursuit.
+- No mandatory unique item or NPC.
+- No new puzzle source or rules copied; attribution maintained.

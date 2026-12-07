@@ -1,0 +1,45 @@
+{
+  "id": "SES-02",
+  "title": "The Unluckiest Heroes Alive",
+  "goal": "Reward controlled experiments, observation and ordinary heroics.",
+  "opening": "Begin with shortened breakfast callback; ask one changed action per player. Establish loop record before travel.",
+  "beats": "Offer Larry and Reginald through actual public leads, or missing shoes/sock mysteries. CL-04,07,09,11,36,45,47; use one local conventional encounter if desired. Demonstrate actual evidence of failed attack or contract, not scripted failure.",
+  "finish": "One reliable reproducible route or meaningful technique, if earned; first gift milestone on actual reliable route. A party that bypasses every puzzle may investigate the ritual instead.",
+  "debrief": "Which step was reproducible, which depended on chance? What physical item or permission must be reacquired?",
+  "facts": [
+    "K02",
+    "K03",
+    "K04",
+    "K18",
+    "K24"
+  ],
+  "events": [
+    "EVT-04",
+    "EVT-29",
+    "EVT-31",
+    "EVT-35",
+    "EVT-47"
+  ],
+  "scenes": [
+    "CL-04",
+    "CL-07",
+    "CL-09",
+    "CL-11",
+    "CL-36",
+    "CL-45",
+    "CL-47"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-02"
+  ],
+  "suggestedRealMinutes": {
+    "recap": 10,
+    "planning": 15,
+    "play": 130,
+    "debrief": 15,
+    "break": 10
+  },
+  "mandatory": false,
+  "status": "DM pacing suggestion; no session gate"
+}

@@ -26,3 +26,6 @@ D&D 2024 / SRD 5.2.1 time-loop mini-campaign for level 11 heroes. **Public repos
 - [Investigation guide](knowledge/README.md)
 - [False leads](quests/false-leads/README.md)
 - [Phase 3 validation](playtests/phase-3.md)
+
+## Running the adventure
+[DM campaign guide](campaign/README.md), [player introduction](player-handouts/campaign-intro.md), [festival program](player-handouts/festival-program.md). DM guide contains spoilers.

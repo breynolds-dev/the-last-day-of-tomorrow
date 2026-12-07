@@ -1,0 +1,48 @@
+{
+  "id": "SES-03",
+  "title": "Everything Is Probably Fine",
+  "goal": "Show that changing the morning genuinely changes later outcomes.",
+  "opening": "Invite the party to choose prevention, treasury, research or shortcut goals. Use split-party clock if requested; recap actual previous evidence.",
+  "beats": "Academy cutoff and elixir before07:15; Kevin toy after07:30, fireworks11:00; treasury audit after09:20; optional laundry/outhouse travel. Offer portrait after10:10 or manuscript from07:00. Do not force all four in one loop.",
+  "finish": "At least one actual changed event or new insight if achieved; show consequence locally. If party wants to skip to finale, honor actual gateway timing and controls.",
+  "debrief": "Which disaster did we prevent? Which consequence remains independent? What did we learn about travel and finite resources?",
+  "facts": [
+    "K05",
+    "K06",
+    "K17",
+    "K19",
+    "K20",
+    "K23"
+  ],
+  "events": [
+    "EVT-03",
+    "EVT-24",
+    "EVT-34",
+    "EVT-07",
+    "EVT-28",
+    "EVT-38"
+  ],
+  "scenes": [
+    "CL-12",
+    "CL-13",
+    "CL-33",
+    "CL-37",
+    "CL-40",
+    "CL-43",
+    "CL-44"
+  ],
+  "encounters": [
+    "ENC-03",
+    "ENC-04",
+    "ENC-05"
+  ],
+  "suggestedRealMinutes": {
+    "recap": 10,
+    "planning": 15,
+    "play": 130,
+    "debrief": 15,
+    "break": 10
+  },
+  "mandatory": false,
+  "status": "DM pacing suggestion; no session gate"
+}
