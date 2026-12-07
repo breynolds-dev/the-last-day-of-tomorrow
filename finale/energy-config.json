@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "units": "divine energy units (DEU), abstract homebrew, not damage or spell slots",
+  "clock": {
+    "start": "06:00",
+    "deadline": "18:00",
+    "extendedDeadline": "18:30",
+    "tickSeconds": 6,
+    "flowBoundaryPriority": "integrate completed interval using previous controls; then completed actions; then scheduled event; then new actions; deadline requires completed victory"
+  },
+  "initial": {
+    "stored": 0,
+    "drawn": 0,
+    "sourceConnected": true,
+    "returned": 0,
+    "consumed": 0,
+    "contained": 0,
+    "dispersed": 0,
+    "transfer": null,
+    "safeguardDisengaged": false,
+    "overloadReleased": false
+  },
+  "flow": [
+    {
+      "from": "06:00",
+      "until": "13:00",
+      "perMinute": 1
+    },
+    {
+      "from": "13:00",
+      "until": "17:00",
+      "perMinute": 2
+    },
+    {
+      "from": "17:00",
+      "until": "18:30",
+      "perMinute": 4
+    }
+  ],
+  "thresholds": {
+    "warning": 900,
+    "overloadAt1715": 900,
+    "hardCapacity": 1250,
+    "safeStored": 0
+  },
+  "sinks": [
+    {
+      "id": "return",
+      "name": "Original distribution network",
+      "capacity": 1200,
+      "perMinute": 30,
+      "setupMinutes": 10,
+      "location": "LOC-CI-05",
+      "requires": "select RETURN, open five labelled recipient channels; known procedure, no external permission or individual deity presence; living or shrine-bound original recipients automatically accept their own stolen power, verified by identity indicators",
+      "durable": true
+    },
+    {
+      "id": "contain",
+      "name": "Emergency cold-storage bank",
+      "capacity": 1000,
+      "perMinute": 40,
+      "setupMinutes": 10,
+      "location": "LOC-CI-05",
+      "requires": "select CONTAIN, inspect three intact cells and close isolation locks; each rated 400/350/250; actual total intact capacity; contained energy stays sealed at victory, no automatic leak",
+      "durable": true
+    },
+    {
+      "id": "kevin",
+      "name": "Kevin, compatible cosmic animal",
+      "capacity": 1400,
+      "perMinute": 50,
+      "setupMinutes": 5,
+      "location": "LOC-CI-05",
+      "requires": "actual calm, voluntary participation, demonstrated compatible residue test, actual reachable feed port and caretaker or trained handler",
+      "durable": true
+    },
+    {
+      "id": "disperse",
+      "name": "Original grounding array",
+      "capacity": 1200,
+      "perMinute": 20,
+      "setupMinutes": 10,
+      "location": "LOC-CI-05",
+      "requires": "select GROUND, verify three intact grounding pylons and open isolation gate; capacity 400 per intact pylon; safe neutralization into non-divine ambient warmth, no living targets",
+      "durable": true
+    }
+  ],
+  "controls": {
+    "primary": {
+      "location": "LOC-CI-04",
+      "position": [
+        50,
+        35
+      ],
+      "actions": 2,
+      "explorationMinutes": 1,
+      "method": "turn source selector to OFF, then engage isolation latch"
+    },
+    "fallback": {
+      "location": "LOC-CI-05",
+      "position": [
+        30,
+        30
+      ],
+      "actions": 2,
+      "explorationMinutes": 1,
+      "method": "open emergency disconnect cover, then pull source isolator; physically disconnects both primary feed and ascension feed"
+    },
+    "safeguard": {
+      "location": "LOC-CI-05",
+      "position": [
+        30,
+        30
+      ],
+      "actions": 1,
+      "explorationMinutes": 1,
+      "method": "confirm permanent outcome after Tock warning and press RELEASE; mechanical interlock verifies source disconnected, stored zero and durable sinks; Tock's bound safeguard responds even if his avatar absent"
+    }
+  },
+  "notes": [
+    "Source draw measured at inlet, not anchor regeneration or damage.",
+    "At most one outlet active, shared manifold; capacity never resets within loop.",
+    "All sink capacities are finite and shared, no extra energy from spell slots or HP.",
+    "Disconnection also cuts Power anchor feed; other anchors unaffected.",
+    "At hard capacity crossing with positive net inflow reset for actual destruction; equality alone allowed if no further increase.",
+    "At 17:15 release ENC-18 only if source connected AND stored >=900 and actual bay gates open; no additional automatic damage."
+  ]
+}

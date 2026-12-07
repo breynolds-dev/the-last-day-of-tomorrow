@@ -28,3 +28,5 @@ Facts K13, K26; scenes CL-25, CL-28, CL-85. Existing scenes retain their separat
 ## Mastery and reset
 Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.
 Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.
+
+Phase6A authoritative trigger: at17:15, actual source connected AND stored≥900 DEU AND actual bay gates open. See [ledger](../../finale/energy-mechanics.md). No additional automatic damage.

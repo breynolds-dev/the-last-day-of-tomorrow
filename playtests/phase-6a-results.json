@@ -1,0 +1,344 @@
+{
+  "status": "executed numeric JS reference simulation and static references; no full route, combat or tabletop test",
+  "errors": [],
+  "passed": 15,
+  "total": 15,
+  "results": [
+    {
+      "id": "A01",
+      "name": "Public controls, return network",
+      "inputs": {
+        "stop": 37260,
+        "setup": 37860,
+        "sink": "return"
+      },
+      "victory": "16:59:24",
+      "collapse": null,
+      "stored": 0,
+      "drawn": 822,
+      "disposed": 822,
+      "used": {
+        "return": 822
+      },
+      "overload": false,
+      "warning": false,
+      "safeAt": "16:58:24",
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A02",
+      "name": "Public controls, cold storage",
+      "inputs": {
+        "stop": 37260,
+        "setup": 37860,
+        "sink": "contain"
+      },
+      "victory": "16:52:36",
+      "collapse": null,
+      "stored": 0,
+      "drawn": 822,
+      "disposed": 822,
+      "used": {
+        "contain": 822
+      },
+      "overload": false,
+      "warning": false,
+      "safeAt": "16:51:36",
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A03",
+      "name": "No artifacts, grounding",
+      "inputs": {
+        "stop": 37260,
+        "setup": 37860,
+        "sink": "disperse"
+      },
+      "victory": "17:13:06",
+      "collapse": null,
+      "stored": 0,
+      "drawn": 822,
+      "disposed": 822,
+      "used": {
+        "disperse": 822
+      },
+      "overload": false,
+      "warning": false,
+      "safeAt": "17:12:06",
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A04",
+      "name": "Kevin voluntary feed",
+      "inputs": {
+        "stop": 37860,
+        "setup": 38160,
+        "sink": "kevin"
+      },
+      "victory": "16:53:54",
+      "collapse": null,
+      "stored": 0,
+      "drawn": 842,
+      "disposed": 842,
+      "used": {
+        "kevin": 842
+      },
+      "overload": false,
+      "warning": false,
+      "safeAt": "16:52:54",
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A05",
+      "name": "Late shutdown, cold storage insufficient",
+      "inputs": {
+        "stop": 41400,
+        "setup": 42000,
+        "sink": "contain"
+      },
+      "victory": null,
+      "collapse": "18:00:00",
+      "stored": 220,
+      "drawn": 1020,
+      "disposed": 800,
+      "used": {
+        "contain": 800
+      },
+      "overload": true,
+      "warning": true,
+      "safeAt": null,
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A06",
+      "name": "Late shutdown with extension and return",
+      "inputs": {
+        "stop": 41400,
+        "setup": 42000,
+        "sink": "return",
+        "extension": true
+      },
+      "victory": "18:15:00",
+      "collapse": null,
+      "stored": 0,
+      "drawn": 1020,
+      "disposed": 1020,
+      "used": {
+        "return": 1020
+      },
+      "overload": true,
+      "warning": true,
+      "safeAt": "18:14:00",
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A07",
+      "name": "Killing operator alone",
+      "inputs": {
+        "stop": -1,
+        "setup": -1,
+        "sink": "return",
+        "kill": 38700
+      },
+      "victory": null,
+      "collapse": "18:00:00",
+      "stored": 1140,
+      "drawn": 1140,
+      "disposed": 0,
+      "used": {},
+      "overload": true,
+      "warning": true,
+      "safeAt": null,
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A08",
+      "name": "Shutdown alone",
+      "inputs": {
+        "stop": 37260,
+        "setup": -1,
+        "sink": "return"
+      },
+      "victory": null,
+      "collapse": "18:00:00",
+      "stored": 822,
+      "drawn": 822,
+      "disposed": 0,
+      "used": {},
+      "overload": false,
+      "warning": false,
+      "safeAt": null,
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A09",
+      "name": "Return while still connected",
+      "inputs": {
+        "stop": -1,
+        "setup": 37800,
+        "sink": "return"
+      },
+      "victory": null,
+      "collapse": "18:00:00",
+      "stored": 0,
+      "drawn": 1140,
+      "disposed": 1140,
+      "used": {
+        "return": 1140
+      },
+      "overload": false,
+      "warning": false,
+      "safeAt": null,
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A10",
+      "name": "Hybrid damaged containment and return",
+      "inputs": {
+        "stop": 37260,
+        "setup": 37860,
+        "sink": "contain",
+        "capOverride": 250,
+        "second": {
+          "setup": 39300,
+          "sink": "return"
+        }
+      },
+      "victory": "17:15:06",
+      "collapse": null,
+      "stored": 0,
+      "drawn": 822,
+      "disposed": 822,
+      "used": {
+        "contain": 250,
+        "return": 572
+      },
+      "overload": false,
+      "warning": false,
+      "safeAt": "17:14:06",
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A11",
+      "name": "Overload guard on, actual source connected",
+      "inputs": {
+        "stop": 40800,
+        "setup": 41400,
+        "sink": "kevin"
+      },
+      "victory": "17:50:36",
+      "collapse": null,
+      "stored": 0,
+      "drawn": 980,
+      "disposed": 980,
+      "used": {
+        "kevin": 980
+      },
+      "overload": true,
+      "warning": true,
+      "safeAt": "17:49:36",
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A12",
+      "name": "Overload prevented by gates",
+      "inputs": {
+        "stop": 40800,
+        "setup": 41400,
+        "sink": "kevin",
+        "closeGates": true
+      },
+      "victory": "17:50:36",
+      "collapse": null,
+      "stored": 0,
+      "drawn": 980,
+      "disposed": 980,
+      "used": {
+        "kevin": 980
+      },
+      "overload": false,
+      "warning": true,
+      "safeAt": "17:49:36",
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A13",
+      "name": "Extension without intervention reaches hard capacity",
+      "inputs": {
+        "stop": -1,
+        "setup": -1,
+        "sink": "return",
+        "extension": true
+      },
+      "victory": null,
+      "collapse": "18:27:36",
+      "stored": 1250.4,
+      "drawn": 1250.4,
+      "disposed": 0,
+      "used": {},
+      "overload": true,
+      "warning": true,
+      "safeAt": null,
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A14",
+      "name": "Destroyed cold storage capacity insufficient",
+      "inputs": {
+        "stop": 37260,
+        "setup": 37860,
+        "sink": "contain",
+        "capOverride": 400
+      },
+      "victory": null,
+      "collapse": "18:00:00",
+      "stored": 422,
+      "drawn": 822,
+      "disposed": 400,
+      "used": {
+        "contain": 400
+      },
+      "overload": false,
+      "warning": false,
+      "safeAt": null,
+      "conserved": true,
+      "pass": true
+    },
+    {
+      "id": "A15",
+      "name": "Safe energy without release before deadline",
+      "inputs": {
+        "stop": 37260,
+        "setup": 37860,
+        "sink": "return",
+        "releaseDelay": 7200
+      },
+      "victory": null,
+      "collapse": "18:00:00",
+      "stored": 0,
+      "drawn": 822,
+      "disposed": 822,
+      "used": {
+        "return": 822
+      },
+      "overload": false,
+      "warning": false,
+      "safeAt": "16:58:24",
+      "conserved": true,
+      "pass": true
+    }
+  ]
+}

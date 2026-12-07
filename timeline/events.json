@@ -1336,7 +1336,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Horsemen obstacle placeholders; alternate route design in Phase 4.",
+      "outcome": "Optional ENC-17 sentinel activates if actual security not disabled; existing alternate detour. No mandatory obstacle.",
       "set": [],
       "clear": []
     },
@@ -1409,7 +1409,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Ascension stage if source still connected; actual operator status governs actions, automatic apparatus may continue without operator. Stored energy independent; Phase6 ledger pending.",
+      "outcome": "Inlet rate increases to 4 DEU/min if actual source connected. Operator death does not stop automatic apparatus. See finale/energy-mechanics.md.",
       "set": [],
       "clear": []
     },
@@ -1432,7 +1432,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Stored energy warning, conditional on unresolved energy; exact damage deferred.",
+      "outcome": "At17:15 check actual ledger: source connected AND stored≥900 DEU; only actual open containment bays may release declared ENC-18 roster. No automatic damage or repeated release.",
       "set": [],
       "clear": []
     },

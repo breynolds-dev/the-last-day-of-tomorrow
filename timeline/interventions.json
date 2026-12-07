@@ -163,7 +163,7 @@
       "EVT-11",
       "EVT-13"
     ],
-    "method": "Finale method TBD; no new energy; stored energy remains."
+    "method": "Complete primary isolation at CI-04 or emergency disconnect at CI-05 (two Utilize actions, 1 min outside combat); actual inlet zero, stored unchanged; Power feed cut. Clear ritual-stopped and energy-safe on actual restart."
   },
   {
     "id": "I-13",
@@ -179,7 +179,7 @@
       "EVT-66",
       "EVT-67"
     ],
-    "method": "Finale method TBD; if both ritual-stopped and energy-safe and safeguard disengages set victory."
+    "method": "Source disconnected, stored zero DEU, all dispositions durable/safe; set energy-safe. Clear if restart/breach. Separate actual release control action after Tock warning and consent sets victory only if conditions remain true."
   },
   {
     "id": "I-14",

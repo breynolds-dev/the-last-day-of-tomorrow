@@ -35,3 +35,5 @@ Phase 4A celestial batch: [overrides](celestial-overrides.md) govern individual 
 
 
 Phase 4C: [optional combat hooks](conventional-combat.md) follow actual event conditions; encounter-local resolved state is tracked separately from intervention flags.
+
+Phase6A: [divine energy mechanics](../finale/energy-mechanics.md) defines source rates and storage independently of operator, EVT-13 rate change, EVT-63 conditional release, actual I-12/I-13 and safeguard release. Hard-capacity destruction can precede extended deadline. No event times changed.

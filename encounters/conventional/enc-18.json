@@ -109,7 +109,7 @@
     }
   ],
   "hook": "Unstable conduits vent elemental shapes while the room's shadows lose their owners.",
-  "trigger": "Only if source remains connected and actual overload event occurs; finite elemental roster already bound in conduit bays. No new creatures after declared release. Phase6 may refine trigger using numerical energy ledger.",
+  "trigger": "EVT-63 at17:15 only if actual source connected, stored≥900 DEU and actual bay gates open; finite predeclared roster, no repeat release. See finale/energy-mechanics.md.",
   "map": "60×60 ft energy chamber per ENC-08; console (30,30), north/west/east bays; elementals spawn adjacent to actual open bays; exits per established map. No change to anchor gallery dimensions.",
   "alternate": "Close ordinary bay containment gates (one Utilize action per bay, within5 ft) before release; after release normal containment/retreat/combat. Source isolation before overload prevents this release but does not discharge stored energy. Do not make clearing elementals necessary to operate console if physically reachable.",
   "reward": "No automatic energy removal or safe ending; Phase6 ledger governs. Rescue and control actions can proceed during combat.",

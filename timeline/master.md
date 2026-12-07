@@ -86,3 +86,5 @@ Phase 4C optional combat hooks: [conventional combat](conventional-combat.md). E
 
 
 Phase5C: [festival activity windows](../festival/README.md) overlay existing events; no event timestamps changed. Optional activities use actual participation, actor availability and shared prize state.
+
+Phase6A: [divine energy mechanics](../finale/energy-mechanics.md) defines source rates and storage independently of operator, EVT-13 rate change, EVT-63 conditional release, actual I-12/I-13 and safeguard release. Hard-capacity destruction can precede extended deadline. No event times changed.
