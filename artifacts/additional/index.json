@@ -1,0 +1,353 @@
+[
+  {
+    "id": "ART-12",
+    "placementId": "PLACE-12",
+    "name": "Broom of Unwanted Guests",
+    "type": "Wondrous item (broom)",
+    "attunement": "None",
+    "activation": "Magic action sweep toward a visible usable exit",
+    "duration": "Up to1 minute",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-03",
+      "ENC-06",
+      "ENC-07"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-12.json"
+  },
+  {
+    "id": "ART-13",
+    "placementId": "PLACE-13",
+    "name": "Bag of Infinite Cabbages",
+    "type": "Wondrous item (bag)",
+    "attunement": "None",
+    "activation": "Utilize action reach inside and withdraw",
+    "duration": "Instantaneous",
+    "charges": "Unlimited",
+    "encounters": [
+      "ENC-02",
+      "ENC-03"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-13.json"
+  },
+  {
+    "id": "ART-14",
+    "placementId": "PLACE-14",
+    "name": "Official Clipboard",
+    "type": "Wondrous item (clipboard)",
+    "attunement": "None",
+    "activation": "Magic action display and name a plausible job",
+    "duration": "10 minutes",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-04",
+      "ENC-07"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-14.json"
+  },
+  {
+    "id": "ART-15",
+    "placementId": "PLACE-15",
+    "name": "Sock of Returning",
+    "type": "Wondrous item (sock)",
+    "attunement": "None",
+    "activation": "Bonus Action while sock held or worn; designate self as owner; later recall with Bonus Action",
+    "duration": "Instantaneous per recall",
+    "charges": 3,
+    "encounters": [
+      "ENC-02"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-15.json"
+  },
+  {
+    "id": "ART-16",
+    "placementId": "PLACE-16",
+    "name": "Brick of Perfect Accuracy",
+    "type": "Weapon (brick; improvised weapon)",
+    "attunement": "None",
+    "activation": "Magic action throw at visible target",
+    "duration": "Instantaneous",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-16.json"
+  },
+  {
+    "id": "ART-17",
+    "placementId": "PLACE-17",
+    "name": "Gloves of the Worldbreaker",
+    "type": "Wondrous item (gloves)",
+    "attunement": "Required, standard attunement",
+    "activation": "Passive while worn",
+    "duration": "While worn and attuned",
+    "charges": "Passive",
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-03",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-17.json"
+  },
+  {
+    "id": "ART-18",
+    "placementId": "PLACE-18",
+    "name": "Shield of Return to Sender",
+    "type": "Armor (shield)",
+    "attunement": "Required, standard attunement",
+    "activation": "Reaction when hit by a visible creature's attack roll while wielding shield",
+    "duration": "Instantaneous",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-03",
+      "ENC-04",
+      "ENC-05",
+      "ENC-06",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-18.json"
+  },
+  {
+    "id": "ART-19",
+    "placementId": "PLACE-19",
+    "name": "Boots of Aggressive Convenience",
+    "type": "Wondrous item (boots)",
+    "attunement": "Required, standard attunement",
+    "activation": "Magic action while wearing boots",
+    "duration": "Instantaneous",
+    "charges": 3,
+    "encounters": [
+      "ENC-01",
+      "ENC-03",
+      "ENC-04",
+      "ENC-05",
+      "ENC-06",
+      "ENC-07",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-19.json"
+  },
+  {
+    "id": "ART-20",
+    "placementId": "PLACE-20",
+    "name": "Unreasonable Hammer",
+    "type": "Weapon (warhammer, +2)",
+    "attunement": "Required, standard attunement",
+    "activation": "Magic action strike nonliving structure within reach",
+    "duration": "Instantaneous",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-03",
+      "ENC-05"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-20.json"
+  },
+  {
+    "id": "ART-21",
+    "placementId": "PLACE-21",
+    "name": "Receipt of Refunds",
+    "type": "Wondrous item (receipt)",
+    "attunement": "None",
+    "activation": "Magic action present receipt to willing original transaction counterparty",
+    "duration": "Instantaneous",
+    "charges": 1,
+    "encounters": [
+      "ENC-04"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-21.json"
+  },
+  {
+    "id": "ART-22",
+    "placementId": "PLACE-22",
+    "name": "Hourglass of Procrastination",
+    "type": "Wondrous item (hourglass)",
+    "attunement": "None",
+    "activation": "Magic action turn while holding before actual deadline",
+    "duration": "Until extended deadline or victory",
+    "charges": 1,
+    "encounters": [
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-22.json"
+  },
+  {
+    "id": "ART-23",
+    "placementId": "PLACE-23",
+    "name": "Ring of Foregone Conclusions",
+    "type": "Wondrous item (ring)",
+    "attunement": "Required, standard attunement",
+    "activation": "No action, before a visible creature's D20 Test is rolled",
+    "duration": "Instantaneous",
+    "charges": 5,
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-04",
+      "ENC-05",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-23.json"
+  },
+  {
+    "id": "ART-24",
+    "placementId": "PLACE-24",
+    "name": "Potion of Excessive Multiplicity",
+    "type": "Potion",
+    "attunement": "None",
+    "activation": "Bonus Action drink",
+    "duration": "1 minute",
+    "charges": 1,
+    "encounters": [
+      "ENC-02",
+      "ENC-05",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-24.json"
+  },
+  {
+    "id": "ART-25",
+    "placementId": "PLACE-25",
+    "name": "Stick of Absolute Stability",
+    "type": "Wondrous item (stick)",
+    "attunement": "None",
+    "activation": "Magic action set stick against solid surface; touch again with Magic action to deactivate",
+    "duration": "Up to10 minutes",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-03"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-25.json"
+  },
+  {
+    "id": "ART-26",
+    "placementId": "PLACE-26",
+    "name": "Key to Almost Everything",
+    "type": "Wondrous item (key)",
+    "attunement": "None",
+    "activation": "Magic action insert or touch key to lock",
+    "duration": "Instantaneous",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-04",
+      "ENC-07"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-26.json"
+  },
+  {
+    "id": "ART-27",
+    "placementId": "PLACE-27",
+    "name": "Emergency Exit Sign",
+    "type": "Wondrous item (sign)",
+    "attunement": "None",
+    "activation": "Magic action affix to an interior wall",
+    "duration": "1 minute",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-04",
+      "ENC-07"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-27.json"
+  },
+  {
+    "id": "ART-28",
+    "placementId": "PLACE-28",
+    "name": "Hat of Being Someone Else's Problem",
+    "type": "Wondrous item (hat)",
+    "attunement": "None",
+    "activation": "Magic action wear and name another visible creature or object",
+    "duration": "10 minutes",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-06",
+      "ENC-07"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-28.json"
+  },
+  {
+    "id": "ART-29",
+    "placementId": "PLACE-29",
+    "name": "Spoon of Insatiable Hunger",
+    "type": "Wondrous item (spoon)",
+    "attunement": "None",
+    "activation": "Magic action scrape/consume nonliving material",
+    "duration": "Instantaneous",
+    "charges": 3,
+    "encounters": [
+      "ENC-01",
+      "ENC-02",
+      "ENC-04",
+      "ENC-07"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-29.json"
+  },
+  {
+    "id": "ART-30",
+    "placementId": "PLACE-30",
+    "name": "Manual of Questionable Engineering",
+    "type": "Wondrous item (manual)",
+    "attunement": "None",
+    "activation": "Study for10 minutes, then Utilize action assemble with actual materials",
+    "duration": "Until dismantled/destroyed/reset",
+    "charges": 1,
+    "encounters": [
+      "ENC-02",
+      "ENC-03",
+      "ENC-05",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-30.json"
+  },
+  {
+    "id": "ART-31",
+    "placementId": "PLACE-31",
+    "name": "Other Left Sock",
+    "type": "Wondrous item (sock)",
+    "attunement": "None",
+    "activation": "Magic action while holding Other Left Sock; designated owner of ART-15 consents",
+    "duration": "Instantaneous",
+    "charges": 1,
+    "encounters": [
+      "ENC-01",
+      "ENC-04",
+      "ENC-05",
+      "ENC-07",
+      "ENC-08"
+    ],
+    "status": "playable design; homebrew, balance and tabletop tests pending",
+    "file": "art-31.json"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "ART-21",
+  "placementId": "PLACE-21",
+  "name": "Receipt of Refunds",
+  "type": "Wondrous item (receipt)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action present receipt to willing original transaction counterparty",
+  "range": "Touch original transaction goods or evidence; counterparty within10 ft",
+  "targets": "One completed voluntary mundane transaction this loop",
+  "duration": "Instantaneous",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.",
+  "effect": "Reverse an actual exchange by returning all received goods or unspent payment to original owners simultaneously. Refund can include exact mundane coin amount originally paid; no profit. If both sides consent and all property is present, magically restore custody without extra handling. Counterparty is compelled to honor a documented refundable transaction under its actual terms, not to accept invalid return. Record reversal in ledger.",
+  "limits": "Cannot rewind time, undo consumption/damage/services already performed, restore charge/HP/spell slots, reverse death, manufacture money, reverse divine/legal authorization, or duplicate an artifact. Unique items may be returned only physically, as-is with charges unchanged. No receipt recursion: a reversed transaction cannot be reversed again. Invalid or incomplete transaction no charge.",
+  "acquisition": "LOC-CR-03: After lawful audit release, request obsolete refund receipt from Aurelius (5 min; no check if account reconciled). Separate from Crown acquisition.",
+  "clues": [
+    "CL-60"
+  ],
+  "encounters": [
+    "ENC-04"
+  ],
+  "flavor": "A receipt that prints 'CUSTOMER IS TECHNICALLY CORRECT' at the bottom.",
+  "tests": [
+    "Refund restores original payment only.",
+    "Consumed sandwich not refundable.",
+    "Returned spent item remains spent.",
+    "No permission or timeline reversal."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

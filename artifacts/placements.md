@@ -1,5 +1,5 @@
 # Artifact placement registry
-Canonical [placements.json](placements.json). ART-01–11 now defined in [core](core/README.md); remaining PLACE entries are candidates. Each actual object has one location/holder; access and discovery are separate.
+Canonical [placements.json](placements.json). ART-01–11 in [core](core/README.md); ART-12–31 in [additional](additional/README.md), with original PLACE-12–31 IDs retained as aliases for knowledge references. PLACE-32–36 standard SRD candidates remain pending. Each actual object has one location/holder; access and discovery are separate.
 
 | ID | Item | Location | Window | Acquisition |
 |---|---|---|---|---|
@@ -14,26 +14,26 @@ Canonical [placements.json](placements.json). ART-01–11 now defined in [core](
 | ART-09 | Quill of Divine Revision | LOC-AR-03 | restricted access | restricted access and separate signed loan ENC-07, 5 min request, 1 min actual retrieval. Document must be genuine and physically reached. Clerk explains limits (5 min, optional known). |
 | ART-10 | Sandwich of Absolute Invulnerability | LOC-MK-05 | 07:05–12:00 unless acquired | Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Before12:00 unless actual acquisition; EVT-48 consumes unclaimed sandwich. One actual item; mundane sandwich for Larry separate (1 sp). |
 | ART-11 | Emergency Phoenix | LOC-TE-03 | shrine negotiation; easiest after 15:15 | read public death contract CL-42, request emergency aid from Mortis shrine voice (15 min, genuine party safety purpose; no check); after15:15 manifested Mortis grants in10 min. Sign acknowledgment of single-use purpose, handoff5 min. One feather; no payment required. Mortis can issue before manifestation; not gated behind actual death. |
-| PLACE-12 | Broom of Unwanted Guests | LOC-IN-01 | subject to scene access | Brenda |
-| PLACE-13 | Bag of Infinite Cabbages | LOC-IN-03 | subject to scene access | Cabbage merchant |
-| PLACE-14 | Official Clipboard | LOC-CR-04 | subject to scene access | Clerk |
-| PLACE-15 | Sock of Returning | LOC-TR-02 | subject to scene access | Laundry guild |
-| PLACE-16 | Brick of Perfect Accuracy | LOC-MK-04 | subject to scene access | Melee prize |
-| PLACE-17 | Gloves of the Worldbreaker | LOC-MK-04 | subject to scene access | Strength competition |
-| PLACE-18 | Shield of Return to Sender | LOC-MK-07 | subject to scene access | Auction |
-| PLACE-19 | Boots of Aggressive Convenience | LOC-OL-02 | subject to scene access | Gerald's storeroom |
-| PLACE-20 | Unreasonable Hammer | LOC-AC-07 | subject to scene access | Workshop |
-| PLACE-21 | Receipt of Refunds | LOC-CR-03 | subject to scene access | Audit desk |
-| PLACE-22 | Hourglass of Procrastination | LOC-OL-03 | subject to scene access | Clockmaker shelf |
-| PLACE-23 | Ring of Foregone Conclusions | LOC-MK-06 | subject to scene access | Lottery booth |
-| PLACE-24 | Potion of Excessive Multiplicity | LOC-AC-03 | subject to scene access | Probability lab |
-| PLACE-25 | Stick of Absolute Stability | LOC-TR-04 | subject to scene access | Cobbler |
-| PLACE-26 | Key to Almost Everything | LOC-MK-07 | subject to scene access | Puzzle box stall |
-| PLACE-27 | Emergency Exit Sign | LOC-AR-05 | subject to scene access | Service stacks |
-| PLACE-28 | Hat of Being Someone Else's Problem | LOC-OL-05 | subject to scene access | Wizard cellar |
-| PLACE-29 | Spoon of Insatiable Hunger | LOC-MK-05 | subject to scene access | Cooking tent |
-| PLACE-30 | Manual of Questionable Engineering | LOC-AC-07 | subject to scene access | Workshop manual |
-| PLACE-31 | Other Left Sock | LOC-TR-04 | subject to scene access | Fey collection |
+| PLACE-12 → ART-12 | Broom of Unwanted Guests | LOC-IN-01 | subject to scene access | Brenda lends broom to anyone who offers to clean spilled breakfast (5 min) or pays 1 gp deposit (5 min); record loan and return of deposit separately. Available06:00. |
+| PLACE-13 → ART-13 | Bag of Infinite Cabbages | LOC-IN-03 | subject to scene access | Help merchant collect 10 spilled cabbages after06:05 (5 min), then request loan (5 min); alternative purchase 5 gp (5 min) from06:00. The loan is of the one magical bag, not generated ordinary cabbages. |
+| PLACE-14 → ART-14 | Official Clipboard | LOC-CR-04 | subject to scene access | Records clerk after08:40 lends clipboard for legitimate delivery errand (10 min; public document delivery, no check); alternatively request a surplus clipboard for 3 gp (5 min). |
+| PLACE-15 → ART-15 | Sock of Returning | LOC-TR-02 | subject to scene access | Laundry leader shows returning sock after06:30; return one misplaced ordinary sock from public dispatch basket (5 min), loan handoff5 min. Or pay 2 gp deposit after06:30 (5 min). |
+| PLACE-16 → ART-16 | Brick of Perfect Accuracy | LOC-MK-04 | subject to scene access | Melee grounds from08:00, steward's brick-throw challenge 5 min (DC15 Strength Athletics; success wins), or purchase prize for 15 gp (5 min). No extra brick after claimed. |
+| PLACE-17 → ART-17 | Gloves of the Worldbreaker | LOC-MK-04 | subject to scene access | Strength grounds from08:00: win test lifting actual marked stone (DC20 Strength Athletics, 10 min, 1 gp entry); alternatively purchase for 100 gp (5 min) or trade equal value approved by steward. Standard attunement separate. |
+| PLACE-18 → ART-18 | Shield of Return to Sender | LOC-MK-07 | subject to scene access | Auction08:30–10:30: buy for 75 gp (5 min) or offer comparable genuine magic item (10 min, merchant consent); after auction, merchant retains unsold shield at stall, actual sale tracked. Attunement separate. |
+| PLACE-19 → ART-19 | Boots of Aggressive Convenience | LOC-OL-02 | subject to scene access | Gerald's storeroom: ask about travel stories CL-08 or demonstrate route need, loan10 min with promise to return; 1 gp deposit optional if unfamiliar. Available06:00. Standard attunement separate. |
+| PLACE-20 → ART-20 | Unreasonable Hammer | LOC-AC-07 | subject to scene access | Mechanic workshop06:00: repair a mundane loose bracket with tools (10 min, no roll for simple known procedure) or pay 20 gp tool rental (5 min); loan handoff5 min. Attunement separate. |
+| PLACE-21 → ART-21 | Receipt of Refunds | LOC-CR-03 | subject to scene access | After lawful audit release, request obsolete refund receipt from Aurelius (5 min; no check if account reconciled). Separate from Crown acquisition. |
+| PLACE-22 → ART-22 | Hourglass of Procrastination | LOC-OL-03 | subject to scene access | Clockmaker shelf06:00: explain safeguard or demonstrate clock discrepancy (CL-50/72), request loan10 min, handoff5 min; no check. Alternative buy for 20 gp (5 min) with ordinary consent. |
+| PLACE-23 → ART-23 | Ring of Foregone Conclusions | LOC-MK-06 | subject to scene access | Lottery row from08:10: bookmaker offers demonstration (5 min) then buy ring for 50 gp (5 min) or win fair public prediction contest (DC20 Wisdom Insight, 10 min, 1 gp entry). Attunement separate. |
+| PLACE-24 → ART-24 | Potion of Excessive Multiplicity | LOC-AC-03 | subject to scene access | Probability lab access per ENC-05, ask staff for surplus sample during 13:30 controlled test (10 min, safe research purpose); alternate Mortimer signed research release after07:20 office availability (10 min) and actual retrieval5 min. One bottle, no duplication. |
+| PLACE-25 → ART-25 | Stick of Absolute Stability | LOC-TR-04 | subject to scene access | Cobbler shows stable stick from06:00; return missing mundane shoe or pay 3 gp deposit (5 min), loan5 min. No need to solve fey mystery. |
+| PLACE-26 → ART-26 | Key to Almost Everything | LOC-MK-07 | subject to scene access | Auction puzzle-box stall08:30–10:30: purchase 25 gp (5 min) or solve demonstrated box sequence (10 min, DC15 Investigation if unfamiliar; known sequence automatic); afterward ask merchant if unsold. One key. |
+| PLACE-27 → ART-27 | Emergency Exit Sign | LOC-AR-05 | subject to scene access | AR-05 landing: read service map CL-49; ask archive assistant/reception for obsolete safety sign (5 min request, 5 min handoff; ordinary access or authorized supervised loan). Portal discovery gives physical access, not ownership. |
+| PLACE-28 → ART-28 | Hat of Being Someone Else's Problem | LOC-OL-05 | subject to scene access | Retired wizard cellar from10:30, ordinary invitation per CL-63; help collect ceremonial chicken paperwork (10 min), request loan5 min, or pay 10 gp deposit (5 min). |
+| PLACE-29 → ART-29 | Spoon of Insatiable Hunger | LOC-MK-05 | subject to scene access | Cooking tent from07:00, Nana loans spoon after tasting mundane dish (5 min) or sells for 8 gp (5 min). Not the invulnerability sandwich. |
+| PLACE-30 → ART-30 | Manual of Questionable Engineering | LOC-AC-07 | subject to scene access | Workshop from06:00: request surplus manual (5 min) and assist with simple repair (10 min), or purchase 10 gp (5 min). Materials for construction separate. |
+| PLACE-31 → ART-31 | Other Left Sock | LOC-TR-04 | subject to scene access | Fey alley from06:00: return one ordinary stray left shoe (available at cobbler counter, 5 min request) to fey and negotiate exchange (10 min, no check for genuine offer); alternative 5 gp and a mundane left sock (5 min). |
 | PLACE-32 | Immovable Rod | LOC-IN-04 | subject to scene access | Bakery doorstop |
 | PLACE-33 | Staff of the Magi | LOC-AC-04 | subject to scene access | Curtain rod |
 | PLACE-34 | Decanter of Endless Water | LOC-MK-05 | subject to scene access | Lemonade stand |

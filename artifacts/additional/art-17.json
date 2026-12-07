@@ -1,0 +1,37 @@
+{
+  "id": "ART-17",
+  "placementId": "PLACE-17",
+  "name": "Gloves of the Worldbreaker",
+  "type": "Wondrous item (gloves)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "Required, standard attunement",
+  "activation": "Passive while worn",
+  "range": "Self",
+  "targets": "Attuned wearer",
+  "duration": "While worn and attuned",
+  "charges": "Passive",
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Strength replacement suppressed while in antimagic; underlying Strength resumes.",
+  "effect": "Strength becomes40 (modifier+15) unless already higher. Recalculate Strength attacks/checks/saves, carrying capacity and jump distance under standard rules. This deliberately exceeds normal player ability caps. Normal size restrictions and Grapple/Shove rules still apply.",
+  "limits": "Does not change size, grant proficiency, automatic success, extra actions, immunity to forced movement or divine status. Cannot move magically immovable objects unless explicit item permits; cannot ignore Reginald's active Anchored Harness or create an impossible causal branch. Standard limits on lifting remain proportional to Strength. No additive stacking of fixed Strength items.",
+  "acquisition": "LOC-MK-04: Strength grounds from08:00: win test lifting actual marked stone (DC20 Strength Athletics, 10 min, 1 gp entry); alternatively purchase for 100 gp (5 min) or trade equal value approved by steward. Standard attunement separate.",
+  "clues": [
+    "CL-61"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-02",
+    "ENC-03",
+    "ENC-08"
+  ],
+  "flavor": "The stitching says 'LIFT WITH YOUR LEGS. OR THE CONTINENT.'",
+  "tests": [
+    "Strength40 gives +15 modifier.",
+    "Normal size limit on grapple remains.",
+    "No forced movement of active Reginald harness.",
+    "Chair/Crown do not reset attunement or stack Strength."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

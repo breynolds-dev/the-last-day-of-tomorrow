@@ -1,0 +1,38 @@
+{
+  "id": "ART-23",
+  "placementId": "PLACE-23",
+  "name": "Ring of Foregone Conclusions",
+  "type": "Wondrous item (ring)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "Required, standard attunement",
+  "activation": "No action, before a visible creature's D20 Test is rolled",
+  "range": "60 ft",
+  "targets": "Self or one visible creature's D20 Test",
+  "duration": "Instantaneous",
+  "charges": 5,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.",
+  "effect": "Choose natural1 or natural20 as result of a single d20 in the impending test. If Advantage/Disadvantage applies, designate one die before rolling other die normally; select according to standard rules. Apply modifiers and standard consequences. Attack natural20 critical hit, natural1 miss; ability checks/saves do not automatically succeed/fail except where specific rules say so. Legendary Resistance and Larry causal protection still apply.",
+  "limits": "No retroactive replacement, cannot predetermine damage dice, death without a save, or an effect with no D20 Test. At most one ring use per test, including rerolls: subsequent legal reroll replaces die under normal feature rules, no refund. If two features compete, adjudicate timing before commitment. Cannot guarantee any outcome beyond actual die result.",
+  "acquisition": "LOC-MK-06: Lottery row from08:10: bookmaker offers demonstration (5 min) then buy ring for 50 gp (5 min) or win fair public prediction contest (DC20 Wisdom Insight, 10 min, 1 gp entry). Attunement separate.",
+  "clues": [
+    "CL-07"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-02",
+    "ENC-04",
+    "ENC-05",
+    "ENC-08"
+  ],
+  "flavor": "Five tiny numerals rotate between 1 and 20.",
+  "tests": [
+    "Natural20 check can still fail DC beyond total.",
+    "Natural1 save can succeed with sufficient bonus unless special rule.",
+    "Larry still has real causal protection.",
+    "Five uses, no retroactive die change."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ART-26",
+  "placementId": "PLACE-26",
+  "name": "Key to Almost Everything",
+  "type": "Wondrous item (key)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action insert or touch key to lock",
+  "range": "Touch",
+  "targets": "One physical non-divine lock",
+  "duration": "Instantaneous",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.",
+  "effect": "Unlock any one actual mundane or ordinary magical lock that has a keyhole or accessible lock mechanism, including an Arcane Lock-protected physical lock (suppresses lock effect on that lock for1 minute; ordinary door can be opened). Does not itself open door, remove bar, or disable trap. Actual lock stays unlocked until relocked by normal means; ordinary magical lock resumes when suppression expires.",
+  "limits": "Cannot bypass divine law, celestial seal authenticity, temporal boundary, spatially unavailable doorway, no-lock barrier or physical obstruction. No authorization or custody rights. Does not disarm alarms. Invalid target no charge, valid activation spends even if separate obstruction remains.",
+  "acquisition": "LOC-MK-07: Auction puzzle-box stall08:30–10:30: purchase 25 gp (5 min) or solve demonstrated box sequence (10 min, DC15 Investigation if unfamiliar; known sequence automatic); afterward ask merchant if unsold. One key.",
+  "clues": [
+    "CL-46",
+    "CL-75"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-04",
+    "ENC-07"
+  ],
+  "flavor": "The key has the engraving 'ALMOST' in extremely small letters.",
+  "tests": [
+    "Open treasury cabinet lock but no lawful release.",
+    "Divine mandate seal not a lock target.",
+    "Arcane Lock suppressed briefly, no trap disarm.",
+    "One charge even if door barred."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

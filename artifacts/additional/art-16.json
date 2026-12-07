@@ -1,0 +1,36 @@
+{
+  "id": "ART-16",
+  "placementId": "PLACE-16",
+  "name": "Brick of Perfect Accuracy",
+  "type": "Weapon (brick; improvised weapon)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Magic action throw at visible target",
+  "range": "60 ft; clear physical trajectory",
+  "targets": "One creature or object",
+  "duration": "Instantaneous",
+  "charges": 1,
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.",
+  "effect": "Throw automatically hits a legal visible target along a physically clear path, dealing 6d8 Bludgeoning damage. No attack roll, no critical hit, no saving throw. Brick travels normally through space, lands at target or nearest adjacent space; recoverable but magical throw expended. Standard resistance/immunity applies.",
+  "limits": "Total cover or actual obstruction prevents legal targeting; no homing through walls. Does not bypass Larry's actual causal protection, Malachar Form damage immunity, or effects requiring attack roll. Does not automatically activate sword or mastery. If trajectory interrupted by a previously existing effect, resolve actual obstruction; charge spent on valid throw.",
+  "acquisition": "LOC-MK-04: Melee grounds from08:00, steward's brick-throw challenge 5 min (DC15 Strength Athletics; success wins), or purchase prize for 15 gp (5 min). No extra brick after claimed.",
+  "clues": [
+    "CL-61"
+  ],
+  "encounters": [
+    "ENC-01",
+    "ENC-02",
+    "ENC-08"
+  ],
+  "flavor": "A brick with a little bullseye painted on every face.",
+  "tests": [
+    "AC30 does not prevent auto-hit.",
+    "Total cover prevents targeting.",
+    "Larry can use existing causal branch only.",
+    "Form immunity prevents non-divine damage."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

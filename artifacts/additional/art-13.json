@@ -1,0 +1,35 @@
+{
+  "id": "ART-13",
+  "placementId": "PLACE-13",
+  "name": "Bag of Infinite Cabbages",
+  "type": "Wondrous item (bag)",
+  "rarity": "Artifact (campaign homebrew)",
+  "attunement": "None",
+  "activation": "Utilize action reach inside and withdraw",
+  "range": "Touch",
+  "targets": "One ordinary cabbage per action",
+  "duration": "Instantaneous",
+  "charges": "Unlimited",
+  "concentration": false,
+  "save": "None",
+  "antimagic": "Use is an explicit magical Utilize action; cannot generate in antimagic. Already generated cabbages are mundane.",
+  "effect": "Produces one fresh mundane edible cabbage weighing2 lb per action; outside combat, six seconds per cabbage if continuous. Cabbages remain real until reset or ordinary consumption/decay. May feed creatures that actually eat cabbages, bribe merchants, obstruct a passage with sufficient accumulated volume or create comic distractions.",
+  "limits": "No automatic infinite pile: at most one cabbage per actual action; carrying capacity, space, transport and time apply. Not extradimensional storage; cannot store other items, produce magical food, or absorb divine energy. Selling requires willing actual buyers and finite demand; no reset wealth carryover. Copies do not inherit generation. At victory existing cabbages persist but generation ceases: temporal supply link closes, bag ordinary thereafter.",
+  "acquisition": "LOC-IN-03: Help merchant collect 10 spilled cabbages after06:05 (5 min), then request loan (5 min); alternative purchase 5 gp (5 min) from06:00. The loan is of the one magical bag, not generated ordinary cabbages.",
+  "clues": [
+    "CL-56"
+  ],
+  "encounters": [
+    "ENC-02",
+    "ENC-03"
+  ],
+  "flavor": "A sack labelled 'ONE MORE CABBAGE'. It is always correct.",
+  "tests": [
+    "Ten actions produce ten cabbages, not infinity at once.",
+    "No material capable of absorbing divine power is created.",
+    "Generated cabbages occupy ordinary space.",
+    "At victory generation stops, existing produce remains."
+  ],
+  "reset": "Restore original instance, morning location, unused charges and original world state per TL-01. No recharge from copying, transferring or rest; actual final world persists at victory.",
+  "status": "playable design; homebrew, balance and tabletop tests pending"
+}

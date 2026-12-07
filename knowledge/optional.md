@@ -12,8 +12,8 @@
 | O09 | Signed permission or corrected contract authorizes treasury | reacquire permission each loop |
 | O10 | Wizard cellar passage reaches law hall | wizard-contract-route |
 | O11 | Bakery doorstop may be Immovable Rod | PLACE-32 |
-| O12 | Brenda owns unusual broom | PLACE-12 |
-| O13 | Cabbage bag seems inexhaustible | PLACE-13 |
+| O12 | Brenda owns unusual broom | ART-12 (placement PLACE-12) |
+| O13 | Cabbage bag seems inexhaustible | ART-13 (placement PLACE-13) |
 | O14 | Carnival prize is authoritative duck | ART-05 |
 | O15 | Invulnerability sandwich made 07:05, eaten noon if unclaimed | ART-10 |
 | O16 | Tailor's shears sever supernatural connections | ART-07 |
@@ -22,24 +22,24 @@
 | O19 | Archive waiting room holds divine chair | ART-06 |
 | O20 | Restricted archive holds bell and legal quill | ART-08/09 |
 | O21 | Mortis may negotiate Phoenix | ART-11 |
-| O22 | Clockmaker has possible deadline extension hourglass | PLACE-22 |
-| O23 | Lottery has possible outcome-altering ring | PLACE-23 |
-| O24 | Strength contest features powerful gloves | PLACE-17 |
-| O25 | Auction catalog lists suspicious shield | PLACE-18 |
-| O26 | Workshop has questionable engineering manual | PLACE-30 |
-| O27 | Cobbler has unusually stable stick | PLACE-25 |
-| O28 | Fey collects left shoes and mismatched sock | PLACE-31 |
-| O29 | Laundry has possible returning sock | PLACE-15 |
-| O30 | Archive stacks have unusual exit sign | PLACE-27 |
-| O31 | Workshop hammer may be magical | PLACE-20 |
-| O32 | Cooking tent has unusual spoon | PLACE-29 |
-| O33 | Disgraced wizards have attention-deflecting hat | PLACE-28 |
-| O34 | Records desk has unusually official clipboard | PLACE-14 |
-| O35 | Audit desk has strange refund receipt | PLACE-21 |
-| O36 | Gerald has boots linked to improbable travel | PLACE-19 |
-| O37 | Probability lab has duplication potion candidate | PLACE-24 |
-| O38 | Auction puzzle box displays possible universal key | PLACE-26 |
-| O39 | Melee prize includes suspiciously accurate brick | PLACE-16 |
+| O22 | Clockmaker has deadline extension hourglass | ART-22 (placement PLACE-22) |
+| O23 | Lottery has outcome-altering ring | ART-23 (placement PLACE-23) |
+| O24 | Strength contest features powerful gloves | ART-17 (placement PLACE-17) |
+| O25 | Auction catalog lists suspicious shield | ART-18 (placement PLACE-18) |
+| O26 | Workshop has questionable engineering manual | ART-30 (placement PLACE-30) |
+| O27 | Cobbler has unusually stable stick | ART-25 (placement PLACE-25) |
+| O28 | Fey collects left shoes and mismatched sock | ART-31 (placement PLACE-31) |
+| O29 | Laundry has returning sock | ART-15 (placement PLACE-15) |
+| O30 | Archive stacks have unusual exit sign | ART-27 (placement PLACE-27) |
+| O31 | Workshop hammer is magical | ART-20 (placement PLACE-20) |
+| O32 | Cooking tent has unusual spoon | ART-29 (placement PLACE-29) |
+| O33 | Disgraced wizards have attention-deflecting hat | ART-28 (placement PLACE-28) |
+| O34 | Records desk has unusually official clipboard | ART-14 (placement PLACE-14) |
+| O35 | Audit desk has strange refund receipt | ART-21 (placement PLACE-21) |
+| O36 | Gerald has boots linked to improbable travel | ART-19 (placement PLACE-19) |
+| O37 | Probability lab has duplication potion | ART-24 (placement PLACE-24) |
+| O38 | Auction puzzle box displays universal key | ART-26 (placement PLACE-26) |
+| O39 | Melee prize includes suspiciously accurate brick | ART-16 (placement PLACE-16) |
 | O40 | Mortimer's curtain rod may be magic staff | PLACE-33 |
 | O41 | Lemonade stand uses inexhaustible decanter | PLACE-34 |
 | O42 | Laundry disposal may be Portable Hole | PLACE-35 |
