@@ -248,3 +248,6 @@ Schedule timing corrections and validation records are campaign-specific consist
 
 ## 20. Phase 8B.3 additions
 Acquisition boundary clarifications, shared competition ledger guidance and static regression checks are original campaign consistency remediation. No new external creative material identified.
+
+## 21. Phase 8B.4 additions
+Route synchronization, timing clarification and regression checks are project-specific remediation; no new outside creative material identified.
