@@ -9,11 +9,11 @@ Official rules: https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions
 | Speak with Animals | Kevin is Monstrosity, not Beast; use trained cues or other eligible communication |
 | Counterspell | 2024 Constitution save; visible caster within60 ft actually using V/S/M; no effect on non-spell divine trait or componentless casting. Interrupted action wasted, spell slot not expended; no automatic refund of item charges or monster daily uses |
 | Dispel Magic | ends eligible spells, not arbitrary item properties or divine contracts |
-| Antimagic Field | standard restrictions except explicit DL-03 exceptions; Magic actions not implicitly allowed |
+| Antimagic Field | 10-ft emanation; blocks spellcasting, Magic actions, magical effects, magic-item properties and planar travel as specified by spell. Ongoing spells cast by an Artifact or deity are excepted from suppression; other suppressed durations continue. Dispel Magic cannot remove the aura. Explicit DL-03 campaign exceptions remain; no implied permission to activate an item |
 | Wall of Force, Stone Shape, Arcane Lock | legitimate constraints on Larry; assess actual openings and available teleportation, not invented escape |
 | Banishment | normal targeting/save and duration; boundary cannot be used to escape loop |
 | Death Ward | protects qualifying instant death including Sword, normal termination |
-| Wish | ordinary effects and stress; cannot cancel reset or duplicate unique artifacts; reset restores morning state including loss of Wish availability (homebrew snapshot rule) |
+| Wish | ordinary spell duplication (any spell of level 8 or lower) requires no duplicated spell prerequisites or costly components; Wish itself still requires V and legal casting. Non-duplication invokes stress including unavoidable Necrotic damage on subsequent casting, reduced Strength and 33% risk of losing Wish. Cannot cancel reset or duplicate unique artifacts; reset restores morning availability as explicit homebrew. No automatic rewind of campaign clock or resource ledger |
 | Time Stop | normal spell effects; count elapsed subjective turns as six seconds each on campaign deadline as explicit homebrew; external scheduled events execute when spell ends unless collapse interrupts |
 | Clone, Simulacrum | obey normal spell constraints, no persistent copy or artifact enhancement |
 | Prayer of Healing | apply actual 2024 rest benefit and eligibility, charge casting time, not arbitrary extra hour |

@@ -260,3 +260,6 @@ Official SRD 5.2.1 creature pages referenced in srd/conventional-creatures.json 
 
 ## Phase 8C.2A additions
 SRD 5.2.1 printed pp.105–106,120,182,190 consulted; existing CC BY 4.0 attribution applies. See srd/standard-rules-audit.md.
+
+## 25. Phase 8C.2B additions
+SRD 5.2.1 printed pages 102,109,157,159,175,180 consulted; existing CC BY 4.0 attribution applies. Campaign exceptions are separately labeled in rules and srd/standard-rules-audit.md.
