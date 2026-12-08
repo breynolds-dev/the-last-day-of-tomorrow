@@ -24,7 +24,7 @@
     "initial": "LOC-IN-03",
     "moves": [
       {
-        "arrive": "06:10",
+        "arrive": "06:45",
         "to": "LOC-OL-05"
       },
       {
@@ -41,7 +41,7 @@
       }
     ],
     "knowledge": "Uses enchanted hat; departures are event-driven",
-    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals. First trip departs Cabbage Lane after EVT-16 at06:05, ordinary walking40 min; hat may affect actual movement but never grants automatic district teleportation."
   },
   {
     "id": "NPC-bernard",
@@ -77,11 +77,11 @@
     "initial": "LOC-CR-02",
     "moves": [
       {
-        "arrive": "12:00",
+        "arrive": "12:15",
         "to": "LOC-CR-05"
       },
       {
-        "arrive": "12:30",
+        "arrive": "12:45",
         "to": "LOC-CR-02"
       }
     ],
@@ -117,7 +117,7 @@
         "to": "LOC-AC-02"
       },
       {
-        "arrive": "07:20",
+        "arrive": "07:30",
         "to": "LOC-AC-04"
       }
     ],
@@ -260,7 +260,7 @@
         "to": "LOC-MK-08"
       },
       {
-        "arrive": "09:45",
+        "arrive": "09:55",
         "to": "LOC-CR-01"
       },
       {
@@ -359,7 +359,7 @@
     "initial": "LOC-AC-02",
     "moves": [
       {
-        "arrive": "07:20",
+        "arrive": "07:30",
         "to": "LOC-AC-07"
       }
     ],
@@ -418,7 +418,7 @@
         "to": "LOC-CR-02"
       },
       {
-        "arrive": "12:30",
+        "arrive": "12:55",
         "to": "LOC-CR-01"
       }
     ],

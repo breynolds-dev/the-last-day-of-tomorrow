@@ -41,9 +41,9 @@ Canonical event data: [events.json](events.json), [interventions.json](intervent
 | 11:30 | EVT-45 | LOC-AR-01 | Permit queue | Application delays grow; same permit obtainable through embassy earlier. |
 | 11:45 | EVT-46 | LOC-CR-05 | Lunch preparations | Chef confirms mandated 12:00 break. |
 | 12:00 | EVT-08 | LOC-MK-08 | Celestial advance and independent shadows | Executioner activates; if orders rewritten obey new target, otherwise patrol title holders; no auto-hit. |
-| 12:00 | EVT-47 | LOC-CR-02 | Lunch handover | Deputy replaces Reginald; normal authorization still required. |
+| 12:00 | EVT-47 | LOC-CR-02 | Lunch handover | Actual deputy handover before Reginald departs; kitchen12:15, meal until12:30, return12:45; normal authorization still required. |
 | 12:00 | EVT-48 | LOC-MK-05 | Lunch | Nana eats unclaimed sandwich; earlier acquisition prevents loss. |
-| 12:30 | EVT-49 | LOC-CR-02 | Guard returns | Reginald resumes unless inspection or transfer supersedes schedule. |
+| 12:45 | EVT-49 | LOC-CR-02 | Guard returns | Actual return and handover; Flint returns forecourt12:55 if unchanged. |
 | 12:45 | EVT-50 | LOC-TE-03 | Death paperwork | Mortis speaks through shrine; records and contract clue. |
 | 13:00 | EVT-09 | LOC-TE-01 | Statues weep gold | Divine depletion visible; collect evidence. |
 | 13:15 | EVT-51 | LOC-OL-04 | Portrait shows empty city | Shows projected sunset outcome, updates after actual interventions. |
@@ -88,3 +88,5 @@ Phase 4C optional combat hooks: [conventional combat](conventional-combat.md). E
 Phase5C: [festival activity windows](../festival/README.md) overlay existing events; no event timestamps changed. Optional activities use actual participation, actor availability and shared prize state.
 
 Phase6A: [divine energy mechanics](../finale/energy-mechanics.md) defines source rates and storage independently of operator, EVT-13 rate change, EVT-63 conditional release, actual I-12/I-13 and safeguard release. Hard-capacity destruction can precede extended deadline. No event times changed.
+
+Phase8B.2: Mortimer and Fizzlewick arrive office/workshop07:30 after actual lab resolution; king returns forecourt09:55 after ceremony availability through09:30. Executioner stage arrival12:35 via ordinary public route. Cluckington arrives wizard cellar06:45 after cabbage spill. See ../npcs/schedule-notes.md.
