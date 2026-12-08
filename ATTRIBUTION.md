@@ -245,3 +245,6 @@ Expanded existing clue evidence with campaign-specific explanatory annotations a
 
 ## 19. Phase 8B.2 additions
 Schedule timing corrections and validation records are campaign-specific consistency remediation. No new creative sources or imported text identified.
+
+## 20. Phase 8B.3 additions
+Acquisition boundary clarifications, shared competition ledger guidance and static regression checks are original campaign consistency remediation. No new external creative material identified.
