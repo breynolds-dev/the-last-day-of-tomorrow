@@ -130,3 +130,6 @@ Clarified Banishment, Dispel Magic, Gentle Repose, True Resurrection, Clone, Sim
 
 ## Phase 8C.3A — soul and concentration exceptions
 Resolved two tracked ambiguities through explicit DE-04 and EX-29/30. Eleven manual acceptance cases authored, not executed. Remaining homebrew combinations and runtime integration open. Actions inactive.
+
+## Phase 8C.3B — combined artifact precedence
+Clarified Crown/Chair/Phoenix death, expiry and HP precedence; Sword/Sandwich/Bell/Shears execution and restoration distinctions. Eight manual cases authored, not executed. Owner reported 11/11 aggregate suites passing before this batch (commit and Node version not supplied). Actions inactive. Next: activation/suppression and duplicate/resource interactions.
