@@ -121,8 +121,8 @@
     "CL-27",
     "CL-70"
   ],
-  "note": "Use standard ooze splitting, corrosion and resistances exactly; no unlimited new oozes outside actual traits.",
+  "note": "Use standard ooze splitting, corrosion and resistances exactly; no unlimited new oozes outside actual traits. Use current Split reaction: Bloodied trigger as well as specified damage, minimum HP and size limits; consume reaction, replace parent with two smaller children sharing remaining HP, round down. Record actual ancestry; no free fresh roster. Ordinary closed doors may not contain amorphous oozes; verify gaps and corrosion before declaring containment.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
 }

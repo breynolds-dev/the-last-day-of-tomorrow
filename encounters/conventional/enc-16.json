@@ -100,8 +100,8 @@
     "CL-24",
     "CL-28"
   ],
-  "note": "Moderate/high variant intentionally uses strong individual creatures; retreat always available.",
+  "note": "Moderate/high variant intentionally uses strong individual creatures; retreat always available. Deva restoration destination is Mount Celestia, not temple; see bounded restoration adjudication in audit. Devas are Celestials, not designated deities. No automatic divine immunity or new reinforcements.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
 }

@@ -100,8 +100,8 @@
     "CL-23",
     "CL-84"
   ],
-  "note": "Vrocks are demons, not deities or Executioner reinforcements.",
+  "note": "Vrocks are demons, not deities or Executioner reinforcements. Vrock restoration destination is Abyss, not embassy; do not respawn locally. See bounded restoration adjudication in audit. Invisible Stalker has innate Invisible condition and its Vortex can prevent verbal spellcasting; do not assume concentration spell or automatic detection.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
 }

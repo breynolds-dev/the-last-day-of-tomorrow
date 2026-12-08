@@ -86,8 +86,8 @@
   "clues": [
     "CL-57"
   ],
-  "note": "Mimic adhesive and detection follow official block; no forced surprise.",
+  "note": "Mimic adhesive and detection follow official block; no forced surprise. Object-form contact and Pseudopod have distinct grapple size limits; escape checks have disadvantage. No legacy False Appearance or automatic surprise; use actual detection and initiative.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
 }

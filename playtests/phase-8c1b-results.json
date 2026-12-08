@@ -1,0 +1,12 @@
+{
+  "source": "official PDF manual numeric transcription, compared to actual campaign JSON in JS",
+  "creatures": 17,
+  "variants": 30,
+  "rosterEntries": 47,
+  "errors": [],
+  "limitations": [
+    "Selected traits only; not full upstream parity",
+    "No tabletop execution or Node aggregate run",
+    "Bounded restoration and Echo interactions require explicit DM adjudication"
+  ]
+}
