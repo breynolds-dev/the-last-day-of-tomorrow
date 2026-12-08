@@ -109,3 +109,6 @@ Corrected B-01–03 actual walking and handover times; also king and Executioner
 
 ## Phase 8B.3 — targeted artifact and quest dependency remediation
 36 placements and 45 index entries checked; no dangling listed item/clue/event/actor/location references. Fifteen shared item reference groups mapped. Corrected shared grappling window and award, archery reward, acquisition tie priority and loan distinction. Six static checks passed. Individual quest-body/embedded scene reconciliation and dynamic resource simulation pending. See artifacts/acquisition-audit.md. Local regression pending; Actions inactive.
+
+## Phase 8B.4 — finale consistency
+Synchronized nine stale route clues and custody projections; static route checks recorded in playtests/phase-8b4-results.json. No certified checkpoint or simulated victory. Remaining embedded scene reconciliation and dynamic tests tracked; next Phase8C rules audit after resolving any static failures. Actions inactive.

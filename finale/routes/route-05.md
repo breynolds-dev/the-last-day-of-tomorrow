@@ -9,9 +9,9 @@ conditional schedule and energy calculation; not full world simulation.
 | A | 07:00:00 | 07:01:00 | retrieve: Actual sword from fireplace | ART-04 |
 | A | 07:01:00 | 08:01:00 | attune: One actual Short Rest, one free attunement slot; no other strenuous task | ART-04 |
 | A | 08:01:00 | 08:41:00 | travel: Walking graph; actual passage and safety required | world/travel.json |
-| A | 08:41:00 | 08:56:00 | clue: Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. | CL-28 |
+| A | 08:41:00 | 08:56:00 | clue: Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose. | CL-28 |
 | A | 08:56:00 | 09:11:00 | travel: Walking graph; actual passage and safety required | world/travel.json |
-| A | 09:11:00 | 16:00:00 | wait: Wait for EVT-12; no early entry | TL-03 |
+| A | 09:11:00 | 16:00:00 | wait: Wait for EVT-12; no early entry; resolve intervening actual events, including embassy attack and Executioner activation, without assuming uninterrupted safety. | TL-03 |
 | A | 16:00:00 | 16:05:00 | travel: SC-09; extra minute only for Kevin full opening | world/travel.json |
 | A | 16:05:00 | 16:15:00 | travel: Walking graph; actual passage and safety required | world/travel.json |
 | A | 16:15:00 | 16:25:00 | combat allowance: Conditional: actual Life and Form controls severed, survive interference | ENC-08:F1/F2 |
@@ -28,6 +28,8 @@ Energy result: conditional victory at 17:40:06; drawn 924 DEU, remaining 0. See 
 
 ## Preconditions and unresolved risks
 - Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release.
+- One designated living PC holds and attunes to ART-04; execution charge spent on declaration after an actual hit even if protection prevents death; sword remains in custody after use.
+- Group summaries are conditional route projections, not executable world states; item IDs indicate group custody only, not individual holder or remaining charge.
 - Contested CI-05 access and hostile intervention not simulated. If sentinel blocks route, add actual detour or resolve encounter, recompute.
 - Not a deterministic combat recipe; actual dice, actions, anchor repair and survival can invalidate. If delayed, switch outlet or extend only if actually acquired.
 

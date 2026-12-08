@@ -33,8 +33,7 @@
         "K09",
         "K11",
         "K12",
-        "O49",
-        "K12"
+        "O49"
       ],
       "items": [],
       "retired": true
@@ -143,7 +142,7 @@
       "end": 425,
       "durationSeconds": 900,
       "location": "LOC-TE-04",
-      "note": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged.",
+      "note": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose.",
       "grants": [
         "K10",
         "K11",
@@ -233,7 +232,7 @@
       "end": 500,
       "durationSeconds": 3600,
       "location": "LOC-TE-07",
-      "note": "Meet actual second group"
+      "note": "Meet actual second group; resolve intervening actual events, including embassy attack and Executioner activation, without assuming uninterrupted safety."
     },
     {
       "group": "B",
@@ -341,7 +340,7 @@
       "end": 960,
       "durationSeconds": 27300,
       "location": "LOC-TE-07",
-      "note": "Wait for EVT-12; no early entry"
+      "note": "Wait for EVT-12; no early entry; resolve intervening actual events, including embassy attack and Executioner activation, without assuming uninterrupted safety."
     },
     {
       "group": "C",
@@ -483,7 +482,8 @@
     "Separate groups are smaller if combat occurs; assumes safe public travel; briefing required."
   ],
   "assumptions": [
-    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release."
+    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release.",
+    "Group summaries are conditional route projections, not executable world states; item IDs indicate group custody only, not individual holder or remaining charge."
   ],
   "status": "conditional schedule and energy calculation; not full world simulation",
   "energy": {

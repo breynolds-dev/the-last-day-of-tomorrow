@@ -19,3 +19,6 @@ Eight example schedules checked against current travel graph and clue windows, w
 - Legal/negotiated paths require actual evidence, authentication and cooperation/control access.
 - No exact resource delta for hypothetical combat: record actual result before checkpoint promotion.
 - Four sensitivity calculations: baseline ten-minute detour: victory 17:03:06; late route without extension: failure 18:00:00; late route with insufficient cold storage: failure 18:30:00; no intervention extended: failure 18:27:36.
+
+## Phase 8B.4 audit
+Route evidence synchronized with current canonical scenes; group inventory/flags are conditional projections, not executable saves. All waits at embassy require actual event adjudication. Eight original energy endpoints retained; no route is certified playable solely by arithmetic. See ../../playtests/phase-8b4.md for audit scope.

@@ -1,0 +1,14 @@
+{
+  "status": "executed static route audit with independent single-outlet energy calculation",
+  "routes": 8,
+  "steps": 141,
+  "clues": 17,
+  "travels": 50,
+  "errors": [],
+  "limitations": [
+    "No actual event/NPC/combat simulation",
+    "No local aggregate Node run",
+    "Embedded quest scene copies remain to reconcile",
+    "Overload assumes bays open as in original route fixtures"
+  ]
+}
