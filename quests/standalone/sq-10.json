@@ -20,7 +20,7 @@
     },
     {
       "id": "SQ-10-2",
-      "action": "Either explain the misreading kindly or offer to buy one ordinary packet of eggs from bakery after06:20 (2 sp, 5 min purchase plus actual travel). Customer waits at crossroads until07:30 if offer accepted; otherwise leaves after explanation.",
+      "action": "Either explain the misreading kindly or offer to buy one ordinary packet of eggs from bakery after06:20 (2 sp, 5 min purchase counted as this step, plus actual travel). Customer waits at crossroads until07:30 if offer accepted; otherwise leaves after explanation.",
       "seconds": 300
     },
     {

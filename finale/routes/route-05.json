@@ -445,7 +445,7 @@
   ],
   "assumptions": [
     "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release.",
-    "One designated living PC holds and attunes to ART-04; execution charge spent only on actual successful activation per item rules; sword remains in custody after use.",
+    "One designated living PC holds and attunes to ART-04; execution charge spent on declaration after an actual hit even if protection prevents death; sword remains in custody after use.",
     "Group summaries are conditional route projections, not executable world states; item IDs indicate group custody only, not individual holder or remaining charge."
   ],
   "status": "conditional schedule and energy calculation; not full world simulation",

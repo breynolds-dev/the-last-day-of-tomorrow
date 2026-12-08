@@ -28,7 +28,7 @@ Energy result: conditional victory at 17:40:06; drawn 924 DEU, remaining 0. See 
 
 ## Preconditions and unresolved risks
 - Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release.
-- One designated living PC holds and attunes to ART-04; execution charge spent only on actual successful activation per item rules; sword remains in custody after use.
+- One designated living PC holds and attunes to ART-04; execution charge spent on declaration after an actual hit even if protection prevents death; sword remains in custody after use.
 - Group summaries are conditional route projections, not executable world states; item IDs indicate group custody only, not individual holder or remaining charge.
 - Contested CI-05 access and hostile intervention not simulated. If sentinel blocks route, add actual detour or resolve encounter, recompute.
 - Not a deterministic combat recipe; actual dice, actions, anchor repair and survival can invalidate. If delayed, switch outlet or extend only if actually acquired.
