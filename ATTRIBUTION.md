@@ -263,3 +263,6 @@ SRD 5.2.1 printed pp.105–106,120,182,190 consulted; existing CC BY 4.0 attribu
 
 ## 25. Phase 8C.2B additions
 SRD 5.2.1 printed pages 102,109,157,159,175,180 consulted; existing CC BY 4.0 attribution applies. Campaign exceptions are separately labeled in rules and srd/standard-rules-audit.md.
+
+## Phase 8C.2C additions
+Official 2024 Basic Rules spell descriptions and publisher spell update consulted; references in srd/standard-rules-audit.md. Campaign boundary rulings separately identified. Existing SRD attribution retained.

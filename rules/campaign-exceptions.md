@@ -38,3 +38,6 @@ EX-25 (ITEM-33/35): standard planar item effects cannot cross temporal boundary.
 EX-26: Divine energy ledger, finite built-in outlets, actual source disconnect and safeguard interlock. Hard capacity1250 DEU; no arbitrary energy sinks, no mandatory artifact or NPC. Kevin regulated consumption and landing apron. See [Phase6A](../finale/energy-mechanics.md) and acceptance cases.
 
 EX-27: Original distribution charter authorizes Justicar's scoped suspension order after documented misuse; no automatic source isolation or unrelated divine compulsion. EX-28: At permanent safeguard release unresolved dead PC Echo fades, soul remains eligible for ordinary resurrection. Narrative ending classification never alters victory or resources. See finale/authority.md and finale/endings/README.md.
+
+
+EX-04 clarification: Banishment's harmless demiplane is bounded and shares clock; if full-duration removal would send an eligible creature outside the boundary, it returns at expiry instead unless an actual bounded home destination exists. Reveal before casting; normal saves, concentration and duration apply. No new local respawn, no effect on energy ledger. Clone maturation remains ordinary; no age acceleration from Wish duplication. Simulacrum is not time-bound. See spell-interactions.md.

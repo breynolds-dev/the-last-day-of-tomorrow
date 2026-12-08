@@ -124,3 +124,6 @@ Official SRD pp.105–106,120,182,190 checked; clarified spell economy, longer c
 
 ## Phase 8C.2B — revival and selected high-impact rules
 Official SRD pages 102,109,157,159,175,180 inspected. Clarified death/attunement, Revivify/Raise Dead, Phoenix exhaustion exception, Wish and Antimagic Field. Remaining spell-specific details and homebrew interactions tracked for follow-up. No Actions execution or local aggregate run.
+
+## Phase 8C.2C — additional named spells
+Clarified Banishment, Dispel Magic, Gentle Repose, True Resurrection, Clone, Simulacrum and Prayer of Healing. Online official 2024 Basic Rules used; no full dataset parity claim. Banishment boundary exception explicit. Next 8C.3. No Actions execution.
