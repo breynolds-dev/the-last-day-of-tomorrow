@@ -6,7 +6,7 @@ LOC-MK-02 · 08:00–09:00 · NPC-larry (if present; otherwise actual host/sign 
 Public archery lane adjacent to prize pavilion, distinct from actual guard post. Larry demonstrates only while actually present and available.
 
 ## Participation and cost
-Register with steward (5 min, 1 sp). Shoot three mundane arrows at AC15 stationary targets 60 ft away, standard ranged weapon attacks, normal proficiency/range. Three shots take 18 seconds; 2+ hits wins a ribbon. Observe Larry's separate demonstration if present (5 min); any fortunate result requires actual causal branch per ENC-02. No automatic natural20 or invented hazards.
+Register with steward (5 min, 1 sp). Shoot three mundane arrows at AC15 stationary targets 60 ft away, standard ranged weapon attacks, normal proficiency/range. Three shots take 18 seconds; 2+ hits qualifies for the ribbon and one 2 gp award per participant per loop; repeat practice earns no further payout. Observe Larry's separate demonstration if present (5 min); any fortunate result requires actual causal branch per ENC-02. No automatic natural20 or invented hazards.
 
 ## Reward
 Mundane ribbon, 2 gp once for qualifying participant; observation may reveal actual luck insight, not automatic K04.

@@ -6,7 +6,7 @@ LOC-MK-05 · 07:05–12:00 · NPC-cook (if present; otherwise actual host/sign a
 Existing ART-10 acquisition challenge, not a new sandwich or royal kitchen access.
 
 ## Participation and cost
-Use ART-10: choose relevant cooking tool/ability, DC15, 10 min challenge; if successful and actual sandwich unclaimed, award it. Purchase 2 gp/5 min alternative. Optional mundane food tasting5 min, no extra required roll. Complete before actual noon consumption; TL-03 tie priority applies. Ordinary Larry sandwich costs1 sp.
+Use ART-10: choose relevant cooking tool/ability, DC15, 10 min challenge; if successful and actual sandwich unclaimed, award it. Purchase 2 gp/5 min alternative. Optional mundane food tasting5 min, no extra required roll. Complete by12:00; actual completed acquisition precedes EVT-48 at equal time under TL-03. Starting at noon cannot save the item. Ordinary Larry sandwich costs1 sp.
 
 ## Reward
 One actual ART-10. Spoon and Decanter separate acquisition terms; no duplicate prize.

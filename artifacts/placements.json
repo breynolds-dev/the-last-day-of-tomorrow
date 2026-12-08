@@ -20,7 +20,7 @@
     "name": "Elixir of Arcane Bankruptcy",
     "location": "LOC-AC-02",
     "window": "before 07:15 or lab safe",
-    "method": "obtain permission/access, retrieve bottle 5 min per ENC-05 before07:15 or after completed cutoff I-01. EVT-03 destroys unclaimed bottle at bench only; physical custody matters. Known cutoff and acquisition separate. One bottle consumed.",
+    "method": "obtain permission/access, retrieve bottle 5 min per ENC-05 by07:15 (completed retrieval precedes EVT-03 under TL-03) or after completed cutoff I-01; beginning retrieval at07:15 is too late if the unclaimed bottle is destroyed. EVT-03 destroys unclaimed bottle at bench only; physical custody matters. Known cutoff and acquisition separate. One bottle consumed.",
     "status": "defined homebrew; tabletop balance pending"
   },
   {
@@ -60,7 +60,7 @@
     "name": "Bell of Final Judgment",
     "location": "LOC-AR-03",
     "window": "restricted access",
-    "method": "restricted authorization and signed loan ENC-07 C1/C2 (5 min each loan); actual retrieval 1 min at display; separate from Quill. Illegal access physically possible with consequences. Show inscription before activation.",
+    "method": "restricted authorization and signed loan ENC-07 C1/C2 (5 min per item loan, in addition to entry authorization); actual retrieval 1 min at display; separate from Quill. Illegal access physically possible with consequences. Show inscription before activation.",
     "status": "defined homebrew; tabletop balance pending"
   },
   {
@@ -76,7 +76,7 @@
     "name": "Sandwich of Absolute Invulnerability",
     "location": "LOC-MK-05",
     "window": "07:05–12:00 unless acquired",
-    "method": "Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Before12:00 unless actual acquisition; EVT-48 consumes unclaimed sandwich. One actual item; mundane sandwich for Larry separate (1 sp).",
+    "method": "Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Complete actual acquisition by12:00, before EVT-48 is evaluated under TL-03; EVT-48 consumes only the sandwich still unclaimed at that instant. One actual item; mundane sandwich for Larry separate (1 sp).",
     "status": "defined homebrew; tabletop balance pending"
   },
   {

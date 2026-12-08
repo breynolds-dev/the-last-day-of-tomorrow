@@ -1,0 +1,156 @@
+{
+  "status": "executed static index checks; targeted semantic remediation",
+  "checks": [
+    {
+      "name": "36 unique canonical items",
+      "pass": true
+    },
+    {
+      "name": "45 index entries resolve listed references",
+      "pass": true
+    },
+    {
+      "name": "shared grappling window consistent",
+      "pass": true
+    },
+    {
+      "name": "sandwich boundary explicit",
+      "pass": true
+    },
+    {
+      "name": "elixir boundary explicit",
+      "pass": true
+    },
+    {
+      "name": "15 shared item references mapped",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "shared": [
+    {
+      "id": "ART-01",
+      "refs": [
+        "FL-08",
+        "FL-10",
+        "FL-16",
+        "FL-18"
+      ]
+    },
+    {
+      "id": "ART-05",
+      "refs": [
+        "FL-20",
+        "FEST-10",
+        "FEST-13"
+      ]
+    },
+    {
+      "id": "ART-08",
+      "refs": [
+        "SQ-04",
+        "SQ-07"
+      ]
+    },
+    {
+      "id": "ART-09",
+      "refs": [
+        "SQ-03",
+        "SQ-07"
+      ]
+    },
+    {
+      "id": "ART-10",
+      "refs": [
+        "FL-14",
+        "FEST-06"
+      ]
+    },
+    {
+      "id": "ART-16",
+      "refs": [
+        "SQ-06",
+        "FEST-04"
+      ]
+    },
+    {
+      "id": "ART-17",
+      "refs": [
+        "SQ-06",
+        "FEST-04",
+        "FEST-05"
+      ]
+    },
+    {
+      "id": "ART-18",
+      "refs": [
+        "FL-16",
+        "FEST-12"
+      ]
+    },
+    {
+      "id": "ART-23",
+      "refs": [
+        "FL-10",
+        "FEST-08"
+      ]
+    },
+    {
+      "id": "ART-25",
+      "refs": [
+        "SQ-01",
+        "FL-08"
+      ]
+    },
+    {
+      "id": "ART-26",
+      "refs": [
+        "SQ-01",
+        "FL-16",
+        "FEST-12",
+        "FEST-14"
+      ]
+    },
+    {
+      "id": "ART-29",
+      "refs": [
+        "SQ-08",
+        "FL-14",
+        "FEST-06"
+      ]
+    },
+    {
+      "id": "ART-31",
+      "refs": [
+        "SQ-01",
+        "FL-08"
+      ]
+    },
+    {
+      "id": "ITEM-34",
+      "refs": [
+        "FL-14",
+        "FEST-06"
+      ]
+    },
+    {
+      "id": "ITEM-36",
+      "refs": [
+        "FL-05",
+        "FEST-08"
+      ]
+    }
+  ],
+  "counts": {
+    "placements": 36,
+    "falseLeads": 20,
+    "standalone": 10,
+    "festival": 15
+  },
+  "limitations": [
+    "No full individual quest-body audit",
+    "No dynamic inventory/reward simulation",
+    "Embedded scene copies may diverge from canonical records",
+    "Local Node regression pending; Actions inactive"
+  ]
+}

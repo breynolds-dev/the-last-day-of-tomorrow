@@ -106,3 +106,6 @@ Reviewed core schedules and clue/fact records; clarified 22 clue evidence entrie
 
 ## Phase 8B.2 — coordinated NPC timing
 Corrected B-01–03 actual walking and handover times; also king and Executioner timing. Static results recorded in playtests/phase-8b2-results.json. Updated identified artifact/scene/event references. Full availability and textual consistency audit pending 8B.3/4. No Actions execution.
+
+## Phase 8B.3 — targeted artifact and quest dependency remediation
+36 placements and 45 index entries checked; no dangling listed item/clue/event/actor/location references. Fifteen shared item reference groups mapped. Corrected shared grappling window and award, archery reward, acquisition tie priority and loan distinction. Six static checks passed. Individual quest-body/embedded scene reconciliation and dynamic resource simulation pending. See artifacts/acquisition-audit.md. Local regression pending; Actions inactive.

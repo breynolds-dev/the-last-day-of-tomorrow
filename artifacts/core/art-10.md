@@ -22,7 +22,7 @@ Immune to all damage types for duration. Damage becomes zero; no damage-triggere
 Cannot share partial bites, preserve multiple doses, stack duration, avoid starvation indefinitely or negate temporal collapse. No recovery of HP or resources. Actual damage immunity does not protect possessions/others unless effect explicitly targets wearer only. When expires no retroactive damage.
 
 ## Acquisition (DM only)
-LOC-MK-05: Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Before12:00 unless actual acquisition; EVT-48 consumes unclaimed sandwich. One actual item; mundane sandwich for Larry separate (1 sp).
+LOC-MK-05: Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Complete actual acquisition by12:00, before EVT-48 is evaluated under TL-03; EVT-48 consumes only the sandwich still unclaimed at that instant. One actual item; mundane sandwich for Larry separate (1 sp).
 
 Clues: CL-58. Encounter references: ENC-01, ENC-02, ENC-03, ENC-04, ENC-05, ENC-06, ENC-07, ENC-08.
 

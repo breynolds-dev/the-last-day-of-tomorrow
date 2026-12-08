@@ -14,7 +14,7 @@
   "antimagic": "Ordinary magical benefit suppressed in antimagic; timer continues.",
   "effect": "Immune to all damage types for duration. Damage becomes zero; no damage-triggered Concentration save from zero damage. Conditions, forced movement, grapples, restraint, exhaustion, non-damage effects and actual death effects without damage still function. Damage immunity is not divine status or designated execution protection; Sword and Slaying Bow death effects may still apply, Death Ward if present.",
   "limits": "Cannot share partial bites, preserve multiple doses, stack duration, avoid starvation indefinitely or negate temporal collapse. No recovery of HP or resources. Actual damage immunity does not protect possessions/others unless effect explicitly targets wearer only. When expires no retroactive damage.",
-  "acquisition": "LOC-MK-05: Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Before12:00 unless actual acquisition; EVT-48 consumes unclaimed sandwich. One actual item; mundane sandwich for Larry separate (1 sp).",
+  "acquisition": "LOC-MK-05: Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Complete actual acquisition by12:00, before EVT-48 is evaluated under TL-03; EVT-48 consumes only the sandwich still unclaimed at that instant. One actual item; mundane sandwich for Larry separate (1 sp).",
   "clues": [
     "CL-58"
   ],
