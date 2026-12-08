@@ -1,2 +1,4 @@
 # Benchmark encounter timeline overrides
 Canonical events.json and interventions.json updated for ENC-01/02. Older master timeline prose is baseline summary; specific encounter rules control actual timing. I-10 is no longer instantaneous travel: handoff 10 minutes (if necessary), 15 minutes each way, 30 minutes inspection. EVT-47/49 skip personal lunch movement while inspection active; actual return clears flag. I-03 is actual duty diversion, not luck suppression. EVT-29/35 guard against diversion and require both actors present; actual incident inventory controls aftermath. Personal components may occur at different sites only when causally established. Update schedule state rather than moving NPC by fiat.
+
+Phase8B.2: EVT-47 remains12:00, EVT-49 moves to12:45; Flint leaves only after actual gate handover and reaches forecourt12:55 baseline. Inspection supersedes noon trip and no second trip is forced.

@@ -1,0 +1,5 @@
+# Phase 8B.2 — NPC timing remediation
+
+B-01 Mortimer/Fizzlewick remain through07:15, arrive office/workshop07:30. B-02 Flint takes gate at noon; Reginald arrives kitchen12:15, eats15 min, returns gate12:45; Flint arrives forecourt12:55. B-03 chicken ordinary walking06:05–06:45, preserving spill and later exhibition; no new magic shortcut. Also corrected king forecourt return09:55 (ceremony through09:30) and Executioner stage arrival12:35 (35-minute public walk); CL-20 starts12:35. Updated identified dependent artifact and encounter records. Lab permission plus cutoff requires6 min; starting at sparks07:10 alone is insufficient unless an actual faster legal method applies.
+
+Nine static checks executed; see results JSON for actual outcomes. Same-time arrivals precede actual handovers; no automatic movement through blocked access or death. NPC schedule execution still DM-managed. Historical audit results remain historical. Full textual consistency and route/quest dependencies remain 8B.3/4; aggregate Node24 regression not executed here. Actions inactive.

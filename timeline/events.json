@@ -912,7 +912,7 @@
       "none": []
     },
     "onTrue": {
-      "outcome": "Executioner activates at embassy if alive/available; original mandate targets individually accepted titles excluding valid named immunity/resignation, or actual amended scope. Travel to stage by12:25 if unchanged; warning, no automatic hit. ENC-06.",
+      "outcome": "Executioner activates at embassy if alive/available; original mandate targets individually accepted titles excluding valid named immunity/resignation, or actual amended scope. Travel to stage by12:35 if unchanged; warning, no automatic hit. ENC-06.",
       "set": [],
       "clear": []
     },
@@ -938,7 +938,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Deputy replaces Reginald; normal authorization still required.",
+      "outcome": "At noon Flint arrives at gate; actual handover before Reginald departs. Kitchen arrival12:15, meal15 min, return12:45. Deputy maintains normal authorization and remains until actual replacement.",
       "set": [],
       "clear": []
     },
@@ -973,7 +973,7 @@
   },
   {
     "id": "EVT-49",
-    "time": "12:30",
+    "time": "12:45",
     "location": "LOC-CR-02",
     "actors": [
       "NPC-reginald",
@@ -987,7 +987,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Reginald resumes unless inspection or transfer supersedes schedule.",
+      "outcome": "Reginald resumes only upon actual arrival and handover; deputy then walks10 min to forecourt (12:55 baseline). If delayed, maintain actual coverage.",
       "set": [],
       "clear": []
     },

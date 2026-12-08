@@ -23,7 +23,7 @@ Exhibition certificate proves chicken won duel and legal appointment confers aut
 Reveals K07, K14, O56. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-25. Actors: NPC-archer.
 
 ## CL-20: Proclamation transcript
-Location LOC-MK-08; 12:25–18:00; 10 min.
+Location LOC-MK-08; 12:35–18:00; 10 min.
 
 Hear or read herald transcript of original target and legal authority.
 
