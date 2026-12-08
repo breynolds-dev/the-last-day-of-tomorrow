@@ -112,3 +112,6 @@ Corrected B-01–03 actual walking and handover times; also king and Executioner
 
 ## Phase 8B.4 — finale consistency
 Synchronized nine stale route clues and custody projections; static route checks recorded in playtests/phase-8b4-results.json. No certified checkpoint or simulated victory. Remaining embedded scene reconciliation and dynamic tests tracked; next Phase8C rules audit after resolving any static failures. Actions inactive.
+
+## Phase 8C.1 — major creature base audit
+Five official SRD stat blocks checked against printed pages. Initiative, legendary uses and selected omitted details corrected; explicit homebrew retained. Conventional creature audit pending. No Actions execution; no local aggregate regression run.
