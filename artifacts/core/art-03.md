@@ -22,7 +22,7 @@ During duration cast level1–9 spells on chosen class list without prepared/kno
 Cantrips not granted by elixir; existing cantrips normal. Spell must complete before expiry to receive benefit; longer casting follows normal concentration and component rules, no partial free spell if expires. Wish stress/restrictions normal, no bypass of foundational rules; expensive components waived as explicit exception, actual created effects/resources reset. No copied benefit, duration extension or recursive recharge.
 
 ## Acquisition (DM only)
-LOC-AC-02: obtain permission/access, retrieve bottle 5 min per ENC-05 before07:15 or after completed cutoff I-01. EVT-03 destroys unclaimed bottle at bench only; physical custody matters. Known cutoff and acquisition separate. One bottle consumed.
+LOC-AC-02: obtain permission/access, retrieve bottle 5 min per ENC-05 by07:15 (completed retrieval precedes EVT-03 under TL-03) or after completed cutoff I-01; beginning retrieval at07:15 is too late if the unclaimed bottle is destroyed. EVT-03 destroys unclaimed bottle at bench only; physical custody matters. Known cutoff and acquisition separate. One bottle consumed.
 
 Clues: CL-33, CL-34, CL-35, CL-93. Encounter references: ENC-05, ENC-08.
 

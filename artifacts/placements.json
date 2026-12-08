@@ -20,7 +20,7 @@
     "name": "Elixir of Arcane Bankruptcy",
     "location": "LOC-AC-02",
     "window": "before 07:15 or lab safe",
-    "method": "obtain permission/access, retrieve bottle 5 min per ENC-05 before07:15 or after completed cutoff I-01. EVT-03 destroys unclaimed bottle at bench only; physical custody matters. Known cutoff and acquisition separate. One bottle consumed.",
+    "method": "obtain permission/access, retrieve bottle 5 min per ENC-05 by07:15 (completed retrieval precedes EVT-03 under TL-03) or after completed cutoff I-01; beginning retrieval at07:15 is too late if the unclaimed bottle is destroyed. EVT-03 destroys unclaimed bottle at bench only; physical custody matters. Known cutoff and acquisition separate. One bottle consumed.",
     "status": "defined homebrew; tabletop balance pending"
   },
   {
@@ -60,7 +60,7 @@
     "name": "Bell of Final Judgment",
     "location": "LOC-AR-03",
     "window": "restricted access",
-    "method": "restricted authorization and signed loan ENC-07 C1/C2 (5 min each loan); actual retrieval 1 min at display; separate from Quill. Illegal access physically possible with consequences. Show inscription before activation.",
+    "method": "restricted authorization and signed loan ENC-07 C1/C2 (5 min per item loan, in addition to entry authorization); actual retrieval 1 min at display; separate from Quill. Illegal access physically possible with consequences. Show inscription before activation.",
     "status": "defined homebrew; tabletop balance pending"
   },
   {

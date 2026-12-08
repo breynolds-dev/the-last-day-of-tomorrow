@@ -9,7 +9,7 @@ Same competition as SQ-06; one shared entry, prize and result ledger.
 Use SQ-06: 1 sp, 5 min registration, up to three 6-second rounds of legal 2024 grapple/shove, 5 min settlement. Actual willing Gladiator or PC practice opponent, 20-ft ring. Win by moving opponent fully outside or retaining grapple at end round3, draw if both qualify. Declared magical exhibition allows ART-17. Do not use legacy opposed Athletics to initiate grapple.
 
 ## Reward
-5 gp once per loop for legitimate win, no staged-collusion prize. No duplicate SQ-06 award.
+5 gp once per loop for the shared competition, not once per entry or per content ID, for a legitimate win, no staged-collusion prize. No duplicate SQ-06 award.
 
 ## Failure or changed timeline
 Withdraw or practice after loss; no injury by default, disqualify actual rule-breaking. Separate strength prize terms.
