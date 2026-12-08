@@ -34,3 +34,5 @@ Restore original instance, morning location, unused charges and original world s
 - No duplicate Crown/Elixir/artifact or spell uses.
 - Copies can operate anchor levers but not magical items.
 - Original death ends copies, no Echo for them.
+
+Suppression lifecycle: see EX-32 and rules/artifact-interactions.md. Affected copies cannot act or occupy space, drop actual carried objects, and return only if surviving, unexpired and a legal space exists; original death ends both.
