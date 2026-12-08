@@ -121,3 +121,6 @@ All 17 roster bases checked against official SRD; 30 variants/47 entries matched
 
 ## Phase 8C.2A — standard rules foundations
 Official SRD pp.105–106,120,182,190 checked; clarified spell economy, longer casting, Counterspell, overlap and grappling. Remaining spell/item/restoration verification in 8C.2B. No Actions or local aggregate execution.
+
+## Phase 8C.2B — revival and selected high-impact rules
+Official SRD pages 102,109,157,159,175,180 inspected. Clarified death/attunement, Revivify/Raise Dead, Phoenix exhaustion exception, Wish and Antimagic Field. Remaining spell-specific details and homebrew interactions tracked for follow-up. No Actions execution or local aggregate run.
