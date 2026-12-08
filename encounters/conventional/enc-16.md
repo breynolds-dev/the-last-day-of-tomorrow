@@ -13,7 +13,7 @@ Weakened gods manifest; independent deva escorts quarrel over evacuation authori
 | standard | 2 × Deva (srd:2024:monsters:deva) | 11800 | high |
 | heavy | 2 × Deva (srd:2024:monsters:deva); 2 × Air Elemental (srd:2024:monsters:air-elemental) | 15400 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. Moderate/high variant intentionally uses strong individual creatures; retreat always available.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Moderate/high variant intentionally uses strong individual creatures; retreat always available. Deva restoration destination is Mount Celestia, not temple; see bounded restoration adjudication in audit. Devas are Celestials, not designated deities. No automatic divine immunity or new reinforcements.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 90×60 ft temple plaza; exits west/east/south; shrine stairs north; statues (20,30),(70,30); escorts at (45,35); crowd moves toward safe exits. Air elementals variant near east gate.

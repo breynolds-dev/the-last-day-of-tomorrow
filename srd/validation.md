@@ -33,3 +33,6 @@ Official SRD PDF inspected directly; printed page numbers below. Names and rarit
 Pinned 2024 monster index names, CR, AC, HP and XP used for ENC-09–18; sums checked for all30 roster variants. Not an independent official stat-block audit. Use official SRD for complete mechanics; remaining trait verification pending. Encounter XP classification uses existing 2024 per-PC budget, no multiplier.
 
 See [major creature audit](creature-audit.md) for five official base comparisons, initiative and legendary uses. Full monster dataset parity remains unverified.
+
+## Phase 8C.1B
+[Conventional creature audit](conventional-creature-audit.md): 17 distinct bases, 30 variants, 47 roster entries; official AC, HP, CR and XP matched. Selected trait interactions checked, not full upstream parity.

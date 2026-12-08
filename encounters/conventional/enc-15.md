@@ -13,7 +13,7 @@ Probability test sends a false intrusion signal to basement constructs if actual
 | standard | 2 × Shield Guardian (srd:2024:monsters:shield-guardian); 2 × Flesh Golem (srd:2024:monsters:flesh-golem) | 9400 | moderate |
 | heavy | 3 × Shield Guardian (srd:2024:monsters:shield-guardian); 2 × Flesh Golem (srd:2024:monsters:flesh-golem) | 12300 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. No extra standard guardian stored spell unless DM records exact spell and counts difficulty caveat before loop.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. No extra standard guardian stored spell unless DM records exact spell and counts difficulty caveat before loop. Record separate actual amulet identity, wearer and position per guardian; no shared free control, no preloaded spell unless declared at dawn. Maintenance switch ends false alarm, not independent Flesh Golem Berserk or other legitimate aggression; use actual creator calming rules.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×50 ft basement; stairs south, laundry route west, device M1 north; control panel (45,25), constructs at (25,30),(35,30); additional variants at north door; machinery gives cover.

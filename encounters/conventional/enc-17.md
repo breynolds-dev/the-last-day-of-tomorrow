@@ -13,7 +13,7 @@ Actual corridor security activates16:15 if not manually disabled. This is mundan
 | standard | 1 × Iron Golem (srd:2024:monsters:iron-golem) | 15000 | high |
 | heavy | 1 × Iron Golem (srd:2024:monsters:iron-golem); 4 × Animated Armor (srd:2024:monsters:animated-armor) | 15800 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. Iron golem variant high for four PCs; warn before commitment, do not assume Crown.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Iron golem variant high for four PCs; warn before commitment, do not assume Crown. Use 2024 Stone Golem ranged Force Bolt and bonus-action Slow; Iron Golem ranged Fiery Bolt, Fire Absorption and recharge breath. Maintenance switch is scene-specific; no generic construct shutdown or legacy nonmagical weapon immunity.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 80×40 ft hall; entrances west/east; control alcove (40,35); sentinel (40,20); pillars (25,10),(55,30); armor variant flanks. Actual corridor detour via marked service alcove adds10 min.

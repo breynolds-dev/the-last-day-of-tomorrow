@@ -254,3 +254,6 @@ Route synchronization, timing clarification and regression checks are project-sp
 
 ## 22. Phase 8C.1 additions
 Official SRD 5.2.1 pp.292,305,326–328,331–332 consulted for five major creature bases. Existing CC BY 4.0 attribution applies; see srd/creature-audit.md. Campaign-specific lair designation and homebrew retained.
+
+## 23. Phase 8C.1B additions
+Official SRD 5.2.1 creature pages referenced in srd/conventional-creatures.json and conventional-creature-audit.md. Existing CC BY 4.0 attribution applies; additional encounter notes and boundary adjudication are campaign-specific.
