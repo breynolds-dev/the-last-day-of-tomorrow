@@ -4,7 +4,7 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-04: Regulation handbook
 Location LOC-CR-04; 08:40–18:00; 10 min.
 
-Certified public 472-B copy mandates authentic inspection and lunch handover.
+Certified public 472-B copy mandates authentic inspection and lunch handover. The certified copy identifies the clipboard at the records desk and the deputy coverage clause.
 
 Reveals K02, O34, O53. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-31. Actors: NPC-clerk.
 
@@ -53,7 +53,7 @@ Reveals O46. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-73: Deputy duty card
 Location LOC-CR-01; 08:50–18:00; 10 min.
 
-Lunch does not remove ordinary gate access requirements.
+Lunch does not remove ordinary gate access requirements. The handover notice cites the authenticated inspection and lunch clauses binding Reginald's armor.
 
 Reveals O53, K02. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-deputy.
 

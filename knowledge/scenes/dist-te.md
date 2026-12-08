@@ -11,7 +11,7 @@ Reveals K03, K04, K07, K18. Public-facing sign, copy, counter, perimeter or witn
 ## CL-17: Divine charter
 Location LOC-TE-04; 06:00–18:00; 15 min.
 
-Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity.
+Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling.
 
 Reveals K07, K08, K14, K21. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-lawyer.
 
@@ -25,28 +25,28 @@ Reveals K08, K21, O07. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-21: Shrine voice or illuminated inscription
 Location LOC-TE-05; 11:20–18:00; 10 min.
 
-Aletheia identifies siphon, original distribution design and dual victory conditions.
+Aletheia identifies siphon, original distribution design and dual victory conditions. Aletheia identifies Malachar as the siphon operator, notes finite compatible sink capacity, and explains that the safeguard must actually be disengaged after shutdown and safe disposal.
 
 Reveals K09, K11, K13, K26. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-44. Actors: NPC-aletheia.
 
 ## CL-23: Pell public dossier
 Location LOC-TE-07; 10:00–18:00; 15 min.
 
-Duplicate deposited 09:45 describes siphon, four systems and distribution; survives attack.
+Duplicate deposited 09:45 describes siphon, four systems and distribution; survives attack. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.
 
 Reveals K09, K10, K11, K13. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-06. Actors: NPC-embassy.
 
 ## CL-24: Vesper warning
 Location LOC-TE-06; 15:20–18:00; 10 min.
 
-Deity names anchors, stored energy and permanence after safeguard disengages.
+Deity names anchors, stored energy and permanence after safeguard disengages. The explanation explicitly distinguishes operator death from stored energy removal and names source isolation, safe disposition, and safeguard release as separate requirements.
 
 Reveals K10, K12, K26, K27. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Special: actor. Events: EVT-57. Actors: NPC-vesper.
 
 ## CL-28: Historic distribution register
 Location LOC-TE-04; 06:00–18:00; 15 min.
 
-Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state.
+Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose.
 
 Reveals K10, K11, K13, K16, K26, K27. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-lawyer.
 
@@ -67,7 +67,7 @@ Reveals K20, O21. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-47: Relic receipt
 Location LOC-TE-02; 06:00–18:00; 10 min.
 
-Independent temple receipt identifies coin suppression purpose and inn destination.
+Independent temple receipt identifies coin suppression purpose and inn destination. The temple receipt's explanatory entry identifies the coin as the tarnished table shim, distinguishes authorized revocation from ordinary dispelling, and identifies designated suppression as temporary unless a connection is severed.
 
 Reveals K24, K07. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-priest.
 
@@ -88,7 +88,7 @@ Reveals K28. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-53: Execution relic precedent
 Location LOC-TE-04; 06:00–18:00; 10 min.
 
-Case study: suppression permits execution but restoration may remain active.
+Case study: suppression permits execution but restoration may remain active. The case-study margin records that execution requires a hit and can be prevented by Death Ward or designated divine protection; restoration is a separate connection.
 
 Reveals K28. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-lawyer.
 
@@ -130,7 +130,7 @@ Reveals K08, K21. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-86: Historical sink case
 Location LOC-TE-04; 06:00–18:00; 10 min.
 
-Cosmic animal eats exposed energy; dose must be established.
+Cosmic animal eats exposed energy; dose must be established. The cosmic-animal case identifies Kevin, with exposure and finite capacity requiring verification.
 
 Reveals K16. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
 
@@ -144,6 +144,6 @@ Reveals K03. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-99: Observatory energy failsafe card
 Location LOC-TE-06; 06:00–18:00; 10 min.
 
-Full vessel remains dangerous after operator death; discharge before sunset.
+Full vessel remains dangerous after operator death; discharge before sunset. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.
 
 Reveals K12. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.

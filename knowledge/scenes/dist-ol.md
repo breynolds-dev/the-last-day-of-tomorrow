@@ -25,7 +25,7 @@ Reveals K02, O03. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-08: Gerald's luck memoir
 Location LOC-OL-02; 06:00–18:00; 10 min.
 
-Written memoir describes Larry accidentally rescuing Fortuna and losing employer property.
+Written memoir describes Larry accidentally rescuing Fortuna and losing employer property. Gerald's accompanying written memoir notes that the blessing covers Larry's immediate purpose, not the employer's prize, and identifies the fireplace sword and improbable-travel boots as separate leads.
 
 Reveals K03, K18, O18, O36. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-gerald.
 
@@ -39,7 +39,7 @@ Reveals K09, K11, K12, O49. Public-facing sign, copy, counter, perimeter or witn
 ## CL-26: Operator-death portrait plates
 Location LOC-OL-04; 10:10–18:00; 15 min.
 
-Compare artist's two hypothetical plates: dead operator and full vessel still cause collapse.
+Compare artist's two hypothetical plates: dead operator and full vessel still cause collapse. The annotated safe hypothetical plate identifies source isolation, sufficient compatible disposal, and safeguard release as the required sequence; the plates are conditional illustrations rather than fixed prophecy.
 
 Reveals K12, K26, O55. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-38. Actors: NPC-painter.
 
@@ -88,14 +88,14 @@ Reveals K25. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-85: Priest appendix
 Location LOC-OL-07; 07:00–18:00; 10 min.
 
-Stop dangerous flow and safely discharge energy; capacity not assumed.
+Stop dangerous flow and safely discharge energy; capacity not assumed. The manuscript's shutdown note explicitly requires safeguard release only after the source is isolated and all stored energy safely resolved.
 
 Reveals K26, K13. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-bernard.
 
 ## CL-88: Retired guard registry
 Location LOC-OL-02; 06:00–18:00; 10 min.
 
-Signed permission/corrected contract permits access; deputy remains.
+Signed permission/corrected contract permits access; deputy remains. The signed permission copy also marks the existing old-guard postern between the tavern and public records; no additional travel edge.
 
 Reveals O09, O03. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
 

@@ -1,0 +1,233 @@
+{
+  "status": "targeted evidence remediation; full semantic audit and schedule remediation pending",
+  "reviewed": {
+    "npcRecords": 57,
+    "scheduledMoves": 27,
+    "clueRecords": 100,
+    "facts": 84
+  },
+  "walkingGapExceptions": [
+    {
+      "npc": "NPC-cluckington",
+      "from": "LOC-IN-03",
+      "to": "LOC-OL-05",
+      "arrival": "06:10",
+      "walkMinutes": 40,
+      "gapMinutes": 10,
+      "status": "existing enchanted hat exception; exact observed movement pending"
+    }
+  ],
+  "confirmedScheduleConflicts": [
+    {
+      "npc": "NPC-mortimer",
+      "status": "open",
+      "description": "07:20 office arrival minus 15 minute walk implies leaving lab 07:05 before 07:10 sparks and 07:15 accident; coordinate office access, challenge and item windows"
+    },
+    {
+      "npc": "NPC-reginald",
+      "status": "open",
+      "description": "12:00 kitchen arrival implies 11:45 gate departure before noon handover; coordinate deputy coverage, lunch, return and dependent events"
+    }
+  ],
+  "evidenceEdits": [
+    "CL-04",
+    "CL-07",
+    "CL-08",
+    "CL-11",
+    "CL-13",
+    "CL-17",
+    "CL-18",
+    "CL-21",
+    "CL-24",
+    "CL-26",
+    "CL-28",
+    "CL-31",
+    "CL-35",
+    "CL-44",
+    "CL-45",
+    "CL-47",
+    "CL-53",
+    "CL-59",
+    "CL-73",
+    "CL-85",
+    "CL-86",
+    "CL-88"
+  ],
+  "synchronizedSceneDocs": [
+    "CL-04",
+    "CL-07",
+    "CL-08",
+    "CL-11",
+    "CL-13",
+    "CL-17",
+    "CL-18",
+    "CL-21",
+    "CL-23",
+    "CL-24",
+    "CL-25",
+    "CL-26",
+    "CL-28",
+    "CL-31",
+    "CL-35",
+    "CL-44",
+    "CL-45",
+    "CL-47",
+    "CL-53",
+    "CL-59",
+    "CL-73",
+    "CL-85",
+    "CL-86",
+    "CL-88",
+    "CL-92",
+    "CL-99"
+  ],
+  "nonEvidenceFieldsUnchanged": true,
+  "criticalCoverageAllSources": [
+    {
+      "id": "K01",
+      "sourceKeys": 4,
+      "districts": 3
+    },
+    {
+      "id": "K02",
+      "sourceKeys": 4,
+      "districts": 2
+    },
+    {
+      "id": "K03",
+      "sourceKeys": 5,
+      "districts": 4
+    },
+    {
+      "id": "K04",
+      "sourceKeys": 5,
+      "districts": 4
+    },
+    {
+      "id": "K05",
+      "sourceKeys": 4,
+      "districts": 2
+    },
+    {
+      "id": "K06",
+      "sourceKeys": 3,
+      "districts": 2
+    },
+    {
+      "id": "K07",
+      "sourceKeys": 6,
+      "districts": 4
+    },
+    {
+      "id": "K08",
+      "sourceKeys": 5,
+      "districts": 3
+    },
+    {
+      "id": "K09",
+      "sourceKeys": 4,
+      "districts": 2
+    },
+    {
+      "id": "K10",
+      "sourceKeys": 6,
+      "districts": 4
+    },
+    {
+      "id": "K11",
+      "sourceKeys": 5,
+      "districts": 3
+    },
+    {
+      "id": "K12",
+      "sourceKeys": 6,
+      "districts": 4
+    },
+    {
+      "id": "K13",
+      "sourceKeys": 6,
+      "districts": 4
+    },
+    {
+      "id": "K14",
+      "sourceKeys": 6,
+      "districts": 4
+    },
+    {
+      "id": "K15",
+      "sourceKeys": 4,
+      "districts": 3
+    },
+    {
+      "id": "K16",
+      "sourceKeys": 5,
+      "districts": 2
+    },
+    {
+      "id": "K17",
+      "sourceKeys": 4,
+      "districts": 2
+    },
+    {
+      "id": "K18",
+      "sourceKeys": 6,
+      "districts": 4
+    },
+    {
+      "id": "K19",
+      "sourceKeys": 3,
+      "districts": 2
+    },
+    {
+      "id": "K20",
+      "sourceKeys": 3,
+      "districts": 2
+    },
+    {
+      "id": "K21",
+      "sourceKeys": 6,
+      "districts": 2
+    },
+    {
+      "id": "K22",
+      "sourceKeys": 4,
+      "districts": 3
+    },
+    {
+      "id": "K23",
+      "sourceKeys": 6,
+      "districts": 2
+    },
+    {
+      "id": "K24",
+      "sourceKeys": 4,
+      "districts": 3
+    },
+    {
+      "id": "K25",
+      "sourceKeys": 4,
+      "districts": 3
+    },
+    {
+      "id": "K26",
+      "sourceKeys": 7,
+      "districts": 3
+    },
+    {
+      "id": "K27",
+      "sourceKeys": 6,
+      "districts": 3
+    },
+    {
+      "id": "K28",
+      "sourceKeys": 4,
+      "districts": 3
+    }
+  ],
+  "limitations": [
+    "All-source coverage is not public-only or semantic independence proof",
+    "Evidence additions are original campaign clarification; actual observation/availability still required",
+    "No local Node execution or GitHub Actions requested",
+    "Full NPC occupancy, artifact acquisition and quest dependency audit pending"
+  ]
+}

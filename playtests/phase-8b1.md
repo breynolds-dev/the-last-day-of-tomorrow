@@ -1,0 +1,12 @@
+# Phase 8B.1 — evidence consistency and schedule findings
+Reviewed current 57 NPC records, 27 listed movement segments, 100 clue records and 84 fact records. Checked minimum walking duration versus time between arrivals for each scheduled move (without conditional shortcuts). One shorter-than-walking gap is Cluckington, already identified as using an enchanted hat; exact observed movement remains DM-adjudicated, not a new player travel edge. This is a necessary timing check, not a full occupancy simulation.
+ 
+## Remediated
+Expanded 22 existing clue evidence descriptions to support their recorded fact grants. Synchronized 26 district evidence paragraphs including prior Phase6A/6B operating and charter inserts. All IDs, windows, handling times, reveal arrays, access, flags and event links unchanged. The added evidence is newly authored campaign clarification, not an additional external source. Actual availability/observation and existing artifact acquisition procedures still apply. CL-45 explicitly withholds O12 if broom evidence is unavailable; no automatic grant from a coin alone. All 28 critical facts retain at least three source keys across two districts counting all sources; public-only independence not re-certified.
+
+## Open schedule defects (must resolve before release)
+- B-01 Mortimer: 07:20 office arrival implies departure 07:05 under 15-minute local travel; laboratory demo/accident expects presence through cutoff. Choose coordinated revised arrival or explicit legal travel method, then update office/item windows, event docs and route assumptions. Until fixed, actual presence governs; do not teleport or force an appearance.
+- B-02 Reginald: 12:00 kitchen arrival implies departure 11:45 before the noon gate handover; 12:30 return constrains actual lunch time. Coordinate actual deputy coverage, kitchen movement, lunch duration, return event and inspection overrides before changing schedules. Until fixed, actual handoff/travel governs; no unguarded gate by assumption.
+- B-03 Cluckington: 40-minute ordinary walking route cannot fit 06:00–06:10. Existing hat exception documented; verify exact spell/scene movement and distinguish from normal PC travel. No new teleport rules introduced.
+
+Next 8B.2: coordinated NPC/event timing corrections; 8B.3 artifact/quest availability and remaining semantic cross-references. No regression run requested or Actions enabled. Run node playtests/run-all.mjs locally after merge.

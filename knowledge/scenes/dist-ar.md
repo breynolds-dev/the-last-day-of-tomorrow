@@ -4,7 +4,7 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-25: Archive plans
 Location LOC-AR-02; 06:00–18:00; 20 min.
 
-Visitor research diagrams show four protections, flow, sinks and operator failure.
+Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.
 
 Reveals K10, K11, K12, K13, K26. Visitor permit; public reception/research only. Flags: archive-permit. Events: none. Actors: NPC-librarian.
 
