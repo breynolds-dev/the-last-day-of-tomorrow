@@ -70,7 +70,7 @@
       "end": 425,
       "durationSeconds": 900,
       "location": "LOC-TE-04",
-      "note": "Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged.",
+      "note": "Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling.",
       "grants": [
         "K07",
         "K08",
@@ -117,7 +117,7 @@
       "end": 600,
       "durationSeconds": 9600,
       "location": "LOC-TE-07",
-      "note": "Wait for actual evidence window"
+      "note": "Wait for actual evidence window; resolve intervening actual events, including embassy attack and Executioner activation, without assuming uninterrupted safety."
     },
     {
       "group": "A",
@@ -221,7 +221,7 @@
       "end": 960,
       "durationSeconds": 18000,
       "location": "LOC-TE-07",
-      "note": "Wait for EVT-12; no early entry"
+      "note": "Wait for EVT-12; no early entry; resolve intervening actual events, including embassy attack and Executioner activation, without assuming uninterrupted safety."
     },
     {
       "group": "A",
@@ -406,7 +406,8 @@
     "Justicar available and authentic order issued; Rule plate contested, no automatic obedience by independent deity."
   ],
   "assumptions": [
-    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release."
+    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release.",
+    "Group summaries are conditional route projections, not executable world states; item IDs indicate group custody only, not individual holder or remaining charge."
   ],
   "status": "conditional schedule and energy calculation; not full world simulation",
   "energy": {

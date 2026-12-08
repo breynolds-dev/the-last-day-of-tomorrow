@@ -12,7 +12,10 @@
       "time": 1005.6,
       "location": "LOC-CI-05",
       "flags": [
-        "citadel-open"
+        "citadel-open",
+        "toy-returned",
+        "kevin-calm",
+        "fireworks-cancelled"
       ],
       "facts": [
         "K05",
@@ -84,7 +87,7 @@
       "end": 460,
       "durationSeconds": 600,
       "location": "LOC-AC-07",
-      "note": "Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked.",
+      "note": "Misaddressed delivery names Kevin and cue; receipt survives collection; service route marked. The existing workshop display also identifies the questionable engineering manual and magical hammer; neither is acquired by reading the receipt.",
       "grants": [
         "K05",
         "O04",
@@ -224,7 +227,7 @@
       "end": 550,
       "durationSeconds": 600,
       "location": "LOC-SA-04",
-      "note": "Public warning lists 11:00 display and cancellation authority.",
+      "note": "Public warning lists 11:00 display and cancellation authority. The warning identifies Kevin's trained response and documented panic at loud noise, and explicitly distinguishes the 11:00 display from deliberate hostility.",
       "grants": [
         "K23"
       ]
@@ -344,7 +347,7 @@
       "end": 960,
       "durationSeconds": 14700,
       "location": "LOC-TE-07",
-      "note": "Wait for EVT-12; no early entry"
+      "note": "Wait for EVT-12; no early entry; resolve intervening actual events, including embassy attack and Executioner activation, without assuming uninterrupted safety."
     },
     {
       "group": "A",
@@ -502,7 +505,9 @@
     "Recruitment, voluntary following, Margaret's actual participation and safe Gargantuan route must be established. Public walking times are estimates for escort; not proof of size clearance. Never teleport Kevin."
   ],
   "assumptions": [
-    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release."
+    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release.",
+    "Toy remains with Kevin or actual handler, not party inventory; actual calm and cancellation verified, not guaranteed. Obtain actual permit and caretaker objection for K-B within allotted time; if unavailable, stop and use lawful alternate route.",
+    "Group summaries are conditional route projections, not executable world states; item IDs indicate group custody only, not individual holder or remaining charge."
   ],
   "status": "conditional schedule and energy calculation; not full world simulation",
   "energy": {

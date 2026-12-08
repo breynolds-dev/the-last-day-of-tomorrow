@@ -20,12 +20,10 @@
         "K12",
         "O49",
         "K10",
-        "K11",
         "K13",
         "K16",
         "K26",
-        "K27",
-        "K12"
+        "K27"
       ],
       "items": []
     }
@@ -137,7 +135,7 @@
       "end": 490,
       "durationSeconds": 900,
       "location": "LOC-TE-04",
-      "note": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged.",
+      "note": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose.",
       "grants": [
         "K10",
         "K11",
@@ -230,7 +228,7 @@
       "end": 960,
       "durationSeconds": 25800,
       "location": "LOC-TE-07",
-      "note": "Wait for EVT-12; no early entry"
+      "note": "Wait for EVT-12; no early entry; resolve intervening actual events, including embassy attack and Executioner activation, without assuming uninterrupted safety."
     },
     {
       "group": "A",
@@ -414,7 +412,8 @@
     "Actual negotiation and no hostile interruption. If declined use emergency disconnect route."
   ],
   "assumptions": [
-    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release."
+    "Actual access and safety at each location; no hostile reconnection or interruption; intact chosen outlet; living PC and party consent to release.",
+    "Group summaries are conditional route projections, not executable world states; item IDs indicate group custody only, not individual holder or remaining charge."
   ],
   "status": "conditional schedule and energy calculation; not full world simulation",
   "energy": {
