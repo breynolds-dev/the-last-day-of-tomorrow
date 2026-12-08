@@ -76,7 +76,7 @@
     "name": "Sandwich of Absolute Invulnerability",
     "location": "LOC-MK-05",
     "window": "07:05–12:00 unless acquired",
-    "method": "Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Before12:00 unless actual acquisition; EVT-48 consumes unclaimed sandwich. One actual item; mundane sandwich for Larry separate (1 sp).",
+    "method": "Nana prepares at07:05. Buy 2 gp (5 min) or win cooking challenge (10 min, relevant tool/ability DC15; failure offers purchase). Complete actual acquisition by12:00, before EVT-48 is evaluated under TL-03; EVT-48 consumes only the sandwich still unclaimed at that instant. One actual item; mundane sandwich for Larry separate (1 sp).",
     "status": "defined homebrew; tabletop balance pending"
   },
   {

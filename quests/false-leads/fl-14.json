@@ -56,7 +56,7 @@
       "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
     }
   ],
-  "action": "Inspect recipe and utensils; buy or compete under ART-10 rules before noon. Ordinary sandwich for Larry is distinct. If interested, request Spoon or Decanter through their own acquisition terms.",
+  "action": "Inspect recipe and utensils; buy or compete under ART-10 rules, completing by noon before EVT-48 under TL-03. Ordinary sandwich for Larry is distinct. If interested, request Spoon or Decanter through their own acquisition terms.",
   "failure": "After noon the unclaimed artifact is consumed; no replacement or refund. Recipe remains accessible; return next loop.",
   "reward": "O15/O32 and actual item only if acquired; no extra magical sandwich.",
   "replay": "Repeat actual purchase/contest before noon; no replay of failed roll or consumed item.",
