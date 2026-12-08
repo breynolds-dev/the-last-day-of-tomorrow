@@ -143,8 +143,8 @@
     "CL-18",
     "CL-63"
   ],
-  "note": "Mage/wight/wraith use official actions only, no invented summoning.",
+  "note": "Mage/wight/wraith use official actions only, no invented summoning. Mage uses limited monster spell uses, not PC slots. Wight zombie delay exceeds even extended loop unless victory ends reset. Wraith can create a Specter from an eligible recent humanoid corpse by its actual action; record resulting entity, not a new dawn roster. Echo interaction and actual soul adjudication require DM review; no automatic double soul or duplicate PC. Wraith can cross ordinary barricades; evacuation is not guaranteed containment.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
 }

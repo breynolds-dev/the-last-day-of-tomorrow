@@ -13,7 +13,7 @@ Only if source remains connected and actual overload event occurs; finite elemen
 | standard | 3 × Air Elemental (srd:2024:monsters:air-elemental); 2 × Water Elemental (srd:2024:monsters:water-elemental) | 9000 | moderate |
 | heavy | 4 × Air Elemental (srd:2024:monsters:air-elemental); 3 × Water Elemental (srd:2024:monsters:water-elemental) | 12600 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. Do not add unbudgeted automatic damage or mandatory fight at deadline.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Do not add unbudgeted automatic damage or mandatory fight at deadline. Air/Water elemental forms can pass narrow gaps; closing bay gates prevents the initial release under actual event guard, not automatic containment afterward. Use Whirlwind/Whelm actual size, save and capacity; do not apply blanket resistance to Water Elemental physical damage.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×60 ft energy chamber per ENC-08; console (30,30), north/west/east bays; elementals spawn adjacent to actual open bays; exits per established map. No change to anchor gallery dimensions.

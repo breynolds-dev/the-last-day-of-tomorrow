@@ -16,3 +16,6 @@ Ten optional encounters; three fixed roster variants each. Select once before th
 
 ## Runtime
 Event opens an opportunity, not forced initiative. Apply existing event guards and actual scene trigger; no duplicate spawns. If no PCs present, resolve NPC evacuation/containment based on real actions, never assume all enemies automatically killed. Default unresolved creatures remain local unless actual movement occurs. Record encounter state separately from event flags, actual duration in rounds, costs and consequences. Existing critical clues stay independent. No encounter requires a unique artifact. Map dimensions are tactical sketches, not district travel distances. Phase6 ledger controls finale; no conventional fight ends loop by itself.
+
+## Official roster audit
+All 17 distinct creature bases and 30 variants checked against SRD 5.2.1. See [audit](../../srd/conventional-creature-audit.md) and individual scene notes. Standard creature-created entities are actual consequences, not arbitrary reinforcements. No roster resizing. Difficulty classification remains subject to 8C.4.

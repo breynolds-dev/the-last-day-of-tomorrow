@@ -121,8 +121,8 @@
     "CL-41",
     "CL-42"
   ],
-  "note": "No extra standard guardian stored spell unless DM records exact spell and counts difficulty caveat before loop.",
+  "note": "No extra standard guardian stored spell unless DM records exact spell and counts difficulty caveat before loop. Record separate actual amulet identity, wearer and position per guardian; no shared free control, no preloaded spell unless declared at dawn. Maintenance switch ends false alarm, not independent Flesh Golem Berserk or other legitimate aggression; use actual creator calming rules.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
 }

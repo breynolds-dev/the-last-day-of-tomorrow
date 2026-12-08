@@ -99,8 +99,8 @@
     "CL-48",
     "CL-49"
   ],
-  "note": "Iron golem variant high for four PCs; warn before commitment, do not assume Crown.",
+  "note": "Iron golem variant high for four PCs; warn before commitment, do not assume Crown. Use 2024 Stone Golem ranged Force Bolt and bonus-action Slow; Iron Golem ranged Fiery Bolt, Fire Absorption and recharge breath. Maintenance switch is scene-specific; no generic construct shutdown or legacy nonmagical weapon immunity.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
 }

@@ -115,3 +115,6 @@ Synchronized nine stale route clues and custody projections; static route checks
 
 ## Phase 8C.1 — major creature base audit
 Five official SRD stat blocks checked against printed pages. Initiative, legendary uses and selected omitted details corrected; explicit homebrew retained. Conventional creature audit pending. No Actions execution; no local aggregate regression run.
+
+## Phase 8C.1B — conventional creature audit
+All 17 roster bases checked against official SRD; 30 variants/47 entries matched numeric fields and XP sums. Updated selected trait interactions and campaign boundary guidance, preserved rosters. Local aggregate regression pending. Actions inactive. Next Phase8C.2.

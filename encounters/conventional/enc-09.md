@@ -13,7 +13,7 @@ A mislabeled dispatch rune animates the actual stored armor. If the rune is cove
 | standard | 12 × Animated Armor (srd:2024:monsters:animated-armor) | 2400 | low or below |
 | heavy | 16 × Animated Armor (srd:2024:monsters:animated-armor) | 3200 | low or below |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. Very easy warm-up; intentionally below low budget. No mandatory combat.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Very easy warm-up; intentionally below low budget. No mandatory combat. Scene switch is an explicit homebrew control, not a general vulnerability of Animated Armor. Do not import legacy antimagic susceptibility or false appearance. Use actual 2024 stat block.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×40 ft; south public door; east loading door; racks at (15,15),(45,15); rune at (30,30); armor begins north of racks; party south. Racks give half cover.

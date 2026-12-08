@@ -89,8 +89,8 @@
     "CL-35",
     "CL-93"
   ],
-  "note": "No forced elemental release if I-01 lab-safe; do not duplicate original accident damage.",
+  "note": "No forced elemental release if I-01 lab-safe; do not duplicate original accident damage. Use 2024 Fire Aura, Fire Form and Water Susceptibility; track actual water used and burning separately. Do not invent an extra explosion or auto-extinguish a living elemental.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; pinned index XP verified; official stat block audit and tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
 }
