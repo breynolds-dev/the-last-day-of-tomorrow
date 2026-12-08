@@ -20,7 +20,7 @@
     },
     {
       "id": "SQ-06-2",
-      "action": "Resolve up to three six-second rounds with standard initiative and Unarmed Strike Grapple/Shove options: target chooses Strength or Dexterity save against DC8+attacker Strength modifier+PB, size restrictions apply. To escape use standard grapple escape action/check. Win by legally moving opponent fully outside ring or retaining a grapple through the end of round three without leaving ring. If both qualify, draw.",
+      "action": "Resolve up to three six-second rounds with standard initiative and Unarmed Strike Grapple/Shove options: target chooses Strength or Dexterity save against DC8+attacker Strength modifier+PB, target at most one size larger; grapple needs a free hand. Apply explicit class exceptions (e.g. Monk Martial Arts permits Dexterity for DC). Escape uses an action and Athletics or Acrobatics against escape DC; release freely, or end on grappler Incapacitated or separation beyond reach. Win by legally moving opponent fully outside ring or retaining a grapple through the end of round three without leaving ring. If both qualify, draw.",
       "seconds": 18
     },
     {

@@ -36,3 +36,5 @@ See [major creature audit](creature-audit.md) for five official base comparisons
 
 ## Phase 8C.1B
 [Conventional creature audit](conventional-creature-audit.md): 17 distinct bases, 30 variants, 47 roster entries; official AC, HP, CR and XP matched. Selected trait interactions checked, not full upstream parity.
+
+See [standard rules foundations audit](standard-rules-audit.md) for targeted spellcasting and combat comparisons. Complete spell dataset parity not certified.
