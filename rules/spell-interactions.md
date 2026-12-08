@@ -7,7 +7,7 @@ Official rules: https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions
 | Scrying, Arcane Eye, Locate Object/Creature | standard range, targeting, save and observation restrictions; can discover routes and schedules |
 | Speak with Dead | standard corpse eligibility and knowledge; repeated reset restores baseline |
 | Speak with Animals | Kevin is Monstrosity, not Beast; use trained cues or other eligible communication |
-| Counterspell | 2024 Constitution save; no effect on non-spell divine trait; interrupted spell slot not expended per standard spell |
+| Counterspell | 2024 Constitution save; visible caster within60 ft actually using V/S/M; no effect on non-spell divine trait or componentless casting. Interrupted action wasted, spell slot not expended; no automatic refund of item charges or monster daily uses |
 | Dispel Magic | ends eligible spells, not arbitrary item properties or divine contracts |
 | Antimagic Field | standard restrictions except explicit DL-03 exceptions; Magic actions not implicitly allowed |
 | Wall of Force, Stone Shape, Arcane Lock | legitimate constraints on Larry; assess actual openings and available teleportation, not invented escape |
@@ -19,4 +19,4 @@ Official rules: https://www.dndbeyond.com/sources/dnd/br-2024/spell-descriptions
 | Prayer of Healing | apply actual 2024 rest benefit and eligibility, charge casting time, not arbitrary extra hour |
 | Divine Intervention | qualifying Cleric spell under 2024 feature, no extra arbitrary failure chance |
 ## Slot economy
-Track spell slots expended per turn, not count of spells alone. Slot-free Elixir permits multiple spells when action economy allows; does not override Action Surge restrictions or casting times. Ordinary Concentration one effect unless Elixir explicitly active. Separate rolls for dual concentration; standard Incapacitated effects end concentration. No unlimited casting outside duration. Verify all class-list membership and spell availability before final artifact publication.
+Track spell slots expended per turn, not count of spells alone. Slot-free Elixir permits multiple spells when action economy allows; does not override Action Surge restrictions or casting times. Ordinary Concentration one effect unless Elixir explicitly active. Separate rolls for dual concentration; standard Incapacitated effects end concentration. No unlimited casting outside duration. Verify class-list membership and spell availability. Longer casting (at least one minute) requires Magic action each turn and concentration during casting even for a non-concentration spell; interrupted concentration requires starting over, no spell slot expended. The same spell's overlapping effects do not stack; Elixir's dual concentration does not override this. See [standard rules audit](../srd/standard-rules-audit.md).

@@ -257,3 +257,6 @@ Official SRD 5.2.1 pp.292,305,326–328,331–332 consulted for five major creat
 
 ## 23. Phase 8C.1B additions
 Official SRD 5.2.1 creature pages referenced in srd/conventional-creatures.json and conventional-creature-audit.md. Existing CC BY 4.0 attribution applies; additional encounter notes and boundary adjudication are campaign-specific.
+
+## Phase 8C.2A additions
+SRD 5.2.1 printed pp.105–106,120,182,190 consulted; existing CC BY 4.0 attribution applies. See srd/standard-rules-audit.md.
