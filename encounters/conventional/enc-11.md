@@ -13,7 +13,7 @@ Only if actual regulator explosion occurs: two containment vessels already visib
 | standard | 4 × Fire Elemental (srd:2024:monsters:fire-elemental) | 7200 | low or below |
 | heavy | 6 × Fire Elemental (srd:2024:monsters:fire-elemental) | 10800 | moderate |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. No forced elemental release if I-01 lab-safe; do not duplicate original accident damage.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. No forced elemental release if I-01 lab-safe; do not duplicate original accident damage. Use 2024 Fire Aura, Fire Form and Water Susceptibility; track actual water used and burning separately. Do not invent an extra explosion or auto-extinguish a living elemental.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 70×50 ft demonstration room; west viewing exit, east staff exit; regulator (35,25), containment vessels north, water barrels (10,10),(60,10); creatures start north; party viewing rail south.

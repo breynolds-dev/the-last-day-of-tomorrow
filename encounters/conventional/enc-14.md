@@ -13,7 +13,7 @@ The actual parcel ruptures during diplomatic attack. Separate from Pell's attack
 | standard | 3 × Vrock (srd:2024:monsters:vrock) | 6900 | low or below |
 | heavy | 4 × Vrock (srd:2024:monsters:vrock); 1 × Invisible Stalker (srd:2024:monsters:invisible-stalker) | 11500 | moderate |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. Vrocks are demons, not deities or Executioner reinforcements.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Vrocks are demons, not deities or Executioner reinforcements. Vrock restoration destination is Abyss, not embassy; do not respawn locally. See bounded restoration adjudication in audit. Invisible Stalker has innate Invisible condition and its Vortex can prevent verbal spellcasting; do not assume concentration spell or automatic detection.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 80×50 ft embassy forecourt; south street, north reception, east alley; parcel (40,30); creatures adjacent; Pell near north doorway only if present; pillars (20,20),(60,20).

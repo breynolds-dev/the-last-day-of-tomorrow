@@ -13,7 +13,7 @@ A troupe's imported mimic props are present from opening; attacks begin only if 
 | standard | 8 × Mimic (srd:2024:monsters:mimic) | 3600 | low or below |
 | heavy | 12 × Mimic (srd:2024:monsters:mimic) | 5400 | low or below |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. Mimic adhesive and detection follow official block; no forced surprise.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Mimic adhesive and detection follow official block; no forced surprise. Object-form contact and Pseudopod have distinct grapple size limits; escape checks have disadvantage. No legacy False Appearance or automatic surprise; use actual detection and initiative.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×50 ft midway; public exits south and east; props at x15/30/45 y20/35; visible vendor counter north. Baseline four mimics occupy four specified props: benches (15,20),(45,20), chest (30,35), stool (15,35). Extra variants add declared props before entry.

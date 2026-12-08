@@ -13,7 +13,7 @@ The scheduled absorption test produces a separate spoiled batch. If the actual t
 | standard | 4 × Black Pudding (srd:2024:monsters:black-pudding); 2 × Ochre Jelly (srd:2024:monsters:ochre-jelly) | 5300 | low or below |
 | heavy | 5 × Black Pudding (srd:2024:monsters:black-pudding); 4 × Ochre Jelly (srd:2024:monsters:ochre-jelly) | 7300 | low or below |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Pinned index numbers only; official trait audit pending. Use standard ooze splitting, corrosion and resistances exactly; no unlimited new oozes outside actual traits.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Use standard ooze splitting, corrosion and resistances exactly; no unlimited new oozes outside actual traits. Use current Split reaction: Bloodied trigger as well as specified damage, minimum HP and size limits; consume reaction, replace parent with two smaller children sharing remaining HP, round down. Record actual ancestry; no free fresh roster. Ordinary closed doors may not contain amorphous oozes; verify gaps and corrosion before declaring containment.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 50×40 ft cellar; stairs south; drain west (5,20); cheese vats (15,15),(35,25); oozes start at vats; party south. Spilled whey difficult terrain within5 ft of vats.
