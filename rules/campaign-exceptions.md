@@ -41,3 +41,5 @@ EX-27: Original distribution charter authorizes Justicar's scoped suspension ord
 
 
 EX-04 clarification: Banishment's harmless demiplane is bounded and shares clock; if full-duration removal would send an eligible creature outside the boundary, it returns at expiry instead unless an actual bounded home destination exists. Reveal before casting; normal saves, concentration and duration apply. No new local respawn, no effect on energy ledger. Clone maturation remains ordinary; no age acceleration from Wish duplication. Simulacrum is not time-bound. See spell-interactions.md.
+
+EX-29 (DE-04): active-loop soul reservation prevents conversion/capture of a time-bound soul; body-only animation distinct, ordinary resurrection eligibility unchanged, Phoenix explicit alternate remains rule retained. Ends on victory; reset restores baseline. Telegraph before commitment. EX-30 (ART-03): dual concentration capacity drops to one during suppression or expiry; ended spells never resume. Long casting uses a position. See phase-8c3 acceptance cases.

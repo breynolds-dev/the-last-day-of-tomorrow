@@ -18,6 +18,8 @@ A bubbling purple liquid with a label: 'Unlimited magic. Limited liability.'
 ## Effect
 During duration cast level1–9 spells on chosen class list without prepared/known requirement, slots or Material components; choose legal spell level up to9, normal casting time, Verbal/Somatic components, range, targets, attack/save using chosen class spellcasting ability. No access to other class lists merely via multiclass. May maintain two Concentration spells; separate Constitution saves for each on damage, failure ends respective spell, Incapacitated/death ends both. Starting third choose one existing concentration to end before casting; at expiry choose one remaining to retain. Slotless casting does not spend spell slots; at most one slot may be expended to cast a spell on a turn. Normal action economy and spell restrictions remain. Counterspell still applies if any actual V/S/M component is used; no automatic refund of non-slot resources.
 
+If the Elixir is suppressed, immediately choose at most one concentration to retain; any other ends, not merely pauses. Leaving antimagic before expiry restores capacity for two, not ended spells. A long casting occupies one concentration position from its start; completion converts that position to the resulting concentration effect if required. Damage saves are separate for each occupied position; death or Incapacitated ends all. At exact expiry resolve a completed eligible cast first under TL-03, then reduce capacity.
+
 ## Limits
 Cantrips not granted by elixir; existing cantrips normal. Spell must complete before expiry to receive benefit; longer casting follows normal concentration and component rules, no partial free spell if expires. Wish stress/restrictions normal, no bypass of foundational rules; expensive components waived as explicit exception, actual created effects/resources reset. No copied benefit, duration extension or recursive recharge.
 
@@ -35,3 +37,6 @@ TL-01 restores one original instance, initial location, unused charge/consumable
 - Expiry retains one concentration, not both.
 - Counterspell and Wish restrictions remain; no material costs during eligible cast.
 - Accident destroys unclaimed bottle, not automatically held bottle.
+
+- Antimagic reduces concentration capacity to one; exit cannot restore ended spell.
+- Long casting occupies a concentration position; exact expiry completes before capacity reduction.

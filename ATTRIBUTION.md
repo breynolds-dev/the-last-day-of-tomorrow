@@ -266,3 +266,6 @@ SRD 5.2.1 printed pages 102,109,157,159,175,180 consulted; existing CC BY 4.0 at
 
 ## Phase 8C.2C additions
 Official 2024 Basic Rules spell descriptions and publisher spell update consulted; references in srd/standard-rules-audit.md. Campaign boundary rulings separately identified. Existing SRD attribution retained.
+
+## Phase 8C.3A additions
+Original campaign adjudication of soul reservation and Elixir concentration; no new external creative material.

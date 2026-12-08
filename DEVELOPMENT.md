@@ -127,3 +127,6 @@ Official SRD pages 102,109,157,159,175,180 inspected. Clarified death/attunement
 
 ## Phase 8C.2C — additional named spells
 Clarified Banishment, Dispel Magic, Gentle Repose, True Resurrection, Clone, Simulacrum and Prayer of Healing. Online official 2024 Basic Rules used; no full dataset parity claim. Banishment boundary exception explicit. Next 8C.3. No Actions execution.
+
+## Phase 8C.3A — soul and concentration exceptions
+Resolved two tracked ambiguities through explicit DE-04 and EX-29/30. Eleven manual acceptance cases authored, not executed. Remaining homebrew combinations and runtime integration open. Actions inactive.
