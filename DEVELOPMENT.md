@@ -103,3 +103,6 @@ Owner reported all eight aggregate local regression suites passed, 518 canonical
 
 ## Phase 8B.1 — evidence consistency
 Reviewed core schedules and clue/fact records; clarified 22 clue evidence entries and synchronized 26 district paragraphs. All non-evidence scene fields unchanged. Identified Mortimer and Reginald timing conflicts, Cluckington exception requires explicit verification; tracked in playtests/phase-8b1.md. Phase8B remains incomplete. No Actions execution; local regression pending.
+
+## Phase 8B.2 — coordinated NPC timing
+Corrected B-01–03 actual walking and handover times; also king and Executioner timing. Static results recorded in playtests/phase-8b2-results.json. Updated identified artifact/scene/event references. Full availability and textual consistency audit pending 8B.3/4. No Actions execution.

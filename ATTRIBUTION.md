@@ -242,3 +242,6 @@ CI template updated to Node 24 and Node 24-based GitHub-maintained checkout/setu
 
 ## 18. Phase 8B.1 additions
 Expanded existing clue evidence with campaign-specific explanatory annotations and cross-references; no new outside narrative sources or imported text identified. Existing artifact and puzzle provenance unchanged.
+
+## 19. Phase 8B.2 additions
+Schedule timing corrections and validation records are campaign-specific consistency remediation. No new creative sources or imported text identified.

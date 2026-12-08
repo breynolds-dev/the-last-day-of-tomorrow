@@ -1,0 +1,292 @@
+{
+  "status": "executed static walking and targeted occupancy checks; actual event and actor simulation pending",
+  "checks": [
+    {
+      "name": "all 27 minimum walking gaps",
+      "pass": true
+    },
+    {
+      "name": "chicken remains through06:05",
+      "pass": true
+    },
+    {
+      "name": "Mortimer remains through07:15",
+      "pass": true
+    },
+    {
+      "name": "Fizzlewick remains through07:15",
+      "pass": true
+    },
+    {
+      "name": "Reginald departs after noon handoff",
+      "pass": true
+    },
+    {
+      "name": "Reginald meal15 min",
+      "pass": true
+    },
+    {
+      "name": "Flint remains until12:45",
+      "pass": true
+    },
+    {
+      "name": "king remains through09:30",
+      "pass": true
+    },
+    {
+      "name": "Executioner public route35 min",
+      "pass": true
+    }
+  ],
+  "moves": [
+    {
+      "npc": "NPC-cluckington",
+      "from": "LOC-IN-03",
+      "to": "LOC-OL-05",
+      "arrival": "06:45",
+      "departureMinute": 365,
+      "travelMinutes": 40,
+      "pass": true
+    },
+    {
+      "npc": "NPC-cluckington",
+      "from": "LOC-OL-05",
+      "to": "LOC-MK-04",
+      "arrival": "07:45",
+      "departureMinute": 430,
+      "travelMinutes": 35,
+      "pass": true
+    },
+    {
+      "npc": "NPC-cluckington",
+      "from": "LOC-MK-04",
+      "to": "LOC-MK-08",
+      "arrival": "09:00",
+      "departureMinute": 525,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-cluckington",
+      "from": "LOC-MK-08",
+      "to": "LOC-OL-05",
+      "arrival": "10:30",
+      "departureMinute": 595,
+      "travelMinutes": 35,
+      "pass": true
+    },
+    {
+      "npc": "NPC-bernard",
+      "from": "LOC-OL-01",
+      "to": "LOC-OL-07",
+      "arrival": "07:00",
+      "departureMinute": 410,
+      "travelMinutes": 10,
+      "pass": true
+    },
+    {
+      "npc": "NPC-bernard",
+      "from": "LOC-OL-07",
+      "to": "LOC-OL-01",
+      "arrival": "12:00",
+      "departureMinute": 710,
+      "travelMinutes": 10,
+      "pass": true
+    },
+    {
+      "npc": "NPC-reginald",
+      "from": "LOC-CR-02",
+      "to": "LOC-CR-05",
+      "arrival": "12:15",
+      "departureMinute": 720,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-reginald",
+      "from": "LOC-CR-05",
+      "to": "LOC-CR-02",
+      "arrival": "12:45",
+      "departureMinute": 750,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-mortimer",
+      "from": "LOC-AC-04",
+      "to": "LOC-AC-02",
+      "arrival": "07:00",
+      "departureMinute": 405,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-mortimer",
+      "from": "LOC-AC-02",
+      "to": "LOC-AC-04",
+      "arrival": "07:30",
+      "departureMinute": 435,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-margaret",
+      "from": "LOC-SA-01",
+      "to": "LOC-SA-03",
+      "arrival": "07:30",
+      "departureMinute": 440,
+      "travelMinutes": 10,
+      "pass": true
+    },
+    {
+      "npc": "NPC-margaret",
+      "from": "LOC-SA-03",
+      "to": "LOC-SA-02",
+      "arrival": "08:00",
+      "departureMinute": 465,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-margaret",
+      "from": "LOC-SA-02",
+      "to": "LOC-SA-04",
+      "arrival": "10:30",
+      "departureMinute": 615,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-margaret",
+      "from": "LOC-SA-04",
+      "to": "LOC-SA-02",
+      "arrival": "10:55",
+      "departureMinute": 640,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-fortuna",
+      "from": "LOC-MK-06",
+      "to": "LOC-TE-02",
+      "arrival": "09:30",
+      "departureMinute": 535,
+      "travelMinutes": 35,
+      "pass": true
+    },
+    {
+      "npc": "NPC-fortuna",
+      "from": "LOC-TE-02",
+      "to": "LOC-TE-02",
+      "arrival": "15:00",
+      "departureMinute": 900,
+      "travelMinutes": 0,
+      "pass": true
+    },
+    {
+      "npc": "NPC-king",
+      "from": "LOC-CR-01",
+      "to": "LOC-MK-08",
+      "arrival": "09:00",
+      "departureMinute": 515,
+      "travelMinutes": 25,
+      "pass": true
+    },
+    {
+      "npc": "NPC-king",
+      "from": "LOC-MK-08",
+      "to": "LOC-CR-01",
+      "arrival": "09:55",
+      "departureMinute": 570,
+      "travelMinutes": 25,
+      "pass": true
+    },
+    {
+      "npc": "NPC-king",
+      "from": "LOC-CR-01",
+      "to": "LOC-CR-05",
+      "arrival": "12:30",
+      "departureMinute": 740,
+      "travelMinutes": 10,
+      "pass": true
+    },
+    {
+      "npc": "NPC-ambassador",
+      "from": "LOC-CR-06",
+      "to": "LOC-TE-07",
+      "arrival": "09:30",
+      "departureMinute": 535,
+      "travelMinutes": 35,
+      "pass": true
+    },
+    {
+      "npc": "NPC-assassin",
+      "from": "LOC-MK-06",
+      "to": "LOC-MK-02",
+      "arrival": "08:00",
+      "departureMinute": 465,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-assassin",
+      "from": "LOC-MK-02",
+      "to": "LOC-MK-02",
+      "arrival": "09:30",
+      "departureMinute": 570,
+      "travelMinutes": 0,
+      "pass": true
+    },
+    {
+      "npc": "NPC-assassin",
+      "from": "LOC-MK-02",
+      "to": "LOC-OL-02",
+      "arrival": "10:30",
+      "departureMinute": 595,
+      "travelMinutes": 35,
+      "pass": true
+    },
+    {
+      "npc": "NPC-fizzlewick",
+      "from": "LOC-AC-02",
+      "to": "LOC-AC-07",
+      "arrival": "07:30",
+      "departureMinute": 435,
+      "travelMinutes": 15,
+      "pass": true
+    },
+    {
+      "npc": "NPC-guard",
+      "from": "LOC-OL-02",
+      "to": "LOC-CR-04",
+      "arrival": "11:00",
+      "departureMinute": 610,
+      "travelMinutes": 50,
+      "pass": true
+    },
+    {
+      "npc": "NPC-deputy",
+      "from": "LOC-CR-01",
+      "to": "LOC-CR-02",
+      "arrival": "12:00",
+      "departureMinute": 710,
+      "travelMinutes": 10,
+      "pass": true
+    },
+    {
+      "npc": "NPC-deputy",
+      "from": "LOC-CR-02",
+      "to": "LOC-CR-01",
+      "arrival": "12:55",
+      "departureMinute": 765,
+      "travelMinutes": 10,
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "No full NPC/quest availability simulation",
+    "No local aggregate regression executed by assistant",
+    "No GitHub Actions enabled or requested",
+    "Exact repository-wide textual search not available; historical fixtures may retain old schedules"
+  ]
+}
