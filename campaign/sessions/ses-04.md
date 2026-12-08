@@ -5,7 +5,7 @@ Optional pacing guide; not a session gate.
 Transition from comic institutional problems to a real divine emergency.
 
 ## Opening
-Use actual known evidence to name open questions; no unsolicited exposition of unknown solutions. If title accepted, actual Executioner pursuit begins noon and stage arrival12:25.
+Use actual known evidence to name open questions; no unsolicited exposition of unknown solutions. If title accepted, actual Executioner pursuit begins noon and stage arrival12:35.
 
 ## Playable beats
 Public manuscript, dossier and charter establish Malachar and original network; shrine voices and gold tears corroborate; archive visitor/loans optional. Show individual title immunity/resignation if desired. At15:00 gods manifest where actually scheduled.

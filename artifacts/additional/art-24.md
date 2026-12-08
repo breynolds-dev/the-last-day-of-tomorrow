@@ -22,7 +22,7 @@ Create two temporary magical duplicates in empty spaces within10 ft, controlled 
 Not actual time-bound PCs, no echoes/resurrection or extra reset votes, cannot replace original if dead. No independent attunement, spellcasting, inventory creation, charges or concentration. Cannot carry unique artifacts except mundane transport prohibited here; cannot generate another duplicate. Original death ends both immediately. Copies are magical constructs for targeting, not divine. Max two copies total.
 
 ## Acquisition (DM only)
-LOC-AC-03: Probability lab access per ENC-05, ask staff for surplus sample during 13:30 controlled test (10 min, safe research purpose); alternate Mortimer signed research release after07:20 office availability (10 min) and actual retrieval5 min. One bottle, no duplication.
+LOC-AC-03: Probability lab access per ENC-05, ask staff for surplus sample during 13:30 controlled test (10 min, safe research purpose); alternate Mortimer signed research release after07:30 office availability (10 min) and actual retrieval5 min. One bottle, no duplication.
 
 Placement alias: PLACE-24. Clues: CL-64. Encounters: ENC-02, ENC-05, ENC-08.
 

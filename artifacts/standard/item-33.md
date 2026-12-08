@@ -33,7 +33,7 @@ Retributive Strike: destroy staff, 30-ft emanation, 50% escape chance, wielder 1
 ## Everwick placement (homebrew)
 LOC-AC-04: After Mortimer's actual office access per ENC-05, ask for curtain-rod loan for credible research or heroic need (10 min); replace with ordinary curtain rod (1 gp, 5 min). Actual staff at office; no forced chess victory or theft. Mortimer unattuned at morning; starts50 charges. Standard attunement separately.
 
-Window: 06:00–18:00 subject to office access and actual holder; ordinary office appointment after07:20. Clues: CL-64, CL-89. Placement alias: PLACE-33.
+Window: 06:00–18:00 subject to office access and actual holder; ordinary office appointment after07:30. Clues: CL-64, CL-89. Placement alias: PLACE-33.
 
 ## Campaign interactions (homebrew)
 Plane Shift limited by TL-05. Retributive Strike plane-escape roll still occurs; success routes to a random safe bounded planar landing selected from actual accessible sites (Celestial Archives landing or embassy restoration area if accessible), never outside loop or early Citadel. If no legal bounded destination exists, notify before voluntary activation; successful escape deposits at nearest safe unoccupied point outside blast within current district, a specific campaign override. Failed roll takes standard damage. Overload warns user before choosing absorption; no free recharge except official absorption, no artifact charges restored by staff. Staff destruction persists this loop. For overflow damage use pre-absorption stored charge count (campaign adjudication for ambiguous overflow, not claimed official).
