@@ -133,3 +133,6 @@ Resolved two tracked ambiguities through explicit DE-04 and EX-29/30. Eleven man
 
 ## Phase 8C.3B — combined artifact precedence
 Clarified Crown/Chair/Phoenix death, expiry and HP precedence; Sword/Sandwich/Bell/Shears execution and restoration distinctions. Eight manual cases authored, not executed. Owner reported 11/11 aggregate suites passing before this batch (commit and Node version not supplied). Actions inactive. Next: activation/suppression and duplicate/resource interactions.
+
+## Phase 8C.3C — suppression and resource provenance
+Documented activation versus persistent effects, clarified ART-24 suppression lifecycle and resource provenance. Ten manual acceptance cases authored, not executed. Actions inactive. Next: encounter balance and outstanding homebrew review.

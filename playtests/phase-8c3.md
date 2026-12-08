@@ -30,3 +30,18 @@ Design decisions, not a simulated combat or spell engine. Further homebrew combi
 | Sword kills Malachar with Life linked and unsuppressed | Independent restoration per encounter; no energy or safeguard change |
 
 These cases specify precedence, not automated combat simulation.
+
+## Phase 8C.3C — suppression and provenance (manual, unexecuted)
+
+| Case | Expected outcome |
+|---|---|
+| Try Coin activation inside antimagic | Unavailable; no charge spent |
+| Active Coin/Bell enters antimagic | Designated suppression continues for remaining duration |
+| Attuned Sword hits inside antimagic | Ordinary enhancement suppressed; designated execution available |
+| Bag used inside antimagic | No cabbage generated |
+| Copy carrying mundane object enters antimagic | Copy unavailable; object dropped, timer continues |
+| Original enters antimagic | Both copies unavailable until legal return |
+| Copy reduced to zero before suppression | Never returns |
+| Original dies during suppression | Both copies end |
+| Refund spent artifact | Actual custody reversed only if valid, charge unchanged |
+| Sell generated cabbage then reset | Ordinary wealth and produce restored to morning baseline |
