@@ -162,3 +162,6 @@ Added three independently disableable support systems per encounter, synchronize
 
 ## Phase 8C.4C.2 — Mimics, undead and celestial visitors
 Added five preparation levers per encounter, including individual feeding, performance contract fulfillment and bounded receiving annex. Synchronized canonical JSON/Markdown and clues; all three roster arrays unchanged. No certified difficulty, combat or route execution. Next ENC-15–18. Actions inactive.
+
+## Phase 8C.4C.3 — Final conventional preparation redesign
+Added five preparation categories each to ENC-15–18, covering security maintenance, evacuation mediation, sentinel responses and auxiliary weather controls. Synchronized JSON/Markdown and clue evidence; four roster arrays unchanged. All 18 encounters now revised at design level. No combat or peaceful route validation claimed; next 8C.4D coverage, combination analysis and remediation before full-loop simulation. Actions inactive.

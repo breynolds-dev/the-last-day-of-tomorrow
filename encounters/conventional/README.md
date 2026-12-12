@@ -27,3 +27,5 @@ Owner revision: the historical warm-up/below-Low combat recommendation is supers
 Phase 8C.4C.1: ENC-09–11 now have provisional local support fields and independent cutoffs, plus explicit peaceful outcomes. Listed XP remains base roster arithmetic, not total threat. No roster change; above-high/impossible combat target requires validation.
 
 Phase 8C.4C.2: ENC-12–14 provisional preparation revisions include individual mimic feeding, actual undead engagement terms and bounded diplomatic receiving annex. Base roster XP unchanged; threat and peaceful routes still require validation.
+
+Phase 8C.4C.3: ENC-15–18 provisional preparation revisions complete the ten conventional design records. All original rosters and XP remain unchanged. Local support effects are not reflected in historical XP bands; Above High/Impossible target and candidate peaceful/combat paths require validation. Next 8C.4D coverage and balance testing.
