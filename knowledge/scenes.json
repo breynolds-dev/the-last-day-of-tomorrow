@@ -375,7 +375,7 @@
     },
     "minutes": 10,
     "sourceKey": "Care notice",
-    "evidence": "Public board gives toy, trained cue and fireworks warning.",
+    "evidence": "Public board gives toy, trained cue and fireworks warning. Care notice also identifies the padded halter and acoustic baffle positions.",
     "reveals": [
       "K05",
       "K23"
@@ -440,7 +440,7 @@
     },
     "minutes": 10,
     "sourceKey": "Margaret demonstration",
-    "evidence": "From viewing rail watch cue and hear energy-eating and noise fear account.",
+    "evidence": "From viewing rail watch cue and hear energy-eating and noise fear account. Margaret demonstrates the voluntary halter fitting and points out the folded acoustic baffles and ration label.",
     "reveals": [
       "K05",
       "K16",
@@ -1018,7 +1018,7 @@
     },
     "minutes": 15,
     "sourceKey": "Feed history copy",
-    "evidence": "Independent feeding history records divine residue consumption and toy cue; no capacity promise. The feed-history copy includes the existing workshop-to-feed-store service-gate notation; the notation grants route knowledge, not feed-store permission.",
+    "evidence": "Independent feeding history records divine residue consumption and toy cue; no capacity promise. The feed-history copy includes the existing workshop-to-feed-store service-gate notation; the notation grants route knowledge, not feed-store permission. Feeding history records one appetite-calibration ration and its ten-minute effect on ranged spell absorption; no change to divine residue capacity.",
     "reveals": [
       "K16",
       "K05",
@@ -1200,7 +1200,7 @@
     },
     "minutes": 10,
     "sourceKey": "Reward contract",
-    "evidence": "Public ledger shows wrong beneficiary and correction/exemption forms.",
+    "evidence": "Public ledger shows wrong beneficiary and correction/exemption forms. Public service diagram labels four treasury audit conduits and the independent lair grounding plate.",
     "reveals": [
       "K19",
       "O09",
@@ -1234,7 +1234,7 @@
     },
     "minutes": 10,
     "sourceKey": "Audit notice",
-    "evidence": "Posted amount conflicts with payment class; appeal route.",
+    "evidence": "Posted amount conflicts with payment class; appeal route. Audit notice includes the same service diagram and identifies the physical cutoff locations.",
     "reveals": [
       "K19",
       "O09"
