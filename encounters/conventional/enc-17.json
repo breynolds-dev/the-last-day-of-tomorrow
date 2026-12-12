@@ -102,5 +102,19 @@
   "note": "Iron golem variant high for four PCs; warn before commitment, do not assume Crown. Use 2024 Stone Golem ranged Force Bolt and bonus-action Slow; Iron Golem ranged Fiery Bolt, Fire Absorption and recharge breath. Maintenance switch is scene-specific; no generic construct shutdown or legacy nonmagical weapon immunity.",
   "mastery": "Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.",
   "reset": "Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.",
-  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending"
+  "status": "playable design; official SRD 5.2.1 roster numeric fields and selected traits checked; tabletop pending",
+  "preparation": {
+    "status": "provisional homebrew; combat viability unverified",
+    "baseline": "Provisional local homebrew: hall sentinel security circuit supplies connected local constructs with 80 temporary HP at start of each turn, +5 AC, and one extra legendary-style security response per round. Response is a separate custom environmental action at initiative20 losing ties: one actual sentinel may make one listed ordinary ranged attack against a visible hostile creature in normal range, if able to act; no additional movement, recharge, or invented attacks. No response when security off or all sentinels incapacitated. Intended overwhelming baseline; not certified.",
+    "levers": [
+      "L17-P1 Reserve bank at (25,10): isolate lead, removes remaining granted temporary HP and refresh.",
+      "L17-P2 Armor relay at (55,30): ground plate, removes +5 AC.",
+      "L17-P3 Response relay at (40,30): disconnect signal, removes initiative20 security response.",
+      "L17-P4 Existing maintenance switch at (40,35): two Utilize actions, known procedure shuts actual local security off. Genuine authorization permits passage without fighting; no authority over anchors.",
+      "L17-P5 Marked service detour adds10 min if actually open, or pass before16:15 subject to existing access. Actual cover and standard construct weaknesses apply; do not assume fire damage hurts Iron Golem."
+    ],
+    "controls": "Three fixtures AC19 HP35 threshold5 immune Poison/Psychic; two Utilize actions within5 ft or 2 minutes outside combat, destruction disables. Actual sign and CL-48/49 route diagrams disclose controls. Field only applies while security active and creature in hall; suppression/departure removes granted temporary HP, no instant refill. Response relay is ordinary magical infrastructure suppressed by antimagic; no action if actual sentinel cannot act. Maintenance authorization distinct from Citadel access; actual existing switch and detour remain unchanged. Dawn reset restores fixtures/roster. No change to Rule, source or energy ledger.",
+    "peaceful": "Sentinel wants to prevent unauthorized visits, not stop emergency work. Use genuine maintenance permission, local switch, early entry or actual detour. Sentinel: “Emergency maintenance is permitted. Please refrain from describing it as an emergency visit; those are prohibited after four.” No fight or unique artifact required to reach finale.",
+    "portfolios": "Reserve and armor cutoff plus ordinary attacks; response cutoff plus cover/control; maintenance switch or actual detour without violence. Hostile combinations unvalidated."
+  }
 }
