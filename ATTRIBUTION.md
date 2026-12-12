@@ -275,3 +275,5 @@ Phase 8C.4A: Wizards of the Coast, [2024 Basic Rules, DM's Toolbox](https://www.
 Phase 8C.4B.1: original campaign homebrew Reginald courtyard relays and Larry preparation procedures; no new external creative material. Existing SRD foundations unchanged.
 
 Phase 8C.4B.2: original campaign homebrew animal-handling equipment and treasury conduit/attunement controls; existing SRD creature foundations unchanged.
+
+Phase 8C.4B.3: original campaign homebrew office fixtures and Executioner equipment controls; existing SRD foundations unchanged.
