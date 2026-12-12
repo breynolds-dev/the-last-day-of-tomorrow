@@ -13,7 +13,7 @@ A mislabeled dispatch rune animates the actual stored armor. If the rune is cove
 | standard | 12 × Animated Armor (srd:2024:monsters:animated-armor) | 2400 | low or below |
 | heavy | 16 × Animated Armor (srd:2024:monsters:animated-armor) | 3200 | low or below |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Very easy warm-up; intentionally below low budget. No mandatory combat. Scene switch is an explicit homebrew control, not a general vulnerability of Animated Armor. Do not import legacy antimagic susceptibility or false appearance. Use actual 2024 stat block.
+Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. No mandatory combat. Scene switch is an explicit homebrew control, not a general vulnerability of Animated Armor. Do not import legacy antimagic susceptibility or false appearance. Use actual 2024 stat block.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×40 ft; south public door; east loading door; racks at (15,15),(45,15); rune at (30,30); armor begins north of racks; party south. Racks give half cover.
@@ -28,3 +28,19 @@ Facts K06, O02; scenes CL-15, CL-77. Existing scenes retain their separate acces
 ## Mastery and reset
 Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.
 Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.
+
+## Preparation-driven revision (provisional homebrew)
+Unprepared: actual active dispatch field grants each animated suit 25 temporary HP at the start of its turn, +4 AC and +2d8 Force on each damaging melee hit (extra dice double on critical). The field applies only within the laundry room, not to creatures outside it. Suit count and standard stat blocks remain unchanged; this is explicit local homebrew, not an XP reclassification. Overwhelming baseline is a design target, not demonstrated for every party.
+
+- L09-P1 Shield spool (15,15): isolate lead; removes remaining field-granted temporary HP and future refresh.
+- L09-P2 Polishing spindle (45,15): disconnect belt; removes +4 AC immediately.
+- L09-P3 Dispatch amplifier (30,35): ground lead; removes extra Force dice.
+- L09-P4 Delivery lane: clear the actual path to fenced yard, 5 minutes plus actual suit movement. Suits follow the route rather than pursuing people who do not obstruct it; local buffs cease on exit.
+- L09-P5 Master selector (30,30): existing two-action OFF control ends animation for these suits; cover rune before dispatch prevents encounter. Does not cancel parcel misrouting or map evidence automatically.
+
+Three support controls are mounted on existing racks/north wall; AC17 HP25 immune Poison/Psychic. Each cutoff two Utilize actions within5 ft (2 minutes outside combat); physical destruction disables. Ordinary antimagic suppresses field benefits where applicable; no paused-duration refill. Foreman can authorize safe servicing before dispatch or after lane clear (5 minutes request, no check for genuine safety purpose); otherwise actual access and consequences. Labels and CL-15/77 identify controls. Partial cutoff only affects matching property. Reset restores all controls; no automatic repair.
+
+Candidate portfolios: Shield + AC cutoff + ordinary damage; amplifier cutoff + lane relocation + cover; master selector or lane clearance without combat. No unique artifact required; combat portfolios need validation.
+
+## Peaceful resolution and tone
+Prevent animation, clear delivery lane, or shut down selector without fighting. Foreman sincerely wants parcels delivered and employees safe; he is proud of an excellent on-time record despite destination errors. “We have never missed a delivery deadline. We have, on occasion, delivered to a different building.” The ordinary tour and evidence remain available without violence.

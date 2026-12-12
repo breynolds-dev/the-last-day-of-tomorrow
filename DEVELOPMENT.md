@@ -156,3 +156,6 @@ Added three independent office fixtures and three NPC-specific equipment fitting
 
 ## Phase 8C.4B.4 — Archivist and Malachar preparation redesign
 Added three independent archive security controls; documented Malachar preparation portfolios around existing four anchors, actual recruitment, legal/negotiated shutdown and independent energy resolution. Character-driven peaceful beats included. Eight major encounters now revised at design level; combat viability and peaceful full-loop feasibility remain unverified. Manual cases unexecuted; local aggregate pending. Next conventional redesign 8C.4C. Actions inactive.
+
+## Phase 8C.4C.1 — Laundry, Cheese and Fire Drill
+Added three independently disableable support systems per encounter, synchronized JSON/Markdown and clue evidence, preserved existing roster/event guards and peaceful solutions. Static roster equality checked for all three; no custom CR, certified difficulty or executed combat cases. Next ENC-12–14. Actions inactive.
