@@ -21,3 +21,5 @@ Event opens an opportunity, not forced initiative. Apply existing event guards a
 All 17 distinct creature bases and 30 variants checked against SRD 5.2.1. See [audit](../../srd/conventional-creature-audit.md) and individual scene notes. Standard creature-created entities are actual consequences, not arbitrary reinforcements. No roster resizing. Difficulty classification remains subject to 8C.4.
 
 See [Phase 8C.4A difficulty matrix](difficulty-matrix.md) for computed bands across permanent levels 11–13 and party sizes 3–6.
+
+Owner revision: the historical warm-up/below-Low combat recommendation is superseded by [preparation-driven balance](../preparation-balance.md). Existing rosters remain diagnostic baselines until individual redesign; noncombat activities remain optional and safe where appropriate.
