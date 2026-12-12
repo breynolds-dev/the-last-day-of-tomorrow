@@ -673,7 +673,7 @@
     },
     "minutes": 10,
     "sourceKey": "Shrine voice or illuminated inscription",
-    "evidence": "Aletheia identifies siphon, original distribution design and dual victory conditions. Aletheia identifies Malachar as the siphon operator, notes finite compatible sink capacity, and explains that the safeguard must actually be disengaged after shutdown and safe disposal.",
+    "evidence": "Aletheia identifies siphon, original distribution design and dual victory conditions. Aletheia identifies Malachar as the siphon operator, notes finite compatible sink capacity, and explains that the safeguard must actually be disengaged after shutdown and safe disposal. Temple emergency escort notice identifies sanctuary lamp, procession standard and arbitration chime; actual evacuation and division of duties remain separate.",
     "reveals": [
       "K09",
       "K11",
@@ -811,7 +811,7 @@
     },
     "minutes": 20,
     "sourceKey": "Archive plans",
-    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Archive service diagram also identifies citation shield, quiet-reading regulator and catalog binding plate, separate from divine anchors.",
+    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Archive service diagram also identifies citation shield, quiet-reading regulator and catalog binding plate, separate from divine anchors. Auxiliary engineering diagram labels pressure regulator, circulation loop and turbulence governor separately from the actual energy controls.",
     "reveals": [
       "K10",
       "K11",
@@ -914,7 +914,7 @@
     },
     "minutes": 15,
     "sourceKey": "Historic distribution register",
-    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose.",
+    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose. Emergency escort appendix identifies plaza ward cutoffs and evacuation procedure. Separate engineering appendix labels the energy chamber auxiliary pressure, circulation and turbulence controls, which do not control the divine energy ledger.",
     "reveals": [
       "K10",
       "K11",
@@ -1298,7 +1298,7 @@
     },
     "minutes": 15,
     "sourceKey": "Challenge policy",
-    "evidence": "Any genuine challenge including chess qualifies; external restoration categories disclosed. The challenge notice includes the office support fixture diagram and supervised maintenance option.",
+    "evidence": "Any genuine challenge including chess qualifies; external restoration categories disclosed. The challenge notice includes the office support fixture diagram and supervised maintenance option. Separate basement security diagram identifies reserve cabinet, targeting array and interlock; no Mortimer restoration effect.",
     "reveals": [
       "K20"
     ],
@@ -1328,7 +1328,7 @@
     },
     "minutes": 15,
     "sourceKey": "Restoration invoices",
-    "evidence": "Six invoices: clone, soul repository, beacon, restoration device, death contract, spare body. The invoices separately identify the protective capacitor, focus rack and defensive switchboard in Mortimer's office.",
+    "evidence": "Six invoices: clone, soul repository, beacon, restoration device, death contract, spare body. The invoices separately identify the protective capacitor, focus rack and defensive switchboard in Mortimer's office. Maintenance invoice independently identifies the same basement security controls and supervisor escort procedure.",
     "reveals": [
       "K20",
       "O51"
@@ -1546,7 +1546,7 @@
     },
     "minutes": 10,
     "sourceKey": "Gateway chart",
-    "evidence": "Alignment opens ordinary gateway and service bridge at 16:00.",
+    "evidence": "Alignment opens ordinary gateway and service bridge at 16:00. Gateway service diagram identifies sentinel reserve bank, armor and response relays, distinct from Rule anchor.",
     "reveals": [
       "K25"
     ],
@@ -1576,7 +1576,7 @@
     },
     "minutes": 10,
     "sourceKey": "Service map",
-    "evidence": "Posted landing map gives bridge timing, stair and exit sign.",
+    "evidence": "Posted landing map gives bridge timing, stair and exit sign. Landing map independently identifies the three sentinel relay cutoffs and existing maintenance detour.",
     "reveals": [
       "K25",
       "O06",
@@ -2702,7 +2702,7 @@
     },
     "minutes": 10,
     "sourceKey": "Priest appendix",
-    "evidence": "Stop dangerous flow and safely discharge energy; capacity not assumed. The manuscript's shutdown note explicitly requires safeguard release only after the source is isolated and all stored energy safely resolved.",
+    "evidence": "Stop dangerous flow and safely discharge energy; capacity not assumed. The manuscript's shutdown note explicitly requires safeguard release only after the source is isolated and all stored energy safely resolved. Shutdown manuscript independently distinguishes the three local weather regulator cutoffs from source isolation and safe disposition.",
     "reveals": [
       "K26",
       "K13"
