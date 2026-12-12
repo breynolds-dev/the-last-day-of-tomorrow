@@ -28,3 +28,19 @@ Facts K13, O48; scenes CL-27, CL-70. Existing scenes retain their separate acces
 ## Mastery and reset
 Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.
 Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.
+
+## Preparation-driven revision (provisional homebrew)
+Unprepared: three local magical vat systems grant actual oozes in the cellar 35 temporary HP at start of turn, +5 AC and +2d8 Acid on each damaging melee hit (extra dice double on critical). These are explicit local homebrew, not new base traits. Split creates only actual children under standard rules; field temporary HP is not divided or inherited on Split, and a child gets no immediate refresh until its own turn. No unlimited spawn.
+
+- L10-P1 Whey circulation valve (15,15): stop pump; removes remaining field temporary HP and refresh.
+- L10-P2 Rind stabilizer (35,25): ground plate; removes +5 AC.
+- L10-P3 Fermentation coil (35,35): isolate power; removes extra Acid damage.
+- L10-P4 Settling chamber: prepare intact seamless stone lining and fitted nonmetal plug at drain (5 minutes inspection and fitting with staff or actual access); open existing drain, lure with actual food, close plug once occupants enter. Custom chamber walls AC19 HP60 threshold10 immune Acid/Poison/Psychic; plug AC17 HP30 immune Acid/Poison/Psychic. No gaps while intact; actual attacks may breach. Do not declare containment before actual entry.
+- L10-P5 Prevent test or remove separate spoiled batch before 11:10; negotiate with rival cheesemakers or evacuate and seal cellar with actual barriers. Legitimate CL-27 sample separate.
+
+Three vat controls AC17 HP25 immune Poison/Psychic; two Utilize actions within5 ft or 2 minutes outside combat per cutoff; destruction disables. Field applies only inside cellar, suppression or exit removes remaining field temporary HP, no immediate reentry refill. Staff authorize safe testing changes (5 minutes discussion with credible concern) or actual access applies. CL-27/70 and visible labels disclose the controls; no special check for known cutoff. Reset restores fixtures, actual roster and sample; no automatic repair. No divine energy changes.
+
+Candidate portfolios: Isolate circulation and rind + damage types that avoid Split triggers; coil cutoff + actual range and control + chamber; cancel or quarantine without combat. No unique artifact required; combat portfolios need validation.
+
+## Peaceful resolution and tone
+Arrange controlled test cancellation or quarantine before release, or use food and actual containment after release. Cheesemakers care about product quality and reputation; one insists it is technically a successful culture, the other wants a sensible recall. “I did say it was a mature cheese. I did not mean it was ready to make its own decisions.” No mandatory fight for absorption evidence.
