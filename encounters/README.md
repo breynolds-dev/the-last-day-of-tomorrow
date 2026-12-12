@@ -19,3 +19,6 @@ Phase 4A celestial batch: ENC-06/07/08 designed; 8/8 major encounters at design 
 
 ## Phase 4C
 [Conventional encounters](conventional/README.md): ENC-09–18, ten optional scenes and 30 fixed roster variants. Major encounter designs unchanged; conventional XP checked against pinned index, official trait audits and playtesting pending.
+
+## Revised balance target
+[Preparation-driven balance](preparation-balance.md) is the normative owner direction: unprepared fights Above High or effectively Impossible, multiple discoverable preparation levers, progressively easier combinations. Existing encounter stats are not yet certified against this target.
