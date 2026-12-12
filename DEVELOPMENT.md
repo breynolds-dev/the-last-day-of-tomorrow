@@ -153,3 +153,6 @@ Owner direction update: genuine peaceful solutions for all encounters wherever f
 
 ## Phase 8C.4B.3 — Mortimer and Executioner preparation redesign
 Added three independent office fixtures and three NPC-specific equipment fittings; preserved six restoration contingencies, mandate and existing peaceful wins. Added character beats and screening calculations, candidate portfolios and manual acceptance cases; no certified combat wins, local aggregate or full-loop execution. Next Archivist/Malachar. Actions inactive.
+
+## Phase 8C.4B.4 — Archivist and Malachar preparation redesign
+Added three independent archive security controls; documented Malachar preparation portfolios around existing four anchors, actual recruitment, legal/negotiated shutdown and independent energy resolution. Character-driven peaceful beats included. Eight major encounters now revised at design level; combat viability and peaceful full-loop feasibility remain unverified. Manual cases unexecuted; local aggregate pending. Next conventional redesign 8C.4C. Actions inactive.
