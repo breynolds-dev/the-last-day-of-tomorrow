@@ -142,3 +142,6 @@ Recomputed all 30 roster XP sums and 360 budget bands across levels 11–13 and 
 
 ## Phase 8C.4 — owner-directed balance revision
 Unprepared hostile encounters ENC-01–18 target Above High or effectively Impossible; multiple discoverable preparation levers progressively reduce threat. Existing 8C.4A matrix retained as baseline diagnostic, not target. Added normative preparation design and acceptance requirements; no encounter stat changes or combat validation yet. Next 8C.4B major boss audit and remediation, then conventional redesign and combination validation. Actions inactive.
+
+## Phase 8C.4B.1 — Reginald and Larry preparation redesign
+Added three independent local Reginald harness relays with physical cutoffs, explicit overlap and illustrative damage screening; expanded Larry's existing causal inventory into concrete preparation tasks. Candidate portfolios and manual tests documented. Local scene state remains DM-adjudicated; no new global flags or automatic simulation. No certified Above High/Impossible classification or combat wins. Next Kevin/Aurelius. Actions inactive.
