@@ -283,3 +283,5 @@ Phase 8C.4B.4: original archive security homebrew and finale preparation/charact
 Phase 8C.4C.1: original local support fields, containment and character dialogue for ENC-09–11; existing SRD creature bases unchanged.
 
 Phase 8C.4C.2: original campaign homebrew mimic preservation, reenactment support, receiving seals/annex and character dialogue; SRD creature bases unchanged.
+
+Phase 8C.4C.3: original local security circuits, escort wards, weather regulators and character dialogue for ENC-15–18; existing SRD creature bases unchanged.
