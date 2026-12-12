@@ -811,7 +811,7 @@
     },
     "minutes": 20,
     "sourceKey": "Archive plans",
-    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.",
+    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Archive service diagram also identifies citation shield, quiet-reading regulator and catalog binding plate, separate from divine anchors.",
     "reveals": [
       "K10",
       "K11",
@@ -2427,7 +2427,7 @@
     },
     "minutes": 10,
     "sourceKey": "Restricted catalog",
-    "evidence": "Bell and quill listed; separate authorization necessary.",
+    "evidence": "Bell and quill listed; separate authorization necessary. Collection catalog includes the same archive security service diagram and named cutoffs; no access permission granted by reading.",
     "reveals": [
       "O20"
     ],
