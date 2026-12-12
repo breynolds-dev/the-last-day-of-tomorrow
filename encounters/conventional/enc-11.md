@@ -28,3 +28,19 @@ Facts K17; scenes CL-33, CL-34, CL-35, CL-93. Existing scenes retain their separ
 ## Mastery and reset
 Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.
 Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.
+
+## Preparation-driven revision (provisional homebrew)
+Unprepared: three independent local containment-support systems malfunction after the real regulator explosion. Active field grants each released elemental 40 temporary HP at start of turn, +4 AC and +2d8 Fire on each damaging melee hit (extra dice double on critical). No extra explosion or spawn. These are explicit local homebrew, not standard elemental traits. Prevention of the real accident bypasses all three.
+
+- L11-P1 Coolant bypass (10,40): isolate return line; removes remaining field temporary HP and future refresh.
+- L11-P2 Pressure jacket (60,40): ground plate; removes +4 AC.
+- L11-P3 Heat amplifier (35,40): close power cutoff; removes extra Fire damage.
+- L11-P4 Water and evacuation: actual barrels (10,10),(60,10) hold 30 gallons each at dawn; use standard Water Susceptibility with actual contact/volume, no assumed hit or automatic kill. Staff can direct evacuation via actual exits; do not force combat.
+- L11-P5 Existing regulator cutoff before 07:15 prevents release. Afterward, existing two containment vessels can be opened for safe return and closed only after actual entry; offer quiet route and communication in Ignan/Primordial or other actual means. Willing elementals seek heat and escape, not casualties; no forced attraction.
+
+Support fixtures AC17 HP25 immune Fire/Poison/Psychic, two Utilize actions within5 ft or 2 minutes outside combat; destruction disables. Field applies only to released elementals in demonstration room; antimagic suppresses matching magical benefits, departure removes remaining temporary HP, no instant reentry refill. CL-33/35/93 diagrams and local labels identify controls. Existing staff access and ENC-05 cutoff timing unchanged; optional safe servicing request 5 minutes does not substitute for actual accident prevention. Reset restores barrels and fixtures. No repair or replenishment without actual action.
+
+Candidate portfolios: Coolant and jacket cutoff + water/control; heat amplifier cutoff + fire protection and ordinary combat; accident prevention or negotiated return without combat. No unique artifact required; combat portfolios need validation.
+
+## Peaceful resolution and tone
+Prevent overload via existing cutoff, or negotiate safe elemental return once released; evacuate if return not feasible. Fizzlewick sincerely wants a safe demonstration and is embarrassed by the regulator. “The evacuation procedure was a complete success. I would have preferred not to demonstrate it experimentally.” Preserve actual elixir destruction and independent clues; no prior violence required.
