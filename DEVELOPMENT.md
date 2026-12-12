@@ -139,3 +139,6 @@ Documented activation versus persistent effects, clarified ART-24 suppression li
 
 ## Phase 8C.4A — conventional encounter budgets
 Recomputed all 30 roster XP sums and 360 budget bands across levels 11–13 and sizes 3–6. No roster changes. Official 2024 online Basic Rules budget table consulted. Static arithmetic checked; no combat simulation or local aggregate run. Actions inactive. Next 8C.4B major boss analysis.
+
+## Phase 8C.4 — owner-directed balance revision
+Unprepared hostile encounters ENC-01–18 target Above High or effectively Impossible; multiple discoverable preparation levers progressively reduce threat. Existing 8C.4A matrix retained as baseline diagnostic, not target. Added normative preparation design and acceptance requirements; no encounter stat changes or combat validation yet. Next 8C.4B major boss audit and remediation, then conventional redesign and combination validation. Actions inactive.
