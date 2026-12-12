@@ -165,3 +165,6 @@ Added five preparation levers per encounter, including individual feeding, perfo
 
 ## Phase 8C.4C.3 — Final conventional preparation redesign
 Added five preparation categories each to ENC-15–18, covering security maintenance, evacuation mediation, sentinel responses and auxiliary weather controls. Synchronized JSON/Markdown and clue evidence; four roster arrays unchanged. All 18 encounters now revised at design level. No combat or peaceful route validation claimed; next 8C.4D coverage, combination analysis and remediation before full-loop simulation. Actions inactive.
+
+## Phase 8C.4D.1 — defensive screening
+Executed pure JS conventional defensive workload screening against pinned repository records: 5760 rows, 8640 monotonic comparisons. Added repeatable Node regression (not executed here). Not combat simulation, no certified difficulty; major bosses and offensive/route validation remain pending. Actions inactive.
