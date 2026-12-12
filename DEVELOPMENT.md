@@ -136,3 +136,6 @@ Clarified Crown/Chair/Phoenix death, expiry and HP precedence; Sword/Sandwich/Be
 
 ## Phase 8C.3C — suppression and resource provenance
 Documented activation versus persistent effects, clarified ART-24 suppression lifecycle and resource provenance. Ten manual acceptance cases authored, not executed. Actions inactive. Next: encounter balance and outstanding homebrew review.
+
+## Phase 8C.4A — conventional encounter budgets
+Recomputed all 30 roster XP sums and 360 budget bands across levels 11–13 and sizes 3–6. No roster changes. Official 2024 online Basic Rules budget table consulted. Static arithmetic checked; no combat simulation or local aggregate run. Actions inactive. Next 8C.4B major boss analysis.
