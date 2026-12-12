@@ -145,3 +145,6 @@ Unprepared hostile encounters ENC-01–18 target Above High or effectively Impos
 
 ## Phase 8C.4B.1 — Reginald and Larry preparation redesign
 Added three independent local Reginald harness relays with physical cutoffs, explicit overlap and illustrative damage screening; expanded Larry's existing causal inventory into concrete preparation tasks. Candidate portfolios and manual tests documented. Local scene state remains DM-adjudicated; no new global flags or automatic simulation. No certified Above High/Impossible classification or combat wins. Next Kevin/Aurelius. Actions inactive.
+
+## Phase 8C.4B.2 — Kevin and Aurelius preparation redesign
+Added Kevin's appetite ration, voluntary halter and acoustic baffles; Aurelius's four audit conduit cutoffs and independent lair seal. Existing peaceful routes, artifact custody, event guards and energy ledger preserved. Illustrative damage screening and candidate portfolios, not certified wins. Manual cases unexecuted; local aggregate pending. Next Mortimer/Executioner. Actions inactive.
