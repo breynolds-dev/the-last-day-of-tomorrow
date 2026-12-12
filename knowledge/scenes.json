@@ -472,7 +472,7 @@
     },
     "minutes": 15,
     "sourceKey": "Laundry log",
-    "evidence": "Dispatch records internal jumps, failed outer destinations and tunnel map.",
+    "evidence": "Dispatch records internal jumps, failed outer destinations and tunnel map. Dispatch service sketch identifies shield spool, polishing spindle and dispatch amplifier.",
     "reveals": [
       "K06",
       "K15",
@@ -881,7 +881,7 @@
     },
     "minutes": 10,
     "sourceKey": "Cheese test",
-    "evidence": "Cheesemaker demonstrates absorption at cellar threshold; finite capacity matters; rivalry commercial.",
+    "evidence": "Cheesemaker demonstrates absorption at cellar threshold; finite capacity matters; rivalry commercial. Cellar test diagram labels whey circulation, rind stabilizer, fermentation coil and settling chamber plug.",
     "reveals": [
       "K13",
       "O48"
@@ -1077,7 +1077,7 @@
     },
     "minutes": 10,
     "sourceKey": "Safety pamphlet",
-    "evidence": "Diagram shows 07:15 overload and service cutoff.",
+    "evidence": "Diagram shows 07:15 overload and service cutoff. Service diagram also labels coolant bypass, pressure jacket and heat amplifier.",
     "reveals": [
       "K17",
       "O54"
@@ -1140,7 +1140,7 @@
     },
     "minutes": 10,
     "sourceKey": "Repair schematic",
-    "evidence": "Mechanic's duplicate identifies faulty regulator and cutoff. The mechanic's existing display identifies the questionable engineering manual and magical hammer as separate workshop leads, not automatically transferred items.",
+    "evidence": "Mechanic's duplicate identifies faulty regulator and cutoff. The mechanic's existing display identifies the questionable engineering manual and magical hammer as separate workshop leads, not automatically transferred items. Mechanic's duplicate separately identifies the same three containment support cutoffs.",
     "reveals": [
       "K17",
       "O26",
@@ -2242,7 +2242,7 @@
     },
     "minutes": 10,
     "sourceKey": "Cheese rivalry flyer",
-    "evidence": "Competing menus and invoices; commercial rivalry, cellar test invitation.",
+    "evidence": "Competing menus and invoices; commercial rivalry, cellar test invitation. Supplier invoices include the same three vat support controls and settling chamber fitting.",
     "reveals": [
       "O48"
     ],
@@ -2457,7 +2457,7 @@
     },
     "minutes": 10,
     "sourceKey": "Sock demonstration",
-    "evidence": "Returning sock and disposal container; not cult; map shown.",
+    "evidence": "Returning sock and disposal container; not cult; map shown. Maintenance map labels the same three laundry support controls and master selector.",
     "reveals": [
       "O29",
       "O42",
@@ -2936,7 +2936,7 @@
     },
     "minutes": 10,
     "sourceKey": "Municipal safety inspection copy",
-    "evidence": "Royal safety inspector's independent laboratory report identifies 07:15 regulator overload and service cutoff.",
+    "evidence": "Royal safety inspector's independent laboratory report identifies 07:15 regulator overload and service cutoff. Inspector report includes the three containment support cutoffs, distinct from the main regulator.",
     "reveals": [
       "K17"
     ],
