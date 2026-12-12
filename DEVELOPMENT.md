@@ -148,3 +148,5 @@ Added three independent local Reginald harness relays with physical cutoffs, exp
 
 ## Phase 8C.4B.2 — Kevin and Aurelius preparation redesign
 Added Kevin's appetite ration, voluntary halter and acoustic baffles; Aurelius's four audit conduit cutoffs and independent lair seal. Existing peaceful routes, artifact custody, event guards and energy ledger preserved. Illustrative damage screening and candidate portfolios, not certified wins. Manual cases unexecuted; local aggregate pending. Next Mortimer/Executioner. Actions inactive.
+
+Owner direction update: genuine peaceful solutions for all encounters wherever feasible, treated as first-class objective wins; character-driven light comedy, dry wit and sincere motivations rather than slapstick. Added to agent instructions and encounter acceptance template, with Kevin/Aurelius peaceful beats. Remaining encounters require individual review.
