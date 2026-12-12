@@ -150,3 +150,6 @@ Added three independent local Reginald harness relays with physical cutoffs, exp
 Added Kevin's appetite ration, voluntary halter and acoustic baffles; Aurelius's four audit conduit cutoffs and independent lair seal. Existing peaceful routes, artifact custody, event guards and energy ledger preserved. Illustrative damage screening and candidate portfolios, not certified wins. Manual cases unexecuted; local aggregate pending. Next Mortimer/Executioner. Actions inactive.
 
 Owner direction update: genuine peaceful solutions for all encounters wherever feasible, treated as first-class objective wins; character-driven light comedy, dry wit and sincere motivations rather than slapstick. Added to agent instructions and encounter acceptance template, with Kevin/Aurelius peaceful beats. Remaining encounters require individual review.
+
+## Phase 8C.4B.3 — Mortimer and Executioner preparation redesign
+Added three independent office fixtures and three NPC-specific equipment fittings; preserved six restoration contingencies, mandate and existing peaceful wins. Added character beats and screening calculations, candidate portfolios and manual acceptance cases; no certified combat wins, local aggregate or full-loop execution. Next Archivist/Malachar. Actions inactive.
