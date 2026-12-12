@@ -271,3 +271,5 @@ Official 2024 Basic Rules spell descriptions and publisher spell update consulte
 Original campaign adjudication of soul reservation and Elixir concentration; no new external creative material.
 
 Phase 8C.4A: Wizards of the Coast, [2024 Basic Rules, DM's Toolbox](https://www.dndbeyond.com/sources/dnd/br-2024/dms-toolbox), XP budget factual values for levels 11–13; applied to ENC-09–18 in derived difficulty matrix. SRD 5.2.1 attribution in licenses/README.md; no commercial prose reproduced.
+
+Phase 8C.4B.1: original campaign homebrew Reginald courtyard relays and Larry preparation procedures; no new external creative material. Existing SRD foundations unchanged.
