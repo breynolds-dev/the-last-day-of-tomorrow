@@ -25,3 +25,5 @@ See [Phase 8C.4A difficulty matrix](difficulty-matrix.md) for computed bands acr
 Owner revision: the historical warm-up/below-Low combat recommendation is superseded by [preparation-driven balance](../preparation-balance.md). Existing rosters remain diagnostic baselines until individual redesign; noncombat activities remain optional and safe where appropriate.
 
 Phase 8C.4C.1: ENC-09–11 now have provisional local support fields and independent cutoffs, plus explicit peaceful outcomes. Listed XP remains base roster arithmetic, not total threat. No roster change; above-high/impossible combat target requires validation.
+
+Phase 8C.4C.2: ENC-12–14 provisional preparation revisions include individual mimic feeding, actual undead engagement terms and bounded diplomatic receiving annex. Base roster XP unchanged; threat and peaceful routes still require validation.

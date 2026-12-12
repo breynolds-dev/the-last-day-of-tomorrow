@@ -28,3 +28,19 @@ Facts K14, O56; scenes CL-18, CL-63. Existing scenes retain their separate acces
 ## Mastery and reset
 Eligible: initiative, saves versus this encounter, Study/Investigation of its actual hazards and relevant checks for its specific alternative. Follow existing mastery limits; no rank awarded for repetitive farming.
 Choose variant before first loop, preserve same roster and morning state across resets. Track actual creatures, HP, position, surrender, objects and resolved state. No automatic respawn within loop.
+
+## Preparation-driven revision (provisional homebrew)
+Provisional homebrew: an overenthusiastic reenactment enchantment affects only the dawn roster undead within the cellar, not newly created Specters or other undead. While connected, a memorial standard grants +5 AC, a rehearsal drum grants one extra 2d8 Necrotic on first damaging weapon attack each turn, and a reserve urn grants 45 temporary HP at start of each undead turn. Mage statistics unchanged. No extra resurrection or soul capture. Unprepared combat target unverified.
+
+- L13-P1 Memorial standard (15,30): furl and disconnect its clasp to remove AC bonus.
+- L13-P2 Rehearsal drum (45,30): release winding spring and isolate rune to remove extra damage.
+- L13-P3 Reserve urn (30,35): ground the lid and cut lead; removes remaining granted temporary HP and future refresh.
+- L13-P4 Correct the engagement: inspect signed performance contract at stage desk (5 min, actual access); it promises a conclusion at 10:45 and return of borrowed commemorative badges. Obtain actual badges from mage or stage desk (5 min permission/collection), return them to willing performers and ask mage to announce end of rehearsal. Intelligent undead can agree to stand down if not actively attacked and actual obligations met; no blanket command over them.
+- L13-P5 Prevent ceremony before 10:45 through actual mage consent or existing controls; after release obtain surrender, negotiate separately with any refusing undead, evacuate and use actual magical barriers where needed. Wraith can cross mundane barricades.
+
+Three fixtures AC17 HP30 immune Poison/Psychic; two Utilize actions within5 ft or 2 minutes outside combat each; destruction disables. Ordinary antimagic suppresses field benefits; exit removes remaining field temporary HP; no immediate reentry refresh. Contract and one badge per dawn roster undead are actual mundane objects at dawn, no effect on other undead. Mage can authorize servicing (5 min credible safety discussion), or actual access applies. CL-63 meeting notice and contract/fixture labels disclose procedures; CL-18 exhibition program identifies the reenactment conclusion clause independently. No automatic repairs, no finale or Mortimer network effect. Reset restores actual badges, fixture state and roster.
+
+Candidate portfolios: Standard and urn cutoff plus ordinary attacks; drum cutoff plus separation and control; contract fulfillment and cancellation without violence. Combat portfolios not certified.
+
+## Peaceful resolution and tone
+Mage wants a credible historical performance, not casualties. Hired undead are intelligent participants who want the promised conclusion and recognition; give them the badges and formally end the show, with actual consent. If a performer refuses, resolve its stated concern or safely withdraw; no automatic hostility for asking. Mage: “I had specified historical accuracy. In retrospect, I should also have specified a closing time.” Chicken credentials remain independent.

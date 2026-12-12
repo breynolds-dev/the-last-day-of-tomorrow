@@ -159,3 +159,6 @@ Added three independent archive security controls; documented Malachar preparati
 
 ## Phase 8C.4C.1 — Laundry, Cheese and Fire Drill
 Added three independently disableable support systems per encounter, synchronized JSON/Markdown and clue evidence, preserved existing roster/event guards and peaceful solutions. Static roster equality checked for all three; no custom CR, certified difficulty or executed combat cases. Next ENC-12–14. Actions inactive.
+
+## Phase 8C.4C.2 — Mimics, undead and celestial visitors
+Added five preparation levers per encounter, including individual feeding, performance contract fulfillment and bounded receiving annex. Synchronized canonical JSON/Markdown and clues; all three roster arrays unchanged. No certified difficulty, combat or route execution. Next ENC-15–18. Actions inactive.
