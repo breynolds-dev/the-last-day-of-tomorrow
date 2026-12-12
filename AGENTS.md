@@ -46,3 +46,5 @@ Phase7D: use dm/ai/interface.mjs and system-prompt.md. Model proposes only; trus
 Regression gate: run node playtests/run-all.mjs; do not claim green status from historical fixtures or unexecuted runners. Record verified CI run and head SHA. Fix failures before release.
 
 Owner constraint: do not enable or trigger GitHub Actions; minutes exhausted. Keep CI configuration inactive outside .github/workflows until explicit permission. Target Node 24 and run regression locally where possible.
+
+Owner encounter balance direction: hostile encounters ENC-01–18 should be Above High or effectively Impossible unprepared, with multiple independent discoverable preparation levers and progressively easier meaningful combinations. See encounters/preparation-balance.md. Preserve noncombat solutions, fixed actual world state, clue redundancy and no mandatory unique artifact; no fabricated counters. Historical XP matrix is diagnostic, not the desired baseline.
