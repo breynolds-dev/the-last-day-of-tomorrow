@@ -171,3 +171,6 @@ Executed pure JS conventional defensive workload screening against pinned reposi
 
 ## Phase 8C.4D.2 — offensive screening
 Executed 5760 attack-output rows and 2880 monotonic comparisons using fetched canonical rosters. Added Node regression (not executed here). No actual combat or win probabilities, major bosses pending. Actions inactive.
+
+## Phase 8C.4D.3 — major boss screening
+Executed 1344 pure JS rows and 672 paired comparisons across seven numeric bosses; Larry qualitative causal analysis. Documented limitations, distinct restoration/immunity/control risks and targeted remediation priorities. Node regression not executed here; no combat or route certification. Next 8C.4D.4. Actions inactive.
