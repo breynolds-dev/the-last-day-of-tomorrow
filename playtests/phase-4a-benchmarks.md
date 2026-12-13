@@ -3,11 +3,11 @@ Design checks only, not executed tabletop. Run with varied level 11 parties. Rec
 | ID | Scenario | Expected |
 |---|---|---|
 | R01 | Valid 472-B signed order | no roll; deputy coverage then 15-min travel/30-min inspection/15-min return |
-| R02 | Forged seal | does not compel harness; optional ordinary deception only |
+| R02 | Forged seal | does not compel oath clasp; optional ordinary deception only |
 | R03 | Noon lunch without pass | deputy remains; legitimate alternate path |
 | R04 | Valid service pass | service access, not treasury permission |
-| R05 | Voluntary duel | separate Knight reference, no mid-combat heal |
-| R06 | Antimagic | armor AC18, no anchor/compliance, personal LR and Magic Resistance remain |
+| R05 | Voluntary duel | agreed three-touch spar, no actual HP change |
+| R06 | Antimagic | gauntlet and oath magic suppressed; base AC16 plus applicable stance, personal resistance remains |
 | R07 | Duck commands step aside | no save, actual action timing, deputy/door still real |
 | R08 | Player attacks or bypasses gate | normal consequences; no invented barrier |
 | L01 | Missed sword attack in empty room | no damage without existing cause |

@@ -287,3 +287,5 @@ Phase 8C.4C.2: original campaign homebrew mimic preservation, reenactment suppor
 Phase 8C.4C.3: original local security circuits, escort wards, weather regulators and character dialogue for ENC-15–18; existing SRD creature bases unchanged.
 
 Phase 8C.4D.2: Wizards of the Coast [2024 Basic Rules creature stat blocks](https://www.dndbeyond.com/sources/dnd/br-2024/creature-stat-blocks), derived numerical attack profiles for ENC-09–18. No prose copied; existing SRD licensing preserved, full action parity not re-audited.
+
+Phase 8C.4D.4A (ENC-01, NPC-reginald): owner-requested thematic inspiration from Major Alex Louis Armstrong in Fullmetal Alchemist: Brotherhood (2009 anime, Bones; original manga Fullmetal Alchemist by Hiromu Arakawa). Original Everwick character, mechanics, family, names, dialogue and scenario; no copied dialogue, artwork, story or commercial sourcebook material. Attribution of creative influence, not a claim of license or endorsement. No new external rules data.

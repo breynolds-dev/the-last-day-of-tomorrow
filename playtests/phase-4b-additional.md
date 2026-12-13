@@ -34,7 +34,7 @@ Design expectations, not executed tabletop. Test actions, charge, actual access,
 ## ART-17
 - ART-17-T1: Strength40 gives +15 modifier.
 - ART-17-T2: Normal size limit on grapple remains.
-- ART-17-T3: No forced movement of active Reginald harness.
+- ART-17-T3: No forced movement while Reginald's Grounded Form applies.
 - ART-17-T4: Chair/Crown do not reset attunement or stack Strength.
 
 ## ART-18

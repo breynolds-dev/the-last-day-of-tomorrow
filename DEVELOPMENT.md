@@ -174,3 +174,6 @@ Executed 5760 attack-output rows and 2880 monotonic comparisons using fetched ca
 
 ## Phase 8C.4D.3 — major boss screening
 Executed 1344 pure JS rows and 672 paired comparisons across seven numeric bosses; Larry qualitative causal analysis. Documented limitations, distinct restoration/immunity/control risks and targeted remediation priorities. Node regression not executed here; no combat or route certification. Next 8C.4D.4. Actions inactive.
+
+## Phase 8C.4D.4A — Reginald character overhaul
+Owner-directed Armstrong-inspired original character Sir Reginald Valebourne, Royal Titan: shirtless poses, armored ceremonial overcoat without plate, two independent martial-transmutation gauntlets, separate oath clasp, finite actual stone, layered AC16–30, honorable spar and optional authorized recruitment. Dedicated DM reaction bank. Preserved stable IDs, four independent K02 sources and existing lunch/inspection/access timing. Executed 16 defensive states and 32 monotonic comparisons in JS; Node regression and actual combat/peaceful route validation pending. No Actions activation. Next Kevin remediation.

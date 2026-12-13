@@ -73,7 +73,7 @@
   {
     "id": "NPC-reginald",
     "name": "Sir Reginald",
-    "role": "palace guardian",
+    "role": "royal guard commander",
     "initial": "LOC-CR-02",
     "moves": [
       {
@@ -85,8 +85,8 @@
         "to": "LOC-CR-02"
       }
     ],
-    "knowledge": "Lunch mandated; deputy covers gate",
-    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals."
+    "knowledge": "Ancestral martial transmutation; authenticated oath orders and mandatory lunch; deputy covers gate",
+    "notes": "Baseline schedule; intervention overrides future movement; stationary outside listed travel intervals. See ENC-01 for optional authorized emergency assignment and actual travel."
   },
   {
     "id": "NPC-aurelius",

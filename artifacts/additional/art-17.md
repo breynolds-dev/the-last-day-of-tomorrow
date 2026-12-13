@@ -19,7 +19,7 @@ The stitching says 'LIFT WITH YOUR LEGS. OR THE CONTINENT.'
 Strength becomes40 (modifier+15) unless already higher. Recalculate Strength attacks/checks/saves, carrying capacity and jump distance under standard rules. This deliberately exceeds normal player ability caps. Normal size restrictions and Grapple/Shove rules still apply.
 
 ## Limits
-Does not change size, grant proficiency, automatic success, extra actions, immunity to forced movement or divine status. Cannot move magically immovable objects unless explicit item permits; cannot ignore Reginald's active Anchored Harness or create an impossible causal branch. Standard limits on lifting remain proportional to Strength. No additive stacking of fixed Strength items.
+Does not change size, grant proficiency, automatic success, extra actions, immunity to forced movement or divine status. Cannot move magically immovable objects unless explicit item permits; cannot ignore Reginald's active Grounded Form or create an impossible causal branch. Standard limits on lifting remain proportional to Strength. No additive stacking of fixed Strength items.
 
 ## Acquisition (DM only)
 LOC-MK-04: Strength grounds from08:00: win test lifting actual marked stone (DC20 Strength Athletics, 10 min, 1 gp entry); alternatively purchase for 100 gp (5 min) or trade equal value approved by steward. Standard attunement separate.
@@ -32,5 +32,5 @@ Restore original instance, morning location, unused charges and original world s
 ## Acceptance cases (not executed)
 - Strength40 gives +15 modifier.
 - Normal size limit on grapple remains.
-- No forced movement of active Reginald harness.
+- No forced movement of Reginald's active Grounded Form.
 - Chair/Crown do not reset attunement or stack Strength.

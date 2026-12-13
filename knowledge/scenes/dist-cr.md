@@ -4,14 +4,14 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-04: Regulation handbook
 Location LOC-CR-04; 08:40–18:00; 10 min.
 
-Certified public 472-B copy mandates authentic inspection and lunch handover. The certified copy identifies the clipboard at the records desk and the deputy coverage clause.
+Certified public 472-B copy mandates authentic inspection and lunch handover. The certified copy identifies the clipboard, deputy coverage clause, seven-form manual, gauntlet inspection and courtyard joints.
 
 Reveals K02, O34, O53. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-31. Actors: NPC-clerk.
 
 ## CL-06: Forecourt notice
 Location LOC-CR-01; 08:50–18:00; 10 min.
 
-Reginald's duplicate notice lists signatories and mandatory lunch.
+Reginald's duplicate notice lists authorized signatories, royal oath clasp and mandatory lunch.
 
 Reveals K02, O53. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-32. Actors: none.
 
@@ -53,7 +53,7 @@ Reveals O46. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-73: Deputy duty card
 Location LOC-CR-01; 08:50–18:00; 10 min.
 
-Lunch does not remove ordinary gate access requirements. The handover notice cites the authenticated inspection and lunch clauses binding Reginald's armor.
+Lunch does not remove ordinary gate access requirements. The handover notice cites the authenticated inspection and lunch clauses binding Reginald's oath clasp.
 
 Reveals O53, K02. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-deputy.
 
