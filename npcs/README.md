@@ -7,7 +7,7 @@ Canonical schedules: [schedules.json](schedules.json). 35 significant NPCs and 2
 | NPC-cluckington | Sir Cluckington | chicken, Grand Archmage | LOC-IN-03 |
 | NPC-bernard | Bernard | false prophet | LOC-OL-01 |
 | NPC-gerald | Gerald | retired adventurer | LOC-OL-02 |
-| NPC-reginald | Sir Reginald | palace guardian | LOC-CR-02 |
+| NPC-reginald | Sir Reginald Valebourne | royal guard commander; see ENC-01 | LOC-CR-02 |
 | NPC-aurelius | Aurelius Goldscale | royal auditor | LOC-CR-03 |
 | NPC-larry | Lucky Larry | prize guardian | LOC-MK-02 |
 | NPC-mortimer | Professor Mortimer | wizard | LOC-AC-04 |
