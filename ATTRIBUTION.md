@@ -285,3 +285,5 @@ Phase 8C.4C.1: original local support fields, containment and character dialogue
 Phase 8C.4C.2: original campaign homebrew mimic preservation, reenactment support, receiving seals/annex and character dialogue; SRD creature bases unchanged.
 
 Phase 8C.4C.3: original local security circuits, escort wards, weather regulators and character dialogue for ENC-15–18; existing SRD creature bases unchanged.
+
+Phase 8C.4D.2: Wizards of the Coast [2024 Basic Rules creature stat blocks](https://www.dndbeyond.com/sources/dnd/br-2024/creature-stat-blocks), derived numerical attack profiles for ENC-09–18. No prose copied; existing SRD licensing preserved, full action parity not re-audited.
