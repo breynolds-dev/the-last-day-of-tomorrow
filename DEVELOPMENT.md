@@ -174,3 +174,6 @@ Executed 5760 attack-output rows and 2880 monotonic comparisons using fetched ca
 
 ## Phase 8C.4D.3 — major boss screening
 Executed 1344 pure JS rows and 672 paired comparisons across seven numeric bosses; Larry qualitative causal analysis. Documented limitations, distinct restoration/immunity/control risks and targeted remediation priorities. Node regression not executed here; no combat or route certification. Next 8C.4D.4. Actions inactive.
+
+## Phase 8C.4D.4A — Reginald rewrite
+Replaced armor/greatsword/relays with layered unarmored defense, two independent gauntlets, seven hereditary forms, finite stone, separate oath, ceremonial scored contest and optional emergency recruitment. Added NPC roleplay library with 51 reactive one-liners and pose guidance. Synchronized affected clues, artifact records, handouts, rules and historical test expectations. Original IDs and schedule retained. New manual cases unexecuted; mathematical layer checks executed in development JS, Node aggregate not run; Actions inactive. Next Kevin and other balance remediation.

@@ -1,7 +1,7 @@
 # Major encounters (draft)
 | ID | Name | SRD 2024 foundation | Alternate solutions |
 |---|---|---|---|
-|ENC-01|[Sir Reginald](sir-reginald.md)|Iron Golem / Knight|authorization, inspection regulation 472-B, lunch, transfer, remove armor|
+|ENC-01|[Sir Reginald](sir-reginald.md)|Original martial transmuter|authorization, 472-B, lunch, transfer, independent gauntlet inspections, family contest, recruitment|
 |ENC-02|[Lucky Larry](lucky-larry.md)|Commoner|coin, perfect trap, prize contest, voluntary departure, revoke blessing|
 |ENC-03|[Kevin](kevin.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
 |ENC-04|[Aurelius](aurelius.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|

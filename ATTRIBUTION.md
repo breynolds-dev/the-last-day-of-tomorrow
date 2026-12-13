@@ -287,3 +287,6 @@ Phase 8C.4C.2: original campaign homebrew mimic preservation, reenactment suppor
 Phase 8C.4C.3: original local security circuits, escort wards, weather regulators and character dialogue for ENC-15–18; existing SRD creature bases unchanged.
 
 Phase 8C.4D.2: Wizards of the Coast [2024 Basic Rules creature stat blocks](https://www.dndbeyond.com/sources/dnd/br-2024/creature-stat-blocks), derived numerical attack profiles for ENC-09–18. No prose copied; existing SRD licensing preserved, full action parity not re-audited.
+
+## Phase 8C.4D.4A — Reginald character overhaul
+Owner-directed creative inspiration: Major Alex Louis Armstrong from Hiromu Arakawa's Fullmetal Alchemist and the television adaptation Fullmetal Alchemist: Brotherhood (2009). ENC-01/NPC-reginald: exuberant family pride, compassionate loyalty, physique displays and gauntlet-assisted martial transmutation. Original Valebourne identity, setting, dialogue, technique names, finite material mechanics and encounter solutions; no imported dialogue, artwork, stat blocks or claim of license for the underlying series. Inspiration acknowledged, not an official adaptation. Earlier Knight/Iron Golem references are historical only.

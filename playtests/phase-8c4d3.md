@@ -24,3 +24,5 @@ Four fresh level11 PCs, AC18:
 - ENC-08 Malachar: FORM blocks non-divine damage; divine attacker bypasses damage immunity but not execution protection. LIFE return independent, POWER heals100/turn; no finite total HP claim while LIFE active. RULE and energy ledger remain separate. Fully prepared endpoint still has high offense; seek existing ally coordination and safe operator separation. Negotiated and lawful shutdown do not require anchor destruction or boss death.
 
 Next 8C.4D.4: targeted remediation, prioritize Kevin, Reginald and weaker conventional encounters; retain fixed world state and peaceful solutions. Then test actual preparation combinations, timing, and regression. No certified Above High/Impossible classification or full-loop victory.
+
+Historical snapshot: ENC-01 values and armor remediation advice above are superseded by Phase8C.4D.4A, see phase-8c4d4a.md. Other boss findings remain provisional.

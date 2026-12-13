@@ -13,7 +13,7 @@ LOC-MK-05: Lemonade vendor from07:00: provide replacement water barrel or buy re
 Window: 07:00–18:00 subject to actual custody. Clues: CL-58, CL-90. Placement alias: PLACE-34.
 
 ## Campaign interactions (homebrew)
-Track volume and actual drainage; no instant flooding. Geyser can alter Larry's real hazards, but active Reginald harness prevents Prone/forced movement; Kevin resolves standard effects subject to actual traits. Water is not a divine energy sink merely by volume. No once-per-loop cap; one activation per actual Magic action. Ordinary antimagic applies; produced ordinary water remains.
+Track volume and actual drainage; no instant flooding. Geyser can alter Larry's real hazards, but active Reginald Grounded Form prevents Prone/forced movement; Kevin resolves standard effects subject to actual traits. Water is not a divine energy sink merely by volume. No once-per-loop cap; one activation per actual Magic action. Ordinary antimagic applies; produced ordinary water remains.
 
 TL-01 restores the recorded morning object, charges, attunement, holder and contents. No separate dawn recharge on reset; ordinary standard recharge and other standard mechanisms apply if actually triggered during play. At permanent victory preserve actual state.
 
