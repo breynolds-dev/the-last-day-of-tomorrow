@@ -9,7 +9,7 @@ Each encounter needs at least three independently discoverable preparation lever
 ## Existing major encounter starting points (not new mechanics)
 | Encounter | Existing preparation levers to audit | Unprepared threat to validate |
 |---|---|---|
-| ENC-01 Reginald | authenticated orders, harness removal/severance, lunch or transfer, inspection regulation | AC30, personal resistance and eviction |
+| ENC-01 Reginald | authenticated orders, stance research, gauntlet inspections, courtyard joints, recruitment | layered AC30, personal resistance and martial transmutation |
 | ENC-02 Larry | Coin, remove causal hazards/escape paths, prize contest, revoke blessing | finite causal protection; no fabricated luck |
 | ENC-03 Kevin | toy and caretaker, prevent fireworks, avoid feeding spells, execution artifact | Tarrasque attacks and Magical Appetite |
 | ENC-04 Aurelius | correct ledger, exemption, legitimate audit of Malachar, equipment and spell planning | dragon and audit lair |
