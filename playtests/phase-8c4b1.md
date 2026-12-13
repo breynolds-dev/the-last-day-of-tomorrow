@@ -1,4 +1,6 @@
-# Reginald and Larry preparation cases — manual, not executed
+# Reginald and Larry preparation cases — historical manual, not executed
+
+Reginald rows below are superseded by phase-8c4d4a.md; Larry rows remain current.
 
 | Case | Expected |
 |---|---|
