@@ -213,3 +213,6 @@ Owner supplied Node v24.23.0 aggregate output: 22 of 24 suites passed; route sna
 
 ## Phase 8C.4D.5 — conventional attrition screening
 Owner confirmed 24/24 aggregate suites passed after PR63; exact tested SHA not independently supplied. Added seeded round-by-round attack-only model, 10,800 profiles and 216,000 abstract trials executed in development JS. Cheese and fire drill unprepared outcomes flag insufficient pressure in selected assumptions. No canon balance changes pending verified action profiles and class-specific tests. Node new suite not executed; Actions inactive. Major bosses, peaceful routes and actual preparation access/timing remain pending.
+
+## Phase 8C.4D.5 — ooze/fire trait sensitivity
+Verified selected attack tuples and relevant traits for Black Pudding, Ochre Jelly and Fire Elemental against official 2024 Basic Rules creature entries; 4,608 profiles and 92,160 seeded sensitivity trials executed. ENC-10 remains too easy in selected force/bludgeoning profiles; ENC-11 pressure materially increases with fire exposure. No canon balance change yet. Geometry, gear corrosion, actual spell resources, finite water use and character-specific scenarios remain pending. New Node suite not executed; Actions inactive. Next major boss verification and prepared portfolio tests.
