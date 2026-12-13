@@ -306,3 +306,5 @@ Phase 8C.4D.4G: original Malachar dialogue, learned warning, ceremonial cover an
 Phase 8C.4D.4H: original Larry causal adjudication, festival interactions and dialogue; existing Commoner inspiration and DL-02 retained.
 
 Owner revision: Larry quick-roll tables and transient fortune constructs are original campaign homebrew, inspired by owner-requested absurd coincidences; no imported text or creatures' stat blocks.
+
+Phase 8C.4D.4I.1: original local dispatch controls, handling tools, safety procedures and NPC dialogue; existing verified SRD references retained, added mechanics explicit homebrew.

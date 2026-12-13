@@ -18,7 +18,7 @@ Reveals K05, O04, O50, O26, O31. Public-facing sign, copy, counter, perimeter or
 ## CL-33: Safety pamphlet
 Location LOC-AC-01; 06:40–18:00; 10 min.
 
-Diagram shows 07:15 overload and service cutoff.
+Diagram shows 07:15 overload and service cutoff. Safety rehearsal diagram identifies heat beacons, finite water buckets and vessel occupancy limits.
 
 Reveals K17, O54. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-20. Actors: none.
 
@@ -32,7 +32,7 @@ Reveals K17. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-35: Repair schematic
 Location LOC-AC-07; 06:00–18:00; 10 min.
 
-Mechanic's duplicate identifies faulty regulator and cutoff. The mechanic's existing display identifies the questionable engineering manual and magical hammer as separate workshop leads, not automatically transferred items.
+Mechanic's duplicate identifies faulty regulator and cutoff. The mechanic's existing display identifies the questionable engineering manual and magical hammer as separate workshop leads, not automatically transferred items. Emergency instruction identifies actual water volume, heat beacons and return-valve timing.
 
 Reveals K17, O26, O31. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-mechanic.
 

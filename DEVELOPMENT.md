@@ -201,3 +201,6 @@ Expanded explicit finite causal selection procedure, actual hazard and custody p
 
 ## Owner revision — Larry quick-roll luck tables
 Six d20 tables (120 entries), spontaneous transient luck constructs, shared six-spark budget and per-round limit; replaces causal-only unlimited protection. Preserves physical hazard preparation, independent peaceful routes and safe containment. EX-55/DL-02 updated. Historical causal screen remains applicable only to physical H incidents. New table validation pending aggregate Node run; Actions inactive.
+
+## Phase 8C.4D.4I.1 — Laundry, cheese and fire drill
+Added three preparation levers and eight reactive lines each, actual capacity/custody and suppression clarifications; paired JSON/MD and clue mirrors updated. Candidate routes remain untested. Next ENC-12–14. Actions inactive; Node aggregate pending.
