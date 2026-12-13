@@ -83,3 +83,7 @@ EX-55 (ENC-02): six d20 reaction tables; momentary spontaneous fortune manifesta
 EX-56 (ENC-09–11): dispatch correction/manual release, actual sorting screens, finite ooze food and handling boards, actual chamber occupancy, fire drill rehearsal, heat beacons, finite splash buckets and vessel occupancy. See paired conventional encounter records. Explicit local homebrew only; no roster, XP, divine energy, clue access or mandatory combat change. Suppression removes field-granted temporary HP immediately; no instant refill on reentry.
 
 EX-57 (ENC-12–18): additional local preparation, physical screening, actual consent and individualized custody/occupancy, named safety assignments and clarified temporary HP removal. See paired conventional records. No roster/XP change, additional restoration or divine authority, mandatory combat, or new energy capacity. Existing event guards and three victory objectives retained; open bays release only assigned actual occupants at EVT-63.
+
+EX-58 (ENC-03): optional voluntary emergency grooming harness, finite local rescue beacons and six single-use protection seals; actual access, range, actions and expiry; no change to unprepared Tarrasque profile or peaceful rescue/energy capacity. See Kevin encounter.
+
+EX-59 (ENC-04): finite local inspection prism, priority interlock and six shelter seals; actual access, range, actions and expiry; no change to unprepared dragon profile, audit authority, peaceful routes or energy. See Aurelius encounter.

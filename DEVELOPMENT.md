@@ -219,3 +219,6 @@ Verified selected attack tuples and relevant traits for Black Pudding, Ochre Jel
 
 ## Phase 8C.4D.5 — Kevin and Aurelius attrition sensitivity
 Executed 1,152 abstract profiles, 23,040 seeded trials and 360 hypothetical defense sensitivity trials. In selected four fresh level11 mixed-party boss-first cases, existing preparations improve damage dealt but neither boss defeated in 20 trials. Even hypothetical AC/HP reductions alone did not yield wins in this conservative proxy. Prioritize action-economy and actual character-resource validation before canon adjustments. No canon changes; Node new suite pending, Actions inactive.
+
+## Phase 8C.4D.5 — emergency preparation remediation
+EX-58/59 add three independent optional preparations per boss, with original unprepared statistics and peaceful routes retained. 4,608 conditional profiles and 92,160 seeded attack-only trials executed. Representative Aurelius pair combinations yielded 20/20 and 14/20 wins, all three 20/20; Kevin all three still 0/20 with equipment removal. No actual lethal-win certification; early coverage loss substantially reduces effectiveness. Route clue snapshots scanned, no changes needed. Node new suite and actual acquisition/geometry pending. Actions inactive. Next Kevin specific remediation with independent action economy and actual character resources.
