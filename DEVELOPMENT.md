@@ -207,3 +207,6 @@ Added three preparation levers and eight reactive lines each, actual capacity/cu
 
 ## Phase 8C.4D.4I.2 — remaining conventional encounters
 Completed ENC-12–18 preparation and character expansion in one batch: three additional levers and eight reactive lines each, physical limits and peaceful adjudication, paired JSON/MD and clue mirrors. All 18 encounter revisions implemented; actual combat balance and timed peaceful paths remain unvalidated. Next preparation portfolio and full-loop validation. Actions inactive; Node aggregate pending.
+
+## Phase 8C.4D.5 — regression repair
+Owner supplied Node v24.23.0 aggregate output: 22 of 24 suites passed; route snapshot and conventional preparation parity failures. Refreshed eight stale clue notes across seven route JSON/Markdown pairs without changing schedules, grants or energy. Section-aware preparation regression checks eight lever IDs, original controls, appended physical limits, original peaceful text and all eight reactive dialogue lines. Executed equivalent development JS checks: 8 routes, 141 steps, 17 clues, 50 travel steps, no errors; 210 structural assertions; 5760 defensive rows and 8640 monotonic comparisons. Aggregate Node rerun pending; exact owner baseline SHA not supplied. Actions inactive. Combat and full-loop validation remain pending.
