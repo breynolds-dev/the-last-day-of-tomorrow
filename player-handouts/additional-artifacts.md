@@ -73,7 +73,7 @@ Wondrous item (gloves); Required, standard attunement. Passive while worn. Self;
 
 Strength becomes40 (modifier+15) unless already higher. Recalculate Strength attacks/checks/saves, carrying capacity and jump distance under standard rules. This deliberately exceeds normal player ability caps. Normal size restrictions and Grapple/Shove rules still apply.
 
-Does not change size, grant proficiency, automatic success, extra actions, immunity to forced movement or divine status. Cannot move magically immovable objects unless explicit item permits; cannot ignore Reginald's active Anchored Harness or create an impossible causal branch. Standard limits on lifting remain proportional to Strength. No additive stacking of fixed Strength items.
+Does not change size, grant proficiency, automatic success, extra actions, immunity to forced movement or divine status. Cannot move magically immovable objects unless explicit item permits; cannot ignore Reginald's active Grounded Form or create an impossible causal branch. Standard limits on lifting remain proportional to Strength. No additive stacking of fixed Strength items.
 
 Strength replacement suppressed while in antimagic; underlying Strength resumes.
 
