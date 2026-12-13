@@ -290,3 +290,5 @@ Phase 8C.4D.2: Wizards of the Coast [2024 Basic Rules creature stat blocks](http
 
 ## Phase 8C.4D.4A — Reginald character overhaul
 Owner-directed creative inspiration: Major Alex Louis Armstrong from Hiromu Arakawa's Fullmetal Alchemist and the television adaptation Fullmetal Alchemist: Brotherhood (2009). ENC-01/NPC-reginald: exuberant family pride, compassionate loyalty, physique displays and gauntlet-assisted martial transmutation. Original Valebourne identity, setting, dialogue, technique names, finite material mechanics and encounter solutions; no imported dialogue, artwork, stat blocks or claim of license for the underlying series. Inspiration acknowledged, not an official adaptation. Earlier Knight/Iron Golem references are historical only.
+
+Phase 8C.4D.4B: original Kevin rescue fittings, training mats, handling protocols and Margaret dialogue; existing official SRD 5.2.1 Tarrasque baseline unchanged, all new effects explicit campaign homebrew.
