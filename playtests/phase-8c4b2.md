@@ -4,8 +4,8 @@
 |---|---|
 | Kevin voluntarily consumes ration | Appetite inactive ten minutes; no sink capacity change |
 | Ration expires | Appetite returns, no extra dose |
-| Fit halter on calm Kevin | Bite damage remains, special grapple/Swallow unavailable |
-| Kevin tears halter off | One action, original abilities return |
+| Fit halter on calm Kevin | Bite damage remains, special new grapple/Swallow and Bellow unavailable (revised EX-48) |
+| Kevin tears halter off | One action, halter-specific abilities return; other actual restrictions remain |
 | Bellow against creature wholly behind baffle | Thunder resistance after save, no other immunity |
 | Kevin leaves enclosure | Fitting and dose follow; baffles stay |
 | Renewed attack after calm | Actual panic may resume |

@@ -1,0 +1,5 @@
+import assert from 'node:assert/strict';
+import {profile,screen} from './kevin-preparation-screen.mjs';
+const rows=screen();assert.equal(rows.length,1024);let checks=0;
+for(let i=0;i<rows.length;i+=64)for(let mask=0;mask<64;mask++)for(let bit=1;bit<=32;bit*=2)if(!(mask&bit)){const a=rows[i+mask],b=rows[i+(mask|bit)];assert.ok(b.clawSequence<=a.clawSequence+1e-9&&b.tailAlternative<=a.tailAlternative+1e-9&&b.walk<=a.walk&&b.burrow<=a.burrow&&Number(b.bellow)<=Number(a.bellow)&&Number(b.worldShake)<=Number(a.worldShake)&&Number(b.appetite)<=Number(a.appetite));checks++;}
+assert.equal(checks,3072);assert.equal(profile({fore:true}).clawMean,19);assert.equal(profile({hind:true}).walk,30);assert.equal(profile({fore:true,hind:true}).worldShake,false);assert.equal(profile({mat:true}).worldShake,false);assert.equal(profile({halter:true}).bellow,false);assert.equal(profile({ration:true}).appetite,false);assert.equal(profile({behindBaffle:true}).bellowMultiplier,.5);console.log('1024 Kevin profiles; 3072 monotonic comparisons');
