@@ -1,0 +1,3 @@
+# Larry quick tables — owner revision
+Executed table structure validation: 6 tables, 120 entries; 1792 pure JS spark budget states. Node aggregate not executed. Six sparks and one per round are provisional pacing choices, not simulated fight duration. Historical causal screen covers existing H incidents only.
+Manual cases pending: anvil redirects hit; hostile goblin apparition intercepts and vanishes without XP; empty open room allows manifestation; verified sealed booth disallows mechanical luck; Coin disables tables; exhausted sparks normal damage; failed check remains failed; hit and miss cannot both trigger; no reroll; no additional attack; no recursion; H incident shares budget; temporary apparition yields no loot; peaceful handoff independent.
