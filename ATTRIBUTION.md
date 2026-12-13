@@ -298,3 +298,5 @@ Phase 8C.4D.4C: original Aurelius custodial reserve, shutters, learned warning, 
 Phase 8C.4D.4D: original Mortimer dialogue, composed three-piece chess position, predictive defense and diagnostic challenge; existing audited SRD Archmage reference unchanged. All added combat effects explicit homebrew.
 
 Phase 8C.4D.4E: original Executioner procedural dialogue, method review, shelter and learned defense; audited SRD Solar baseline retained. Added effects explicitly campaign homebrew.
+
+Phase 8C.4D.4F: original Archivist and Clerk 47 dialogue, acoustic screens, learned recitation, preservation undertaking and catalog exercise; existing audited SRD Sphinx of Valor reference retained. Added effects explicitly homebrew.

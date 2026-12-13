@@ -189,3 +189,6 @@ Expanded academic personality with 30 reactive lines, optional composed chess pu
 
 ## Phase 8C.4D.4E — Executioner remediation
 Added scoped method review, actual shelter screens, learned warning, triage coordination, verified identity appeal, optional lawful guardian assignment and 32 reactive dialogue entries. Preserved named title/immunity, separate gear and restoration, no new divine authority. Mathematical screen and manual cases in phase-8c4d4e.md; actual combat/route and Node aggregate pending. Actions inactive. Next Archivist.
+
+## Phase 8C.4D.4F — Archivist remediation
+Added acoustic screens, learned Roar warning, physical aisle routing, voluntary preservation undertaking, scoped rescue work, optional specialist assistance, catalog/repair exercises and 32 Archivist plus five Clerk 47 reactive lines. Initial permit routes independent; Library Jurisdiction and artifact loan scope unchanged. Mathematical screen and manual cases in phase-8c4d4f.md; actual combat/route and Node aggregate pending. Actions inactive. Next Malachar and Larry.

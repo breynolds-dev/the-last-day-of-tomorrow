@@ -4,14 +4,14 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-25: Archive plans
 Location LOC-AR-02; 06:00–18:00; 20 min.
 
-Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.
+Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Annotated recitation describes the three Roar tells; reading-room acoustic screens and aisle guide shutters are identified. Identical public safety diagram at reception is readable without permit.
 
 Reveals K10, K11, K12, K13, K26. Visitor permit; public reception/research only. Flags: archive-permit. Events: none. Actors: NPC-librarian.
 
 ## CL-30: Clerk desk instructions
 Location LOC-AR-01; 06:00–18:00; 10 min.
 
-Overdue return, chair and collection catalog; appointment law.
+Overdue return, chair and collection catalog; appointment law. Desk rules distinguish ordinary returns, damaged-book repair, restricted loans and scoped preservation assignments; optional training puzzle does not grant permission by itself.
 
 Reveals K14, K22, O19, O20, O52. Visitor permit; public reception/research only. Flags: archive-permit. Events: none. Actors: NPC-clerk47.
 
@@ -32,6 +32,6 @@ Reveals O47, O52. Visitor permit; public reception/research only. Flags: archive
 ## CL-76: Restricted catalog
 Location LOC-AR-01; 06:00–18:00; 10 min.
 
-Bell and quill listed; separate authorization necessary.
+Bell and quill listed; separate authorization necessary. Catalog appendix independently identifies acoustic screens, guide shutters and Roar notice procedure; actual supervised maintenance permission required.
 
 Reveals O20. Visitor permit; public reception/research only. Flags: archive-permit. Events: none. Actors: none.
