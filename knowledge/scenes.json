@@ -811,7 +811,7 @@
     },
     "minutes": 20,
     "sourceKey": "Archive plans",
-    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Archive service diagram also identifies citation shield, quiet-reading regulator and catalog binding plate, separate from divine anchors. Auxiliary engineering diagram labels pressure regulator, circulation loop and turbulence governor separately from the actual energy controls.",
+    "evidence": "Visitor research diagrams show four protections, flow, sinks and operator failure. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Archive service diagram also identifies citation shield, quiet-reading regulator and catalog binding plate, separate from divine anchors. Auxiliary engineering diagram labels pressure regulator, circulation loop and turbulence governor separately from the actual energy controls. Annotated recitation describes the three Roar tells; reading-room acoustic screens and aisle guide shutters are identified. Identical public safety diagram at reception is readable without permit.",
     "reveals": [
       "K10",
       "K11",
@@ -982,7 +982,7 @@
     },
     "minutes": 10,
     "sourceKey": "Clerk desk instructions",
-    "evidence": "Overdue return, chair and collection catalog; appointment law.",
+    "evidence": "Overdue return, chair and collection catalog; appointment law. Desk rules distinguish ordinary returns, damaged-book repair, restricted loans and scoped preservation assignments; optional training puzzle does not grant permission by itself.",
     "reveals": [
       "K14",
       "K22",
@@ -2427,7 +2427,7 @@
     },
     "minutes": 10,
     "sourceKey": "Restricted catalog",
-    "evidence": "Bell and quill listed; separate authorization necessary. Collection catalog includes the same archive security service diagram and named cutoffs; no access permission granted by reading.",
+    "evidence": "Bell and quill listed; separate authorization necessary. Collection catalog includes the same archive security service diagram and named cutoffs; no access permission granted by reading. Catalog appendix independently identifies acoustic screens, guide shutters and Roar notice procedure; actual supervised maintenance permission required.",
     "reveals": [
       "O20"
     ],
