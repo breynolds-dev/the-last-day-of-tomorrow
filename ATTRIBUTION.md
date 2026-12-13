@@ -310,3 +310,5 @@ Owner revision: Larry quick-roll tables and transient fortune constructs are ori
 Phase 8C.4D.4I.1: original local dispatch controls, handling tools, safety procedures and NPC dialogue; existing verified SRD references retained, added mechanics explicit homebrew.
 
 Phase 8C.4D.4I.2: original local safety procedures, props, dialogue, and preparation options for ENC-12–18; standard SRD references and fixed rosters retained. Explicit homebrew additions only.
+
+Phase 8C.4D.5 EX-58/59: original campaign homebrew emergency rescue harness, beacons, protection seals, scale prism and priority interlock; no imported standard creature rules or external source text. Provisional balance.
