@@ -13,7 +13,7 @@ A visiting mage animates an actual set of hired undead performers that break con
 | standard | 1 × Mage (srd:2024:monsters:mage); 6 × Wight (srd:2024:monsters:wight); 1 × Wraith (srd:2024:monsters:wraith) | 8300 | moderate |
 | heavy | 2 × Mage (srd:2024:monsters:mage); 8 × Wight (srd:2024:monsters:wight); 1 × Wraith (srd:2024:monsters:wraith) | 12000 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Mage/wight/wraith use official actions only, no invented summoning. Mage uses limited monster spell uses, not PC slots. Wight zombie delay exceeds even extended loop unless victory ends reset. Wraith can create a Specter from an eligible recent humanoid corpse by its actual action; record resulting entity, not a new dawn roster. DE-04 prohibits soul conversion of time-bound PCs during active loop; body-only animation remains distinct. No duplicate PC. Wraith can cross ordinary barricades; evacuation is not guaranteed containment.
+Use official 2024 stat blocks, not legacy stat blocks or unlisted extra abilities; explicit local homebrew below is the only exception. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Mage/wight/wraith use official actions only, no invented summoning. Mage uses limited monster spell uses, not PC slots. Wight zombie delay exceeds even extended loop unless victory ends reset. Wraith can create a Specter from an eligible recent humanoid corpse by its actual action; record resulting entity, not a new dawn roster. DE-04 prohibits soul conversion of time-bound PCs during active loop; body-only animation remains distinct. No duplicate PC. Wraith can cross ordinary barricades; evacuation is not guaranteed containment.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×40 ft cellar; stairs south; stage north; chalk circle (30,25), barrels (10,15),(50,15); undead within circle, mage north; second mage if variant east. Public exit remains open.
@@ -44,3 +44,22 @@ Candidate portfolios: Standard and urn cutoff plus ordinary attacks; drum cutoff
 
 ## Peaceful resolution and tone
 Mage wants a credible historical performance, not casualties. Hired undead are intelligent participants who want the promised conclusion and recognition; give them the badges and formally end the show, with actual consent. If a performer refuses, resolve its stated concern or safely withdraw; no automatic hostility for asking. Mage: “I had specified historical accuracy. In retrospect, I should also have specified a closing time.” Chicken credentials remain independent.
+
+## Phase 8C.4D.4I.2 — additional preparation (provisional)
+- L13-P6 — Stage manager's roll call: actual signed roster identifies each dawn performer (5 min inspection with access). Ask willing performers to confirm their role and grievance individually; no forced revelation or control of newly created Specters.
+- L13-P7 — Closing cue: actual ordinary stage bell at (30,35), one Utilize action adjacent to ring; when announced as the agreed conclusion, willing performers use their own turns to depart or stand down. No magical command, condition or free movement; bell alone has no effect without consent.
+- L13-P8 — Audience withdrawal: two actual movable 10-ft wooden stage screens at (10,30),(50,30), AC15 HP20 immune Poison/Psychic. Two Utilize actions or2 min each to place on vacant lines; ordinary cover only. Escort actual attendees through stairs; Wraith can cross mundane screens.
+
+### Physical limits and peaceful adjudication
+Record each actual badge holder, performer consent and independent aggression; one badge per dawn undead, no duplicates or rewards from conjuring replacements. Mages are not performers receiving undead field benefits. On suppression, departure or urn cutoff remove remaining field temporary HP only. A Wraith refusing closure is not contained by a wooden barrier; use actual legal magic or safe withdrawal. Contract completion is not a forced surrender.
+
+### Reactive dialogue
+- Asks why undead are here — Mage: 'Authenticity. Perhaps slightly too much.'
+- Checks contract — 'A closing time! I knew we had forgotten something.'
+- Returns badge — Performer: 'At last, proper recognition of my service.'
+- Rings closing bell — Mage: 'That concludes the historical portion of the evening.'
+- Asks for encore — 'I would strongly advise against that.'
+- Furls standard — 'We appear to have ended the ceremonial portion.'
+- Questions a Wraith — 'I am not paid enough to explain the living.'
+- Evacuates audience — Mage: 'The performance is cancelled. Please leave safely.'
+Use one brief response; no mechanical effect. Actual safety takes priority.
