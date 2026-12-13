@@ -74,6 +74,6 @@ Reveals O26, O31, O40. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-92: Public engineering lecture diagram
 Location LOC-AC-01; 06:00–18:00; 15 min.
 
-Four external anchor systems labelled Life, Form, Power, Rule; vessel remains charged when operator removed. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.
+Four external anchor systems labelled Life, Form, Power, Rule; vessel remains charged when operator removed. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Witness annotation describes visible scepter windup and supernatural speech cadence; learned warning is distinct from ordinary speech and grants no immunity.
 
 Reveals K10, K12. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
