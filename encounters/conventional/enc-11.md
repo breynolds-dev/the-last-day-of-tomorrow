@@ -13,7 +13,7 @@ Only if actual regulator explosion occurs: two containment vessels already visib
 | standard | 4 × Fire Elemental (srd:2024:monsters:fire-elemental) | 7200 | low or below |
 | heavy | 6 × Fire Elemental (srd:2024:monsters:fire-elemental) | 10800 | moderate |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. No forced elemental release if I-01 lab-safe; do not duplicate original accident damage. Use 2024 Fire Aura, Fire Form and Water Susceptibility; track actual water used and burning separately. Do not invent an extra explosion or auto-extinguish a living elemental.
+Use official 2024 stat blocks, not legacy stat blocks or unlisted extra abilities; explicit local homebrew below is the only exception. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. No forced elemental release if I-01 lab-safe; do not duplicate original accident damage. Use 2024 Fire Aura, Fire Form and Water Susceptibility; track actual water used and burning separately. Do not invent an extra explosion or auto-extinguish a living elemental.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 70×50 ft demonstration room; west viewing exit, east staff exit; regulator (35,25), containment vessels north, water barrels (10,10),(60,10); creatures start north; party viewing rail south.
@@ -44,3 +44,22 @@ Candidate portfolios: Coolant and jacket cutoff + water/control; heat amplifier 
 
 ## Peaceful resolution and tone
 Prevent overload via existing cutoff, or negotiate safe elemental return once released; evacuate if return not feasible. Fizzlewick sincerely wants a safe demonstration and is embarrassed by the regulator. “The evacuation procedure was a complete success. I would have preferred not to demonstrate it experimentally.” Preserve actual elixir destruction and independent clues; no prior violence required.
+
+## Phase 8C.4D.4I.1 — additional independent preparation (provisional)
+- L11-P6 Demonstration safety rehearsal: staff may conduct a genuine 5-minute walk-through before07:15, identify actual regulator cutoff and assign willing operators. No free prevention: actual cutoff must finish before deadline under existing I-01 rules. After release, same briefing may be delivered in safety, no automatic evacuation or spell.
+- L11-P7 Heat beacon: one mundane insulated charcoal brazier beside each vessel, initially unlit. Staff may light one with an actual ignition source and one Utilize action, or1 minute outside combat. A willing elemental may approach the actual heat through legal movement, not forced attraction or a condition. Extinguish or move using actual actions; no damage bonus, no new fire hazard outside actual effects. If unsafe, use verbal negotiation instead.
+- L11-P8 Emergency splash station: two actual 5-gallon buckets, one beside each 30-gallon barrel. Fill one with one Utilize action adjacent, subtract5 gallons; carry normally. To apply water use actual legal action and determine actual contact volume, no automatic hit or blanket damage. Staff may use water on burning objects or persons rather than elementals. No refill without established source.
+
+### Physical limits and peaceful adjudication
+Two containment vessels each provide a 15×15-ft unobstructed internal chamber and 10-ft opening when intact/open. Up to three Large elementals may only fit if their actual spaces and ordinary squeezing rules permit; never claim three fit simultaneously merely because variant has six. Default safe occupancy one Large creature per vessel; if more cannot safely fit, use sequential transfer only to an actual safe destination or evacuate/contain remaining creatures separately. No new vessel, automatic elemental removal or forced combat. Closing each valve costs one Utilize action after actual occupants enter, not before. If vessel damaged, verify integrity before containment. Water volume and actual contact tracked; no infinite barrels. Suppression immediately removes remaining field-granted temporary HP; no free refill on exit.
+
+### Reactive dialogue
+- Asks about the drill — Fizzlewick: “The drill has become somewhat more practical than intended.”
+- Points to warning sign — “Yes. We are now demonstrating the importance of reading it.”
+- Stops regulator — “Splendid! A demonstration of absolutely nothing happening.”
+- Brings bucket — “An admirably low-tech intervention.”
+- Talks to elemental — “Please ask it whether it has read the evacuation plan.”
+- Returns elemental — “Excellent. One participant has completed the exercise.”
+- Asks about certificate — “Attendance is recorded. Survival is strongly encouraged.”
+- Protects student — “Forget the apparatus. Get them outside.”
+Use one brief response, then return to player actions. No mechanical effect from dialogue; actual danger takes priority.
