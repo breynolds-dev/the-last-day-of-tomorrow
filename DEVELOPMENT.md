@@ -183,3 +183,6 @@ Expanded independent rescue halter, boot pairs, grounding mats, trained retreat 
 
 ## Phase 8C.4D.4C — Aurelius remediation
 Added finite collateral reserve and independent legal/physical cutoff, actual fire shutters, learned warning, voluntary dispute demonstration and optional emergency cooperation. Preserved correction/exemption and inquiry routes, no energy or authority change. Added 25 reactive lines. Mathematical screening and manual acceptance cases in phase-8c4d4c.md; no combat/route certification or Node aggregate execution. Actions inactive. Next Mortimer, Executioner, Archivist and Malachar.
+
+## Phase 8C.4D.4D — Mortimer remediation
+Expanded academic personality with 30 reactive lines, optional composed chess puzzle, published attack counterexample, voluntary calibration and research pause, three-device diagnostic challenge and optional finale research cooperation. Six restoration contingencies and actual travel retained. Clarified capacitor suppression. Mathematical checks and manual cases in phase-8c4d4d.md; Node aggregate and actual routes pending. Actions inactive. Next Executioner.

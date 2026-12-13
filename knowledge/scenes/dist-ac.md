@@ -39,14 +39,14 @@ Reveals K17, O26, O31. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-40: Challenge policy
 Location LOC-AC-01; 06:00–18:00; 15 min.
 
-Any genuine challenge including chess qualifies; external restoration categories disclosed.
+Any genuine challenge including chess qualifies; external restoration categories disclosed. Notice identifies office support fixtures and supervised maintenance; basement security diagram is independent. Published counterexample describes Arcane Burst aiming sequence; challenge policy permits agreed three-device safe diagnostic and genuine research pause.
 
 Reveals K20. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-scribe.
 
 ## CL-41: Restoration invoices
 Location LOC-AC-07; 06:00–18:00; 15 min.
 
-Six invoices: clone, soul repository, beacon, restoration device, death contract, spare body.
+Six invoices: clone, soul repository, beacon, restoration device, death contract, spare body. Invoices identify office support fixtures and independent basement security controls. Diagnostic appendix identifies five physical test sockets, independent safe test lamps and the Arcane Burst counterexample; tests do not consume restoration or grant access.
 
 Reveals K20, O51. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-mechanic.
 
