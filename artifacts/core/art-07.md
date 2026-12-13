@@ -16,7 +16,7 @@ Silver dressmaking scissors that occasionally snip shadows instead of thread.
 | Antimagic | Activation requires legal Magic action; completed severance is a changed world state, not an ongoing suppressible spell. |
 
 ## Effect
-Sever one actual discrete supernatural connection with accessible manifestation: Reginald harness enchantment (AC18 physical plate, no Anchored Harness/Compliance); one of Malachar's Life/Form/Power/Rule anchor links at housing; Executioner restoration charter at actual alcove charter plate; one Mortimer physical restoration link at device (not M5 legal contract); or an explicitly established single supernatural curse link such as tailor's demonstration. No need to damage housing. Severance by Shears cannot be repaired by ordinary reconnecting switches during same loop; actual new equivalent binding requires lawful magic/jurisdiction and documented procedure, not automatic regeneration.
+Sever one actual discrete supernatural connection with accessible manifestation: one of Reginald's three independent bindings (Foundation gauntlet, Momentum gauntlet or royal oath clasp); see ENC-01 for dependent AC and grounded-form effects; one of Malachar's Life/Form/Power/Rule anchor links at housing; Executioner restoration charter at actual alcove charter plate; one Mortimer physical restoration link at device (not M5 legal contract); or an explicitly established single supernatural curse link such as tailor's demonstration. No need to damage housing. Severance by Shears cannot be repaired by ordinary reconnecting switches during same loop; actual new equivalent binding requires lawful magic/jurisdiction and documented procedure, not automatic regeneration.
 
 ## Limits
 Not a universal Dispel Magic or curse removal for arbitrary unidentified effects; must identify target link and reach actual manifestation. Cannot cut temporal boundary, safeguard, stored energy, creature's whole spellcasting, class features, deity tag, abstract fate or all anchors at once. Cutting Power anchor is not necessarily source isolation; I-12 separate. Valid declared activation spends charge; invalid scope explained before commitment.
@@ -31,7 +31,7 @@ TL-01 restores one original instance, initial location, unused charge/consumable
 
 ## Acceptance cases (not executed)
 - Cut one anchor, other three remain active.
-- Shears cut harness enchantment, not physical plate or personal resistance.
+- Shears cut one named Reginald binding, not the other two or personal resistance.
 - Sever Life before pending return cancels it.
 - Cannot cut stored energy or loop.
 - Cannot use after charge spent.
