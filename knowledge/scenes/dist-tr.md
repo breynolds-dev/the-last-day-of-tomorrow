@@ -4,7 +4,7 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-15: Laundry log
 Location LOC-TR-02; 06:30–18:00; 15 min.
 
-Dispatch records internal jumps, failed outer destinations and tunnel map.
+Dispatch records internal jumps, failed outer destinations and tunnel map. Dispatch safety appendix identifies manual release, sorting screens and legitimate destination correction.
 
 Reveals K06, K15, O02, O29, O42. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-19. Actors: NPC-launderer.
 
@@ -18,7 +18,7 @@ Reveals K06, K15, O05. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-27: Cheese test
 Location LOC-TR-05; 11:10–18:00; 10 min.
 
-Cheesemaker demonstrates absorption at cellar threshold; finite capacity matters; rivalry commercial.
+Cheesemaker demonstrates absorption at cellar threshold; finite capacity matters; rivalry commercial. Recall instructions identify separate spoiled-batch portions, handling boards and settling chamber capacity limits.
 
 Reveals K13, O48. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-43. Actors: NPC-cheese.
 
@@ -46,7 +46,7 @@ Reveals O27, O28. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-77: Sock demonstration
 Location LOC-TR-02; 06:30–18:00; 10 min.
 
-Returning sock and disposal container; not cult; map shown.
+Returning sock and disposal container; not cult; map shown. Independent dispatch records identify manual release, yard staging and sorting screens.
 
 Reveals O29, O42, O02. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-launderer.
 
