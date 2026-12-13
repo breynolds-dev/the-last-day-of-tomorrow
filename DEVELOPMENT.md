@@ -198,3 +198,6 @@ Expanded theatrical ambition and 36 reactive lines, learned warning, actual cere
 
 ## Phase 8C.4D.4H — Lucky Larry causal validation
 Expanded explicit finite causal selection procedure, actual hazard and custody preparation, optional rehearsal/friendship and 32 reactive lines. Added causal-state model and directed scenarios in phase-8c4d4h.md; mathematical/state checks are not geometry or actual route tests. Node aggregate pending. Actions inactive. Next conventional remediation and full-loop validation.
+
+## Owner revision — Larry quick-roll luck tables
+Six d20 tables (120 entries), spontaneous transient luck constructs, shared six-spark budget and per-round limit; replaces causal-only unlimited protection. Preserves physical hazard preparation, independent peaceful routes and safe containment. EX-55/DL-02 updated. Historical causal screen remains applicable only to physical H incidents. New table validation pending aggregate Node run; Actions inactive.

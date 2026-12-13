@@ -27,3 +27,5 @@ Executed 61440 pure JS eligibility profiles, 307200 monotonic comparisons and 10
 | Reset | Original inventory, duty, blessing and custody restored |
 
 Next conventional remediation and full-loop validation.
+
+Historical scope: the causal mask tests cover physical H incident eligibility only. EX-55 adds spontaneous manifestations and a shared finite spark budget; see larry-quick-tables.md. Do not infer no luck from empty inventory alone.

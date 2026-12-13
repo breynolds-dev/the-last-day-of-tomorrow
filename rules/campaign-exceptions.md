@@ -18,7 +18,7 @@ No legacy rules fallback. New exception requires ID, triggering rule, effect, sc
 
 ## Benchmark encounter clarifications
 EX-13 (ENC-01), revised: layered AC16–30 from conditioning, stance, two separate gauntlets and courtyard; no armor AC. Grounded Form requires active stance, Foundation and solid ground. Ordinary antimagic leaves AC20 with stance active, personal resistance unchanged. Royal oath medallion separate; actual valid orders and jurisdiction required. Ceremonial contest scores touches, not HP. See canonical ENC-01 and new manual cases.
-EX-05 implementation (ENC-02): predeclared causal inventory and actual availability govern divine probability; once-per-turn Failing Upward, no double incident, no damage without plausible cause. See L01–L15.
+EX-05 implementation (ENC-02): actual H incident prerequisites retained; EX-55 supersedes causal-only and unlimited protection, with shared six-spark budget and quick tables.
 
 
 EX-14 (ENC-03): Magical Appetite replaces Reflective Carapace for Magic Missile/ranged attack spells only, heals once per casting; trained cue and fireworks are behavior, not condition overrides. EX-15 (ENC-04): custom treasury audit lair actions, ordinary antimagic, exemption ends audit not normal attacks. EX-16 (ENC-05): six external restoration contingencies, no resource or gear refresh; actual death triggers, actual device state governs. See batch 2 acceptance cases.
@@ -76,4 +76,6 @@ EX-52 (ENC-07): local acoustic screens grant specified Roar save advantage/Thund
 
 EX-53 (ENC-08): learned Catastrophe/speech warning, actual ceremonial screens, voluntary scepter custody and coordinated operator/ally assignments. Existing four independent anchors and Phase6 ledger/authority unchanged. No compulsory monologue, fifth anchor, new source/outlet, automatic ally or fourth victory condition. See encounters/malachar.md for costs, scope, reset and manual cases.
 
-EX-54 (ENC-02): explicit causal branch ledger, one incident per triggering event, no recursive same-event hazard, actual safety assignments and prize custody, optional rehearsal/friendship. DL-02 and EX-05 remain foundational; no arbitrary cap on valid protection, invented cause, mandatory artifact, prize transfer or extra luck. See encounters/lucky-larry.md and phase-8c4d4h.md.
+EX-54 (ENC-02): physical causal ledger, safety assignments and prize custody retained; EX-55 supersedes conflicting causal-only restrictions and unlimited protection.
+
+EX-55 (ENC-02): six d20 reaction tables; momentary spontaneous fortune manifestations may originate without existing causes. Six sparks per loop, one mechanical effect per round, one incident per event; no persistent creatures, objects, loot, exits, extra turns, or retroactive invalidation of preparation. See encounters/lucky-larry-reaction-tables.md; DL-02 revised accordingly. Ordinary physical hazards and peaceful routes remain independent.

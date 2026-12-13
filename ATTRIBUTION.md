@@ -304,3 +304,5 @@ Phase 8C.4D.4F: original Archivist and Clerk 47 dialogue, acoustic screens, lear
 Phase 8C.4D.4G: original Malachar dialogue, learned warning, ceremonial cover and coordinated interventions; original homebrew deity and Phase6 energy rules retained.
 
 Phase 8C.4D.4H: original Larry causal adjudication, festival interactions and dialogue; existing Commoner inspiration and DL-02 retained.
+
+Owner revision: Larry quick-roll tables and transient fortune constructs are original campaign homebrew, inspired by owner-requested absurd coincidences; no imported text or creatures' stat blocks.
