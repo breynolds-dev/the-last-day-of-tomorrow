@@ -11,7 +11,7 @@ Reveals K02, O34, O53. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-06: Forecourt notice
 Location LOC-CR-01; 08:50–18:00; 10 min.
 
-Reginald's duplicate notice lists signatories and mandatory lunch.
+Reginald's duplicate notice lists authorized signatories, royal oath clasp and mandatory lunch.
 
 Reveals K02, O53. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-32. Actors: none.
 
