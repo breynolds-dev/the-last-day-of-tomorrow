@@ -11,14 +11,14 @@ Reveals K03, K04, K07, K18. Public-facing sign, copy, counter, perimeter or witn
 ## CL-17: Divine charter
 Location LOC-TE-04; 06:00–18:00; 15 min.
 
-Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling.
+Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling. Public safety commentary explains scoped lethal-method review, contradictory identity evidence and Bow/Gaze notice cadence; no automatic exemption.
 
 Reveals K07, K08, K14, K21. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-lawyer.
 
 ## CL-19: Order abstract
 Location LOC-TE-07; 09:50–18:00; 10 min.
 
-Public abstract names accepted Protectors, amendment and immunity; actual seal stays locked.
+Public abstract names accepted Protectors, amendment and immunity; actual seal stays locked. Fittings and equipment review are listed separately from receiving annex procedures. Safety appendix identifies two reception shelter screens and learned targeting warning; a limited-method review is a scoped authenticated order, not an ordinary fitting review.
 
 Reveals K08, K21, O07. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-37. Actors: NPC-embassy.
 
@@ -123,7 +123,7 @@ Reveals K01, K27. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-84: Seal policy manual
 Location LOC-TE-07; 06:00–18:00; 15 min.
 
-Authenticated commands and target removal rules separate from physical seal.
+Authenticated commands and target removal rules separate from physical seal. The charter margin lists fitting withholding and independent receiving annex procedures. Independent procedural examples distinguish named resignation, full stand-down, limited-method review and verified identity pause; screen locations and notice cadence are listed.
 
 Reveals K08, K21. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
 
