@@ -79,3 +79,5 @@ EX-53 (ENC-08): learned Catastrophe/speech warning, actual ceremonial screens, v
 EX-54 (ENC-02): physical causal ledger, safety assignments and prize custody retained; EX-55 supersedes conflicting causal-only restrictions and unlimited protection.
 
 EX-55 (ENC-02): six d20 reaction tables; momentary spontaneous fortune manifestations may originate without existing causes. Six sparks per loop, one mechanical effect per round, one incident per event; no persistent creatures, objects, loot, exits, extra turns, or retroactive invalidation of preparation. See encounters/lucky-larry-reaction-tables.md; DL-02 revised accordingly. Ordinary physical hazards and peaceful routes remain independent.
+
+EX-56 (ENC-09–11): dispatch correction/manual release, actual sorting screens, finite ooze food and handling boards, actual chamber occupancy, fire drill rehearsal, heat beacons, finite splash buckets and vessel occupancy. See paired conventional encounter records. Explicit local homebrew only; no roster, XP, divine energy, clue access or mandatory combat change. Suppression removes field-granted temporary HP immediately; no instant refill on reentry.
