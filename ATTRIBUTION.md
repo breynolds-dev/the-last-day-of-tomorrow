@@ -302,3 +302,5 @@ Phase 8C.4D.4E: original Executioner procedural dialogue, method review, shelter
 Phase 8C.4D.4F: original Archivist and Clerk 47 dialogue, acoustic screens, learned recitation, preservation undertaking and catalog exercise; existing audited SRD Sphinx of Valor reference retained. Added effects explicitly homebrew.
 
 Phase 8C.4D.4G: original Malachar dialogue, learned warning, ceremonial cover and coordinated interventions; original homebrew deity and Phase6 energy rules retained.
+
+Phase 8C.4D.4H: original Larry causal adjudication, festival interactions and dialogue; existing Commoner inspiration and DL-02 retained.

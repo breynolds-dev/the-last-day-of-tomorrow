@@ -4,7 +4,7 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-07: Lottery ledger
 Location LOC-MK-06; 08:10–18:00; 10 min.
 
-Larry's signatures, blessing anniversary and real collateral accidents. The signed lottery notice identifies Fortuna as grantor, records a failed attempt becoming fortunate through an existing collateral cause, and lists the outcome-altering ring as a separate prize candidate.
+Larry's signatures, blessing anniversary and real collateral accidents. The signed lottery notice identifies Fortuna as grantor, records a failed attempt becoming fortunate through an existing collateral cause, and lists the outcome-altering ring as a separate prize candidate. Public safety notice describes actual pavilion hazard inventory and steward-authorized assignments; no automatic luck counters or new causes.
 
 Reveals K03, K04, O23. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-26. Actors: NPC-bookmaker.
 
@@ -32,7 +32,7 @@ Reveals K08, K21. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-36: Contest rules
 Location LOC-MK-02; 06:00–18:00; 10 min.
 
-Winner receives prize; steward may reassign Larry; blessing is personal.
+Winner receives prize; steward may reassign Larry; blessing is personal. Steward notice describes actual prize custody during safety inspection, lawful deputy handoff and optional practice relay; rehearsal is not a prize contest.
 
 Reveals K18. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
 
