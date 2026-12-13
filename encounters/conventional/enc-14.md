@@ -13,7 +13,7 @@ The actual parcel ruptures during diplomatic attack. Separate from Pell's attack
 | standard | 3 × Vrock (srd:2024:monsters:vrock) | 6900 | low or below |
 | heavy | 4 × Vrock (srd:2024:monsters:vrock); 1 × Invisible Stalker (srd:2024:monsters:invisible-stalker) | 11500 | moderate |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Vrocks are demons, not deities or Executioner reinforcements. Vrock restoration destination is Abyss, not embassy; do not respawn locally. See bounded restoration adjudication in audit. Invisible Stalker has innate Invisible condition and its Vortex can prevent verbal spellcasting; do not assume concentration spell or automatic detection.
+Use official 2024 stat blocks, not legacy stat blocks or unlisted extra abilities; explicit local homebrew below is the only exception. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Vrocks are demons, not deities or Executioner reinforcements. Vrock restoration destination is Abyss, not embassy; do not respawn locally. See bounded restoration adjudication in audit. Invisible Stalker has innate Invisible condition and its Vortex can prevent verbal spellcasting; do not assume concentration spell or automatic detection.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 80×50 ft embassy forecourt; south street, north reception, east alley; parcel (40,30); creatures adjacent; Pell near north doorway only if present; pillars (20,20),(60,20).
@@ -44,3 +44,22 @@ Candidate portfolios: Transit and inspection cutoff plus ranged damage/control; 
 
 ## Peaceful resolution and tone
 Clerk wants accurate delivery records and a safe reception. Visitors are not automatically friendly: before rupture, safe interception is reliable if intact seal and timing hold; afterward offer voluntary passage to the holding annex if they prefer release from the chaotic delivery, negotiate actual consent, or evacuate. No arbitrary persuasion success and no requirement to harm creatures. Clerk: “The parcel is marked 'personal delivery.' I had assumed the sender meant the recipient.” Pell's survival remains independent.
+
+## Phase 8C.4D.4I.2 — additional preparation (provisional)
+- L14-P6 — Receiving manifest reconciliation: clerk compares actual parcel serial and routing notice (5 min, actual access). If genuine mismatch established, offer a voluntary return or safe delivery refusal; no automatic binding order over demons or Stalker, no new portal.
+- L14-P7 — Reception screens: two actual folding 10-ft stone-faced screens at pillars (20,20),(60,20), AC17 HP30 threshold5 immune Poison/Psychic; two Utilize actions or2 min each to deploy on vacant lines. Ordinary cover and sight obstruction; no protection against effects that can legally reach around them.
+- L14-P8 — Separate evacuation and witness team: clerk may approve actual safe escort plan (5 min) for reception visitors and Pell if present and willing. Assign real operators to parcel and route; actual movement and communication. No free rescue, attack prevention or witness survival.
+
+### Physical limits and peaceful adjudication
+Return annex remains 30×30 ft, one 10-ft aperture, same clock under TL-05. Track occupied spaces and actual creature sizes; do not stack or assume all fit. Close dial with one Utilize action adjacent after actual entry; clerk remains available for voluntary release. If full or unsafe, use ordinary retreat or actual legal containment. No teleportation out of loop. Suppression, cutoff or departure immediately removes remaining seal-granted temporary HP; no free refill. Pell and public dossier remain independent.
+
+### Reactive dialogue
+- Asks about parcel — Clerk: 'It was marked fragile. Not hostile.'
+- Requests appointment — 'The visitors have arrived rather ahead of their paperwork.'
+- Checks manifest — 'Wrong destination, correct postage. A regrettable combination.'
+- Sees Vrock — 'I shall need a considerably larger visitor badge.'
+- Uses return dial — 'Return to sender. A surprisingly useful phrase today.'
+- Asks about invisible visitor — 'Please confirm the number of persons present.'
+- Closes annex — 'Delivery refused, pending clarification.'
+- Protects Pell — 'Thank you. We can reconcile the manifest later.'
+Use one brief response; no mechanical effect. Actual safety takes priority.
