@@ -168,3 +168,6 @@ Added five preparation categories each to ENC-15–18, covering security mainten
 
 ## Phase 8C.4D.1 — defensive screening
 Executed pure JS conventional defensive workload screening against pinned repository records: 5760 rows, 8640 monotonic comparisons. Added repeatable Node regression (not executed here). Not combat simulation, no certified difficulty; major bosses and offensive/route validation remain pending. Actions inactive.
+
+## Phase 8C.4D.2 — offensive screening
+Executed 5760 attack-output rows and 2880 monotonic comparisons using fetched canonical rosters. Added Node regression (not executed here). No actual combat or win probabilities, major bosses pending. Actions inactive.
