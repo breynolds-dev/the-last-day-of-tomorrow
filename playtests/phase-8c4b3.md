@@ -3,7 +3,7 @@
 | Case | Expected |
 |---|---|
 | Mortimer leaves office | Local benefits cease; no remote refill |
-| Disconnect capacitor | Remaining fixture temporary HP removed |
+| Disconnect or suppress capacitor | Remaining fixture temporary HP removed, no instant refill on exit |
 | Disconnect rack | Base Arcane Burst dice restored |
 | Spend fixture Shield then die | No refill after restoration |
 | Disable one unspent contingency | No return via that device; remaining network unchanged |
