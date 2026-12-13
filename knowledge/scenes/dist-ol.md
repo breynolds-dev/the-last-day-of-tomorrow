@@ -18,7 +18,7 @@ Reveals K01, K27, O55. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-05: Della's service notes
 Location LOC-OL-02; 06:00–18:00; 10 min.
 
-Retired guard roster pinned behind bar recounts enforced orders and maps postern.
+Retired guard roster pinned behind bar recounts oath-bound orders, maps postern and independently describes gauntlet functions, stance openings and courtyard foundation markers.
 
 Reveals K02, O03. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-gerald.
 
