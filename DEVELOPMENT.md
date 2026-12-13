@@ -204,3 +204,6 @@ Six d20 tables (120 entries), spontaneous transient luck constructs, shared six-
 
 ## Phase 8C.4D.4I.1 — Laundry, cheese and fire drill
 Added three preparation levers and eight reactive lines each, actual capacity/custody and suppression clarifications; paired JSON/MD and clue mirrors updated. Candidate routes remain untested. Next ENC-12–14. Actions inactive; Node aggregate pending.
+
+## Phase 8C.4D.4I.2 — remaining conventional encounters
+Completed ENC-12–18 preparation and character expansion in one batch: three additional levers and eight reactive lines each, physical limits and peaceful adjudication, paired JSON/MD and clue mirrors. All 18 encounter revisions implemented; actual combat balance and timed peaceful paths remain unvalidated. Next preparation portfolio and full-loop validation. Actions inactive; Node aggregate pending.
