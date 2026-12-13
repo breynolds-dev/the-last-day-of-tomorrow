@@ -296,3 +296,5 @@ Phase 8C.4D.4B: original Kevin rescue fittings, training mats, handling protocol
 Phase 8C.4D.4C: original Aurelius custodial reserve, shutters, learned warning, dispute procedure and dialogue; existing audited SRD Ancient Gold Dragon baseline unchanged; explicit campaign homebrew.
 
 Phase 8C.4D.4D: original Mortimer dialogue, composed three-piece chess position, predictive defense and diagnostic challenge; existing audited SRD Archmage reference unchanged. All added combat effects explicit homebrew.
+
+Phase 8C.4D.4E: original Executioner procedural dialogue, method review, shelter and learned defense; audited SRD Solar baseline retained. Added effects explicitly campaign homebrew.

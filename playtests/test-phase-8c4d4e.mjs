@@ -1,0 +1,5 @@
+import assert from 'node:assert/strict';
+import {profile,state} from './executioner-preparation-screen.mjs';
+let rows=0,checks=0;
+for(const hp of [1,100,101,160])for(const temp of [0,40])for(const dex of [3,5,8,11])for(let m=0;m<256;m++){const a=profile({...state(m),hp,temp,dex});rows++;assert.equal(a.instantDeath,profile({...state(m),hp,temp:temp+100,dex}).instantDeath);for(let bit=1;bit<=128;bit*=2)if(!(m&bit)){const z=profile({...state(m|bit),hp,temp,dex});assert.ok(z.instantDeath<=a.instantDeath+1e-9&&z.meanBowDamage<=a.meanBowDamage+1e-9&&z.pool<=a.pool&&z.range<=a.range);checks++;}}
+assert.equal(rows,8192);assert.equal(checks,32768);assert.equal(profile().instantDeath,.75);assert.equal(profile({calibrator:false}).instantDeath,.6);assert.equal(profile({calibrator:false,warning:true}).instantDeath,.36);assert.equal(profile({hp:101}).instantDeath,0);assert.equal(profile({ward:true}).instantDeath,0);assert.equal(profile({restricted:true}).available,false);console.log('8192 Executioner profiles; 32768 comparisons');

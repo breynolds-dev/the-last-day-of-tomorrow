@@ -186,3 +186,6 @@ Added finite collateral reserve and independent legal/physical cutoff, actual fi
 
 ## Phase 8C.4D.4D — Mortimer remediation
 Expanded academic personality with 30 reactive lines, optional composed chess puzzle, published attack counterexample, voluntary calibration and research pause, three-device diagnostic challenge and optional finale research cooperation. Six restoration contingencies and actual travel retained. Clarified capacitor suppression. Mathematical checks and manual cases in phase-8c4d4d.md; Node aggregate and actual routes pending. Actions inactive. Next Executioner.
+
+## Phase 8C.4D.4E — Executioner remediation
+Added scoped method review, actual shelter screens, learned warning, triage coordination, verified identity appeal, optional lawful guardian assignment and 32 reactive dialogue entries. Preserved named title/immunity, separate gear and restoration, no new divine authority. Mathematical screen and manual cases in phase-8c4d4e.md; actual combat/route and Node aggregate pending. Actions inactive. Next Archivist.
