@@ -177,3 +177,6 @@ Executed 1344 pure JS rows and 672 paired comparisons across seven numeric bosse
 
 ## Phase 8C.4D.4A — Reginald rewrite
 Replaced armor/greatsword/relays with layered unarmored defense, two independent gauntlets, seven hereditary forms, finite stone, separate oath, ceremonial scored contest and optional emergency recruitment. Added NPC roleplay library with 51 reactive one-liners and pose guidance. Synchronized affected clues, artifact records, handouts, rules and historical test expectations. Original IDs and schedule retained. New manual cases unexecuted; mathematical layer checks executed in development JS, Node aggregate not run; Actions inactive. Next Kevin and other balance remediation.
+
+## Phase 8C.4D.4B — Kevin remediation
+Expanded independent rescue halter, boot pairs, grounding mats, trained retreat and actual staff teams. Preserved peaceful toy/cancellation/recruitment, standard baseline and 1400 DEU/50 per minute outlet. Added 13 character reactions and explicit hostile containment objective distinct from killing. Updated clue mirrors, exception registry and historical test expectations; numerical screening and manual cases in phase-8c4d4b.md. No actual combat or route certification, Node aggregate pending. Actions inactive. Next Aurelius and remaining major-boss adjustments.
