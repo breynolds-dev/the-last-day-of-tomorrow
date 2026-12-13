@@ -17,7 +17,7 @@ Normative design decisions; not playtested. All standard rules not listed remain
 No legacy rules fallback. New exception requires ID, triggering rule, effect, scope, known counters, discovery/telegraph, reset behavior, tests and cross-references. Resolve conflicting drafts in favor of these normative Phase 1 rules; encounter-specific numbers remain provisional.
 
 ## Benchmark encounter clarifications
-EX-13 (ENC-01): custom armor AC30 and immunity to forced movement/Prone while active; ordinary antimagic suppresses enchanted traits, leaves physical plate AC18. Personal Magic Resistance/LR remain; voluntary separate duel is not a mid-fight HP reset. Discovery via K02 and direct inspection; reset restores morning harness. See R01–R08.
+EX-13 (ENC-01): layered unarmored AC16–30, two independent gauntlet bindings, separate oath clasp, Grounded Form conditional immunity and trained attacker stance counter. Ordinary antimagic suppresses magic but not stance or personal LR/MR. Three-touch spar changes no HP. See ENC-01 and Phase8C.4D.4A tests.
 EX-05 implementation (ENC-02): predeclared causal inventory and actual availability govern divine probability; once-per-turn Failing Upward, no double incident, no damage without plausible cause. See L01–L15.
 
 
@@ -48,7 +48,7 @@ EX-31 (ART-02/04/06/07/08/10/11): combined artifact precedence as specified in a
 
 EX-32 (ART-24): suppression temporarily removes affected copies from participation and physical occupancy; drop actual carried objects, preserve remaining timer and HP, return only surviving copies to legal spaces as specified in artifact-interactions.md. Original death or expiry ends copies permanently this loop. Telegraph before activation; TL-01 restores morning baseline. This is not a standard summon rule.
 
-EX-33 (ENC-01): three local harness relays grant temporary HP, additional legendary attack capacity, and automatic Eviction recharge while connected and harness active in courtyard; specific cutoff, suppression and reset rules in encounters/sir-reginald.md. No finale energy changes. ENC-02 preparation uses actual existing hazards under DL-02; no new luck immunity.
+EX-33 (ENC-01): superseded former relay design; actual courtyard joints, finite stone material, independent gauntlets, telegraphed Final Form and bounded uses under ENC-01. No finale energy change. ENC-02 uses actual existing hazards under DL-02; no new luck immunity.
 
 EX-34 (ENC-03): local one-dose appetite ration, voluntary training halter and acoustic baffles; exact effects, costs, counters and reset in encounters/kevin.md. No change to divine energy capacity. EX-35 (ENC-04): four physical audit conduit cutoffs and independent lair seal control; track actual expended uses, no refill; see encounters/aurelius.md. No legal authorization or debt change from sabotage.
 
