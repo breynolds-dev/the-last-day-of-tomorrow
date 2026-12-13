@@ -4,7 +4,7 @@ Core facts automatic upon meaningful interaction; travel separate. Optional rele
 ## CL-09: Fortuna docket
 Location LOC-TE-02; 06:00–18:00; 15 min.
 
-Public blessing docket names Larry, finite causal outcomes, immediate intent, suppression and revocation.
+Public blessing docket names Larry, finite causal outcomes, immediate intent, suppression and revocation. Fortuna's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.
 
 Reveals K03, K04, K07, K18. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-priest.
 
