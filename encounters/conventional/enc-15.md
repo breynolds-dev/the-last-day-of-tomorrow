@@ -13,7 +13,7 @@ Probability test sends a false intrusion signal to basement constructs if actual
 | standard | 2 × Shield Guardian (srd:2024:monsters:shield-guardian); 2 × Flesh Golem (srd:2024:monsters:flesh-golem) | 9400 | moderate |
 | heavy | 3 × Shield Guardian (srd:2024:monsters:shield-guardian); 2 × Flesh Golem (srd:2024:monsters:flesh-golem) | 12300 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. No extra standard guardian stored spell unless DM records exact spell and counts difficulty caveat before loop. Record separate actual amulet identity, wearer and position per guardian; no shared free control, no preloaded spell unless declared at dawn. Maintenance switch ends false alarm, not independent Flesh Golem Berserk or other legitimate aggression; use actual creator calming rules.
+Use official 2024 stat blocks, not legacy stat blocks or unlisted extra abilities; explicit local homebrew below is the only exception. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. No extra standard guardian stored spell unless DM records exact spell and counts difficulty caveat before loop. Record separate actual amulet identity, wearer and position per guardian; no shared free control, no preloaded spell unless declared at dawn. Maintenance switch ends false alarm, not independent Flesh Golem Berserk or other legitimate aggression; use actual creator calming rules.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×50 ft basement; stairs south, laundry route west, device M1 north; control panel (45,25), constructs at (25,30),(35,30); additional variants at north door; machinery gives cover.
@@ -44,3 +44,22 @@ Candidate portfolios: Reserve and interlock cutoffs plus ordinary attacks; targe
 
 ## Peaceful resolution and tone
 Staff want safe research and no unauthorized entry. Obtain maintenance escort, prevent false signal or reset panel, and allow actual creator/supervisor to handle independent aggression. No required attack or destruction. Security supervisor: “It has correctly identified an unauthorized laboratory. Unfortunately, the laboratory in question is ours.” M1 and research access remain separate.
+
+## Phase 8C.4D.4I.2 — additional preparation (provisional)
+- L15-P6 — Authorized diagnostic demonstration: supervisor explains false-alarm indicator and maintenance reset (5 min); with consent and access operate existing panel before13:30 to inhibit false signal until deliberately restored, two Utilize actions. No effect on independent Berserk or ordinary security.
+- L15-P7 — Individual guardian handoff: supervisor identifies actual amulets and wearers (5 min); voluntarily direct each guardian under standard rules, actual custody and command scope. No common master key or control of Flesh Golems.
+- L15-P8 — Maintenance separation: two movable 10-ft work screens at (15,25),(45,15), AC15 HP25 immune Poison/Psychic; two Utilize actions or2 min each to position on vacant lines. Ordinary cover only; staff guide authorized guardians using actual movement.
+
+### Physical limits and peaceful adjudication
+Declare distinct legal construct spaces and amulet identities before entry. Maintenance reset clears false-alarm field only, not Berserk, regeneration or M1. Suppression/exit removes granted temporary HP only. No automatic research access.
+
+### Reactive dialogue
+- Asks about alarm — The laboratory has failed to recognize itself.
+- Shows permit — Excellent. A person who is authorized to be authorized.
+- Requests amulet — Which guardian? They are not a matching set.
+- Resets panel — The laboratory has now accepted that it is a laboratory.
+- Finds error — I shall classify that as a successful diagnostic.
+- Moves screen — A sensible partition between research and consequences.
+- Asks about Mortimer — His backups are a separate administrative problem.
+- Rescues staff — Leave the equipment. Get everyone upstairs.
+Use one brief response; no mechanical effect. For ENC-18 these are existing labels or gauge readouts, not a new speaking entity. Actual safety takes priority.

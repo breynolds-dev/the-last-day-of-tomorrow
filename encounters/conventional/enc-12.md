@@ -13,7 +13,7 @@ A troupe's imported mimic props are present from opening; attacks begin only if 
 | standard | 8 × Mimic (srd:2024:monsters:mimic) | 3600 | low or below |
 | heavy | 12 × Mimic (srd:2024:monsters:mimic) | 5400 | low or below |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Mimic adhesive and detection follow official block; no forced surprise. Object-form contact and Pseudopod have distinct grapple size limits; escape checks have disadvantage. No legacy False Appearance or automatic surprise; use actual detection and initiative.
+Use official 2024 stat blocks, not legacy stat blocks or unlisted extra abilities; explicit local homebrew below is the only exception. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Mimic adhesive and detection follow official block; no forced surprise. Object-form contact and Pseudopod have distinct grapple size limits; escape checks have disadvantage. No legacy False Appearance or automatic surprise; use actual detection and initiative.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×50 ft midway; public exits south and east; props at x15/30/45 y20/35; visible vendor counter north. Baseline four mimics occupy four specified props: benches (15,20),(45,20), chest (30,35), stool (15,35). Extra variants add declared props before entry.
@@ -44,3 +44,22 @@ Candidate portfolios: Lantern plus varnish cutoff and ordinary spell/martial att
 
 ## Peaceful resolution and tone
 Vendor wants safe performances and healthy animals. Offer feeding and a quiet lane away from visitors; if all willing mimics eat and remain out of public lane, carnival can continue without violence. Otherwise cordon and offer later feeding, not guaranteed domestication. No fight required to obtain Duck. Vendor: “They're excellent props. The difficulty is persuading them that the audience is not part of the catering.”
+
+## Phase 8C.4D.4I.2 — additional preparation (provisional)
+- L12-P6 — Prop inspection tags: vendor provides one mundane numbered tag per declared prop (2 min with inventory); mark actual verified props with one Utilize action each. Tags convey observed identity only, not magical detection; avoid unverified contact.
+- L12-P7 — Quiet feeding enclosure: two movable 10-ft canvas screens at vendor counter, AC12 HP10; two Utilize actions each to position on vacant lines. Screens provide ordinary visual obstruction, not restraint; leave public exits open. Willing mimics may approach actual food using normal movement.
+- L12-P8 — Feeding rota: request genuine vendor assistance (5 min); assign one named willing handler per group, use actual remaining portions and track each mimic's 30-minute fed timer. No additional portions from splitting, timer extension or fictitious handlers.
+
+### Physical limits and peaceful adjudication
+Declare all prop locations once before entry; the listed twelve locations are distinct. Place Medium mimics in separate legal spaces, and record actual object form and occupied space. A fed timer expires at its actual deadline; no instant attack or refresh upon expiration. Move visitors or close the actual attraction if portions run out; safe cordon is a valid temporary resolution, not permanent domestication.
+
+### Reactive dialogue
+- Asks whether bench is safe — Vendor: 'That depends on whether you have been introduced.'
+- Reads prop inventory — 'The stools are numbered. They were not particularly cooperative about it.'
+- Offers food — 'Please distinguish feeding the furniture from eating at the furniture.'
+- Tags a prop — 'Excellent. We can now identify which chair is offended.'
+- Avoids a mimic — 'A satisfied customer who hasn't been seated. Unusual.'
+- Gets stuck — 'Please don't pull. It interprets that as applause.'
+- Finishes feeding — 'The audience is now officially off the menu.'
+- Protects a visitor — 'Close the attraction. We'll refund the tickets.'
+Use one brief response; no mechanical effect. Actual safety takes priority.

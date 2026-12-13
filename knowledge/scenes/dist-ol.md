@@ -60,7 +60,7 @@ Reveals K28, O18. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-63: Wizard contract meeting
 Location LOC-OL-05; 10:30–18:00; 15 min.
 
-Ordinary invitation by congratulating chicken; passage, hat and appointment contract.
+Ordinary invitation by congratulating chicken; passage, hat and appointment contract. Performance program identifies actual performer roster, closing bell and audience evacuation screens.
 
 Reveals O10, O33, O56, K14. Ordinary invitation by congratulating chicken; no contest victory required. Special: invitation. Events: EVT-42. Actors: NPC-wizard.
 
@@ -88,7 +88,7 @@ Reveals K25. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-85: Priest appendix
 Location LOC-OL-07; 07:00–18:00; 10 min.
 
-Stop dangerous flow and safely discharge energy; capacity not assumed. The manuscript's shutdown note explicitly requires safeguard release only after the source is isolated and all stored energy safely resolved.
+Stop dangerous flow and safely discharge energy; capacity not assumed. The manuscript's shutdown note explicitly requires safeguard release only after the source is isolated and all stored energy safely resolved. Failsafe notes identify actual bay occupancy, operator coordination and auxiliary cover, distinct from ledger controls.
 
 Reveals K26, K13. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-bernard.
 

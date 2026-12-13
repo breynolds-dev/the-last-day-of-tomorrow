@@ -308,3 +308,5 @@ Phase 8C.4D.4H: original Larry causal adjudication, festival interactions and di
 Owner revision: Larry quick-roll tables and transient fortune constructs are original campaign homebrew, inspired by owner-requested absurd coincidences; no imported text or creatures' stat blocks.
 
 Phase 8C.4D.4I.1: original local dispatch controls, handling tools, safety procedures and NPC dialogue; existing verified SRD references retained, added mechanics explicit homebrew.
+
+Phase 8C.4D.4I.2: original local safety procedures, props, dialogue, and preparation options for ENC-12–18; standard SRD references and fixed rosters retained. Explicit homebrew additions only.

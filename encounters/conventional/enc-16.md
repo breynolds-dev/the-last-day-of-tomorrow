@@ -13,7 +13,7 @@ Weakened gods manifest; independent deva escorts quarrel over evacuation authori
 | standard | 2 × Deva (srd:2024:monsters:deva) | 11800 | high |
 | heavy | 2 × Deva (srd:2024:monsters:deva); 2 × Air Elemental (srd:2024:monsters:air-elemental) | 15400 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Moderate/high variant intentionally uses strong individual creatures; retreat always available. Deva restoration destination is Mount Celestia, not temple; see bounded restoration adjudication in audit. Devas are Celestials, not designated deities. No automatic divine immunity or new reinforcements.
+Use official 2024 stat blocks, not legacy stat blocks or unlisted extra abilities; explicit local homebrew below is the only exception. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Moderate/high variant intentionally uses strong individual creatures; retreat always available. Deva restoration destination is Mount Celestia, not temple; see bounded restoration adjudication in audit. Devas are Celestials, not designated deities. No automatic divine immunity or new reinforcements.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 90×60 ft temple plaza; exits west/east/south; shrine stairs north; statues (20,30),(70,30); escorts at (45,35); crowd moves toward safe exits. Air elementals variant near east gate.
@@ -44,3 +44,22 @@ Candidate portfolios: Lamp and standard isolation plus ordinary combat; chime cu
 
 ## Peaceful resolution and tone
 The escorts genuinely disagree about responsibility for protecting people, not whether people deserve protection. A viable evacuation route and clear division of duties resolve the conflict without violence; additional escorts must actually agree or receive lawful instructions within scope. Delegate: “I have no objection to saving the city. I merely object to doing it under the wrong departmental heading.” No combat prerequisite for deity access.
+
+## Phase 8C.4D.4I.2 — additional preparation (provisional)
+- L16-P6 — Joint briefing: invite both actual delegates to review same evacuation map (5 min together, actual attendance); name responsibilities and overlaps. Each may assent independently; no automatic hierarchy or compulsory agreement.
+- L16-P7 — Procession lane markers: four mundane rope markers near statues, one Utilize action each to place on vacant ground; indicate safe routes, not barriers. Actual willing escorts and civilians move normally.
+- L16-P8 — Neutral safety station: identify actual clear refuge outside plaza (5 min verification plus travel). Agree voluntary pause and relocate; local wards cease on departure. No binding truce or forced removal.
+
+### Physical limits and peaceful adjudication
+Ward effects require actual hostility; remove remaining granted temporary HP when hostility ends, suppression occurs or recipient leaves plaza. No immediate refresh on reentry. Heavy air elementals require actual communication or safe separation. Deity access independent.
+
+### Reactive dialogue
+- Asks responsibility — We agree on the emergency. The heading remains disputed.
+- Shows map — A practical proposal. How refreshingly inconvenient for our argument.
+- Assigns west route — Westward responsibility accepted.
+- Requests signatures — At last, agreement in duplicate.
+- Marks lanes — A clear procession. We can both approve that.
+- Disables ward — Ceremonial reinforcement withdrawn. Please explain.
+- Shares credit — An unexpected but administratively viable arrangement.
+- Rescues civilian — Enough discussion. Assist them.
+Use one brief response; no mechanical effect. For ENC-18 these are existing labels or gauge readouts, not a new speaking entity. Actual safety takes priority.
