@@ -18,14 +18,14 @@ Reveals K02, O53. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-37: Reward contract
 Location LOC-CR-04; 08:40–18:00; 10 min.
 
-Public ledger shows wrong beneficiary and correction/exemption forms.
+Public ledger shows wrong beneficiary and correction/exemption forms. Public service diagram labels four audit conduits and independent lair grounding plate. Public custodial appendix identifies the three-token reserve chest and claimant reconciliation, movable fire shutters, and the specific Banish/Weakening Breath warning procedure.
 
 Reveals K19, O09, O34. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-31. Actors: NPC-clerk.
 
 ## CL-38: Audit notice
 Location LOC-CR-01; 09:20–18:00; 10 min.
 
-Posted amount conflicts with payment class; appeal route.
+Posted amount conflicts with payment class; appeal route. Audit notice identifies the same conduits and plate. Posted safety appendix independently identifies reserve latch, fire shutters and learned warning procedure; attendance is not maintenance permission.
 
 Reveals K19, O09. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-34. Actors: none.
 
