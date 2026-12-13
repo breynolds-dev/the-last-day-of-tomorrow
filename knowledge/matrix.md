@@ -3,7 +3,7 @@ Canonical [facts](facts.json), [scenes](scenes.json), [source index](source-inde
 | Fact | Statement | Scenes | Use |
 |---|---|---|---|
 | K01 | The bounded day resets at sunset if catastrophe is not prevented. | CL-01, CL-02, CL-03, CL-83 | Repeated runs |
-| K02 | Reginald's armor compels obedience to authenticated royal regulations, including inspection and lunch. | CL-04, CL-05, CL-06, CL-73 | Legal bypass |
+| K02 | Reginald's royal oath medallion compels obedience to authenticated royal regulations, including inspection and lunch. | CL-04, CL-05, CL-06, CL-73 | Legal bypass |
 | K03 | Fortuna granted Larry divine probability protection; failed rolls can have fortunate consequences. | CL-07, CL-08, CL-09, CL-91, CL-96 | Investigate luck |
 | K04 | Larry's luck requires existing causal possibilities; no available branch means ordinary resolution. | CL-07, CL-09, CL-10, CL-11, CL-66 | Perfect trap or win-win objective |
 | K05 | Kevin responds to Margaret's trained cue and missing squeaky toy. | CL-12, CL-13, CL-14, CL-31 | Calm Kevin |
