@@ -1,0 +1,3 @@
+export function profile({lair=true,shield=true,regulator=true,binding=true,screen=false,warning=false,save=5,ac=18,size=4}={}){const f=Math.max(0,Math.min(1,(20-save-1)/20)),roar12=screen||warning?f*f:f,roar3=warning?f*f:f,hit=Math.max(.05,Math.min(.95,(33-ac)/20));return {pool:lair&&shield?40:0,counterspellLevel:lair&&regulator?5:3,parchmentCost:lair&&binding?1:2,legendary:lair?4:3,roar12Failure:roar12,roar3Failure:roar3,roar3Damage:44*(.5+.5*roar3)*(screen?.5:1),clawSequence:(2+Math.min(size,lair?4:3))*(hit*20+.05*14)}}
+
+export function state(m){return {lair:!(m&1),shield:!(m&2),regulator:!(m&4),binding:!(m&8),screen:!!(m&16),warning:!!(m&32)}}
