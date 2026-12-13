@@ -51,3 +51,62 @@ Preparation levers using existing inventory:
 - L-P5 Move to inspected practice booth and close all real escape/intervention routes (L3). No automatic magical containment; open ceiling must be addressed if relevant.
 - L-P6 Coin suppression, valid contract revocation or calibrated booth (L1/L5/L6) independently suppress blessing for their defined scope. They overlap, never stack extra duration. L-P7 Align Larry's intent with objective via sandwich, sanctioned contest or reassignment (L2/L4); objective win, not combat damage.
 Telegraph through visible hazards, direct inventory, CL-07/09/11 and actual incident evidence. Steward permission does not authorize harm. All physical changes persist until actual reversal/reset; EVT-29/35 evaluate real sign/cup state and actor presence as already specified. No new timeline flags; use local DM-adjudicated state. No new incident damage or invented exits. If a plan removes every plausible protective branch, ordinary 9 HP Larry is intentionally trivial. Candidate portfolios: Coin + isolated lane; physical hazard cleanup + sealed booth (no unique artifact); contract revocation + lawful reassignment; intent alignment alone may win objective without combat. Distinguish a hostile defeat from legitimate voucher issuance. Test actual geometry and branch eligibility; no certified difficulty or victory probabilities yet.
+
+## Phase 8C.4D.4H — finite luck, character and adjudication
+Larry is a genuinely kind, rather unobservant festival employee who attributes his repeated survival to ordinary good fortune. He is not secretly a genius or a cosmic mastermind. His pride is being useful; his immediate ambitions are a respectable lunch, keeping his job and not inconveniencing anyone. He remembers no prior loops. His blessing does not protect his job, reputation, prize or companions by default. He can recognize an obviously dangerous situation, accept help, change his mind and cooperate. Do not make his innocence an excuse to torment him. His low ability scores do not require cruel portrayal.
+
+### Causal resolution procedure (DL-02, not a new power)
+1. Record the actual triggering event, original outcome, current intent, location, time, blessing state and whether Failing Upward has already triggered on this turn.
+2. For each candidate incident record its actual object/person, unspent or usable condition, reach/geometry, existing causal connection, plausible alternate outcome and any affected creatures. A nearby hazard alone is insufficient. A branch must actually avert or mitigate the threatened outcome to qualify for protection; an incident that merely hurts an attacker after Larry dies cannot save him.
+3. If suppressed/revoked, resolve normal outcome; if no eligible causal alternative, likewise. Otherwise choose a protective branch favoring survival and actual immediate intent. Among equally valid alternatives choose openly or use a single roll over eligible IDs. Never roll until a desired result appears.
+4. Apply the selected causal change and published secondary save/damage only to actual affected creatures. Mark actual object state and incident use. One incident per triggering event; if protection and failed-roll benefit both qualify on same event, resolve protection first, do not chain a second incident. No recursive triggering from the same secondary hazard. Failing Upward once per actual turn, not a renewable pool of defensive uses.
+5. Record final outcome, custody and actual objective state. If secondary consequences create a genuinely separate later event, evaluate updated world, not the previous inventory. No reversal of completed preparation or creation of a new cause. Actual ordinary cover and mundane avoidance remain even when blessing suppressed. An incident blocked by preparation can only become available again after an actual observed change that restores its prerequisites; not by resetting an arbitrary luck counter.
+
+### Additional preparation and peaceful play
+- L-P8 — safety survey and assignments: with steward consent spend5 min reviewing pavilion map and nominate actual willing operators for H1–H10 tasks. Each follows original action/time cost and access; no blanket hazard deletion, remote action or free NPC turns. Independent CL-07 and CL-36 notices describe the physical inventory and actual duty handoff; core clue availability unchanged. During initiative mark each object's state before resolving next attempted harm. If a task is interrupted, incomplete work does not count as secured unless actual state warrants.
+- L-P9 — protected prize custody: steward can consent to move the actual cup into the desk's ordinary custody during a genuine safety inspection (5 min including handoff; actual cup moved, record holder). No new magical safe or duplicate trophy. Larry can voluntarily guard the desk or accompany the inspection; his intent is recorded from actual conversation. This separates protecting Larry from protecting employer property. Voucher still requires actual legitimate winner or approved deputy; moving cup is not acquisition or authorization.
+- L-P10 — quiet appointment: arrange a genuine conversation with Larry in the practice booth under L3, without trapping or attacking him (5 min discussion plus actual travel). Offer a lawful duty replacement or relay nomination under existing L2/L4 times; discussion may count as the existing negotiation time if same task. Larry may voluntarily stay for safety, or leave through actual exits. No required containment spell or unique artifact. If the booth is used for hostile containment, inspect actual ceiling/door/participants and external causes, do not declare it sealed merely by name.
+- L-P11 — coordinated bystander safety: steward may request evacuation under L-P4, and willing PCs or actual recruited allies escort people through real exits with normal movement/actions. A bystander safely elsewhere is no longer H10 at the original spot. No forced casualty or automatic assistance from an absent NPC. A new person entering later is an actual state change, not a retroactive escape. Preventing Nils's actual attack is a legitimate protective intervention, not required to get prize. Actual event timing, attacker presence and poisoned cup state remain distinct.
+- L7 — optional festival friendship: after lawful handoff or genuine protective help, Larry may offer a brief conversation, thanks or ordinary festival advice (5 min if a separate scene). He can help carry mundane supplies or guide visitors along actual public routes with consent and travel; no combat recruitment, luck transfer, automatic safe passage or energy capacity. If asked to help finale, he may volunteer for civilian evacuation only if actual safe assignment and access; no mandatory role. He is not a disposable shield.
+- L8 — practice relay: with steward permission, use empty practice cup and ordinary 30-ft lane (5 min setup, 5 min rehearsal; no actual prize/contest reward). Invite Larry to demonstrate, or let characters attempt agreed mundane challenge. Resolve genuine checks only if uncertain; actual blessing may choose already established causes, not guarantee victory. A rehearsal cannot substitute for actual L2 contest or lawful L4 handoff. On loss or failure he sincerely congratulates the other participant. No automatic mastery farming.
+
+### Candidate resolution portfolios
+A: stabilize sign/chandelier + isolate collision hazards + actual quiet booth with all relevant escape/intervention routes closed; ordinary combat or containment only if actually necessary. B: valid contract revocation + actual protective supervision + voluntary reassignment; no unique artifact. C: actual cup custody + genuine sandwich/relay nomination or reassignment; all causal outcomes may leave objective accessible, no harm required. D: coin suppression + actual isolated lane + ordinary action; charge and range remain. E: actual safety survey + bystander evacuation + independent prevention of Nils's attacks; safety objective distinct from voucher. No mandatory artifact, no guaranteed contest win, no forced fight. Hostile baseline depends on real geometry and available alternatives, not numeric AC/HP. Once all actual protective branches excluded, ordinary 9 HP Larry intentionally trivial.
+
+### Reactive dialogue and performance
+Larry speaks warmly, a little uncertainly, with an earnest smile. His helmet is backwards; he occasionally checks the wrong pocket, congratulates other people on his own good luck or thanks a mundane object for being helpful. Only resolve an actual incident when its cause and trigger exist; flavor never creates a free coin, automatic attack failure or new hazard. Use a brief reaction, then let players act.
+| Player action | Larry response |
+|---|---|
+| Introduces heroes | "Oh! I'm Larry. I was told to expect somebody important. Is that you?" |
+| Offers handshake | "Lovely to meet you! I think I've got the right hand this time." |
+| Points out backwards helmet | "That explains why the little window wasn't working." |
+| Asks about his job | "Guard the cup. Don't eat the prize sandwich until after. I've written it down." |
+| Asks whether he's lucky | "About average, I think. Why?" |
+| Asks about Fortuna | "Very nice lady. Terrible place to leave a ladder, though." |
+| Compliments his guarding | "Really? Would you mind telling the steward that?" |
+| Asks for cup | "I'd love to help. There's a person with a clipboard who decides that." |
+| Offers sandwich | "Is that for me? Or is this one of those sandwiches with paperwork?" |
+| Offers better sandwich | "I don't want to be difficult, but is there mustard?" |
+| Proposes relay | "I carry the empty cup, then I get lunch? That's an excellent sport." |
+| Wins a contest | "Oh! Was that the finish line? Well done, everyone!" |
+| Loses a contest | "Congratulations! Does second place get a smaller sandwich?" |
+| Volunteers to replace him | "You'd do that? That's the nicest thing anyone's done for my lunch." |
+| Requests safety survey | "Good idea. I've been meaning to ask about that chandelier." |
+| Secures sign | "Much better. It kept trying to introduce itself." |
+| Brakes cart | "That's what that little lever does!" |
+| Extinguishes brazier | "Thank you. I was getting rather warm on one side." |
+| Clears crowd | "Oh dear. Have I been standing in the way?" |
+| Opens practice booth | "A room with nothing to knock over. I shall do my best." |
+| Explains causal luck | "So it isn't normal for that to happen? How inconvenient." |
+| Uses suppression coin | "I suddenly feel exactly as competent as I look." |
+| Validly revokes blessing | "Does this mean I'll have to practice? Fair enough." |
+| Misses him after actual branch | "Sorry! I didn't mean to be standing over there." |
+| Hits him normally | "Ow. Right. Perhaps we should stop doing that." |
+| Protects him from attack | "Thank you! I didn't even see that coming. Obviously." |
+| Reveals poisoned cup | "Oh. I was saving that one for later." |
+| Offers ceasefire | "Yes, please. I'm much better at talking than swords." |
+| Asks him to help evacuation | "I can point people toward the exit. I know where that is. Mostly." |
+| Saves city | "We get tomorrow? Wonderful. I haven't finished today's sandwich." |
+| Finishes his introduction from prior loop | "Have we met? I do have one of those faces. It's usually mine." |
+| Asks for apology after accident | "I'm very sorry. Is everyone all right? Can I help put it back?" |
+Recurring gags: he earnestly treats an extraordinary observed escape as ordinary coincidence, worries more about genuine sandwich arrangements than trophy ownership, and thanks the party for explaining obvious practical matters. Do not narrate miraculous escape without valid cause or invent collateral injury for a punchline. If someone is actually hurt he is concerned and offers ordinary help. He is a person, not a luck exploit.
