@@ -375,7 +375,7 @@
     },
     "minutes": 10,
     "sourceKey": "Care notice",
-    "evidence": "Public board gives toy, trained cue and fireworks warning. Care notice also identifies the padded halter and acoustic baffle positions. Rescue diagram identifies padded fore/hind boots, two grounding mats and calm retreat cue; actual staff access and cooperation required.",
+    "evidence": "Public board gives toy, trained cue and fireworks warning. Care notice also identifies the padded halter and acoustic baffle positions. Rescue diagram identifies padded fore/hind boots, two grounding mats and calm retreat cue; actual staff access and cooperation required. Emergency care diagram identifies the grounding grooming harness, rescue beacons and finite protection seals; actual consent, range and charges matter.",
     "reveals": [
       "K05",
       "K23"
@@ -440,7 +440,7 @@
     },
     "minutes": 10,
     "sourceKey": "Margaret demonstration",
-    "evidence": "From viewing rail watch cue and hear energy-eating and noise fear account. Margaret demonstrates the voluntary halter fitting and points out the folded acoustic baffles and ration label. Margaret demonstrates quick-release halter, separately fitted boot pairs and the calm retreat cue; no forced handling.",
+    "evidence": "From viewing rail watch cue and hear energy-eating and noise fear account. Margaret demonstrates the voluntary halter fitting and points out the folded acoustic baffles and ration label. Margaret demonstrates quick-release halter, separately fitted boot pairs and the calm retreat cue; no forced handling. Margaret explains the one-minute treatment harness, beacon controls and rescue cabinet seals, all optional for peaceful rescue.",
     "reveals": [
       "K05",
       "K16",
@@ -1018,7 +1018,7 @@
     },
     "minutes": 15,
     "sourceKey": "Feed history copy",
-    "evidence": "Independent feeding history records divine residue consumption and toy cue; no capacity promise. The feed-history copy includes the existing workshop-to-feed-store service-gate notation; the notation grants route knowledge, not feed-store permission. Feeding history records one appetite-calibration ration and its ten-minute effect on ranged spell absorption; no change to divine residue capacity. Feed history appendix independently identifies boot storage, mat winches and halter limits; all handling gear is separate from regulated divine feeding.",
+    "evidence": "Independent feeding history records divine residue consumption and toy cue; no capacity promise. The feed-history copy includes the existing workshop-to-feed-store service-gate notation; the notation grants route knowledge, not feed-store permission. Feeding history records one appetite-calibration ration and its ten-minute effect on ranged spell absorption; no change to divine residue capacity. Feed history appendix independently identifies boot storage, mat winches and halter limits; all handling gear is separate from regulated divine feeding. Independent equipment appendix describes harness, beacon and cabinet limits; no change to divine feeding.",
     "reveals": [
       "K16",
       "K05",
@@ -1200,7 +1200,7 @@
     },
     "minutes": 10,
     "sourceKey": "Reward contract",
-    "evidence": "Public ledger shows wrong beneficiary and correction/exemption forms. Public service diagram labels four treasury audit conduits and the independent lair grounding plate. Public custodial appendix identifies the three-token reserve chest and claimant reconciliation, movable fire shutters, and the specific Banish/Weakening Breath warning procedure.",
+    "evidence": "Public ledger shows wrong beneficiary and correction/exemption forms. Public service diagram labels four treasury audit conduits and the independent lair grounding plate. Public custodial appendix identifies the three-token reserve chest and claimant reconciliation, movable fire shutters, and the specific Banish/Weakening Breath warning procedure. Emergency custodial diagram identifies scale inspection prism, priority interlock and finite shelter seals.",
     "reveals": [
       "K19",
       "O09",
@@ -1234,7 +1234,7 @@
     },
     "minutes": 10,
     "sourceKey": "Audit notice",
-    "evidence": "Posted amount conflicts with payment class; appeal route. Audit notice includes the same service diagram and identifies the physical cutoff locations. Posted safety appendix independently identifies reserve latch, fire shutters and learned warning procedure; attendance is not maintenance permission.",
+    "evidence": "Posted amount conflicts with payment class; appeal route. Audit notice includes the same service diagram and identifies the physical cutoff locations. Posted safety appendix independently identifies reserve latch, fire shutters and learned warning procedure; attendance is not maintenance permission. Posted safety notice independently identifies prism alignment, interlock and shelter dispenser limits.",
     "reveals": [
       "K19",
       "O09"
