@@ -195,3 +195,6 @@ Added acoustic screens, learned Roar warning, physical aisle routing, voluntary 
 
 ## Phase 8C.4D.4G — Malachar remediation
 Expanded theatrical ambition and 36 reactive lines, learned warning, actual ceremonial cover, explicit optional scepter surrender and operator/ally coordination. Peaceful F4/F5, four anchors and three finale objectives unchanged. Mathematical and manual cases in phase-8c4d4g.md; no combat or route certification, Node aggregate pending. Actions inactive. Next Lucky Larry causal validation and conventional remediation.
+
+## Phase 8C.4D.4H — Lucky Larry causal validation
+Expanded explicit finite causal selection procedure, actual hazard and custody preparation, optional rehearsal/friendship and 32 reactive lines. Added causal-state model and directed scenarios in phase-8c4d4h.md; mathematical/state checks are not geometry or actual route tests. Node aggregate pending. Actions inactive. Next conventional remediation and full-loop validation.
