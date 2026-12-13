@@ -216,3 +216,6 @@ Owner confirmed 24/24 aggregate suites passed after PR63; exact tested SHA not i
 
 ## Phase 8C.4D.5 — ooze/fire trait sensitivity
 Verified selected attack tuples and relevant traits for Black Pudding, Ochre Jelly and Fire Elemental against official 2024 Basic Rules creature entries; 4,608 profiles and 92,160 seeded sensitivity trials executed. ENC-10 remains too easy in selected force/bludgeoning profiles; ENC-11 pressure materially increases with fire exposure. No canon balance change yet. Geometry, gear corrosion, actual spell resources, finite water use and character-specific scenarios remain pending. New Node suite not executed; Actions inactive. Next major boss verification and prepared portfolio tests.
+
+## Phase 8C.4D.5 — Kevin and Aurelius attrition sensitivity
+Executed 1,152 abstract profiles, 23,040 seeded trials and 360 hypothetical defense sensitivity trials. In selected four fresh level11 mixed-party boss-first cases, existing preparations improve damage dealt but neither boss defeated in 20 trials. Even hypothetical AC/HP reductions alone did not yield wins in this conservative proxy. Prioritize action-economy and actual character-resource validation before canon adjustments. No canon changes; Node new suite pending, Actions inactive.
