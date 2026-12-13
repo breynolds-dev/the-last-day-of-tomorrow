@@ -18,7 +18,7 @@ Reveals K04, K18, O44. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-18: Chicken certificate
 Location LOC-MK-04; 07:45–18:00; 10 min.
 
-Exhibition certificate proves chicken won duel and legal appointment confers authority. The accompanying appointment-law annotation explains designated artifact suppression, valid contract revocation, and why ordinary dispelling is insufficient; it distinguishes divine status from Celestial type. The exhibition account identifies the cult rumor as a social dispute, not evidence of a real conspiracy.
+Exhibition certificate proves chicken won duel and legal appointment confers authority. The accompanying appointment-law annotation explains designated artifact suppression, valid contract revocation, and why ordinary dispelling is insufficient; it distinguishes divine status from Celestial type. The exhibition account identifies the cult rumor as a social dispute, not evidence of a real conspiracy. The exhibition program independently describes the closing cue and return of individual badges.
 
 Reveals K07, K14, O56. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-25. Actors: NPC-archer.
 
@@ -53,7 +53,7 @@ Reveals K24, O25, O38. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-57: Duck prize board
 Location LOC-MK-03; 07:00–18:00; 5 min.
 
-Prize, buy and trade options posted.
+Prize, buy and trade options posted. Vendor safety notice identifies numbered prop tags, quiet feeding screens and finite feeding rota.
 
 Reveals O14. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-21. Actors: NPC-carnival.
 
