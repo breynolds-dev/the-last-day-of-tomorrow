@@ -26,3 +26,5 @@ Four fresh level11 PCs, AC18:
 Next 8C.4D.4: targeted remediation, prioritize Kevin, Reginald and weaker conventional encounters; retain fixed world state and peaceful solutions. Then test actual preparation combinations, timing, and regression. No certified Above High/Impossible classification or full-loop victory.
 
 Historical snapshot: ENC-01 values and armor remediation advice above are superseded by Phase8C.4D.4A, see phase-8c4d4a.md. Other boss findings remain provisional.
+
+Historical Kevin baseline and preparation endpoint above are superseded by the expanded containment portfolio in phase-8c4d4b.md; selected attack output with foreboots can now differ, but legal Tail alternatives and actual removal remain. No lethal-win certification.
