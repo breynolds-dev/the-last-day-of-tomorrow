@@ -1,0 +1,3 @@
+export function profile({reserve=true,lair=true,shutter=false,warning=false,exemption=false,spent=0}={}){return {pool:reserve&&lair&&!exemption&&spent<3?45:0,remaining:reserve&&lair&&!exemption?45*Math.max(0,3-spent):0,legendary:lair?4:3,fireMultiplier:shutter?.5:1,warning,ac:22,hp:546}}
+
+export function screen(){const out=[];for(const ac of [16,18,20,22])for(const size of [3,4,5,6])for(let mask=0;mask<32;mask++)for(let spent=0;spent<=3;spent++){const p=profile({reserve:!(mask&1),lair:!(mask&2),shutter:!!(mask&4),warning:!!(mask&8),exemption:!!(mask&16),spent});const hit=Math.max(.05,Math.min(.95,(21+17-ac)/20)),d=(3+Math.min(size,p.legendary))*(hit*28+.05*18);out.push({ac,size,mask,spent,d,...p})}return out}
