@@ -13,7 +13,7 @@ Actual corridor security activates16:15 if not manually disabled. This is mundan
 | standard | 1 × Iron Golem (srd:2024:monsters:iron-golem) | 15000 | high |
 | heavy | 1 × Iron Golem (srd:2024:monsters:iron-golem); 4 × Animated Armor (srd:2024:monsters:animated-armor) | 15800 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Iron golem variant high for four PCs; warn before commitment, do not assume Crown. Use 2024 Stone Golem ranged Force Bolt and bonus-action Slow; Iron Golem ranged Fiery Bolt, Fire Absorption and recharge breath. Maintenance switch is scene-specific; no generic construct shutdown or legacy nonmagical weapon immunity.
+Use official 2024 stat blocks, not legacy stat blocks or unlisted extra abilities; explicit local homebrew below is the only exception. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Iron golem variant high for four PCs; warn before commitment, do not assume Crown. Use 2024 Stone Golem ranged Force Bolt and bonus-action Slow; Iron Golem ranged Fiery Bolt, Fire Absorption and recharge breath. Maintenance switch is scene-specific; no generic construct shutdown or legacy nonmagical weapon immunity.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 80×40 ft hall; entrances west/east; control alcove (40,35); sentinel (40,20); pillars (25,10),(55,30); armor variant flanks. Actual corridor detour via marked service alcove adds10 min.
@@ -44,3 +44,22 @@ Candidate portfolios: Reserve and armor cutoff plus ordinary attacks; response c
 
 ## Peaceful resolution and tone
 Sentinel wants to prevent unauthorized visits, not stop emergency work. Use genuine maintenance permission, local switch, early entry or actual detour. Sentinel: “Emergency maintenance is permitted. Please refrain from describing it as an emergency visit; those are prohibited after four.” No fight or unique artifact required to reach finale.
+
+## Phase 8C.4D.4I.2 — additional preparation (provisional)
+- L17-P6 — Pre-activation walkthrough: inspect sign and accessible alcove (5 min before16:15), mark existing controls and detour; with actual access use existing maintenance switch, two Utilize actions. No new switch or passage.
+- L17-P7 — Corridor cover shutters: two folding stone panels beside pillars (25,10),(55,30), 10 ft wide/high, AC19 HP40 threshold5 immune Poison/Psychic; two Utilize actions or2 min each to deploy along vacant line. Ordinary cover, exits clear.
+- L17-P8 — Named maintenance passage: actual authorized staff document named emergency operators/destination (5 min if available); present to sentinel or sign panel, one Utilize action in initiative. Valid local authorization only, no authority over anchors.
+
+### Physical limits and peaceful adjudication
+Initiative20 response requires actual hostile visible target and listed ranged attack; Animated Armor without one cannot respond. Security off, suppression or exit removes field temporary HP. Detour remains +10 min if open. Dialogue is existing scene announcement, not extra spell.
+
+### Reactive dialogue
+- Requests entry — PURPOSE OF VISIT REQUIRED.
+- Mentions apocalypse — EMERGENCY MAINTENANCE IS A RECOGNIZED CATEGORY.
+- Shows permit — AUTHORIZATION ACCEPTED. PLEASE PROCEED WITHOUT LOITERING.
+- Asks hours — THE END OF REALITY DOES NOT ALTER POSTED HOURS.
+- Uses detour — SERVICE ROUTE. PLEASE MIND THE SIGNAGE.
+- Disables relay — SUPPLEMENTARY RESPONSE OFFLINE.
+- Deploys shutter — TEMPORARY OBSTRUCTION RECORDED.
+- Turns off security — MAINTENANCE MODE. THANK YOU FOR YOUR COOPERATION.
+Use one brief response; no mechanical effect. For ENC-18 these are existing labels or gauge readouts, not a new speaking entity. Actual safety takes priority.
