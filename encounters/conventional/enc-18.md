@@ -13,7 +13,7 @@ Only if source remains connected and actual overload event occurs; finite elemen
 | standard | 3 × Air Elemental (srd:2024:monsters:air-elemental); 2 × Water Elemental (srd:2024:monsters:water-elemental) | 9000 | moderate |
 | heavy | 4 × Air Elemental (srd:2024:monsters:air-elemental); 3 × Water Elemental (srd:2024:monsters:water-elemental) | 12600 | high |
 
-Use official 2024 stat blocks, not legacy stat blocks or invented extra abilities. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Do not add unbudgeted automatic damage or mandatory fight at deadline. Air/Water elemental forms can pass narrow gaps; closing bay gates prevents the initial release under actual event guard, not automatic containment afterward. Use Whirlwind/Whelm actual size, save and capacity; do not apply blanket resistance to Water Elemental physical damage.
+Use official 2024 stat blocks, not legacy stat blocks or unlisted extra abilities; explicit local homebrew below is the only exception. Official SRD 5.2.1 numeric fields and selected traits checked; use the full published stat block. Do not add unbudgeted automatic damage or mandatory fight at deadline. Air/Water elemental forms can pass narrow gaps; closing bay gates prevents the initial release under actual event guard, not automatic containment afterward. Use Whirlwind/Whelm actual size, save and capacity; do not apply blanket resistance to Water Elemental physical damage.
 
 ## Tactical scene
 5-ft grid; coordinates in feet from southwest. 60×60 ft energy chamber per ENC-08; console (30,30), north/west/east bays; elementals spawn adjacent to actual open bays; exits per established map. No change to anchor gallery dimensions.
@@ -46,3 +46,22 @@ Candidate portfolios: Pressure and circulation cutoff plus ordinary elemental ta
 
 ## Peaceful resolution and tone
 Prevent release via existing guard, or maintain safe working access while willing elementals return or are avoided. The elementals are distressed by the malfunction, not deliberate villains. Existing Tock interlock can give its usual warning at release, not a new NPC or helper. A dry maintenance inscription reads: “If the air and water have exchanged departments, isolate the auxiliary regulators before submitting a fault report.” Keep catastrophe serious; no jokes about actual casualties.
+
+## Phase 8C.4D.4I.2 — additional preparation (provisional)
+- L18-P6 — Operator safety survey: inspect actual auxiliary labels and console diagram (5 min or existing Study cost); name source, outlet and release operators and communication. No new action, outlet or mandatory stage; no duplicate inspection cost.
+- L18-P7 — Weather work screens: two freestanding 10-ft stone panels at (15,15),(45,15), AC17 HP30 threshold5 immune Poison/Psychic; two Utilize actions or2 min each to position on vacant lines. Ordinary cover only, no containment through gaps or guaranteed protection from Whirlwind/Whelm. Keep controls accessible.
+- L18-P8 — Quiet bay return: communicate and offer willing elementals safe route to intact original bay, actual movement, one Utilize action to close gate after entry. Inspect clearance and closure; if unsafe/full use safe working access or evacuate. No compelled return.
+
+### Physical limits and peaceful adjudication
+At17:15 evaluate source connected AND stored≥900 AND actual open gates, completed interventions first. Assign fixed roster to bays before loop; open bays release actual occupants, closed bays retain actual occupants. No second wave, no mandatory containment. Suppression or exit removes field temporary HP. Auxiliary controls never modify DEU, source, outlet or release state. No despawn on source isolation. Three victory requirements unchanged.
+
+### Reactive dialogue
+- Reads plate — AUXILIARY WEATHER IS NOT A STORAGE MEDIUM.
+- Inspects regulator — PRESSURE CONTROL. NOT THE SOURCE BREAKER.
+- Asks about water — COMPATIBILITY NOT ESTABLISHED.
+- Closes bay — CONTAINMENT STATUS: VERIFY ACTUAL OCCUPANCY.
+- Moves screen — KEEP EMERGENCY CONTROLS ACCESSIBLE.
+- Isolates source — INLET STOPPED. STORED BALANCE REMAINS.
+- Requests shortcut — NO SUBSTITUTE FOR SAFE DISPOSITION.
+- Completes release — Tock: Tomorrow is real. So is everything you have done today.
+Use one brief response; no mechanical effect. For ENC-18 these are existing labels or gauge readouts, not a new speaking entity. Actual safety takes priority.
