@@ -44,7 +44,7 @@ Design expectations, not executed at table. Test actual actions, timers, custody
 
 ## ART-07
 - ART-07-T1: Cut one anchor, other three remain active.
-- ART-07-T2: Shears cut harness enchantment, not physical plate or personal resistance.
+- ART-07-T2: Shears cut one selected gauntlet or oath link, not other links or personal resistance.
 - ART-07-T3: Sever Life before pending return cancels it.
 - ART-07-T4: Cannot cut stored energy or loop.
 - ART-07-T5: Cannot use after charge spent.
