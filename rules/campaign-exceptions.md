@@ -17,7 +17,7 @@ Normative design decisions; not playtested. All standard rules not listed remain
 No legacy rules fallback. New exception requires ID, triggering rule, effect, scope, known counters, discovery/telegraph, reset behavior, tests and cross-references. Resolve conflicting drafts in favor of these normative Phase 1 rules; encounter-specific numbers remain provisional.
 
 ## Benchmark encounter clarifications
-EX-13 (ENC-01): custom armor AC30 and immunity to forced movement/Prone while active; ordinary antimagic suppresses enchanted traits, leaves physical plate AC18. Personal Magic Resistance/LR remain; voluntary separate duel is not a mid-fight HP reset. Discovery via K02 and direct inspection; reset restores morning harness. See R01–R08.
+EX-13 (ENC-01), revised: layered AC16–30 from conditioning, stance, two separate gauntlets and courtyard; no armor AC. Grounded Form requires active stance, Foundation and solid ground. Ordinary antimagic leaves AC20 with stance active, personal resistance unchanged. Royal oath medallion separate; actual valid orders and jurisdiction required. Ceremonial contest scores touches, not HP. See canonical ENC-01 and new manual cases.
 EX-05 implementation (ENC-02): predeclared causal inventory and actual availability govern divine probability; once-per-turn Failing Upward, no double incident, no damage without plausible cause. See L01–L15.
 
 
@@ -48,7 +48,7 @@ EX-31 (ART-02/04/06/07/08/10/11): combined artifact precedence as specified in a
 
 EX-32 (ART-24): suppression temporarily removes affected copies from participation and physical occupancy; drop actual carried objects, preserve remaining timer and HP, return only surviving copies to legal spaces as specified in artifact-interactions.md. Original death or expiry ends copies permanently this loop. Telegraph before activation; TL-01 restores morning baseline. This is not a standard summon rule.
 
-EX-33 (ENC-01): three local harness relays grant temporary HP, additional legendary attack capacity, and automatic Eviction recharge while connected and harness active in courtyard; specific cutoff, suppression and reset rules in encounters/sir-reginald.md. No finale energy changes. ENC-02 preparation uses actual existing hazards under DL-02; no new luck immunity.
+EX-33 (ENC-01), superseded by EX-47; old harness relays retired. ENC-02 preparation uses actual existing hazards under DL-02; no new luck immunity.
 
 EX-34 (ENC-03): local one-dose appetite ration, voluntary training halter and acoustic baffles; exact effects, costs, counters and reset in encounters/kevin.md. No change to divine energy capacity. EX-35 (ENC-04): four physical audit conduit cutoffs and independent lair seal control; track actual expended uses, no refill; see encounters/aurelius.md. No legal authorization or debt change from sabotage.
 
@@ -61,3 +61,5 @@ EX-39 (ENC-09–11): three independent local support fields per encounter modify
 EX-40 (ENC-12): local mimic preservation field and individual timed feeding exception; EX-41 (ENC-13): local reenactment support field applies only to dawn undead; EX-42 (ENC-14): parcel support seals and bounded receiving annex, with actual entry, suppression, destruction and reset. See matching canonical conventional records. No standard creature or finale energy changes, no external planar escape.
 
 EX-43 (ENC-15): local false-alarm reserve, targeting and interlock enhancements; EX-44 (ENC-16): local hostile-engagement escort wards; EX-45 (ENC-17): local security reserve/armor relays and one initiative-20 ranged response; EX-46 (ENC-18): three auxiliary weather regulator enhancements. See paired canonical records for actual cutoff, scope, access and reset. No additional roster, divine authority, anchor, DEU capacity or victory requirement. No generic creature rule changes.
+
+EX-47 (ENC-01): hereditary martial transmutation, finite actual stone units, independent Foundation/Momentum/oath links, stance Study counter, courtyard marker outage, timed inspections and telegraphed Final Form; see encounters/sir-reginald.md for costs, discovery, counters, actual custody, reset and tests. Coat removal and poses have no mechanical benefit. No new portable artifact, energy sink or victory requirement.
