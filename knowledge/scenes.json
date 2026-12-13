@@ -472,7 +472,7 @@
     },
     "minutes": 15,
     "sourceKey": "Laundry log",
-    "evidence": "Dispatch records internal jumps, failed outer destinations and tunnel map. Dispatch service sketch identifies shield spool, polishing spindle and dispatch amplifier.",
+    "evidence": "Dispatch records internal jumps, failed outer destinations and tunnel map. Dispatch service sketch identifies shield spool, polishing spindle and dispatch amplifier. Dispatch safety appendix identifies manual release, sorting screens and legitimate destination correction.",
     "reveals": [
       "K06",
       "K15",
@@ -881,7 +881,7 @@
     },
     "minutes": 10,
     "sourceKey": "Cheese test",
-    "evidence": "Cheesemaker demonstrates absorption at cellar threshold; finite capacity matters; rivalry commercial. Cellar test diagram labels whey circulation, rind stabilizer, fermentation coil and settling chamber plug.",
+    "evidence": "Cheesemaker demonstrates absorption at cellar threshold; finite capacity matters; rivalry commercial. Cellar test diagram labels whey circulation, rind stabilizer, fermentation coil and settling chamber plug. Recall instructions identify separate spoiled-batch portions, handling boards and settling chamber capacity limits.",
     "reveals": [
       "K13",
       "O48"
@@ -1077,7 +1077,7 @@
     },
     "minutes": 10,
     "sourceKey": "Safety pamphlet",
-    "evidence": "Diagram shows 07:15 overload and service cutoff. Service diagram also labels coolant bypass, pressure jacket and heat amplifier.",
+    "evidence": "Diagram shows 07:15 overload and service cutoff. Service diagram also labels coolant bypass, pressure jacket and heat amplifier. Safety rehearsal diagram identifies heat beacons, finite water buckets and vessel occupancy limits.",
     "reveals": [
       "K17",
       "O54"
@@ -1140,7 +1140,7 @@
     },
     "minutes": 10,
     "sourceKey": "Repair schematic",
-    "evidence": "Mechanic's duplicate identifies faulty regulator and cutoff. The mechanic's existing display identifies the questionable engineering manual and magical hammer as separate workshop leads, not automatically transferred items. Mechanic's duplicate separately identifies the same three containment support cutoffs.",
+    "evidence": "Mechanic's duplicate identifies faulty regulator and cutoff. The mechanic's existing display identifies the questionable engineering manual and magical hammer as separate workshop leads, not automatically transferred items. Mechanic's duplicate separately identifies the same three containment support cutoffs. Emergency instruction identifies actual water volume, heat beacons and return-valve timing.",
     "reveals": [
       "K17",
       "O26",
@@ -2242,7 +2242,7 @@
     },
     "minutes": 10,
     "sourceKey": "Cheese rivalry flyer",
-    "evidence": "Competing menus and invoices; commercial rivalry, cellar test invitation. Supplier invoices include the same three vat support controls and settling chamber fitting.",
+    "evidence": "Competing menus and invoices; commercial rivalry, cellar test invitation. Supplier invoices include the same three vat support controls and settling chamber fitting. Safety diagram identifies food portions, handling boards, and actual settling chamber occupancy.",
     "reveals": [
       "O48"
     ],
@@ -2457,7 +2457,7 @@
     },
     "minutes": 10,
     "sourceKey": "Sock demonstration",
-    "evidence": "Returning sock and disposal container; not cult; map shown. Maintenance map labels the same three laundry support controls and master selector.",
+    "evidence": "Returning sock and disposal container; not cult; map shown. Maintenance map labels the same three laundry support controls and master selector. Independent dispatch records identify manual release, yard staging and sorting screens.",
     "reveals": [
       "O29",
       "O42",
@@ -2936,7 +2936,7 @@
     },
     "minutes": 10,
     "sourceKey": "Municipal safety inspection copy",
-    "evidence": "Royal safety inspector's independent laboratory report identifies 07:15 regulator overload and service cutoff. Inspector report includes the three containment support cutoffs, distinct from the main regulator.",
+    "evidence": "Royal safety inspector's independent laboratory report identifies 07:15 regulator overload and service cutoff. Inspector report includes the three containment support cutoffs, distinct from the main regulator. Independent safety notes identify heat beacons, splash buckets and actual vessel occupancy.",
     "reveals": [
       "K17"
     ],
