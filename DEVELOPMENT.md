@@ -192,3 +192,6 @@ Added scoped method review, actual shelter screens, learned warning, triage coor
 
 ## Phase 8C.4D.4F — Archivist remediation
 Added acoustic screens, learned Roar warning, physical aisle routing, voluntary preservation undertaking, scoped rescue work, optional specialist assistance, catalog/repair exercises and 32 Archivist plus five Clerk 47 reactive lines. Initial permit routes independent; Library Jurisdiction and artifact loan scope unchanged. Mathematical screen and manual cases in phase-8c4d4f.md; actual combat/route and Node aggregate pending. Actions inactive. Next Malachar and Larry.
+
+## Phase 8C.4D.4G — Malachar remediation
+Expanded theatrical ambition and 36 reactive lines, learned warning, actual ceremonial cover, explicit optional scepter surrender and operator/ally coordination. Peaceful F4/F5, four anchors and three finale objectives unchanged. Mathematical and manual cases in phase-8c4d4g.md; no combat or route certification, Node aggregate pending. Actions inactive. Next Lucky Larry causal validation and conventional remediation.

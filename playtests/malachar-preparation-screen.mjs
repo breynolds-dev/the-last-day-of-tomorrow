@@ -1,0 +1,3 @@
+export function profile({life=true,form=true,power=true,rule=true,source=true,divine=false,scepter=true,warning=false,save=7,ac=18}={}){const fail=dc=>{const x=Math.max(0,Math.min(1,(dc-save-1)/20));return warning?x*x:x};const hit=Math.max(.05,Math.min(.95,(38-ac)/20));return {ordinaryDamageAllowed:!form||divine,executionProtected:form,restoration:life,healing:power&&source?100:0,rule,scepterSequence:scepter?3*(hit*48.5+.05*40.5):0,catastrophe:scepter?70*(.5+.5*fail(25)):0,speechFailure:fail(22)}}
+
+export function state(m){return {life:!(m&1),form:!(m&2),power:!(m&4),rule:!(m&8),source:!(m&16),divine:!!(m&32),scepter:!(m&64),warning:!!(m&128)}}

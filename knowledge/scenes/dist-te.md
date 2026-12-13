@@ -32,7 +32,7 @@ Reveals K09, K11, K13, K26. Public-facing sign, copy, counter, perimeter or witn
 ## CL-23: Pell public dossier
 Location LOC-TE-07; 10:00–18:00; 15 min.
 
-Duplicate deposited 09:45 describes siphon, four systems and distribution; survives attack. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.
+Duplicate deposited 09:45 describes siphon, four systems and distribution; survives attack. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Witness annotation describes visible scepter windup and supernatural speech cadence; learned warning is distinct from ordinary speech and grants no immunity.
 
 Reveals K09, K10, K11, K13. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-06. Actors: NPC-embassy.
 

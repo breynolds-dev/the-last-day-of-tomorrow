@@ -1,0 +1,7 @@
+import assert from 'node:assert/strict';
+import {profile,state} from './malachar-preparation-screen.mjs';
+let rows=0,checks=0;
+for(const save of [3,5,7,11])for(const ac of [16,18,20,22])for(let m=0;m<256;m++){const a=profile({...state(m),save,ac});rows++;for(let bit=1;bit<=128;bit*=2)if(!(m&bit)){const z=profile({...state(m|bit),save,ac});assert.ok(Number(z.ordinaryDamageAllowed)>=Number(a.ordinaryDamageAllowed)&&Number(z.executionProtected)<=Number(a.executionProtected)&&Number(z.restoration)<=Number(a.restoration)&&z.healing<=a.healing&&Number(z.rule)<=Number(a.rule)&&z.scepterSequence<=a.scepterSequence+1e-9&&z.catastrophe<=a.catastrophe+1e-9&&z.speechFailure<=a.speechFailure+1e-9);checks++;}}
+assert.equal(rows,4096);assert.equal(checks,16384);
+const near=(a,b)=>assert.ok(Math.abs(a-b)<1e-9);
+assert.equal(profile().ordinaryDamageAllowed,false);assert.equal(profile({divine:true}).ordinaryDamageAllowed,true);assert.equal(profile({divine:true}).executionProtected,true);assert.equal(profile({source:false}).healing,0);assert.equal(profile({source:false}).restoration,true);assert.equal(profile({source:false}).rule,true);assert.equal(profile({scepter:false}).scepterSequence,0);near(profile().scepterSequence,144.3);near(profile().catastrophe,64.75);near(profile({warning:true}).catastrophe,60.2875);near(profile({warning:true}).speechFailure,.49);console.log('4096 Malachar profiles; 16384 monotonic comparisons');
