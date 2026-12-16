@@ -312,3 +312,5 @@ Phase 8C.4D.4I.1: original local dispatch controls, handling tools, safety proce
 Phase 8C.4D.4I.2: original local safety procedures, props, dialogue, and preparation options for ENC-12–18; standard SRD references and fixed rosters retained. Explicit homebrew additions only.
 
 Phase 8C.4D.5 EX-58/59: original campaign homebrew emergency rescue harness, beacons, protection seals, scale prism and priority interlock; no imported standard creature rules or external source text. Provisional balance.
+
+Phase 8C.4D.5 Kevin follow-up: revised original EX-58 treatment persistence and local Multiattack damping; no imported creature rules. Fighter attack/resource sensitivity uses SRD 5.2.1 class and weapon values, cross-checked against 2024 Basic Rules (https://www.dndbeyond.com/sources/dnd/br-2024/character-classes and https://www.dndbeyond.com/sources/dnd/br-2024/equipment/), with the pinned 2024 class/equipment indexes in srd/manifest.json; only factual mechanics used. Provisional, not actual character sheet or CR validation.
