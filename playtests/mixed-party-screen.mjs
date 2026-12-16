@@ -7,8 +7,13 @@ export const parties={
 };
 const FULL=[0,4,3,3,3,2,1], HALF=[0,4,3,3,0,0,0];
 const physical=new Set(["slashing","piercing","bludgeoning"]);
-export function trial({boss="kevin",party="balanced",prior=true,mask=0,fresh=true,window=10,breath=true,spirit=true,appetiteAware=true,seed=1}={}){
+export function trial({boss="kevin",party="balanced",prior=true,mask=0,fresh=true,window=10,breath=true,spirit=true,appetiteAware=true,activationPlan=null,seed=1}={}){
  if(!parties[party]||!["kevin","aurelius"].includes(boss))throw Error("Unknown profile");
+ if(activationPlan&&(activationPlan.boss!==boss||activationPlan.size!==parties[party].length||activationPlan.mask!==mask))throw Error("Activation plan mismatch");
+ const staged=id=>activationPlan?.history.find(a=>a.actor===id&&a.round===-1&&a.action==="issue (60 seconds)");
+ let actualExposure=0,actualInterrupt=0;
+ const activationCounts={completed:0,missed:0,movement:0,issued:0};
+ const lostStaging=new Set();
  let rng=seed>>>0;
  const die=n=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return 1+Math.floor(rng/4294967296*n)};
  const dice=(n,s)=>Array.from({length:n},()=>die(s)).reduce((a,b)=>a+b,0);
@@ -21,7 +26,7 @@ export function trial({boss="kevin",party="balanced",prior=true,mask=0,fresh=tru
   const martial=role==="fighter"||role==="paladin",max=role==="wizard"?68:role==="cleric"?91:103;
   const slots=role==="paladin"?HALF:role==="cleric"||role==="wizard"?FULL:[0,0,0,0,0,0,0];
   // Depleted case explicitly retains only half (rounded down) of each slot tier and HP.
-  return {role,id,max,hp:fresh?max:Math.floor(max/2),temp:mask&4?60:0,ac:role==="fighter"?19:role==="paladin"?20:role==="cleric"?18:15,
+  return {role,id,max,hp:fresh?max:Math.floor(max/2),temp:activationPlan?(staged(id)?.expires>0?60:0):(mask&4?60:0),sealUntil:staged(id)?.expires??0,sealStart:0,ac:role==="fighter"?19:role==="paladin"?20:role==="cleric"?18:15,
    initiative:die(20)+(role==="wizard"?2:role==="cleric"?0:1),slots:slots.map((x,i)=>Math.max(0,(fresh?x:Math.floor(x/2))-(role==="wizard"&&i===1?1:0))),
    surge:role==="fighter"&&fresh?1:0,wind:role==="fighter"?(fresh?4:2):0,lay:role==="paladin"?(fresh?55:27):0,
    freeSmite:role==="paladin"&&fresh,intervention:role==="cleric"&&fresh,shield:false,reaction:true,conc:0,
@@ -29,7 +34,10 @@ export function trial({boss="kevin",party="balanced",prior=true,mask=0,fresh=tru
  });
  counts.mageArmor=pcs.filter(p=>p.role==="wizard").length;
  pcs.sort((a,b)=>b.initiative-a.initiative||a.id-b.id);
- const start=()=>round<window,exposed=()=>!!(mask&1)&&start(),interrupt=()=>!!(mask&2)&&start(),sealed=()=>!!(mask&4)&&start();
+ const start=()=>round<window;
+ const exposed=()=>!!(mask&1)&&(activationPlan?actualExposure>round*6&&!!activationPlan.snapshots[round]?.exposure:start());
+ const interrupt=()=>!!(mask&2)&&(activationPlan?actualInterrupt>round*6&&!!activationPlan.snapshots[round]?.interrupt:start());
+ const sealed=p=>!!(mask&4)&&(activationPlan?p.sealStart<=round*6&&p.sealUntil>round*6:start());
  const alive=p=>p.hp>0&&!p.dead,available=p=>alive(p)&&!p.banished;
  const standing=()=>pcs.filter(available);
  const aura=p=>p.front&&pcs.some(x=>x.role==="paladin"&&available(x))?3:0;
@@ -43,7 +51,7 @@ export function trial({boss="kevin",party="balanced",prior=true,mask=0,fresh=tru
  function hurt(p,components,critical=false){
   if(!p||p.dead||p.banished)return;
   let damage=0;
-  for(const n of components){const part=sealed()?Math.floor(n/2):n;damage+=part;counts.sealDamage+=n-part}
+  for(const n of components){const part=sealed(p)?Math.floor(n/2):n;damage+=part;counts.sealDamage+=n-part}
   if(!damage)return;
   const absorb=Math.min(p.temp,damage);p.temp-=absorb;const net=damage-absorb;
   // Concentration save uses damage taken, including damage absorbed by temporary HP.
@@ -198,14 +206,29 @@ export function trial({boss="kevin",party="balanced",prior=true,mask=0,fresh=tru
   if(p.fails>=3)dead(p);else if(p.successes>=3){p.stable=true;p.fails=0;p.successes=0}
  }
  for(;round<20&&hp&&pcs.some(alive);round++){
-  if(!sealed())for(const p of pcs)p.temp=0;
+  for(const p of pcs){
+   if(!sealed(p))p.temp=0;
+   else if(activationPlan&&p.sealStart===round*6&&round>0&&p.hp>0)p.temp=60;
+  }
   // Boss fixed initiative 28 / 26 exceeds selected PC maximum 22.
   bossTurn();
   for(let i=0;i<pcs.length&&hp;i++){
-   const p=pcs[i];if(p.dead||p.banished){if(guidedBy===p.id&&guidedUntil===round)guidedUntil=-1;continue;}
+   const p=pcs[i],task=activationPlan?.history.find(a=>a.round===round&&a.actor===p.id);
+   // The reserved tactical action never completes for an unavailable actor.
+   if(p.dead||p.banished){if(task){activationCounts.missed++;if(task.action==="move only")lostStaging.add(p.id)}if(guidedBy===p.id&&guidedUntil===round)guidedUntil=-1;continue;}
    p.reaction=true;p.shield=false;if(p.role==="paladin")sap=false;
    if(!p.hp)deathSave(p);
-   if(p.hp){
+   if(task){
+    if(!p.hp||lostStaging.has(p.id)){activationCounts.missed++;if(task.action==="move only")lostStaging.add(p.id)}
+    else if(task.action==="activate"){
+     if(task.device==="exposure")actualExposure=task.expires;else actualInterrupt=task.expires;
+     activationCounts.completed++;
+    }else if(task.action==="issue"){
+     p.sealStart=task.end;p.sealUntil=task.expires;activationCounts.issued++;
+    }else if(task.action==="move only")activationCounts.movement++;
+    // Reserved actions replace that PC's entire offensive/bonus-action policy;
+    // actual movement paths are supplied by the conditional ledger, not tested here.
+   }else if(p.hp){
     if(p.role==="fighter")fighter(p);else if(p.role==="paladin")paladin(p);else if(p.role==="cleric")cleric(p);else wizard(p);
     if(p.weakenUntil>=round&&save(p,"str",24))p.weakenUntil=-1;
    }
@@ -213,7 +236,7 @@ export function trial({boss="kevin",party="balanced",prior=true,mask=0,fresh=tru
    legendaryAction(pcs.slice(i+1).find(available));
   }
  }
- return {win:hp===0&&pcs.some(alive),rounds:round,remaining:hp,standing:pcs.filter(alive).length,counts,
+ return {win:hp===0&&pcs.some(alive),rounds:round,remaining:hp,standing:pcs.filter(alive).length,counts,activationCounts,
   resources:pcs.map(p=>({role:p.role,hp:p.hp,slots:p.slots,surge:p.surge,wind:p.wind,lay:p.lay,freeSmite:p.freeSmite,dead:p.dead}))};
 }
 export function summarize(o,seeds=100){
