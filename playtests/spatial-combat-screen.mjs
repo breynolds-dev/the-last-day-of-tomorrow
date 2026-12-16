@@ -12,7 +12,7 @@ export const mapSpecs={
  kevin:{bounds:[150,120],anchor:[65,50],solid:[[30,30],[120,25]],difficult:[[10,45,40,85]],
   devices:{westBeacon:{pos:[30,30],hp:40,ac:17,threshold:5},eastBeacon:{pos:[120,25],hp:40,ac:17,threshold:5},westCabinet:{pos:[30,30],hp:30,ac:15},eastCabinet:{pos:[120,25],hp:30,ac:15}}},
  aurelius:{bounds:[100,80],anchor:[40,45],solid:[[30,30],[70,30],[30,65],[70,65]],difficult:[],
-  devices:{prism:{pos:[50,45],hp:40,ac:17,threshold:5},interlock:{pos:[50,15],hp:40,ac:19,threshold:5},plate:{pos:[50,25],hp:40,ac:19},audit:{pos:[30,30],hp:30,ac:17},garnishment:{pos:[70,30],hp:30,ac:17},penalty:{pos:[30,65],hp:30,ac:17},seizure:{pos:[70,65],hp:30,ac:17}}}
+  devices:{westCabinet:{pos:[20,30],hp:30,ac:17},eastCabinet:{pos:[80,30],hp:30,ac:17},prism:{pos:[50,45],hp:40,ac:17,threshold:5},interlock:{pos:[50,15],hp:40,ac:19,threshold:5},plate:{pos:[50,25],hp:40,ac:19},audit:{pos:[30,30],hp:30,ac:17},garnishment:{pos:[70,30],hp:30,ac:17},penalty:{pos:[30,65],hp:30,ac:17},seizure:{pos:[70,65],hp:30,ac:17}}}
 };
 // Canonical prism coordinate is (50,45). Because that overlaps the assumed dragon
 // footprint at its initial center, require explicit nonoverlapping staging instead
@@ -35,6 +35,7 @@ export function create(boss,{pcs,anchor,solid=[],difficult=[],halter=false,fore=
   actors[p.id]={id:p.id,size:p.size??"Medium",pos:p.pos,hp:p.hp??100,max:p.hp??100,ac:p.ac??18,speed:p.speed??30,side:"party",reach:p.reach??5,conditions:[],reaction:true,initiative:p.initiative??10,attackLimit:p.attackLimit??1,conc:!!p.conc,temp:p.temp??0,sealUntil:p.sealUntil??0,slots:p.slots??[0,4,3,3],items:clone(p.items??[])};
  }
  const s={boss,map:{bounds:map.bounds,solid:[...map.solid,...solid],difficult:[...map.difficult,...difficult]},actors,devices:clone(map.devices),turn:null,serial:0,clock:0,round:0,turned:[],lastInitiative:Infinity,halter,fore,hind,grapples:[],swallowed:[],insideDamage:0,legendary:boss==="kevin"?3:4,shakeUsed:false,banishUsed:false,bellowReady:true,legendarySpent:0,lrSpent:0,hostileAudit,auditLast:null,auditRound:-1,auditEffects:[],plateDisconnected:false,exposureUntil:0,interrupts:{},mat:null,log:[],endedActor:null,legendaryAfter:null};
+ for(const id of ["westCabinet","eastCabinet"])s.devices[id].stock=3;
  for(const a of Object.values(actors))check(validFootprint(s,a,a.pos,true),"illegal starting footprint "+a.id);
  return s;
 }
@@ -140,7 +141,8 @@ function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee
  check(Number.isInteger(amount)&&amount>=w.min&&amount<=w.max,"damage outside fixture bound");
  // For Rend, explicit components supplied by caller (physical/fire resistance is per component).
  if(s.boss==="aurelius"&&from==="boss")check(components?.length===2&&components[0][0]==="slashing"&&components[1][0]==="fire"&&components[0][1]+components[1][1]===amount,"Rend damage components required");
- const parts=s.boss==="aurelius"&&from==="boss"?components:[[from==="boss"?(name==="bite"?"piercing":name==="tail"||s.fore?"bludgeoning":"slashing"):"slashing",amount]];
+ if(from!=="boss"&&components)check(components.every(([t,n])=>["slashing","radiant"].includes(t)&&Number.isInteger(n)&&n>=0)&&components.reduce((n,x)=>n+x[1],0)===amount,"invalid weapon components");
+ const parts=from!=="boss"&&components?components:s.boss==="aurelius"&&from==="boss"?components:[[from==="boss"?(name==="bite"?"piercing":name==="tail"||s.fore?"bludgeoning":"slashing"):"slashing",amount]];
  damage(s,to,parts,{direct:from==="boss",source:from});
  if(from==="boss"&&s.boss==="kevin"&&b.hp>0){
   if(name==="bite"&&!s.halter&&!s.grapples.includes(to)){s.grapples.push(to);add(b,"grappled");add(b,"restrained")}
@@ -155,7 +157,7 @@ export function pcAttack(s,id,to,{roll,damage:amount,coverBonus=0}){
 export function pcMultiattack(s,id,attacks){
  check(s.turn?.id===id&&s.turn.action&&attacks.length>0&&attacks.length<=actor(s,id).attackLimit,"attack count/action unavailable");
  const next=clone(s);use(next,id);
- for(const a of attacks)attack(next,id,a.target,"weapon",a);
+ for(const a of attacks){if(a.target==="boss"&&s.actors.boss.hp>0&&!next.actors.boss.hp)break;attack(next,id,a.target,"weapon",a);}
  Object.assign(s,next);
 }
 export function bossMultiattack(s,attacks){
@@ -320,3 +322,80 @@ export function activateDevice(s,id,device){
 }
 export function activateHarness(s,id,buckle){check(s.boss==="kevin"&&!s.harnessSpent&&s.harnessFitted&&minDist(cells(actor(s,id)),[buckle])<=5&&minDist([buckle],cells(bossActor(s)))<=5,"harness not accessible/fitted");use(s,id);s.harnessSpent=true;s.exposureUntil=s.clock+60}
 export function removeHalter(s){check(s.boss==="kevin"&&s.halter,"no halter");use(s,"boss");s.halter=false}
+
+// Shared spatial primitives for the selected opening policy. Path search is bounded
+// by the actual remaining movement; a legal partial approach never implies access.
+export function canTarget(s,id,target,range){
+ const a=actor(s,id),b=actor(s,target);
+ return available(a)&&!b.banished&&b.hp>0&&(inside(s,id)?target==="boss":!inside(s,target)&&reach(s,id,target)<=range)&&visible(s,id,target);
+}
+export function approach(s,id,{target,point,range=5,sight=true,budget=s.turn?.move??0}){
+ const a=actor(s,id);if(!a.pos||!available(a)||effectiveSpeed(s,a)===0)return {path:[],reached:false,feet:0};
+ const goal=target?cells(actor(s,target)): [point];check(goal.length&&goal[0],"missing goal");
+ const metric=p=>minDist(cells(a,p),goal);
+ const reached=p=>metric(p)<=range&&(!sight||!sightCells(s,cells(a,p),goal,id,target??null).total);
+ const start=a.pos,queue=[{p:start,path:[],feet:0}],costs=new Map([[key(start),0]]);
+ let best=queue[0];
+ while(queue.length){
+  queue.sort((x,y)=>x.feet-y.feet);const cur=queue.shift();
+  if(cur.feet!==costs.get(key(cur.p)))continue;
+  if(validFootprint(s,a,cur.p,true)){
+   if(reached(cur.p))return {path:cur.path,reached:true,feet:cur.feet};
+   if(metric(cur.p)<metric(best.p))best=cur;
+  }
+  for(const dx of [-5,0,5])for(const dy of [-5,0,5]){
+   if(!dx&&!dy)continue;const p=[cur.p[0]+dx,cur.p[1]+dy];
+   if(!validFootprint(s,a,p,false))continue;
+   const feet=cur.feet+movementCost(s,a,p),k=key(p);
+   if(feet>budget||feet>=(costs.get(k)??Infinity))continue;
+   costs.set(k,feet);queue.push({p,path:[...cur.path,p],feet});
+  }
+ }
+ return {path:best.path,reached:false,feet:best.feet};
+}
+export function issueSeal(s,id,device,{preissue=false,elapsed=0}={}){
+ const a=actor(s,id),d=s.devices[device];
+ check(["westCabinet","eastCabinet"].includes(device)&&d?.prepared&&d.hp>0&&d.stock>0&&!a.sealIssued&&available(a)&&minDist(cells(a),[d.pos])<=5,"seal unavailable");
+ if(preissue)check(!s.round&&Number.isInteger(elapsed)&&elapsed>=0&&elapsed<60,"preissue timing");else use(s,id);
+ d.stock--;a.sealIssued=true;a.temp=60;a.sealUntil=preissue?60-elapsed:s.clock+60;log(s,"seal",{id,device});
+}
+export function selectedHeal(s,id,target,{amount,slot=0,bonus=false,range=5}){
+ const a=actor(s,id),b=actor(s,target);
+ check(b.side==="party"&&a.side==="party"&&!b.banished&&!inside(s,id)&&!inside(s,target)&&reach(s,id,target)<=range&&visible(s,id,target),"healing target unavailable");
+ check(Number.isInteger(amount)&&amount>0&&(!slot||a.slots[slot]>0),"healing resource unavailable");
+ use(s,id,bonus?"bonus":"action");if(slot)a.slots[slot]--;b.hp=Math.min(b.max,b.hp+amount);log(s,"heal",{id,target,amount,slot});
+}
+export function actionSurge(s,id){
+ const a=actor(s,id),t=ready(s,id);check(!t.action&&a.surge>0,"surge unavailable");a.surge--;t.action=true;log(s,"surge",{id});
+}
+export function selectedSaveSpell(s,id,{name,slot=0,amount,total,useLR=false,point=null}){
+ const a=actor(s,id);
+ const spec={sacredFlame:{range:60,type:"radiant",level:0,half:false,min:8,max:29},chainLightning:{range:150,type:"lightning",level:6,half:true,min:10,max:80},acidSplash:{range:60,type:"acid",level:0,half:false,min:3,max:18}}[name];
+ check(spec&&slot===spec.level&&(!slot||a.slots[slot]>0)&&canTarget(s,id,"boss",spec.range),"spell target/resource unavailable");
+ check(Number.isInteger(amount)&&amount>=spec.min&&amount<=spec.max&&Number.isInteger(total),"resolved spell roll required");
+ if(name==="acidSplash"){
+  check(point&&cells(bossActor(s)).some(p=>equal(p,point))&&minDist(cells(a),[point])<=60&&!sightCells(s,cells(a),[point],id,"boss").total,"invalid splash origin");
+  check(Object.values(s.actors).filter(p=>p.side==="party"&&p.pos&&p.hp>0).every(p=>minDist(cells(p),[point])>5),"splash would affect ally");
+ }
+ if(useLR)check(total<17&&currentLR(s)>0,"invalid legendary resistance");
+ use(s,id);if(slot)a.slots[slot]--;if(useLR)lr(s);
+ damage(s,"boss",[[spec.type,total>=17||useLR?spec.half?Math.floor(amount/2):0:amount]],{source:id});log(s,"spell",{id,name,slot});
+}
+export function selectedBossAttack(s,choose){
+ check(s.turn?.id==="boss"&&s.turn.action,"action unavailable");
+ const cap=s.boss==="kevin"?(beaconActive(s)?2:4):3;
+ use(s,"boss");
+ for(let i=0;i<cap&&bossActor(s).hp;i++){
+  const a=choose(i,s);if(!a)break;
+  check(s.boss==="kevin"?i===0?a.name==="bite":["claw","tail"].includes(a.name):a.name==="rend","invalid sequence");
+  attack(s,"boss",a.target,a.name,a);
+ }
+}
+export const liveInterrupt=s=>s.boss==="kevin"?beaconActive(s):interlockActive(s);
+export const footprint=(s,id)=>cells(actor(s,id));
+export function freeAdjacent(s,id,range=5){
+ const a=actor(s,id);
+ for(let x=0;x<s.map.bounds[0];x+=5)for(let y=0;y<s.map.bounds[1];y+=5)
+  if(minDist([[x,y]],cells(bossActor(s)))<=range&&validFootprint(s,a,[x,y],true))return [x,y];
+ return null;
+}
