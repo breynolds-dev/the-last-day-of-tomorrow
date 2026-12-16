@@ -5,8 +5,9 @@ const hp={fighter:103,paladin:103,cleric:91,wizard:68};
 const ac={fighter:19,paladin:20,cleric:18,wizard:15};
 const attacks={fighter:3,paladin:2,cleric:1,wizard:1};
 const dist=(a,b)=>Math.max(Math.abs(a[0]-b[0]),Math.abs(a[1]-b[1]));
-export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissue=true,fresh=true,seed=1,rounds=3}={}){
+export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissue=true,fresh=true,seed=1,rounds=3,strategy="fixed",clearPrism=false}={}){
  const k=boss==="kevin";
+ if(!["fixed","adaptive","staged"].includes(strategy)||![false,true,"south"].includes(clearPrism)||clearPrism&&k||strategy==="staged"&&(!preissue||!(mask&4)))throw Error("bad staging profile");
  if(!parties[party]||!Number.isInteger(mask)||mask<0||mask>7||!Number.isInteger(rounds)||rounds<1||rounds>3)throw Error("bad opening profile");
  let rng=seed>>>0;const die=n=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return 1+Math.floor(rng/4294967296*n)};
  const dice=(n,s)=>Array.from({length:n},()=>die(s)).reduce((a,b)=>a+b,0);
@@ -14,10 +15,10 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
  const roles=Object.fromEntries(parties[party].map((r,i)=>["p"+i,r]));
  const starts=k?[[25,30],[25,35],[115,25],[115,30]]:[[15,30],[20,35],[75,30],[80,35]];
  const pcs=Object.entries(roles).map(([id,role],i)=>({id,pos:starts[i],hp:hp[role],ac:ac[role],attackLimit:attacks[role],initiative:die(20)+(role==="wizard"?2:1),slots:(role==="wizard"||role==="cleric"?[0,4,3,3,3,2,1]:role==="paladin"?[0,4,3,3]:[0,0,0,0]).map((n,j)=>Math.max(0,(fresh?n:Math.floor(n/2))-(role==="wizard"&&j===1?1:0)))}));
- const s=g.create(boss,{pcs,halter:k&&prior,fore:k&&prior,hind:k&&prior,hostileAudit:!k});
+ const s=g.create(boss,{pcs,anchor:clearPrism==="south"?[40,25]:clearPrism?[40,50]:undefined,halter:k&&prior,fore:k&&prior,hind:k&&prior,hostileAudit:!k});
  if(!k&&prior)g.setPlate(s,true);
  s.harnessFitted=k&&!!(mask&1);
- const stats={activation:0,issued:0,walk:0,missedReach:0,slots:0,swallowed:0,opportunities:0,legendary:0,healing:0,downed:0};
+ const stats={activation:0,issued:0,walk:0,missedReach:0,slots:0,swallowed:0,opportunities:0,legendary:0,healing:0,downed:0,stagedFeet:0,stagedSeconds:0,coverage:0,fullCoverage:0,activations:[]};
  const ids=Object.keys(roles),a=id=>s.actors[id],active=id=>a(id).hp>0&&!a(id).banished,inside=id=>s.swallowed.includes(id);
  const targets=()=>ids.filter(id=>active(id)&&!inside(id)).sort((x,y)=>a(x).hp+a(x).temp-a(y).hp-a(y).temp||x.localeCompare(y));
  for(const id of ids){if(!fresh)a(id).hp=Math.floor(a(id).max/2);a(id).surge=roles[id]==="fighter"&&fresh?1:0;a(id).wind=roles[id]==="fighter"?(fresh?4:2):0}
@@ -27,6 +28,43 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
  const exposure=k?"harness":"prism";
  const pending=new Set([...(mask&1?[exposure]:[]),...(mask&2?[device]:[])]);
  const assign={p0:device,p2:exposure};
+ const pointFor=op=>op==="harness"?a("boss").pos:s.devices[op].pos;
+ const choices=token=>k&&token===device?["westBeacon","eastBeacon"]:[token];
+ // Assign by the board and currently remaining turns, not by seed or outcome.
+ // Reachable routes outrank partial approaches; ties are stable.
+ function candidates(token,people,{staging=false}={}){
+  const out=[];
+  for(const op of choices(token)){
+   if(!staging&&!g.controlReady(s,op))continue;
+   const point=pointFor(op);
+   for(const id of people){
+    const p=a(id);if(!active(id)||inside(id)||!p.pos||p.auditRestraint||s.grapples.includes(id)||p.conditions.includes("restrained"))continue;
+    const budget=staging?p.speed:id===s.turn?.id?s.turn.move:p.speed-(p.conditions.includes("prone")?15:0);
+    const plan=g.approach(s,id,{point,sight:false,budget,avoidBoss:staging});
+    const end=plan.path.at(-1)??p.pos;
+    const score=(plan.reached?0:1000)+plan.feet+2*Math.max(0,dist(end,point)-5);
+    out.push({token,op,id,point,plan,score});
+   }
+  }
+  return out.sort((x,y)=>x.score-y.score||x.id.localeCompare(y.id)||x.op.localeCompare(y.op));
+ }
+ if(strategy==="staged"){
+  // Two nonoverlapping six-second walking windows after actual issuance at -12s.
+  // Staging near a blocked control is permitted, activation is not.
+  const used=new Set();
+  for(const token of pending){
+   const best=candidates(token,ids.filter(id=>!used.has(id)),{staging:true})[0];if(!best)continue;
+   used.add(best.id);
+   stats.stagedFeet+=g.stageWalk(s,best.id,best.plan.path,{authorized:true,calm:true});
+   stats.stagedSeconds+=6;
+  }
+ }
+ function assignment(id){
+  if(strategy==="fixed")return pending.has(assign[id])?{token:assign[id],op:assign[id],point:pointFor(assign[id])}:null;
+  const eligible=ids.filter(x=>!s.turned.includes(x)||x===id);
+  const best=[...pending].map(token=>candidates(token,eligible)[0]).filter(Boolean);
+  return best.filter(x=>x.id===id).sort((x,y)=>x.score-y.score||x.op.localeCompare(y.op))[0]??null;
+ }
  // Each operator has one assignment; other PCs do not magically teleport to help.
  const rangeFor=r=>r==="fighter"||r==="paladin"?5:60;
  function attackSpec(name,target,from="boss"){
@@ -70,9 +108,9 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
    walk(id,{point:s.devices[cab].pos,sight:false});
    if(active(id)&&dist(p.pos,s.devices[cab].pos)<=5&&s.devices[cab].stock){g.issueSeal(s,id,cab);stats.issued++;return}
   }
-  const op=assign[id];
-  if(!inside(id)&&pending.has(op)){
-   const point=op==="harness"?a("boss").pos:s.devices[op].pos;
+  const job=!inside(id)?assignment(id):null;
+  if(job){
+   const {op,point,token}=job;
    walk(id,{point,sight:false});
    if(active(id)&&p.pos&&dist(p.pos,point)<=5){
     const valid=op==="harness"||op==="interlock"||g.footprint(s,"boss").some(x=>dist(x,point)<=60)&&
@@ -83,7 +121,7 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
       const probe=structuredClone(s);try{g.activateDevice(probe,id,op)}catch(e){if(e.message==="prism range/line")return;throw e}
      }
      if(op==="harness")g.activateHarness(s,id,point);else g.activateDevice(s,id,op);
-     pending.delete(op);stats.activation++;return;
+     pending.delete(token);stats.activation++;stats.activations.push({id,op,round:s.round,clock:s.clock,pos:[...a(id).pos],bossPos:[...a("boss").pos]});return;
     }
    }
   }
@@ -122,7 +160,7 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
   }
  }
  for(let r=0;r<rounds&&a("boss").hp&&ids.some(active);r++){
-  g.beginRound(s);g.startTurn(s,"boss",{acid:dice(16,6)});bossTurn();g.endTurn(s);
+  g.beginRound(s);if(g.liveExposure(s)&&g.liveInterrupt(s)){stats.coverage++;if(ids.every(id=>a(id).sealUntil>s.clock))stats.fullCoverage++}g.startTurn(s,"boss",{acid:dice(16,6)});bossTurn();g.endTurn(s);
   const order=[...ids].sort((x,y)=>a(y).initiative-a(x).initiative||x.localeCompare(y));
   function audit(){
    if(k||s.auditRound===s.round)return;
