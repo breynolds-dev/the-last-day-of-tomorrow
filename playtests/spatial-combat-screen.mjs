@@ -1,0 +1,322 @@
+// Directed spatial state verifier, not production runtime or autonomous combat AI.
+// Grid coordinates denote 5-ft squares; selected footprint/obstacle hypotheses are explicit.
+const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+const clone=x=>structuredClone(x);
+const key=p=>p.join(",");
+const equal=(a,b)=>key(a)===key(b);
+const dist=(a,b)=>Math.max(Math.abs(a[0]-b[0]),Math.abs(a[1]-b[1]));
+const physical=new Set(["bludgeoning","piercing","slashing"]);
+const sizeRank={Tiny:0,Small:1,Medium:2,Large:3,Huge:4,Gargantuan:5};
+const sizeCells={Tiny:1,Small:1,Medium:1,Large:2,Huge:3,Gargantuan:4};
+export const mapSpecs={
+ kevin:{bounds:[150,120],anchor:[65,50],solid:[[30,30],[120,25]],difficult:[[10,45,40,85]],
+  devices:{westBeacon:{pos:[30,30],hp:40,ac:17,threshold:5},eastBeacon:{pos:[120,25],hp:40,ac:17,threshold:5},westCabinet:{pos:[30,30],hp:30,ac:15},eastCabinet:{pos:[120,25],hp:30,ac:15}}},
+ aurelius:{bounds:[100,80],anchor:[40,45],solid:[[30,30],[70,30],[30,65],[70,65]],difficult:[],
+  devices:{prism:{pos:[50,45],hp:40,ac:17,threshold:5},interlock:{pos:[50,15],hp:40,ac:19,threshold:5},plate:{pos:[50,25],hp:40,ac:19},audit:{pos:[30,30],hp:30,ac:17},garnishment:{pos:[70,30],hp:30,ac:17},penalty:{pos:[30,65],hp:30,ac:17},seizure:{pos:[70,65],hp:30,ac:17}}}
+};
+// Canonical prism coordinate is (50,45). Because that overlaps the assumed dragon
+// footprint at its initial center, require explicit nonoverlapping staging instead
+// of relocating the fixture. Preserve original fixture coordinates.
+
+const rect=(p,r)=>p[0]>=r[0]&&p[0]<=r[2]&&p[1]>=r[1]&&p[1]<=r[3];
+function cells(a,pos=a.pos){if(!pos)return [];const n=sizeCells[a.size]??1;return Array.from({length:n*n},(_,i)=>[pos[0]+5*(i%n),pos[1]+5*Math.floor(i/n)])}
+function minDist(a,b){if(!a.length||!b.length)return Infinity;return Math.min(...a.flatMap(x=>b.map(y=>dist(x,y))))}
+function ray(a,b){
+ // Sample center-to-center 5-ft squares; corner contact is not an opaque wall.
+ const steps=dist(a,b)/5,out=[];
+ for(let i=1;i<steps;i++){const p=a.map((v,j)=>5*Math.round((v+(b[j]-v)*i/steps)/5));if(!equal(p,a)&&!equal(p,b)&&!out.some(x=>equal(x,p)))out.push(p)}
+ return out;
+}
+export function create(boss,{pcs,anchor,solid=[],difficult=[],halter=false,fore=false,hind=false,hostileAudit=true}={}){
+ const map=mapSpecs[boss];check(map,"unknown boss");
+ const actors={boss:{id:"boss",size:"Gargantuan",pos:anchor??map.anchor,hp:boss==="kevin"?697:546,max:boss==="kevin"?697:546,ac:boss==="kevin"?25:22,speed:boss==="kevin"?60:40,side:"boss",reach:boss==="kevin"?30:15,conditions:[],reaction:true,initiative:boss==="kevin"?28:26,conc:false,temp:0,slots:[0,0,0,0],items:[]}};
+ for(const p of pcs??[{id:"p1",pos:[20,20]},{id:"p2",pos:[25,20]},{id:"p3",pos:[20,25]}]){
+  check(p.id&&!actors[p.id],"duplicate actor");
+  actors[p.id]={id:p.id,size:p.size??"Medium",pos:p.pos,hp:p.hp??100,max:p.hp??100,ac:p.ac??18,speed:p.speed??30,side:"party",reach:p.reach??5,conditions:[],reaction:true,initiative:p.initiative??10,attackLimit:p.attackLimit??1,conc:!!p.conc,temp:p.temp??0,sealUntil:p.sealUntil??0,slots:p.slots??[0,4,3,3],items:clone(p.items??[])};
+ }
+ const s={boss,map:{bounds:map.bounds,solid:[...map.solid,...solid],difficult:[...map.difficult,...difficult]},actors,devices:clone(map.devices),turn:null,serial:0,clock:0,round:0,turned:[],lastInitiative:Infinity,halter,fore,hind,grapples:[],swallowed:[],insideDamage:0,legendary:boss==="kevin"?3:4,shakeUsed:false,banishUsed:false,bellowReady:true,legendarySpent:0,lrSpent:0,hostileAudit,auditLast:null,auditRound:-1,auditEffects:[],plateDisconnected:false,exposureUntil:0,interrupts:{},mat:null,log:[],endedActor:null,legendaryAfter:null};
+ for(const a of Object.values(actors))check(validFootprint(s,a,a.pos,true),"illegal starting footprint "+a.id);
+ return s;
+}
+const actor=(s,id)=>{const a=s.actors[id];check(a,"unknown actor "+id);return a};
+const bossActor=s=>s.actors.boss;
+const inside=(s,id)=>s.swallowed.includes(id);
+const available=a=>a.hp>0&&!a.conditions.includes("incapacitated")&&!a.banished;
+const restrained=a=>a.conditions.includes("restrained")||!!a.auditRestraint;
+const add=(a,c)=>{if(!a.conditions.includes(c))a.conditions.push(c)};
+const remove=(a,c)=>a.conditions=a.conditions.filter(x=>x!==c);
+const occupied=(s,id)=>Object.values(s.actors).filter(x=>x.id!==id&&x.pos&&!inside(s,x.id)&&!x.banished&&x.hp>0);
+function validFootprint(s,a,pos,end=false){
+ if(!Array.isArray(pos)||pos.length!==2||!pos.every(x=>Number.isInteger(x)&&x%5===0))return false;
+ const cs=cells(a,pos);
+ if(cs.some(p=>p[0]<0||p[1]<0||p[0]>=s.map.bounds[0]||p[1]>=s.map.bounds[1]||s.map.solid.some(o=>equal(o,p))))return false;
+ for(const o of occupied(s,a.id))if(minDist(cs,cells(o))===0){
+  if(end||!(a.side===o.side||o.conditions.includes("incapacitated")||o.size==="Tiny"||Math.abs(sizeRank[a.size]-sizeRank[o.size])>=2))return false;
+ }
+ return true;
+}
+export function reach(s,a,b){return minDist(cells(actor(s,a)),cells(actor(s,b)))}
+function sightCells(s,from,to,sourceId,targetId){
+ if(!from.length||!to.length)return {total:true,half:false};
+ const walls=s.map.solid,others=Object.values(s.actors).filter(a=>a.id!==sourceId&&a.id!==targetId&&a.hp>0&&a.pos&&!a.banished&&!inside(s,a.id)).flatMap(a=>cells(a));
+ let legal=0,clear=0;
+ for(const x of from)for(const y of to){const line=ray(x,y);if(line.some(p=>walls.some(o=>equal(o,p))))continue;legal++;if(!line.some(p=>others.some(o=>equal(o,p))))clear++}
+ return {total:!legal,half:legal>0&&!clear};
+}
+export function cover(s,source,target){
+ const a=actor(s,source),b=actor(s,target);
+ if(inside(s,source)||inside(s,target))return {total:source!=="boss"&&target!=="boss",half:false};
+ return sightCells(s,cells(a),cells(b),source,target);
+}
+const visible=(s,a,b)=>!cover(s,a,b).total;
+const ready=(s,id)=>{check(s.turn?.id===id&&available(actor(s,id)),"not active actor");return s.turn};
+function use(s,id,kind="action"){const t=ready(s,id);check(t[kind],"no "+kind+" remaining");t[kind]=false}
+const log=(s,type,data={})=>s.log.push({round:s.round,turn:s.turn?.id??null,type,...clone(data)});
+function expire(s){
+ for(const a of Object.values(s.actors))if(a.sealUntil&&a.sealUntil<=s.clock){a.temp=0;a.sealUntil=0}
+}
+const seal=(s,a)=>a.side==="party"&&a.sealUntil>s.clock;
+export function beginRound(s){check(!s.turn,"turn open");s.round++;s.turned=[];s.lastInitiative=Infinity;s.clock=(s.round-1)*6;expire(s);log(s,"round")}
+export function startTurn(s,id,{acid=56,recharge=null}={}){
+ check(!s.turn&&s.round>0,"round/turn boundary required");const a=actor(s,id);check(!a.banished,"banished");
+ check(!s.turned.includes(id)&&a.initiative<=s.lastInitiative,"duplicate or out-of-order turn");
+ if(s.boss==="aurelius"&&a.initiative<20)check(s.auditRound===s.round,"resolve initiative 20 first");
+ if(id==="boss")for(const p of Object.values(s.actors))if(p.banished)check(p.returnPos&&validFootprint(s,p,p.returnPos,true),"actual banish return square required");
+ s.turned.push(id);s.lastInitiative=a.initiative;
+ s.serial++;s.endedActor=null;s.turn={id,action:true,bonus:true,move:effectiveSpeed(s,a),moveUsed:0,disengage:false,attacks:0};
+ a.reaction=true;s.insideDamage=0;
+ if(id==="boss"){
+  s.legendary=legendaryCap(s);s.legendarySpent=0;s.shakeUsed=false;s.banishUsed=false;
+  for(const p of Object.values(s.actors))if(p.banished){p.banished=false;check(p.returnPos&&validFootprint(s,p,p.returnPos,true),"actual banish return square required");p.pos=p.returnPos;delete p.returnPos;remove(p,"incapacitated")}
+  if(s.boss==="kevin"&&!s.bellowReady&&recharge!==null){check(Number.isInteger(recharge)&&recharge>=1&&recharge<=6,"invalid recharge roll");s.bellowReady=recharge>=5}
+  check(Number.isInteger(acid)&&acid>=16&&acid<=96,"acid dice outside 16d6");
+  if(s.boss==="kevin"&&a.hp>0)for(const v of s.swallowed)damage(s,v,[["acid",acid]],{direct:true});
+ }
+ log(s,"start-turn",{id});
+}
+function effectiveSpeed(s,a){if(a.id==="boss")return s.boss==="kevin"&&s.hind?30:a.speed;if(restrained(a)||s.grapples.includes(a.id))return 0;return a.speed}
+function legendaryCap(s){return s.boss==="kevin"||s.plateDisconnected?3:4}
+function currentLR(s){return Math.max(0,(s.boss==="kevin"?6:s.plateDisconnected?4:5)-s.lrSpent)}
+function lr(s){check(currentLR(s)>0,"no legendary resistance");s.lrSpent++}
+export function setPlate(s,disconnected){
+ check(s.boss==="aurelius","wrong boss");const spent=s.legendarySpent;
+ s.plateDisconnected=disconnected;s.legendary=Math.min(s.legendary,Math.max(0,legendaryCap(s)-spent)); // no immediate refill
+}
+function damage(s,id,parts,{direct=false,source=null}={}){
+ const a=actor(s,id);let total=0;
+ for(const [type,n] of parts){check(Number.isInteger(n)&&n>=0,"invalid damage");
+  let v=n;
+  if(id==="boss"){if(type==="fire"||s.boss==="kevin"&&type==="poison")v=0;else if(s.boss==="kevin"&&physical.has(type)&&s.exposureUntil<=s.clock)v=Math.floor(v/2)}
+  if(direct&&seal(s,a))v=Math.floor(v/2);total+=v;
+ }
+ const absorb=Math.min(a.temp,total);a.temp-=absorb;a.hp=Math.max(0,a.hp-total+absorb);
+ if(id==="boss"&&source&&inside(s,source)&&s.turn?.id===source)s.insideDamage+=total;
+ if(!a.hp){a.conc=false;if(id==="boss"){
+   for(const p of s.grapples){remove(actor(s,p),"grappled");remove(actor(s,p),"restrained")}s.grapples=[];
+   for(const p of s.swallowed){const v=actor(s,p);remove(v,"restrained");if(s.turn?.id===p)s.turn.move=Math.max(0,effectiveSpeed(s,v)-s.turn.moveUsed)}
+  }}
+ log(s,"damage",{id,total,source,direct});return total;
+}
+const deviceRange=(s,id)=>minDist(cells(bossActor(s)),[s.devices[id].pos])<=60;
+function beaconActive(s){return Object.entries(s.interrupts).some(([id,until])=>until>s.clock&&s.devices[id]?.hp>0&&deviceRange(s,id))}
+function interlockActive(s){return s.interrupts.interlock>s.clock&&s.devices.interlock.hp>0}
+function weapon(s,id,name){
+ if(id!=="boss")return {reach:actor(s,id).reach,bonus:9,min:1,max:60};
+ if(s.boss==="aurelius"){check(name==="rend","wrong attack");return {reach:15,bonus:17,min:4,max:64}}
+ const w={bite:{reach:15,bonus:19,min:14,max:106},claw:{reach:15,bonus:19,min:s.fore?12:14,max:s.fore?42:74},tail:{reach:30,bonus:19,min:13,max:58}}[name];check(w,"wrong attack");return w;
+}
+function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee",components=null}={}){
+ const a=actor(s,from),b=actor(s,to),w=weapon(s,from,name);
+ check(available(a)&&b.hp>0&&!b.banished,"invalid target/attacker");
+ check(Number.isInteger(roll)&&roll>=1&&roll<=20,"roll required");check([0,2,5].includes(coverBonus),"invalid explicit cover");
+ const c=cover(s,from,to);check(!c.total,"total cover");
+ check(mode==="melee","only melee attack supported");
+ check(inside(s,from)&&to==="boss"||!inside(s,from)&&!inside(s,to)&&reach(s,from,to)<=w.reach,"out of reach");
+ // roll is the already adjudicated d20 after advantage/disadvantage; no free rolls.
+ const prism=s.boss==="aurelius"&&s.exposureUntil>s.clock&&s.devices.prism.hp>0&&deviceRange(s,"prism")&&!sightCells(s,[s.devices.prism.pos],cells(bossActor(s)),null,"boss").total;
+ const ac=to==="boss"?(s.boss==="kevin"&&s.exposureUntil>s.clock?15:prism?14:b.ac):b.ac;
+ const hit=roll===20||roll!==1&&roll+w.bonus>=ac+Math.max(c.half?2:0,coverBonus);
+ if(!hit){log(s,"miss",{from,to,name});return false}
+ check(Number.isInteger(amount)&&amount>=w.min&&amount<=w.max,"damage outside fixture bound");
+ // For Rend, explicit components supplied by caller (physical/fire resistance is per component).
+ if(s.boss==="aurelius"&&from==="boss")check(components?.length===2&&components[0][0]==="slashing"&&components[1][0]==="fire"&&components[0][1]+components[1][1]===amount,"Rend damage components required");
+ const parts=s.boss==="aurelius"&&from==="boss"?components:[[from==="boss"?(name==="bite"?"piercing":name==="tail"||s.fore?"bludgeoning":"slashing"):"slashing",amount]];
+ damage(s,to,parts,{direct:from==="boss",source:from});
+ if(from==="boss"&&s.boss==="kevin"&&b.hp>0){
+  if(name==="bite"&&!s.halter&&!s.grapples.includes(to)){s.grapples.push(to);add(b,"grappled");add(b,"restrained")}
+  if(name==="tail"&&sizeRank[b.size]<=4)add(b,"prone");
+ }
+ return true;
+}
+export function pcAttack(s,id,to,{roll,damage:amount,coverBonus=0}){
+ // Single selected Attack action, not full class Extra Attack policy.
+ check(s.turn?.id===id&&s.turn.action,"action unavailable");const hit=attack(s,id,to,"weapon",{roll,damage:amount,coverBonus});use(s,id);return hit
+}
+export function pcMultiattack(s,id,attacks){
+ check(s.turn?.id===id&&s.turn.action&&attacks.length>0&&attacks.length<=actor(s,id).attackLimit,"attack count/action unavailable");
+ const next=clone(s);use(next,id);
+ for(const a of attacks)attack(next,id,a.target,"weapon",a);
+ Object.assign(s,next);
+}
+export function bossMultiattack(s,attacks){
+ check(s.turn?.id==="boss"&&s.turn.action,"action unavailable");
+ const cap=s.boss==="kevin"?(beaconActive(s)?2:4):3;
+ check(attacks.length<=cap&&attacks.length>0,"multiattack count");
+ if(s.boss==="kevin")check(attacks[0].name==="bite"&&attacks.slice(1).every(x=>["claw","tail"].includes(x.name)),"bite then limbs");
+ // Resolve on a clone: malformed target/damage cannot partially consume the action.
+ const next=clone(s);use(next,"boss");
+ for(const a of attacks)attack(next,"boss",a.target,a.name,a);
+ Object.assign(s,next);
+}
+export function stand(s,id){const a=actor(s,id),t=ready(s,id);check(a.conditions.includes("prone")&&!restrained(a)&&effectiveSpeed(s,a)>0,"cannot stand");const cost=Math.floor(effectiveSpeed(s,a)/2);check(t.move>=cost,"insufficient movement");t.move-=cost;t.moveUsed+=cost;remove(a,"prone")}
+export function dash(s,id){use(s,id);s.turn.move+=effectiveSpeed(s,actor(s,id))}
+export function disengage(s,id){use(s,id);s.turn.disengage=true}
+function movementCost(s,a,pos){
+ const cs=cells(a,pos),difficult=cs.some(p=>s.map.difficult.some(r=>rect(p,r)))||occupied(s,a.id).some(o=>o.side!==a.side&&o.size!=="Tiny"&&minDist(cs,cells(o))===0);
+ return 5*(1+Number(difficult)+Number(a.conditions.includes("prone")));
+}
+function leaving(s,id,next,reaction){
+ const a=actor(s,id),old=a.pos;
+ for(const o of occupied(s,id).filter(x=>x.side!==a.side&&available(x)&&x.reaction)){
+  const names=o.id==="boss"?(s.boss==="kevin"?["bite","claw","tail"]:["rend"]):["weapon"];
+  const options=names.filter(n=>{const w=weapon(s,o.id,n);return minDist(cells(o),cells(a,old))<=w.reach&&minDist(cells(o),cells(a,next))>w.reach});
+  if(!options.length||!visible(s,o.id,id))continue;
+  if(!reaction)continue;const r=reaction({from:o.id,to:id,options});
+  if(r){check(options.includes(r.name),"invalid opportunity weapon");attack(s,o.id,id,r.name,r);o.reaction=false;log(s,"opportunity",{from:o.id,to:id,name:r.name})}
+ }
+}
+function walk(s,id,path,{budget,forced=false,disengaged=false,reaction=null}={}){
+ const a=actor(s,id);check(a.pos&&!inside(s,id)&&available(a),"actor cannot move");check(forced||effectiveSpeed(s,a)>0,"speed zero");
+ let spent=0;
+ // Prevalidate path and costs on a copy; actual reactions can stop movement mid-path.
+ const probe=clone(s),pa=actor(probe,id);
+ for(let i=0;i<path.length;i++){const p=path[i];check(dist(pa.pos,p)===5&&validFootprint(probe,pa,p,i===path.length-1),"illegal move step");spent+=forced?5:movementCost(probe,pa,p);pa.pos=p;}
+ check(spent<=budget,"movement budget exceeded");
+ let actual=0;
+ for(const p of path){
+  if(!forced&&!disengaged)leaving(s,id,p,reaction);
+  if(!available(a)||!forced&&effectiveSpeed(s,a)===0)break;
+  const previous=a.pos;actual+=forced?5:movementCost(s,a,p);a.pos=p;
+  // Grappled creatures move with Kevin if there is an actual legal translated space.
+  // Otherwise release rather than teleporting or clipping through a blocked square.
+  if(forced&&s.grapples.includes(id)&&reach(s,"boss",id)>15)release(s,id);
+  if(id==="boss"&&s.boss==="kevin")for(const v of [...s.grapples]){
+   const victim=actor(s,v),q=victim.pos.map((x,j)=>x+p[j]-previous[j]);
+   if(validFootprint(s,victim,q,true))victim.pos=q;else release(s,v);
+  }
+ }
+ log(s,"move",{id,feet:actual,pos:a.pos,forced});return actual
+}
+export function move(s,id,path,opts={}){const t=ready(s,id);const spent=walk(s,id,path,{budget:t.move,disengaged:t.disengage,reaction:opts.reaction});t.move-=spent;t.moveUsed+=spent;return spent}
+export function forcedMove(s,id,path,budget){return walk(s,id,path,{budget,forced:true})}
+function release(s,id){s.grapples=s.grapples.filter(x=>x!==id);const a=actor(s,id);remove(a,"grappled");remove(a,"restrained")}
+export function escapeGrapple(s,id,total){check(s.grapples.includes(id)&&Number.isInteger(total),"not grappled");use(s,id);if(total>=20){release(s,id);s.turn.move=Math.max(0,effectiveSpeed(s,actor(s,id))-s.turn.moveUsed);return true}return false}
+export function swallow(s,target,total){
+ check(s.boss==="kevin"&&s.turn?.id==="boss"&&s.turn.bonus,"swallow requires boss bonus");
+ check(!s.halter&&s.grapples.includes(target)&&sizeRank[actor(s,target).size]<=3&&s.swallowed.length<6,"invalid swallow target");
+ check(Number.isInteger(total),"save total required");use(s,"boss","bonus");if(total>=27)return false;
+ release(s,target);const a=actor(s,target);s.swallowed.push(target);a.pos=null;add(a,"blinded");add(a,"restrained");return true
+}
+function eject(s,positions){
+ const next=clone(s);for(const id of [...next.swallowed]){
+  const a=actor(next,id),p=positions?.[id];check(p&&minDist([p],cells(bossActor(next)))<=10&&validFootprint(next,a,p,true),"actual free ejection square required");
+  next.swallowed=next.swallowed.filter(x=>x!==id);a.pos=p;remove(a,"blinded");remove(a,"restrained");add(a,"prone");
+ }
+ Object.assign(s,next)
+}
+export function voluntaryRegurgitate(s,positions,{calm=false,consent=false}={}){
+ check(s.boss==="kevin"&&calm&&consent&&s.turn?.id==="boss"&&s.turn.action&&s.swallowed.length,"actual calm consent and action required");
+ const next=clone(s);use(next,"boss");eject(next,positions);Object.assign(s,next);
+}
+export function endTurn(s,{conTotal=null,useLR=false,ejectPositions=null}={}){
+ const id=s.turn?.id;check(id,"no turn");
+ if(s.boss==="kevin"&&s.insideDamage>=60&&bossActor(s).hp>0){check(Number.isInteger(conTotal),"regurgitation save required");if(conTotal<20){if(useLR)lr(s);else eject(s,ejectPositions)}}
+ const a=actor(s,id);if(a.bellowed){remove(a,"frightened");remove(a,"deafened");delete a.bellowed}
+ s.turn=null;s.endedActor=id;s.legendaryAfter=null;log(s,"end-turn",{id});
+}
+export function corpseEscape(s,id,pos){
+ check(!bossActor(s).hp&&inside(s,id)&&s.turn?.id===id&&actor(s,id).hp>0,"not inside dead boss");
+ const a=actor(s,id);check(s.turn.move>=20&&minDist([pos],cells(bossActor(s)))===5&&validFootprint(s,a,pos,true),"escape needs 20 feet and legal adjacent square");
+ s.turn.move-=20;s.turn.moveUsed+=20;s.swallowed=s.swallowed.filter(x=>x!==id);a.pos=pos;remove(a,"blinded");remove(a,"restrained");add(a,"prone")
+}
+export function worldShake(s,path=[],reaction=null){
+ check(s.boss==="kevin","wrong boss");check(!s.turn&&s.endedActor&&s.endedActor!=="boss"&&s.legendaryAfter!==s.endedActor&&s.legendary>0&&!s.shakeUsed,"legendary timing/budget");
+ check(!beaconActive(s)&&!(s.fore&&s.hind)&&!(s.mat&&cells(bossActor(s)).every(p=>rect(p,s.mat))),"shake suppressed");
+ const next=clone(s);walk(next,"boss",path,{budget:effectiveSpeed(next,bossActor(next)),reaction});
+ next.legendary--;next.legendarySpent++;next.shakeUsed=true;next.legendaryAfter=next.endedActor;
+ for(const a of Object.values(next.actors))if(a.id!=="boss"&&a.pos&&reach(next,"boss",a.id)<=60&&visible(next,"boss",a.id)){a.conc=false;if(sizeRank[a.size]<=2)add(a,"prone")}
+ Object.assign(s,next)
+}
+export function legendaryMoveAttack(s,path,target,attackSpec,reaction=null){
+ check(!s.turn&&s.endedActor&&s.endedActor!=="boss"&&s.legendaryAfter!==s.endedActor&&s.legendary>0,"legendary timing/budget");
+ check(s.boss==="kevin"?!beaconActive(s):!interlockActive(s),"legendary suppressed");
+ check(s.boss==="kevin"?["claw","tail"].includes(attackSpec.name):attackSpec.name==="rend","invalid legendary attack");
+ const next=clone(s);walk(next,"boss",path,{budget:Math.floor(effectiveSpeed(next,bossActor(next))/2),reaction});
+ attack(next,"boss",target,attackSpec.name,attackSpec);next.legendary--;next.legendarySpent++;next.legendaryAfter=next.endedActor;Object.assign(s,next)
+}
+export function legendaryBanish(s,target,total,amount,returnPos){
+ check(s.boss==="aurelius"&&!s.turn&&s.endedActor&&s.endedActor!=="boss"&&s.legendaryAfter!==s.endedActor&&s.legendary>0&&!s.banishUsed&&!interlockActive(s),"banish unavailable");
+ const a=actor(s,target);check(target!=="boss"&&available(a)&&reach(s,"boss",target)<=120&&visible(s,"boss",target)&&Number.isInteger(total)&&Number.isInteger(amount)&&amount>=7&&amount<=42,"invalid banish target/roll");
+ if(total<24)check(returnPos&&minDist([returnPos],cells(bossActor(s)))<=120&&validFootprint(s,a,returnPos,true),"actual possible return position required");
+ s.legendary--;s.legendarySpent++;s.banishUsed=true;s.legendaryAfter=s.endedActor;
+ if(total<24){damage(s,target,[["force",amount]],{direct:true});a.banished=true;a.returnPos=returnPos;a.pos=null;a.conc=false;add(a,"incapacitated")}
+}
+export function bellow(s,targets,rolls,amount){
+ // Cone inclusion supplied by DM/fixture; check range and total cover independently.
+ check(s.boss==="kevin"&&!s.halter&&s.bellowReady&&s.turn?.id==="boss"&&s.turn.action,"bellow unavailable");check(Number.isInteger(amount)&&amount>=12&&amount<=144,"invalid 12d12");
+ check(new Set(targets).size===targets.length,"duplicate target");
+ const next=clone(s);use(next,"boss");next.bellowReady=false;
+ for(const id of targets){check(reach(next,"boss",id)<=150&&visible(next,"boss",id)&&Number.isInteger(rolls[id]),"target/save invalid");const fail=rolls[id]<27;
+  damage(next,id,[["thunder",fail?amount:Math.floor(amount/2)]],{direct:true});if(fail){const a=actor(next,id);add(a,"deafened");add(a,"frightened");a.bellowed=true}}
+ Object.assign(s,next)
+}
+export function attackDevice(s,id,device,{roll,amount,type="slashing"}){
+ const a=actor(s,id),d=s.devices[device];check(d&&d.hp>0&&s.turn?.id===id&&s.turn.action&&available(a),"device action unavailable");
+ check(minDist(cells(a),[d.pos])<=(id==="boss"?15:a.reach)&&!sightCells(s,cells(a),[d.pos],id,null).total,"device not in reach/visible");
+ check(Number.isInteger(roll)&&roll>=1&&roll<=20&&Number.isInteger(amount)&&amount>=0,"bad attack input");use(s,id);
+ if(roll===1||roll!==20&&roll+(id==="boss"?(s.boss==="kevin"?19:17):9)<d.ac)return false;
+ // Objects' listed Poison/Psychic immunity; Kevin Siege Monster doubles once.
+ let n=["poison","psychic"].includes(type)?0:amount*(id==="boss"&&s.boss==="kevin"?2:1);
+ if(n<(d.threshold??0))n=0;d.hp=Math.max(0,d.hp-n);
+ if(!d.hp&&s.boss==="aurelius"&&["audit","garnishment","penalty","seizure"].includes(device))disconnect(s,device);
+ if(!d.hp&&device==="plate")setPlate(s,true);
+ return true
+}
+function clearAudit(s,device=null){
+ for(const e of s.auditEffects.filter(x=>!device||x.device===device)){const a=actor(s,e.target);if(e.device==="seizure")a.auditRestraint=false;if(e.device==="audit")delete a.suppressedItem}
+ s.auditEffects=s.auditEffects.filter(x=>device&&x.device!==device)
+}
+export function disconnect(s,device){check(["audit","garnishment","penalty","seizure"].includes(device)&&s.devices[device],"unknown conduit");s.devices[device].disconnected=true;clearAudit(s,device)}
+export function operateConduit(s,id,device){
+ const a=actor(s,id),d=s.devices[device];check(["audit","garnishment","penalty","seizure"].includes(device)&&d.hp>0&&!d.disconnected&&minDist(cells(a),[d.pos])<=5,"conduit inaccessible");
+ use(s,id);d.progress=(d.progress??0)+1;if(d.progress===2)disconnect(s,device);
+}
+export function settleAudit(s){s.hostileAudit=false;clearAudit(s)}
+export function auditTick(s,{device=null,target=null,total=null,slot=null,item=null,amount=27}={}){
+ check(s.boss==="aurelius"&&!s.turn&&s.round>0&&s.auditRound!==s.round,"audit boundary already processed");
+ check(s.lastInitiative>=20&&Object.values(s.actors).every(a=>a.initiative<20||a.hp<=0||a.banished||s.turned.includes(a.id)),"resolve initiative 20 ties first");
+ const next=clone(s);clearAudit(next);next.auditRound=next.round;next.lastInitiative=20;
+ // Caller schedules initiative 20 after ties. If no legal option, adjudicate none.
+ if(!device){next.auditLast=null;Object.assign(s,next);return}
+ check(next.hostileAudit&&next.devices[device]?.hp>0&&!next.devices[device].disconnected&&device!==next.auditLast&&["audit","garnishment","penalty","seizure"].includes(device),"audit option unavailable");
+ check(target!=="boss"&&actor(next,target).hp>0&&reach(next,"boss",target)<=60&&visible(next,"boss",target)&&Number.isInteger(total),"invalid audit target/save");
+ const a=actor(next,target);next.auditLast=device;
+ if(device==="penalty"){check(Number.isInteger(amount)&&amount>=6&&amount<=48,"invalid 6d8");damage(next,target,[["psychic",total<20?amount:Math.floor(amount/2)]])}
+ else if(total<20){
+  if(device==="garnishment"){if(a.slots.slice(1,4).some(n=>n>0)){check([1,2,3].includes(slot)&&a.slots[slot]>0,"actual available slot required");a.slots[slot]--}}
+  if(device==="seizure"){a.auditRestraint=true;next.auditEffects.push({device,target})}
+  if(device==="audit"){check(a.items.some(x=>x.id===item&&x.magic===true&&!x.artifact),"actual nonartifact magic item required");a.suppressedItem=item;next.auditEffects.push({device,target})}
+ }
+ Object.assign(s,next)
+}
+export function escapeAudit(s,id,total){const a=actor(s,id);check(a.auditRestraint&&Number.isInteger(total),"not seized");use(s,id);if(total>=20){a.auditRestraint=false;s.auditEffects=s.auditEffects.filter(e=>e.target!==id||e.device!=="seizure");return true}return false}
+export function activateDevice(s,id,device){
+ const a=actor(s,id),d=s.devices[device];check(d&&d.hp>0&&s.turn?.id===id&&s.turn.action&&available(a),"device unavailable");
+ check(minDist(cells(a),[d.pos])<=5,"not adjacent");
+ check(!d.spent&&["westBeacon","eastBeacon","prism","interlock"].includes(device),"not a charged control");
+ if(device==="prism")check(minDist([d.pos],cells(bossActor(s)))>0&&deviceRange(s,device)&&!sightCells(s,[d.pos],cells(bossActor(s)),null,"boss").total,"prism range/line");
+ if(device.endsWith("Beacon"))check(deviceRange(s,device),"beacon range");
+ use(s,id);d.spent=true;if(device==="prism")s.exposureUntil=s.clock+60;else s.interrupts[device]=s.clock+60
+}
+export function activateHarness(s,id,buckle){check(s.boss==="kevin"&&!s.harnessSpent&&s.harnessFitted&&minDist(cells(actor(s,id)),[buckle])<=5&&minDist([buckle],cells(bossActor(s)))<=5,"harness not accessible/fitted");use(s,id);s.harnessSpent=true;s.exposureUntil=s.clock+60}
+export function removeHalter(s){check(s.boss==="kevin"&&s.halter,"no halter");use(s,"boss");s.halter=false}
