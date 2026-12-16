@@ -134,7 +134,7 @@ function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee
  check(mode==="melee","only melee attack supported");
  check(inside(s,from)&&to==="boss"||!inside(s,from)&&!inside(s,to)&&reach(s,from,to)<=w.reach,"out of reach");
  // roll is the already adjudicated d20 after advantage/disadvantage; no free rolls.
- const prism=s.boss==="aurelius"&&s.exposureUntil>s.clock&&s.devices.prism.hp>0&&deviceRange(s,"prism")&&!sightCells(s,[s.devices.prism.pos],cells(bossActor(s)),null,"boss").total;
+ const prism=s.boss==="aurelius"&&liveExposure(s);
  const ac=to==="boss"?(s.boss==="kevin"&&s.exposureUntil>s.clock?15:prism?14:b.ac):b.ac;
  const hit=roll===20||roll!==1&&roll+w.bonus>=ac+Math.max(c.half?2:0,coverBonus);
  if(!hit){log(s,"miss",{from,to,name});return false}
@@ -329,7 +329,7 @@ export function canTarget(s,id,target,range){
  const a=actor(s,id),b=actor(s,target);
  return available(a)&&!b.banished&&b.hp>0&&(inside(s,id)?target==="boss":!inside(s,target)&&reach(s,id,target)<=range)&&visible(s,id,target);
 }
-export function approach(s,id,{target,point,range=5,sight=true,budget=s.turn?.move??0}){
+export function approach(s,id,{target,point,range=5,sight=true,budget=s.turn?.move??0,avoidBoss=false}){
  const a=actor(s,id);if(!a.pos||!available(a)||effectiveSpeed(s,a)===0)return {path:[],reached:false,feet:0};
  const goal=target?cells(actor(s,target)): [point];check(goal.length&&goal[0],"missing goal");
  const metric=p=>minDist(cells(a,p),goal);
@@ -345,7 +345,7 @@ export function approach(s,id,{target,point,range=5,sight=true,budget=s.turn?.mo
   }
   for(const dx of [-5,0,5])for(const dy of [-5,0,5]){
    if(!dx&&!dy)continue;const p=[cur.p[0]+dx,cur.p[1]+dy];
-   if(!validFootprint(s,a,p,false))continue;
+   if(!validFootprint(s,a,p,false)||avoidBoss&&minDist(cells(a,p),cells(bossActor(s)))===0)continue;
    const feet=cur.feet+movementCost(s,a,p),k=key(p);
    if(feet>budget||feet>=(costs.get(k)??Infinity))continue;
    costs.set(k,feet);queue.push({p,path:[...cur.path,p],feet});
@@ -398,4 +398,27 @@ export function freeAdjacent(s,id,range=5){
  for(let x=0;x<s.map.bounds[0];x+=5)for(let y=0;y<s.map.bounds[1];y+=5)
   if(minDist([[x,y]],cells(bossActor(s)))<=range&&validFootprint(s,a,[x,y],true))return [x,y];
  return null;
+}
+
+
+// Conditional pre-initiative staging only; no authority or calm is inferred.
+// Each selected 6-second window is charged separately by the caller.
+export function stageWalk(s,id,path,{authorized=false,calm=false}={}){
+ const a=actor(s,id);
+ check(!s.round&&!s.turn&&a.side==="party"&&authorized&&calm,"actual calm authorized staging required");
+ const recipients=Object.values(s.actors).filter(p=>p.side==="party"&&p.sealIssued);
+ check(recipients.includes(a)&&(s.stagingSeconds??0)+6<=Math.min(...recipients.map(p=>60-p.sealUntil)),"staging interval exhausted");
+ check(path.every(p=>minDist(cells(a,p),cells(bossActor(s)))>0),"staging cannot cross boss footprint");
+ const spent=walk(s,id,path,{budget:effectiveSpeed(s,a)});
+ s.stagingSeconds=(s.stagingSeconds??0)+6;log(s,"stage",{id,feet:spent});return spent;
+}
+export function controlReady(s,device){
+ if(device==="harness")return s.boss==="kevin"&&s.harnessFitted&&!s.harnessSpent;
+ const d=s.devices[device];if(!d||d.hp<=0||d.spent)return false;
+ if(device==="prism")return deviceRange(s,device)&&minDist([d.pos],cells(bossActor(s)))>0&&!sightCells(s,[d.pos],cells(bossActor(s)),null,"boss").total;
+ if(device.endsWith("Beacon"))return deviceRange(s,device);
+ return device==="interlock";
+}
+export function liveExposure(s){
+ return s.exposureUntil>s.clock&&(s.boss==="kevin"||s.devices.prism.hp>0&&deviceRange(s,"prism")&&!sightCells(s,[s.devices.prism.pos],cells(bossActor(s)),null,"boss").total);
 }
