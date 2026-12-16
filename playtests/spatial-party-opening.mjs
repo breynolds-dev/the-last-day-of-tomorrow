@@ -1,0 +1,153 @@
+// Conditional three-round, ground-only opening policy. No access or victory certification.
+import * as g from './spatial-combat-screen.mjs';
+import {parties} from './mixed-party-screen.mjs';
+const hp={fighter:103,paladin:103,cleric:91,wizard:68};
+const ac={fighter:19,paladin:20,cleric:18,wizard:15};
+const attacks={fighter:3,paladin:2,cleric:1,wizard:1};
+const dist=(a,b)=>Math.max(Math.abs(a[0]-b[0]),Math.abs(a[1]-b[1]));
+export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissue=true,fresh=true,seed=1,rounds=3}={}){
+ const k=boss==="kevin";
+ if(!parties[party]||!Number.isInteger(mask)||mask<0||mask>7||!Number.isInteger(rounds)||rounds<1||rounds>3)throw Error("bad opening profile");
+ let rng=seed>>>0;const die=n=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return 1+Math.floor(rng/4294967296*n)};
+ const dice=(n,s)=>Array.from({length:n},()=>die(s)).reduce((a,b)=>a+b,0);
+ const d20=(adv=0)=>{const a=die(20);return adv>0?Math.max(a,die(20)):adv<0?Math.min(a,die(20)):a};
+ const roles=Object.fromEntries(parties[party].map((r,i)=>["p"+i,r]));
+ const starts=k?[[25,30],[25,35],[115,25],[115,30]]:[[15,30],[20,35],[75,30],[80,35]];
+ const pcs=Object.entries(roles).map(([id,role],i)=>({id,pos:starts[i],hp:hp[role],ac:ac[role],attackLimit:attacks[role],initiative:die(20)+(role==="wizard"?2:1),slots:(role==="wizard"||role==="cleric"?[0,4,3,3,3,2,1]:role==="paladin"?[0,4,3,3]:[0,0,0,0]).map((n,j)=>Math.max(0,(fresh?n:Math.floor(n/2))-(role==="wizard"&&j===1?1:0)))}));
+ const s=g.create(boss,{pcs,halter:k&&prior,fore:k&&prior,hind:k&&prior,hostileAudit:!k});
+ if(!k&&prior)g.setPlate(s,true);
+ s.harnessFitted=k&&!!(mask&1);
+ const stats={activation:0,issued:0,walk:0,missedReach:0,slots:0,swallowed:0,opportunities:0,legendary:0,healing:0,downed:0};
+ const ids=Object.keys(roles),a=id=>s.actors[id],active=id=>a(id).hp>0&&!a(id).banished,inside=id=>s.swallowed.includes(id);
+ const targets=()=>ids.filter(id=>active(id)&&!inside(id)).sort((x,y)=>a(x).hp+a(x).temp-a(y).hp-a(y).temp||x.localeCompare(y));
+ for(const id of ids){if(!fresh)a(id).hp=Math.floor(a(id).max/2);a(id).surge=roles[id]==="fighter"&&fresh?1:0;a(id).wind=roles[id]==="fighter"?(fresh?4:2):0}
+ for(const id of ["westCabinet","eastCabinet"])s.devices[id].prepared=!!(mask&4);
+ if(mask&4&&preissue)for(let i=0;i<ids.length;i++){g.issueSeal(s,ids[i],i<2?"westCabinet":"eastCabinet",{preissue:true,elapsed:12});stats.issued++}
+ const device=k?"westBeacon":"interlock";
+ const exposure=k?"harness":"prism";
+ const pending=new Set([...(mask&1?[exposure]:[]),...(mask&2?[device]:[])]);
+ const assign={p0:device,p2:exposure};
+ // Each operator has one assignment; other PCs do not magically teleport to help.
+ const rangeFor=r=>r==="fighter"||r==="paladin"?5:60;
+ function attackSpec(name,target,from="boss"){
+  const prone=a(target).conditions.includes("prone"),restrained=a(target).conditions.includes("restrained")||a(target).auditRestraint;
+  const close=g.reach(s,from,target)<=5;const roll=d20(Number(restrained||prone&&close)-Number(prone&&!close||a(from).conditions.includes("restrained")||a(from).conditions.includes("prone")||a(from).conditions.includes("frightened"))),m=roll===20?2:1;
+  if(from!=="boss"){const role=roles[from];if(role==="paladin"){const slash=dice(m,8)+7,rad=dice(m,8);return {target,name,roll,damage:slash+rad,components:[["slashing",slash],["radiant",rad]]}}return {target,name,roll,damage:role==="fighter"?dice(2*m,6)+5:1+dice(m,4)};}
+  if(name==="rend"){const slash=dice(2*m,8)+10,fire=dice(2*m,8);return {target,name,roll,damage:slash+fire,components:[["slashing",slash],["fire",fire]]}}
+  return {target,name,roll,damage:dice((name==="bite"?4:name==="tail"?3:s.fore?2:4)*m,name==="bite"?12:8)+10};
+ }
+ const reaction=({from,to,options})=>{if(from!=="boss"&&!["fighter","paladin"].includes(roles[from]))return null;stats.opportunities++;return attackSpec(options[0],to,from)};
+ function walk(id,goal){
+  const result=g.approach(s,id,goal);if(result.path.length&&active(id))stats.walk+=g.move(s,id,result.path,{reaction});
+  return result;
+ }
+ function bossTurn(){
+  if(k&&s.halter){g.removeHalter(s);return}
+  // Actual reserve is bounded, and only when the chest is within range.
+  if(!k&&!prior&&s.round<=3&&g.footprint(s,"boss").some(p=>dist(p,[50,65])<=60))a("boss").temp=Math.max(a("boss").temp,45);
+  const first=targets()[0];if(!first)return;
+  if(!g.canTarget(s,"boss",first,15))walk("boss",{target:first,range:15});
+  const next=(range)=>targets().find(id=>g.canTarget(s,"boss",id,range));
+  if(!next(15))return;
+  g.selectedBossAttack(s,(i)=>{const name=k?i===0?"bite":s.fore?"tail":"claw":"rend",target=next(name==="tail"?30:15);return target?attackSpec(name,target):null});
+  const victim=s.grapples.find(id=>active(id));if(k&&!s.halter&&victim&&s.swallowed.length<6){
+   if(g.swallow(s,victim,die(20)+(roles[victim]==="fighter"?9:5)))stats.swallowed++;
+  }
+ }
+ function legendary(){
+  if(!a("boss").hp||!s.legendary||g.liveInterrupt(s))return;
+  const name=k?"tail":"rend",range=k?30:15;
+  const target=targets().find(id=>g.canTarget(s,"boss",id,range));
+  if(target){g.legendaryMoveAttack(s,[],target,attackSpec(name,target));stats.legendary++}
+ }
+ function partyTurn(id){
+  const r=roles[id],p=a(id);if(!active(id))return;
+  if(p.conditions.includes("prone")&&!p.conditions.includes("restrained")&&!p.auditRestraint&&s.turn.move>=15)g.stand(s,id);
+  if(!inside(id)&&s.grapples.includes(id)&&r!=="fighter"&&r!=="paladin"){g.escapeGrapple(s,id,die(20)+1);return}
+  if(p.auditRestraint){g.escapeAudit(s,id,die(20)+2);return}
+  if(!inside(id)&&mask&4&&!p.sealIssued){
+   const cab=ids.indexOf(id)<2?"westCabinet":"eastCabinet";
+   walk(id,{point:s.devices[cab].pos,sight:false});
+   if(active(id)&&dist(p.pos,s.devices[cab].pos)<=5&&s.devices[cab].stock){g.issueSeal(s,id,cab);stats.issued++;return}
+  }
+  const op=assign[id];
+  if(!inside(id)&&pending.has(op)){
+   const point=op==="harness"?a("boss").pos:s.devices[op].pos;
+   walk(id,{point,sight:false});
+   if(active(id)&&p.pos&&dist(p.pos,point)<=5){
+    const valid=op==="harness"||op==="interlock"||g.footprint(s,"boss").some(x=>dist(x,point)<=60)&&
+     (op!=="prism"||g.footprint(s,"boss").every(x=>dist(x,point)>0));
+    if(valid){
+     // Activation remains subject to the spatial verifier's actual ray/clearance check.
+     if(op==="prism"){
+      const probe=structuredClone(s);try{g.activateDevice(probe,id,op)}catch(e){if(e.message==="prism range/line")return;throw e}
+     }
+     if(op==="harness")g.activateHarness(s,id,point);else g.activateDevice(s,id,op);
+     pending.delete(op);stats.activation++;return;
+    }
+   }
+  }
+  if(!active(id))return;
+  if(!inside(id)&&r==="fighter"&&p.wind&&p.max-p.hp>=20){
+   p.wind--;g.selectedHeal(s,id,id,{amount:11+die(10),bonus:true});stats.healing++;
+  }
+  if(!inside(id)&&r==="cleric"&&p.slots[1]){
+   const wounded=ids.find(x=>!a(x).banished&&!inside(x)&&a(x).max-a(x).hp>=25&&g.reach(s,id,x)<=60&&!g.cover(s,id,x).total);
+   if(wounded){g.selectedHeal(s,id,wounded,{slot:1,bonus:true,range:60,amount:dice(2,4)+5});stats.slots++;stats.healing++}
+  }
+  const range=rangeFor(r);
+  if(!inside(id)&&!g.canTarget(s,id,"boss",range))walk(id,{target:"boss",range});
+  if(!active(id)||!g.canTarget(s,id,"boss",range)){stats.missedReach++;return}
+  if(r==="fighter"||r==="paladin"){
+   const strike=()=>g.pcMultiattack(s,id,Array.from({length:attacks[r]},()=>{
+    const roll=d20(p.conditions.includes("restrained")||p.conditions.includes("frightened")||p.conditions.includes("prone")||inside(id)?-1:0);
+    if(r==="paladin"){const m=roll===20?2:1,slash=dice(m,8)+7,rad=dice(m,8);return {target:"boss",roll,damage:slash+rad,components:[["slashing",slash],["radiant",rad]]}}
+    return {target:"boss",roll,damage:dice(roll===20?4:2,6)+5};
+   }));
+   strike();if(p.surge&&a("boss").hp){g.actionSurge(s,id);strike()}return;
+  }
+  // No caster melee fallback or interior spell model in this opening policy.
+  if(inside(id))return;
+  if(r==="cleric"){g.selectedSaveSpell(s,id,{name:"sacredFlame",amount:dice(3,8)+5,total:d20(k?1:0)+(k?0:2)});return}
+  if(p.slots[6]){
+   const total=d20(k?1:0)+(k?0:2),useLR=total<17&&s.lrSpent<(k?6:prior?4:5);
+   g.selectedSaveSpell(s,id,{name:"chainLightning",slot:6,amount:dice(10,8),total,useLR});stats.slots++;return;
+  }
+  const point=g.footprint(s,"boss").find(q=>dist(p.pos,q)<=60&&ids.every(x=>!a(x).pos||!active(x)||dist(a(x).pos,q)>5));
+  if(point){
+   const probe=structuredClone(s);
+   const spec={name:"acidSplash",point,amount:dice(3,6),total:d20(k?1:0)+(k?0:2)};
+   try{g.selectedSaveSpell(probe,id,spec)}catch(e){if(e.message==="invalid splash origin")return;throw e}
+   g.selectedSaveSpell(s,id,spec);
+  }
+ }
+ for(let r=0;r<rounds&&a("boss").hp&&ids.some(active);r++){
+  g.beginRound(s);g.startTurn(s,"boss",{acid:dice(16,6)});bossTurn();g.endTurn(s);
+  const order=[...ids].sort((x,y)=>a(y).initiative-a(x).initiative||x.localeCompare(y));
+  function audit(){
+   if(k||s.auditRound===s.round)return;
+   const target=targets().find(id=>g.canTarget(s,"boss",id,60));
+   if(!target){g.auditTick(s);return}
+   const dev=s.auditLast==="penalty"?"seizure":"penalty";g.auditTick(s,{device:dev,target,total:die(20)+2,amount:dice(6,8)});
+  }
+  for(const id of order){
+   if(!a("boss").hp)break;if(!k&&a(id).initiative<20)audit();
+   if(!active(id))continue;
+   g.startTurn(s,id);partyTurn(id);
+   // On this short policy only, reserve a resistance for actual triggered ejection;
+   // if exhausted, enumerate legal nonoverlapping ejection squares.
+   if(k&&s.insideDamage>=60&&a("boss").hp){
+    const conTotal=die(20)+10;
+    if(conTotal<20&&s.lrSpent>=6){
+     const q=structuredClone(s),positions={};
+     for(const x of [...q.swallowed]){positions[x]=g.freeAdjacent(q,x,10);if(!positions[x])throw Error("no ejection square");q.actors[x].pos=positions[x];q.swallowed=q.swallowed.filter(y=>y!==x)}
+     g.endTurn(s,{conTotal,ejectPositions:positions});
+    }else g.endTurn(s,{conTotal,useLR:conTotal<20});
+   }else g.endTurn(s);
+   if(a("boss").hp)legendary();
+  }
+  if(!k&&a("boss").hp)audit();
+ }
+ stats.downed=ids.filter(id=>!a(id).hp).length;
+ return {s,stats,bossDamage:a("boss").max-a("boss").hp,active:ids.filter(active).length,pending:[...pending]};
+}
