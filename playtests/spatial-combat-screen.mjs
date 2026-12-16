@@ -34,7 +34,7 @@ export function create(boss,{pcs,anchor,solid=[],difficult=[],halter=false,fore=
   check(p.id&&!actors[p.id],"duplicate actor");
   actors[p.id]={id:p.id,size:p.size??"Medium",pos:p.pos,hp:p.hp??100,max:p.hp??100,ac:p.ac??18,speed:p.speed??30,side:"party",reach:p.reach??5,conditions:[],reaction:true,initiative:p.initiative??10,attackLimit:p.attackLimit??1,conc:!!p.conc,temp:p.temp??0,sealUntil:p.sealUntil??0,slots:p.slots??[0,4,3,3],items:clone(p.items??[])};
  }
- const s={boss,map:{bounds:map.bounds,solid:[...map.solid,...solid],difficult:[...map.difficult,...difficult]},actors,devices:clone(map.devices),turn:null,serial:0,clock:0,round:0,turned:[],lastInitiative:Infinity,halter,fore,hind,grapples:[],swallowed:[],insideDamage:0,legendary:boss==="kevin"?3:4,shakeUsed:false,banishUsed:false,bellowReady:true,fireReady:true,legendarySpent:0,lrSpent:0,hostileAudit,auditLast:null,auditRound:-1,auditEffects:[],plateDisconnected:false,exposureUntil:0,interrupts:{},mat:null,log:[],endedActor:null,legendaryAfter:null};
+ const s={boss,map:{bounds:map.bounds,solid:[...map.solid,...solid],difficult:[...map.difficult,...difficult]},actors,devices:clone(map.devices),turn:null,serial:0,clock:0,round:0,turned:[],lastInitiative:Infinity,halter,fore,hind,grapples:[],swallowed:[],insideDamage:0,legendary:boss==="kevin"?3:4,shakeUsed:false,banishUsed:false,bellowReady:true,fireReady:true,flameStrikeUsed:false,legendarySpent:0,lrSpent:0,hostileAudit,auditLast:null,auditRound:-1,auditEffects:[],plateDisconnected:false,exposureUntil:0,interrupts:{},mat:null,log:[],endedActor:null,legendaryAfter:null};
  for(const id of ["westCabinet","eastCabinet"])s.devices[id].stock=3;
  for(const a of Object.values(actors))check(validFootprint(s,a,a.pos,true),"illegal starting footprint "+a.id);
  return s;
@@ -74,7 +74,7 @@ const ready=(s,id)=>{check(s.turn?.id===id&&available(actor(s,id)),"not active a
 function use(s,id,kind="action"){const t=ready(s,id);check(t[kind],"no "+kind+" remaining");t[kind]=false}
 const log=(s,type,data={})=>s.log.push({round:s.round,turn:s.turn?.id??null,type,...clone(data)});
 function expire(s){
- for(const a of Object.values(s.actors))if(a.sealUntil&&a.sealUntil<=s.clock){a.temp=0;a.sealUntil=0}
+ for(const a of Object.values(s.actors)){if(a.sealUntil&&a.sealUntil<=s.clock){a.temp=0;a.sealUntil=0}if(a.weakenUntil&&a.weakenUntil<=s.clock)delete a.weakenUntil}
 }
 const seal=(s,a)=>a.side==="party"&&a.sealUntil>s.clock;
 export function beginRound(s){check(!s.turn,"turn open");s.round++;s.turned=[];s.lastInitiative=Infinity;s.clock=(s.round-1)*6;expire(s);log(s,"round")}
@@ -126,7 +126,7 @@ function weapon(s,id,name){
  if(s.boss==="aurelius"){check(name==="rend","wrong attack");return {reach:15,bonus:17,min:4,max:64}}
  const w={bite:{reach:15,bonus:19,min:14,max:106},claw:{reach:15,bonus:19,min:s.fore?12:14,max:s.fore?42:74},tail:{reach:30,bonus:19,min:13,max:58}}[name];check(w,"wrong attack");return w;
 }
-function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee",components=null}={}){
+function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee",components=null,weakenPenalty=0}={}){
  const a=actor(s,from),b=actor(s,to),w=weapon(s,from,name);
  check(available(a)&&b.hp>0&&!b.banished,"invalid target/attacker");
  check(Number.isInteger(roll)&&roll>=1&&roll<=20,"roll required");check([0,2,5].includes(coverBonus),"invalid explicit cover");
@@ -137,22 +137,23 @@ function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee
  const prism=s.boss==="aurelius"&&liveExposure(s);
  const ac=to==="boss"?(s.boss==="kevin"&&s.exposureUntil>s.clock?15:prism?14:b.ac):b.ac;
  const hit=roll===20||roll!==1&&roll+w.bonus>=ac+Math.max(c.half?2:0,coverBonus);
- if(!hit){log(s,"miss",{from,to,name});return false}
+ if(!hit){delete b.guidedUntil;log(s,"miss",{from,to,name});return false}
  check(Number.isInteger(amount)&&amount>=w.min&&amount<=w.max,"damage outside fixture bound");
  // For Rend, explicit components supplied by caller (physical/fire resistance is per component).
  if(s.boss==="aurelius"&&from==="boss")check(components?.length===2&&components[0][0]==="slashing"&&components[1][0]==="fire"&&components[0][1]+components[1][1]===amount,"Rend damage components required");
  if(from!=="boss"&&components)check(components.every(([t,n])=>["slashing","radiant"].includes(t)&&Number.isInteger(n)&&n>=0)&&components.reduce((n,x)=>n+x[1],0)===amount,"invalid weapon components");
  const parts=from!=="boss"&&components?components:s.boss==="aurelius"&&from==="boss"?components:[[from==="boss"?(name==="bite"?"piercing":name==="tail"||s.fore?"bludgeoning":"slashing"):"slashing",amount]];
- damage(s,to,parts,{direct:from==="boss",source:from});
+ const reduced=reduceDamage(s,from,parts,weakenPenalty);delete b.guidedUntil;
+ damage(s,to,reduced,{direct:from==="boss",source:from});
  if(from==="boss"&&s.boss==="kevin"&&b.hp>0){
   if(name==="bite"&&!s.halter&&!s.grapples.includes(to)){s.grapples.push(to);add(b,"grappled");add(b,"restrained")}
   if(name==="tail"&&sizeRank[b.size]<=4)add(b,"prone");
  }
  return true;
 }
-export function pcAttack(s,id,to,{roll,damage:amount,coverBonus=0}){
+export function pcAttack(s,id,to,{roll,damage:amount,coverBonus=0,weakenPenalty=0,components=null}){
  // Single selected Attack action, not full class Extra Attack policy.
- check(s.turn?.id===id&&s.turn.action,"action unavailable");const hit=attack(s,id,to,"weapon",{roll,damage:amount,coverBonus});use(s,id);return hit
+ check(s.turn?.id===id&&s.turn.action,"action unavailable");const hit=attack(s,id,to,"weapon",{roll,damage:amount,coverBonus,weakenPenalty,components});use(s,id);return hit
 }
 export function pcMultiattack(s,id,attacks){
  check(s.turn?.id===id&&s.turn.action&&attacks.length>0&&attacks.length<=actor(s,id).attackLimit,"attack count/action unavailable");
@@ -230,10 +231,12 @@ export function voluntaryRegurgitate(s,positions,{calm=false,consent=false}={}){
  check(s.boss==="kevin"&&calm&&consent&&s.turn?.id==="boss"&&s.turn.action&&s.swallowed.length,"actual calm consent and action required");
  const next=clone(s);use(next,"boss");eject(next,positions);Object.assign(s,next);
 }
-export function endTurn(s,{conTotal=null,useLR=false,ejectPositions=null}={}){
+export function endTurn(s,{conTotal=null,useLR=false,ejectPositions=null,weakenTotal=null}={}){
  const id=s.turn?.id;check(id,"no turn");
  if(s.boss==="kevin"&&s.insideDamage>=60&&bossActor(s).hp>0){check(Number.isInteger(conTotal),"regurgitation save required");if(conTotal<20){if(useLR)lr(s);else eject(s,ejectPositions)}}
- const a=actor(s,id);if(a.bellowed){remove(a,"frightened");remove(a,"deafened");delete a.bellowed}
+ const a=actor(s,id);if(weakened(s,id)&&a.hp>0){check(Number.isInteger(weakenTotal),"weakening repeat save required");if(weakenTotal>=24)delete a.weakenUntil}
+ if(id==="boss")for(const p of Object.values(s.actors))if(p.guidedUntil<=s.round)delete p.guidedUntil;
+ if(a.bellowed){remove(a,"frightened");remove(a,"deafened");delete a.bellowed}
  s.turn=null;s.endedActor=id;s.legendaryAfter=null;log(s,"end-turn",{id});
 }
 export function corpseEscape(s,id,pos){
@@ -365,7 +368,7 @@ export function selectedHeal(s,id,target,{amount,slot=0,bonus=false,range=5}){
 export function actionSurge(s,id){
  const a=actor(s,id),t=ready(s,id);check(!t.action&&a.surge>0,"surge unavailable");a.surge--;t.action=true;log(s,"surge",{id});
 }
-export function selectedSaveSpell(s,id,{name,slot=0,amount,total,useLR=false,point=null}){
+export function selectedSaveSpell(s,id,{name,slot=0,amount,total,useLR=false,point=null,weakenPenalty=0}){
  const a=actor(s,id);
  const spec={sacredFlame:{range:60,type:"radiant",level:0,half:false,min:8,max:29},chainLightning:{range:150,type:"lightning",level:6,half:true,min:10,max:80},acidSplash:{range:60,type:"acid",level:0,half:false,min:3,max:18}}[name];
  check(spec&&slot===spec.level&&(!slot||a.slots[slot]>0)&&canTarget(s,id,"boss",spec.range),"spell target/resource unavailable");
@@ -375,8 +378,9 @@ export function selectedSaveSpell(s,id,{name,slot=0,amount,total,useLR=false,poi
   check(Object.values(s.actors).filter(p=>p.side==="party"&&p.pos&&p.hp>0).every(p=>minDist(cells(p),[point])>5),"splash would affect ally");
  }
  if(useLR)check(total<17&&currentLR(s)>0,"invalid legendary resistance");
+ const reduced=reduceDamage(s,id,[[spec.type,amount]],weakenPenalty)[0][1];
  use(s,id);if(slot)a.slots[slot]--;if(useLR)lr(s);
- damage(s,"boss",[[spec.type,total>=17||useLR?spec.half?Math.floor(amount/2):0:amount]],{source:id});log(s,"spell",{id,name,slot});
+ damage(s,"boss",[[spec.type,total>=17||useLR?spec.half?Math.floor(reduced/2):0:reduced]],{source:id});log(s,"spell",{id,name,slot});
 }
 export function selectedBossAttack(s,choose){
  check(s.turn?.id==="boss"&&s.turn.action,"action unavailable");
@@ -437,7 +441,7 @@ export function coneContents(s,{origin,direction,length}){
  const objects=Object.entries(s.devices).filter(([,d])=>d.hp>0&&included(d.pos)).map(([id])=>id);
  return {targets,objects};
 }
-export function bestCone(s,length){
+export function bestCone(s,length,{eligible=null}={}){
  const bc=cells(bossActor(s)),center=bc[0].map((x,i)=>(x+bc.at(-1)[i])/2);
  const dirs=[[-1,-1],[-1,0],[-1,1],[0,-1],[0,1],[1,-1],[1,0],[1,1],...Object.values(s.actors).filter(a=>a.side==="party"&&a.hp>0&&a.pos).map(a=>a.pos.map((x,i)=>x-center[i]))];
  let best=null;
@@ -446,7 +450,8 @@ export function bestCone(s,length){
   const dot=p=>p[0]*direction[0]+p[1]*direction[1],max=Math.max(...bc.map(dot));
   for(const origin of bc.filter(p=>Math.abs(dot(p)-max)<1e-8)){
    const cone={origin,direction,length},hit=coneContents(s,cone);
-   if(!best||hit.targets.length>best.targets.length)best={...cone,...hit};
+   const score=eligible?hit.targets.filter(id=>eligible(id)).length:hit.targets.length;
+   if(!best||score>best.score)best={...cone,...hit,score};
   }
  }
  return best;
@@ -494,3 +499,65 @@ export function returnBanishSquare(s,id){
  candidates.sort((x,y)=>dist(x,original)-dist(y,original)||x[0]-y[0]||x[1]-y[1]);check(candidates.length,"no actual return square");return candidates[0];
 }
 export const bossSpeed=s=>effectiveSpeed(s,bossActor(s));
+
+
+// The selected dragon spell layer uses the established 2024 attack/damage tuples.
+export const weakened=(s,id)=>(actor(s,id).weakenUntil??0)>s.clock;
+export const guided=(s,id)=>(actor(s,id).guidedUntil??-1)>=s.round;
+function reduceDamage(s,id,parts,penalty){
+ check(Number.isInteger(penalty)&&(weakened(s,id)?penalty>=1&&penalty<=10:penalty===0),"actual weakening damage roll required");
+ // One reduction per damage roll, not per component. Apply in listed component order.
+ return parts.map(([type,n])=>{const removed=Math.min(n,penalty);penalty-=removed;return [type,n-removed]});
+}
+export function weakTargets(s,cone){
+ check(s.boss==="aurelius"&&cone.length===90,"wrong weakening cone");
+ return coneContents(s,cone).targets.filter(id=>!weakened(s,id));
+}
+function weakeningBreath(s,cone,rolls){
+ const ids=weakTargets(s,cone);
+ check(Object.keys(rolls).length===ids.length&&ids.every(id=>Number.isInteger(rolls[id])),"all eligible weakening saves required");
+ for(const id of ids)if(rolls[id]<24)actor(s,id).weakenUntil=s.clock+60;
+ log(s,"weakening-breath",{targets:ids,failed:ids.filter(id=>weakened(s,id))});
+}
+function guidingBolt(s,id,{roll,amount}){
+ check(s.boss==="aurelius"&&canTarget(s,"boss",id,120)&&id!=="boss","guiding target unavailable");
+ check(Number.isInteger(roll)&&roll>=1&&roll<=20,"invalid guiding attack");
+ const crit=roll===20;check(Number.isInteger(amount)&&amount>=(crit?14:7)&&amount<=(crit?84:42),"invalid guiding damage");
+ const a=actor(s,id),coverBonus=cover(s,"boss",id).half?2:0;
+ const hit=crit||roll!==1&&roll+16>=a.ac+coverBonus;
+ delete a.guidedUntil;
+ if(hit){damage(s,id,[["radiant",amount]],{direct:true,source:"boss"});if(a.hp)a.guidedUntil=s.round+1}
+ log(s,"guiding-bolt",{id,hit});return hit;
+}
+export function dragonMultiattack(s,choose){
+ check(s.boss==="aurelius"&&s.turn?.id==="boss"&&s.turn.action,"dragon multiattack unavailable");
+ const next=clone(s);use(next,"boss");let replaced=false;
+ for(let i=0;i<3&&bossActor(next).hp;i++){
+  const spec=choose(i,next);if(!spec)break;
+  if(spec.name==="rend"){attack(next,"boss",spec.target,"rend",spec);continue}
+  check(!replaced&&["guidingBolt","weakeningBreath"].includes(spec.name),"only one multiattack replacement");
+  replaced=true;
+  if(spec.name==="guidingBolt")guidingBolt(next,spec.target,spec);else weakeningBreath(next,spec.cone,spec.rolls);
+ }
+ Object.assign(s,next);
+}
+export function legendaryGuidingLight(s,id,spec){
+ check(s.boss==="aurelius"&&!s.turn&&s.endedActor&&s.endedActor!=="boss"&&s.legendaryAfter!==s.endedActor&&s.legendary>0&&!interlockActive(s),"guiding light unavailable");
+ const next=clone(s);guidingBolt(next,id,spec);next.legendary--;next.legendarySpent++;next.legendaryAfter=next.endedActor;
+ log(next,"guiding-light",{id});Object.assign(s,next);
+}
+// Ground-plane section of a 10-ft-radius vertical cylinder. Actual unobstructed
+// line to the chosen center and target cells is required in this 2D fixture.
+export function flameStrikeTargets(s,point){
+ check(s.boss==="aurelius"&&Array.isArray(point)&&point.length===2&&point.every((x,i)=>Number.isInteger(x)&&x%5===0&&x>=0&&x<s.map.bounds[i])&&minDist(cells(bossActor(s)),[point])<=60&&!sightCells(s,cells(bossActor(s)),[point],"boss",null).total,"invalid flame strike center");
+ const included=a=>cells(a).some(p=>Math.hypot(p[0]-point[0],p[1]-point[1])<=10&&!ray(point,p).some(x=>s.map.solid.some(o=>equal(o,x))));
+ return Object.values(s.actors).filter(a=>a.hp>0&&a.pos&&!a.banished&&!inside(s,a.id)&&included(a)).map(a=>a.id);
+}
+export function flameStrike(s,point,rolls,fire,radiant){
+ check(s.boss==="aurelius"&&s.turn?.id==="boss"&&s.turn.action&&!s.flameStrikeUsed,"flame strike unavailable");
+ check([fire,radiant].every(x=>Number.isInteger(x)&&x>=6&&x<=36),"invalid level-six damage");
+ const ids=flameStrikeTargets(s,point);check(Object.keys(rolls).length===ids.length&&ids.every(id=>Number.isInteger(rolls[id])),"all cylinder saves required");
+ use(s,"boss");s.flameStrikeUsed=true;
+ for(const id of ids){const half=rolls[id]>=24;damage(s,id,[["fire",half?Math.floor(fire/2):fire],["radiant",half?Math.floor(radiant/2):radiant]],{direct:true,source:"boss"})}
+ log(s,"flame-strike",{point,targets:ids});
+}
