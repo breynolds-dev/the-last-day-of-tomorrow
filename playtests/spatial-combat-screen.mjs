@@ -27,15 +27,16 @@ function ray(a,b){
  for(let i=1;i<steps;i++){const p=a.map((v,j)=>5*Math.round((v+(b[j]-v)*i/steps)/5));if(!equal(p,a)&&!equal(p,b)&&!out.some(x=>equal(x,p)))out.push(p)}
  return out;
 }
-export function create(boss,{pcs,anchor,solid=[],difficult=[],halter=false,fore=false,hind=false,hostileAudit=true}={}){
+export function create(boss,{pcs,anchor,solid=[],difficult=[],halter=false,fore=false,hind=false,hostileAudit=true,lifeCycle=false}={}){
  const map=mapSpecs[boss];check(map,"unknown boss");
  const actors={boss:{id:"boss",size:"Gargantuan",pos:anchor??map.anchor,hp:boss==="kevin"?697:546,max:boss==="kevin"?697:546,ac:boss==="kevin"?25:22,speed:boss==="kevin"?60:40,side:"boss",reach:boss==="kevin"?30:15,conditions:[],reaction:true,initiative:boss==="kevin"?28:26,conc:false,temp:0,slots:[0,0,0,0],items:[]}};
  for(const p of pcs??[{id:"p1",pos:[20,20]},{id:"p2",pos:[25,20]},{id:"p3",pos:[20,25]}]){
   check(p.id&&!actors[p.id],"duplicate actor");
   actors[p.id]={id:p.id,size:p.size??"Medium",pos:p.pos,hp:p.hp??100,max:p.hp??100,ac:p.ac??18,speed:p.speed??30,side:"party",reach:p.reach??5,conditions:[],reaction:true,initiative:p.initiative??10,attackLimit:p.attackLimit??1,conc:!!p.conc,temp:p.temp??0,sealUntil:p.sealUntil??0,slots:p.slots??[0,4,3,3],items:clone(p.items??[])};
  }
- const s={boss,map:{bounds:map.bounds,solid:[...map.solid,...solid],difficult:[...map.difficult,...difficult]},actors,devices:clone(map.devices),turn:null,serial:0,clock:0,round:0,turned:[],lastInitiative:Infinity,halter,fore,hind,grapples:[],swallowed:[],insideDamage:0,legendary:boss==="kevin"?3:4,shakeUsed:false,banishUsed:false,bellowReady:true,fireReady:true,flameStrikeUsed:false,legendarySpent:0,lrSpent:0,hostileAudit,auditLast:null,auditRound:-1,auditEffects:[],plateDisconnected:false,exposureUntil:0,interrupts:{},mat:null,log:[],endedActor:null,legendaryAfter:null};
+ const s={boss,lifeCycle,map:{bounds:map.bounds,solid:[...map.solid,...solid],difficult:[...map.difficult,...difficult]},actors,devices:clone(map.devices),turn:null,serial:0,clock:0,round:0,turned:[],lastInitiative:Infinity,halter,fore,hind,grapples:[],swallowed:[],insideDamage:0,legendary:boss==="kevin"?3:4,shakeUsed:false,banishUsed:false,bellowReady:true,fireReady:true,flameStrikeUsed:false,legendarySpent:0,lrSpent:0,hostileAudit,auditLast:null,auditRound:-1,auditEffects:[],plateDisconnected:false,exposureUntil:0,interrupts:{},mat:null,log:[],endedActor:null,legendaryAfter:null};
  for(const id of ["westCabinet","eastCabinet"])s.devices[id].stock=3;
+ if(lifeCycle)for(const p of Object.values(actors).filter(a=>a.side==="party"))Object.assign(p,{dead:false,stable:false,deathFails:0,deathSuccess:0});
  for(const a of Object.values(actors))check(validFootprint(s,a,a.pos,true),"illegal starting footprint "+a.id);
  return s;
 }
@@ -46,7 +47,7 @@ const available=a=>a.hp>0&&!a.conditions.includes("incapacitated")&&!a.banished;
 const restrained=a=>a.conditions.includes("restrained")||!!a.auditRestraint;
 const add=(a,c)=>{if(!a.conditions.includes(c))a.conditions.push(c)};
 const remove=(a,c)=>a.conditions=a.conditions.filter(x=>x!==c);
-const occupied=(s,id)=>Object.values(s.actors).filter(x=>x.id!==id&&x.pos&&!inside(s,x.id)&&!x.banished&&x.hp>0);
+const occupied=(s,id)=>Object.values(s.actors).filter(x=>x.id!==id&&x.pos&&!inside(s,x.id)&&!x.banished&&(x.hp>0||s.lifeCycle&&x.side==="party"&&!x.dead));
 function validFootprint(s,a,pos,end=false){
  if(!Array.isArray(pos)||pos.length!==2||!pos.every(x=>Number.isInteger(x)&&x%5===0))return false;
  const cs=cells(a,pos);
@@ -79,23 +80,23 @@ function expire(s){
 const seal=(s,a)=>a.side==="party"&&a.sealUntil>s.clock;
 export function beginRound(s){check(!s.turn,"turn open");s.round++;s.turned=[];s.lastInitiative=Infinity;s.clock=(s.round-1)*6;expire(s);log(s,"round")}
 export function startTurn(s,id,{acid=56,recharge=null}={}){
- check(!s.turn&&s.round>0,"round/turn boundary required");const a=actor(s,id);check(!a.banished,"banished");
+ check(!s.turn&&s.round>0,"round/turn boundary required");const a=actor(s,id);check(!a.banished&&!(s.lifeCycle&&a.dead),"banished or dead");
  check(!s.turned.includes(id)&&a.initiative<=s.lastInitiative,"duplicate or out-of-order turn");
  if(s.boss==="aurelius"&&a.initiative<20)check(s.auditRound===s.round,"resolve initiative 20 first");
  if(id==="boss")for(const p of Object.values(s.actors))if(p.banished)check(p.returnPos&&validFootprint(s,p,p.returnPos,true),"actual banish return square required");
  s.turned.push(id);s.lastInitiative=a.initiative;
- s.serial++;s.endedActor=null;s.turn={id,action:true,bonus:true,move:effectiveSpeed(s,a),moveUsed:0,disengage:false,attacks:0};
- a.reaction=true;s.insideDamage=0;
+ s.serial++;s.endedActor=null;s.turn={id,action:true,bonus:true,move:effectiveSpeed(s,a),moveUsed:0,disengage:false,attacks:0,startedDown:s.lifeCycle&&a.side==="party"&&!a.hp};
+ a.reaction=available(a);s.insideDamage=0;
  if(id==="boss"){
   s.legendary=legendaryCap(s);s.legendarySpent=0;s.shakeUsed=false;s.banishUsed=false;
-  for(const p of Object.values(s.actors))if(p.banished){p.banished=false;check(p.returnPos&&validFootprint(s,p,p.returnPos,true),"actual banish return square required");p.pos=p.returnPos;delete p.returnPos;remove(p,"incapacitated")}
+  for(const p of Object.values(s.actors))if(p.banished){p.banished=false;check(p.returnPos&&validFootprint(s,p,p.returnPos,true),"actual banish return square required");p.pos=p.returnPos;delete p.returnPos;if(!s.lifeCycle||p.hp>0)remove(p,"incapacitated")}
   if(recharge!==null){check(Number.isInteger(recharge)&&recharge>=1&&recharge<=6,"invalid recharge roll");if(s.boss==="kevin"&&!s.bellowReady)s.bellowReady=recharge>=5;if(s.boss==="aurelius"&&!s.fireReady)s.fireReady=recharge>=5}
   check(Number.isInteger(acid)&&acid>=16&&acid<=96,"acid dice outside 16d6");
-  if(s.boss==="kevin"&&a.hp>0)for(const v of s.swallowed)damage(s,v,[["acid",acid]],{direct:true});
+  if(s.boss==="kevin"&&a.hp>0)for(const v of s.swallowed)if(!s.lifeCycle||!actor(s,v).dead)damage(s,v,[["acid",acid]],{direct:true});
  }
  log(s,"start-turn",{id});
 }
-function effectiveSpeed(s,a){if(a.id==="boss")return s.boss==="kevin"&&s.hind?30:a.speed;if(restrained(a)||s.grapples.includes(a.id))return 0;return a.speed}
+function effectiveSpeed(s,a){if(s.lifeCycle&&a.side==="party"&&!available(a))return 0;if(a.id==="boss")return s.boss==="kevin"&&s.hind?30:a.speed;if(restrained(a)||s.grapples.includes(a.id))return 0;return a.speed}
 function legendaryCap(s){return s.boss==="kevin"||s.plateDisconnected?3:4}
 function currentLR(s){return Math.max(0,(s.boss==="kevin"?6:s.plateDisconnected?4:5)-s.lrSpent)}
 function lr(s){check(currentLR(s)>0,"no legendary resistance");s.lrSpent++}
@@ -103,14 +104,19 @@ export function setPlate(s,disconnected){
  check(s.boss==="aurelius","wrong boss");const spent=s.legendarySpent;
  s.plateDisconnected=disconnected;s.legendary=Math.min(s.legendary,Math.max(0,legendaryCap(s)-spent)); // no immediate refill
 }
-function damage(s,id,parts,{direct=false,source=null}={}){
- const a=actor(s,id);let total=0;
+function damage(s,id,parts,{direct=false,source=null,critical=false}={}){
+ const a=actor(s,id);if(s.lifeCycle&&a.dead)return 0;let total=0;
  for(const [type,n] of parts){check(Number.isInteger(n)&&n>=0,"invalid damage");
   let v=n;
   if(id==="boss"){if(type==="fire"||s.boss==="kevin"&&type==="poison")v=0;else if(s.boss==="kevin"&&physical.has(type)&&s.exposureUntil<=s.clock)v=Math.floor(v/2)}
   if(direct&&seal(s,a))v=Math.floor(v/2);total+=v;
  }
- const absorb=Math.min(a.temp,total);a.temp-=absorb;a.hp=Math.max(0,a.hp-total+absorb);
+ const before=a.hp,absorb=Math.min(a.temp,total);a.temp-=absorb;a.hp=Math.max(0,a.hp-total+absorb);
+ if(s.lifeCycle&&a.side==="party"&&total>0){
+  if(total-absorb-before>=a.max)markDead(s,a,"massive damage");
+  else if(!before){a.stable=false;a.deathFails+=critical?2:1;if(a.deathFails>=3)markDead(s,a,"damage at zero");}
+  else if(!a.hp){a.stable=false;a.deathFails=0;a.deathSuccess=0;add(a,"unconscious");add(a,"incapacitated");add(a,"prone");a.reaction=false;log(s,"down",{id});if(s.turn?.id===id){s.turn.action=false;s.turn.bonus=false;s.turn.move=0}}
+ }
  if(id==="boss"&&source&&inside(s,source)&&s.turn?.id===source)s.insideDamage+=total;
  if(!a.hp){a.conc=false;if(id==="boss"){
    for(const p of s.grapples){remove(actor(s,p),"grappled");remove(actor(s,p),"restrained")}s.grapples=[];
@@ -126,9 +132,9 @@ function weapon(s,id,name){
  if(s.boss==="aurelius"){check(name==="rend","wrong attack");return {reach:15,bonus:17,min:4,max:64}}
  const w={bite:{reach:15,bonus:19,min:14,max:106},claw:{reach:15,bonus:19,min:s.fore?12:14,max:s.fore?42:74},tail:{reach:30,bonus:19,min:13,max:58}}[name];check(w,"wrong attack");return w;
 }
-function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee",components=null,weakenPenalty=0}={}){
+function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee",components=null,weakenPenalty=0,smite=null}={}){
  const a=actor(s,from),b=actor(s,to),w=weapon(s,from,name);
- check(available(a)&&b.hp>0&&!b.banished,"invalid target/attacker");
+ check(available(a)&&(b.hp>0||s.lifeCycle&&b.side==="party"&&!b.dead)&&!b.banished,"invalid target/attacker");
  check(Number.isInteger(roll)&&roll>=1&&roll<=20,"roll required");check([0,2,5].includes(coverBonus),"invalid explicit cover");
  const c=cover(s,from,to);check(!c.total,"total cover");
  check(mode==="melee","only melee attack supported");
@@ -137,14 +143,21 @@ function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee
  const prism=s.boss==="aurelius"&&liveExposure(s);
  const ac=to==="boss"?(s.boss==="kevin"&&s.exposureUntil>s.clock?15:prism?14:b.ac):b.ac;
  const hit=roll===20||roll!==1&&roll+w.bonus>=ac+Math.max(c.half?2:0,coverBonus);
- if(!hit){delete b.guidedUntil;log(s,"miss",{from,to,name});return false}
+ if(!hit){delete b.guidedUntil;log(s,"miss",{from,to,name});if(s.lifeCycle&&a.role==="fighter"&&to==="boss")damage(s,to,[["slashing",5]],{source:from});return false}
  check(Number.isInteger(amount)&&amount>=w.min&&amount<=w.max,"damage outside fixture bound");
  // For Rend, explicit components supplied by caller (physical/fire resistance is per component).
  if(s.boss==="aurelius"&&from==="boss")check(components?.length===2&&components[0][0]==="slashing"&&components[1][0]==="fire"&&components[0][1]+components[1][1]===amount,"Rend damage components required");
  if(from!=="boss"&&components)check(components.every(([t,n])=>["slashing","radiant"].includes(t)&&Number.isInteger(n)&&n>=0)&&components.reduce((n,x)=>n+x[1],0)===amount,"invalid weapon components");
  const parts=from!=="boss"&&components?components:s.boss==="aurelius"&&from==="boss"?components:[[from==="boss"?(name==="bite"?"piercing":name==="tail"||s.fore?"bludgeoning":"slashing"):"slashing",amount]];
+ if(smite&&s.lifeCycle&&a.role==="paladin"&&s.turn?.id===from&&s.turn.bonus){
+  const level=smite.slot||1,m=roll===20?2:1;
+  check([1,2,3].includes(level)&&Number.isInteger(smite.amount)&&smite.amount>=(level+1)*m&&smite.amount<=(level+1)*m*8&&(smite.slot?a.slots[level]>0:a.freeSmite),"invalid smite resource");
+  // Spell's radiant addition belongs to the same hit, with a single weakening roll.
+  use(s,from,"bonus");if(smite.slot)a.slots[level]--;else a.freeSmite=false;
+  parts.push(["radiant",smite.amount]);log(s,"smite",{id:from,slot:smite.slot});
+ }
  const reduced=reduceDamage(s,from,parts,weakenPenalty);delete b.guidedUntil;
- damage(s,to,reduced,{direct:from==="boss",source:from});
+ damage(s,to,reduced,{direct:from==="boss",source:from,critical:roll===20||s.lifeCycle&&b.conditions.includes("unconscious")&&reach(s,from,to)<=5});
  if(from==="boss"&&s.boss==="kevin"&&b.hp>0){
   if(name==="bite"&&!s.halter&&!s.grapples.includes(to)){s.grapples.push(to);add(b,"grappled");add(b,"restrained")}
   if(name==="tail"&&sizeRank[b.size]<=4)add(b,"prone");
@@ -234,7 +247,7 @@ export function voluntaryRegurgitate(s,positions,{calm=false,consent=false}={}){
 export function endTurn(s,{conTotal=null,useLR=false,ejectPositions=null,weakenTotal=null}={}){
  const id=s.turn?.id;check(id,"no turn");
  if(s.boss==="kevin"&&s.insideDamage>=60&&bossActor(s).hp>0){check(Number.isInteger(conTotal),"regurgitation save required");if(conTotal<20){if(useLR)lr(s);else eject(s,ejectPositions)}}
- const a=actor(s,id);if(weakened(s,id)&&a.hp>0){check(Number.isInteger(weakenTotal),"weakening repeat save required");if(weakenTotal>=24)delete a.weakenUntil}
+ const a=actor(s,id);if(s.lifeCycle&&a.side==="party"&&!a.hp&&!a.dead&&!a.stable&&s.turn.startedDown)check(s.turn.deathSaved,"death save required");if(weakened(s,id)&&a.hp>0){check(Number.isInteger(weakenTotal),"weakening repeat save required");if(weakenTotal>=24)delete a.weakenUntil}
  if(id==="boss")for(const p of Object.values(s.actors))if(p.guidedUntil<=s.round)delete p.guidedUntil;
  if(a.bellowed){remove(a,"frightened");remove(a,"deafened");delete a.bellowed}
  s.turn=null;s.endedActor=id;s.legendaryAfter=null;log(s,"end-turn",{id});
@@ -265,7 +278,7 @@ export function legendaryBanish(s,target,total,amount,returnPos){
  const a=actor(s,target);check(target!=="boss"&&available(a)&&reach(s,"boss",target)<=120&&visible(s,"boss",target)&&Number.isInteger(total)&&Number.isInteger(amount)&&amount>=7&&amount<=42,"invalid banish target/roll");
  if(total<24)check(returnPos&&minDist([returnPos],cells(bossActor(s)))<=120&&validFootprint(s,a,returnPos,true),"actual possible return position required");
  s.legendary--;s.legendarySpent++;s.banishUsed=true;s.legendaryAfter=s.endedActor;
- if(total<24){damage(s,target,[["force",amount]],{direct:true});a.banished=true;a.returnPos=returnPos;a.pos=null;a.conc=false;add(a,"incapacitated")}
+ if(total<24){damage(s,target,[["force",amount]],{direct:true});if(s.lifeCycle&&a.dead)return;a.banished=true;a.returnPos=returnPos;a.pos=null;a.conc=false;add(a,"incapacitated")}
 }
 export function bellow(s,targets,rolls,amount){
  // Cone inclusion supplied by DM/fixture; check range and total cover independently.
@@ -361,22 +374,23 @@ export function issueSeal(s,id,device,{preissue=false,elapsed=0}={}){
 }
 export function selectedHeal(s,id,target,{amount,slot=0,bonus=false,range=5}){
  const a=actor(s,id),b=actor(s,target);
- check(b.side==="party"&&a.side==="party"&&!b.banished&&!inside(s,id)&&!inside(s,target)&&reach(s,id,target)<=range&&visible(s,id,target),"healing target unavailable");
+ check(b.side==="party"&&a.side==="party"&&!b.dead&&!b.banished&&!inside(s,id)&&!inside(s,target)&&reach(s,id,target)<=range&&visible(s,id,target),"healing target unavailable");
  check(Number.isInteger(amount)&&amount>0&&(!slot||a.slots[slot]>0),"healing resource unavailable");
- use(s,id,bonus?"bonus":"action");if(slot)a.slots[slot]--;b.hp=Math.min(b.max,b.hp+amount);log(s,"heal",{id,target,amount,slot});
+ use(s,id,bonus?"bonus":"action");if(slot)a.slots[slot]--;healParty(s,b,amount);log(s,"heal",{id,target,amount,slot});
 }
 export function actionSurge(s,id){
  const a=actor(s,id),t=ready(s,id);check(!t.action&&a.surge>0,"surge unavailable");a.surge--;t.action=true;log(s,"surge",{id});
 }
 export function selectedSaveSpell(s,id,{name,slot=0,amount,total,useLR=false,point=null,weakenPenalty=0}){
  const a=actor(s,id);
- const spec={sacredFlame:{range:60,type:"radiant",level:0,half:false,min:8,max:29},chainLightning:{range:150,type:"lightning",level:6,half:true,min:10,max:80},acidSplash:{range:60,type:"acid",level:0,half:false,min:3,max:18}}[name];
+ const spec={sacredFlame:{range:60,type:"radiant",level:0,half:false,min:8,max:29},chainLightning:{range:150,type:"lightning",level:6,half:true,min:10,max:80},acidSplash:{range:60,type:"acid",level:0,half:false,min:3,max:18},lightningBolt:s.lifeCycle&&[3,4,5].includes(slot)?{range:100,type:"lightning",level:slot,half:true,min:slot+5,max:6*(slot+5)}:null}[name];
  check(spec&&slot===spec.level&&(!slot||a.slots[slot]>0)&&canTarget(s,id,"boss",spec.range),"spell target/resource unavailable");
  check(Number.isInteger(amount)&&amount>=spec.min&&amount<=spec.max&&Number.isInteger(total),"resolved spell roll required");
  if(name==="acidSplash"){
   check(point&&cells(bossActor(s)).some(p=>equal(p,point))&&minDist(cells(a),[point])<=60&&!sightCells(s,cells(a),[point],id,"boss").total,"invalid splash origin");
-  check(Object.values(s.actors).filter(p=>p.side==="party"&&p.pos&&p.hp>0).every(p=>minDist(cells(p),[point])>5),"splash would affect ally");
+  check(Object.values(s.actors).filter(p=>p.side==="party"&&p.pos&&(p.hp>0||s.lifeCycle&&!p.dead)).every(p=>minDist(cells(p),[point])>5),"splash would affect ally");
  }
+ if(name==="lightningBolt")check(lightningLine(s,id,point),"lightning line blocked or would affect ally");
  if(useLR)check(total<17&&currentLR(s)>0,"invalid legendary resistance");
  const reduced=reduceDamage(s,id,[[spec.type,amount]],weakenPenalty)[0][1];
  use(s,id);if(slot)a.slots[slot]--;if(useLR)lr(s);
@@ -437,7 +451,7 @@ export function coneContents(s,{origin,direction,length}){
   const q=p.map((x,i)=>x-origin[i]),forward=dot(q),lateral=Math.abs(q[0]*unit[1]-q[1]*unit[0]);
   return forward>0&&forward<=length+1e-8&&lateral<=forward/2+1e-8&&!ray(origin,p).some(x=>s.map.solid.some(o=>equal(o,x)));
  };
- const targets=Object.values(s.actors).filter(a=>a.side==="party"&&a.hp>0&&a.pos&&!a.banished&&!inside(s,a.id)&&cells(a).some(included)).map(a=>a.id);
+ const targets=Object.values(s.actors).filter(a=>a.side==="party"&&(a.hp>0||s.lifeCycle&&!a.dead)&&a.pos&&!a.banished&&!inside(s,a.id)&&cells(a).some(included)).map(a=>a.id);
  const objects=Object.entries(s.devices).filter(([,d])=>d.hp>0&&included(d.pos)).map(([id])=>id);
  return {targets,objects};
 }
@@ -526,7 +540,7 @@ function guidingBolt(s,id,{roll,amount}){
  const a=actor(s,id),coverBonus=cover(s,"boss",id).half?2:0;
  const hit=crit||roll!==1&&roll+16>=a.ac+coverBonus;
  delete a.guidedUntil;
- if(hit){damage(s,id,[["radiant",amount]],{direct:true,source:"boss"});if(a.hp)a.guidedUntil=s.round+1}
+ if(hit){damage(s,id,[["radiant",amount]],{direct:true,source:"boss",critical:crit});if(a.hp)a.guidedUntil=s.round+1}
  log(s,"guiding-bolt",{id,hit});return hit;
 }
 export function dragonMultiattack(s,choose){
@@ -551,7 +565,7 @@ export function legendaryGuidingLight(s,id,spec){
 export function flameStrikeTargets(s,point){
  check(s.boss==="aurelius"&&Array.isArray(point)&&point.length===2&&point.every((x,i)=>Number.isInteger(x)&&x%5===0&&x>=0&&x<s.map.bounds[i])&&minDist(cells(bossActor(s)),[point])<=60&&!sightCells(s,cells(bossActor(s)),[point],"boss",null).total,"invalid flame strike center");
  const included=a=>cells(a).some(p=>Math.hypot(p[0]-point[0],p[1]-point[1])<=10&&!ray(point,p).some(x=>s.map.solid.some(o=>equal(o,x))));
- return Object.values(s.actors).filter(a=>a.hp>0&&a.pos&&!a.banished&&!inside(s,a.id)&&included(a)).map(a=>a.id);
+ return Object.values(s.actors).filter(a=>(a.hp>0||s.lifeCycle&&a.side==="party"&&!a.dead)&&a.pos&&!a.banished&&!inside(s,a.id)&&included(a)).map(a=>a.id);
 }
 export function flameStrike(s,point,rolls,fire,radiant){
  check(s.boss==="aurelius"&&s.turn?.id==="boss"&&s.turn.action&&!s.flameStrikeUsed,"flame strike unavailable");
@@ -560,4 +574,42 @@ export function flameStrike(s,point,rolls,fire,radiant){
  use(s,"boss");s.flameStrikeUsed=true;
  for(const id of ids){const half=rolls[id]>=24;damage(s,id,[["fire",half?Math.floor(fire/2):fire],["radiant",half?Math.floor(radiant/2):radiant]],{direct:true,source:"boss"})}
  log(s,"flame-strike",{point,targets:ids});
+}
+
+function markDead(s,a,reason){
+ a.dead=true;a.hp=0;a.stable=false;a.conc=false;a.reaction=false;if(s.grapples.includes(a.id))release(s,a.id);
+ add(a,"unconscious");add(a,"incapacitated");add(a,"prone");log(s,"death",{id:a.id,reason});
+}
+function healParty(s,a,amount){
+ const down=!a.hp;a.hp=Math.min(a.max,a.hp+amount);
+ if(s.lifeCycle&&down&&a.hp){a.deathFails=0;a.deathSuccess=0;a.stable=false;remove(a,"unconscious");if(!a.banished)remove(a,"incapacitated");log(s,"revived",{id:a.id});}
+}
+export function deathSave(s,id,roll){
+ const a=actor(s,id);check(s.lifeCycle&&s.turn?.id===id&&a.side==="party"&&!a.hp&&!a.dead&&!a.stable&&!s.turn.deathSaved,"death save unavailable");
+ check(Number.isInteger(roll)&&roll>=1&&roll<=20,"invalid death save");s.turn.deathSaved=true;
+ if(roll===20){healParty(s,a,1);s.turn.action=true;s.turn.bonus=true;s.turn.move=effectiveSpeed(s,a);a.reaction=true}
+ else if(roll===1||roll<10){a.deathFails+=roll===1?2:1;if(a.deathFails>=3)markDead(s,a,"death saves")}
+ else{a.deathSuccess++;if(a.deathSuccess>=3){a.stable=true;a.deathFails=0;a.deathSuccess=0}}
+ log(s,"death-save",{id,roll,dead:a.dead,stable:a.stable});
+}
+export function layOnHands(s,id,target,amount){
+ const a=actor(s,id);check(s.lifeCycle&&a.role==="paladin"&&Number.isInteger(amount)&&amount>0&&amount<=a.lay,"lay on hands unavailable");
+ selectedHeal(s,id,target,{amount,bonus:true,range:5});a.lay-=amount;log(s,"lay",{id,target,amount});
+}
+export function missile(s,id,{slot,amount,weakenPenalty=0}){
+ const a=actor(s,id);check(s.lifeCycle&&Number.isInteger(slot)&&slot>=1&&slot<=5&&a.slots[slot]>0&&canTarget(s,id,"boss",120),"missile unavailable");
+ check(Number.isInteger(amount)&&amount>=(slot+2)*2&&amount<=(slot+2)*5,"invalid missile damage");
+ const parts=reduceDamage(s,id,[["force",amount]],weakenPenalty);
+ use(s,id);a.slots[slot]--;
+ if(s.boss==="kevin"&&!(s.appetiteSuppressedUntil>s.clock)){const b=bossActor(s);b.hp=Math.min(b.max,b.hp+10*slot);log(s,"appetite",{id,slot})}
+ else damage(s,"boss",parts,{source:id});
+ log(s,"spell",{id,name:"magicMissile",slot});
+}
+
+export function lightningLine(s,id,direction){
+ const a=actor(s,id);if(!s.lifeCycle||!a.pos||inside(s,id)||!Array.isArray(direction)||direction.length!==2)return false;
+ const norm=Math.hypot(...direction);if(!Number.isFinite(norm)||!norm)return false;
+ const unit=direction.map(x=>x/norm),origin=a.pos;
+ const touch=p=>{const q=p.map((x,i)=>x-origin[i]),f=q[0]*unit[0]+q[1]*unit[1],side=Math.abs(q[0]*unit[1]-q[1]*unit[0]);return f>0&&f<=100&&side<=2.5+1e-8&&!ray(origin,p).some(x=>s.map.solid.some(o=>equal(o,x)))};
+ return cells(bossActor(s)).some(touch)&&!Object.values(s.actors).some(p=>p.id!==id&&p.side==="party"&&!p.dead&&p.pos&&cells(p).some(touch));
 }

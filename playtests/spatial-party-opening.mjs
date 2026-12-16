@@ -5,26 +5,29 @@ const hp={fighter:103,paladin:103,cleric:91,wizard:68};
 const ac={fighter:19,paladin:20,cleric:18,wizard:15};
 const attacks={fighter:3,paladin:2,cleric:1,wizard:1};
 const dist=(a,b)=>Math.max(Math.abs(a[0]-b[0]),Math.abs(a[1]-b[1]));
-export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissue=true,fresh=true,seed=1,rounds=3,strategy="fixed",clearPrism=false,pressure="baseline",dragonMagic=false}={}){
+export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissue=true,fresh=true,seed=1,rounds=3,strategy="fixed",clearPrism=false,pressure="baseline",dragonMagic=false,fullBattle=false}={}){
  const k=boss==="kevin";
  if(!["baseline","abilities","counterplay"].includes(pressure))throw Error("bad pressure policy");
  const expanded=pressure!=="baseline";
+ if(fullBattle&&!expanded)throw Error("full battle requires expanded policy");
  if(dragonMagic&&(k||!expanded))throw Error("dragon magic requires expanded Aurelius policy");
  if(!["fixed","adaptive","staged"].includes(strategy)||![false,true,"south"].includes(clearPrism)||clearPrism&&k||strategy==="staged"&&(!preissue||!(mask&4)))throw Error("bad staging profile");
- if(!parties[party]||!Number.isInteger(mask)||mask<0||mask>7||!Number.isInteger(rounds)||rounds<1||rounds>3)throw Error("bad opening profile");
+ if(!parties[party]||!Number.isInteger(mask)||mask<0||mask>7||!Number.isInteger(rounds)||rounds<1||rounds>(fullBattle?20:3))throw Error("bad opening profile");
  let rng=seed>>>0;const die=n=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return 1+Math.floor(rng/4294967296*n)};
  const dice=(n,s)=>Array.from({length:n},()=>die(s)).reduce((a,b)=>a+b,0);
  const d20=(adv=0)=>{const a=die(20);return adv>0?Math.max(a,die(20)):adv<0?Math.min(a,die(20)):a};
  const roles=Object.fromEntries(parties[party].map((r,i)=>["p"+i,r]));
  const starts=k?[[25,30],[25,35],[115,25],[115,30]]:[[15,30],[20,35],[75,30],[80,35]];
  const pcs=Object.entries(roles).map(([id,role],i)=>({id,pos:starts[i],hp:hp[role],ac:ac[role],attackLimit:attacks[role],initiative:die(20)+(role==="wizard"?2:1),slots:(role==="wizard"||role==="cleric"?[0,4,3,3,3,2,1]:role==="paladin"?[0,4,3,3]:[0,0,0,0]).map((n,j)=>Math.max(0,(fresh?n:Math.floor(n/2))-(role==="wizard"&&j===1?1:0)))}));
- const s=g.create(boss,{pcs,anchor:clearPrism==="south"?[40,25]:clearPrism?[40,50]:undefined,halter:k&&prior,fore:k&&prior,hind:k&&prior,hostileAudit:!k});
+ const s=g.create(boss,{pcs,anchor:clearPrism==="south"?[40,25]:clearPrism?[40,50]:undefined,halter:k&&prior,fore:k&&prior,hind:k&&prior,hostileAudit:!k,lifeCycle:fullBattle});
  if(!k&&prior)g.setPlate(s,true);
  s.harnessFitted=k&&!!(mask&1);
- const stats={activation:0,issued:0,walk:0,missedReach:0,slots:0,swallowed:0,opportunities:0,legendary:0,healing:0,downed:0,stagedFeet:0,stagedSeconds:0,coverage:0,fullCoverage:0,activations:[],breaths:0,breathTargets:0,shakes:0,banishes:0,mobileLegendaryFeet:0,deviceActions:0,devicesDestroyed:0,removed:0,weakening:0,weakTargets:0,weakRepeats:0,guiding:0,guidingLight:0,flameStrikes:0};
+ if(fullBattle&&k&&prior)s.appetiteSuppressedUntil=420;if(fullBattle&&!k)s.reserveTokens=prior?0:3;
+ const stats={activation:0,issued:0,walk:0,missedReach:0,slots:0,swallowed:0,opportunities:0,legendary:0,healing:0,downed:0,stagedFeet:0,stagedSeconds:0,coverage:0,fullCoverage:0,activations:[],breaths:0,breathTargets:0,shakes:0,banishes:0,mobileLegendaryFeet:0,deviceActions:0,devicesDestroyed:0,removed:0,weakening:0,weakTargets:0,weakRepeats:0,guiding:0,guidingLight:0,flameStrikes:0,deathSaves:0,revived:0,deaths:0,sealExpired:0,exposureExpired:0,interruptExpired:0,smite:0,lay:0,outcome:null};
  const ids=Object.keys(roles),a=id=>s.actors[id],active=id=>a(id).hp>0&&!a(id).banished,inside=id=>s.swallowed.includes(id);
  const targets=(board=s)=>ids.filter(id=>board.actors[id].hp>0&&!board.actors[id].banished&&!board.swallowed.includes(id)).sort((x,y)=>board.actors[x].hp+board.actors[x].temp-board.actors[y].hp-board.actors[y].temp||x.localeCompare(y));
- for(const id of ids){if(!fresh)a(id).hp=Math.floor(a(id).max/2);a(id).surge=roles[id]==="fighter"&&fresh?1:0;a(id).wind=roles[id]==="fighter"?(fresh?4:2):0}
+ for(const id of ids){if(!fresh)a(id).hp=Math.floor(a(id).max/2);a(id).surge=roles[id]==="fighter"&&fresh?1:0;a(id).wind=roles[id]==="fighter"?(fresh?4:2):0;if(fullBattle){a(id).role=roles[id];a(id).lay=roles[id]==="paladin"?(fresh?55:27):0;a(id).freeSmite=roles[id]==="paladin"&&fresh}}
+ const initialSlots=ids.reduce((n,id)=>n+a(id).slots.reduce((x,y)=>x+y,0),0);
  for(const id of ["westCabinet","eastCabinet"])s.devices[id].prepared=!!(mask&4);
  if(mask&4&&preissue)for(let i=0;i<ids.length;i++){g.issueSeal(s,ids[i],i<2?"westCabinet":"eastCabinet",{preissue:true,elapsed:12});stats.issued++}
  const device=k?"westBeacon":"interlock";
@@ -83,7 +86,7 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
   const result=g.approach(s,id,goal);if(result.path.length&&active(id))stats.walk+=g.move(s,id,result.path,{reaction});
   return result;
  }
- const strSave=(id,board=s)=>d20(g.weakened(board,id)?-1:0)+(roles[id]==="fighter"?9:roles[id]==="paladin"?5:1);
+ const strSave=(id,board=s)=>fullBattle&&!board.actors[id].hp?0:d20(g.weakened(board,id)?-1:0)+(roles[id]==="fighter"?9:roles[id]==="paladin"?5:1);
  const penalty=id=>dragonMagic&&g.weakened(s,id)?die(10):0;
  function guidingSpec(target,board=s){
   const p=board.actors[target],prone=p.conditions.includes("prone"),adjacent=g.reach(board,"boss",target)<=5;
@@ -96,14 +99,14 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
   for(let i=0;i<ts.length;i++)for(let j=i+1;j<ts.length;j++)points.push(ts[i].map((x,k)=>5*Math.round((x+ts[j][k])/10)));
   for(const center of points){let hit;try{hit=g.flameStrikeTargets(s,center)}catch(e){if(e.message==="invalid flame strike center")continue;throw e}
    if(hit.includes("boss"))continue;
-   if(!best||hit.length>best.hit.length)best={center,hit};
+   if(!best||hit.filter(active).length>best.hit.filter(active).length)best={center,hit};
   }
   return best;
  }
  function bossTurn(){
   if(k&&s.halter){g.removeHalter(s);return}
   // Actual reserve is bounded, and only when the chest is within range.
-  if(!k&&!prior&&s.round<=3&&g.footprint(s,"boss").some(p=>dist(p,[50,65])<=60))a("boss").temp=Math.max(a("boss").temp,45);
+  if(!k&&!prior&&g.footprint(s,"boss").some(p=>dist(p,[50,65])<=60)){if(fullBattle){if(s.reserveTokens>0&&a("boss").temp<45){s.reserveTokens--;a("boss").temp=45}}else if(s.round<=3)a("boss").temp=Math.max(a("boss").temp,45)}
   const first=targets()[0];if(!first)return;
   if(pressure==="counterplay"){
    // Known active controls only; do not attack a merely hypothesized or distant object.
@@ -126,15 +129,15 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
   }
   if(expanded){
    if(dragonMagic&&!s.flameStrikeUsed){
-    const plan=flamePlan();if(plan?.hit.length>=2){
-     const rolls=Object.fromEntries(plan.hit.map(id=>[id,die(20)+(roles[id]==="wizard"?2:1)]));
+    const plan=flamePlan();if(plan?.hit.filter(active).length>=2){
+     const rolls=Object.fromEntries(plan.hit.map(id=>[id,fullBattle&&!active(id)?0:die(20)+(roles[id]==="wizard"?2:1)]));
      g.flameStrike(s,plan.center,rolls,dice(6,6),dice(6,6));stats.flameStrikes++;return;
     }
    }
    if((k?s.bellowReady&&!s.halter:s.fireReady)){
-    const cone=g.bestCone(s,k?150:90);
-    if(cone?.targets.length>=2){
-     const rolls=Object.fromEntries(cone.targets.map(id=>[id,die(20)+(k?roles[id]==="fighter"?7:roles[id]==="wizard"?2:3:roles[id]==="wizard"?2:1)+(k?0:g.cover(s,"boss",id).half?2:0)]));
+    const cone=g.bestCone(s,k?150:90,fullBattle?{eligible:active}:{});
+    if(cone?.targets.filter(active).length>=2){
+     const rolls=Object.fromEntries(cone.targets.map(id=>[id,fullBattle&&!k&&!active(id)?0:die(20)+(k?roles[id]==="fighter"?7:roles[id]==="wizard"?2:3:roles[id]==="wizard"?2:1)+(k?0:g.cover(s,"boss",id).half?2:0)]));
      g.bossCone(s,cone,rolls,k?dice(12,12):dice(13,10));stats.breaths++;stats.breathTargets+=cone.targets.length;return;
     }
    }
@@ -226,8 +229,18 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
   if(!inside(id)&&r==="fighter"&&p.wind&&p.max-p.hp>=20){
    p.wind--;g.selectedHeal(s,id,id,{amount:11+die(10),bonus:true});stats.healing++;
   }
-  if(!inside(id)&&r==="cleric"&&p.slots[1]){
-   const wounded=ids.find(x=>!a(x).banished&&!inside(x)&&a(x).max-a(x).hp>=25&&g.reach(s,id,x)<=60&&!g.cover(s,id,x).total);
+  if(fullBattle&&!inside(id)&&r==="paladin"&&p.lay){
+   const wounded=ids.filter(x=>!a(x).dead&&!a(x).banished&&!inside(x)&&a(x).max-a(x).hp>=20&&g.reach(s,id,x)<=5&&!g.cover(s,id,x).total).sort((x,y)=>a(x).hp-a(y).hp)[0];
+   if(wounded){const amount=Math.min(p.lay,a(wounded).max-a(wounded).hp,a(wounded).hp?30:25);g.layOnHands(s,id,wounded,amount);stats.healing++}
+  }
+  if(fullBattle&&!inside(id)&&r==="cleric"){
+   const wounded=ids.filter(x=>!a(x).dead&&!a(x).banished&&!inside(x)&&a(x).max-a(x).hp>=20&&g.reach(s,id,x)<=60&&!g.cover(s,id,x).total).sort((x,y)=>a(x).hp-a(y).hp)[0];
+   if(wounded){
+    if(p.slots[6]&&a(wounded).max-a(wounded).hp>=55){g.selectedHeal(s,id,wounded,{slot:6,range:60,amount:70});stats.healing++;return}
+    const slot=[3,2,1].find(n=>p.slots[n]);if(slot&&(a(wounded).hp===0||a(wounded).hp<=35)){g.selectedHeal(s,id,wounded,{slot,bonus:true,range:60,amount:dice(2*slot,4)+5});stats.healing++}
+   }
+  }else if(!inside(id)&&r==="cleric"&&p.slots[1]){
+   const wounded=ids.find(x=>!a(x).dead&&!a(x).banished&&!inside(x)&&a(x).max-a(x).hp>=25&&g.reach(s,id,x)<=60&&!g.cover(s,id,x).total);
    if(wounded){g.selectedHeal(s,id,wounded,{slot:1,bonus:true,range:60,amount:dice(2,4)+5});stats.slots++;stats.healing++}
   }
   const range=rangeFor(r);
@@ -236,7 +249,7 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
   if(r==="fighter"||r==="paladin"){
    const strike=()=>g.pcMultiattack(s,id,Array.from({length:attacks[r]},()=>{
     const roll=d20(p.conditions.includes("restrained")||p.conditions.includes("frightened")||p.conditions.includes("prone")||inside(id)||dragonMagic&&g.weakened(s,id)?-1:0);
-    if(r==="paladin"){const m=roll===20?2:1,slash=dice(m,8)+7,rad=dice(m,8);return {target:"boss",roll,damage:slash+rad,components:[["slashing",slash],["radiant",rad]],weakenPenalty:penalty(id)}}
+    if(r==="paladin"){const m=roll===20?2:1,slash=dice(m,8)+7,rad=dice(m,8);const slot=fullBattle?[3,2,1].find(n=>a(id).slots[n]):null;const smite=fullBattle&&(slot||a(id).freeSmite)&&s.turn.bonus?{slot:slot??0,amount:dice(((slot??1)+1)*m,8)}:null;return {target:"boss",roll,damage:slash+rad,components:[["slashing",slash],["radiant",rad]],weakenPenalty:penalty(id),smite}}
     return {target:"boss",roll,damage:dice(roll===20?4:2,6)+5,weakenPenalty:penalty(id)};
    }));
    strike();if(p.surge&&a("boss").hp){g.actionSurge(s,id);strike()}return;
@@ -248,7 +261,16 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
    const total=d20(k?1:0)+(k?0:2),useLR=total<17&&s.lrSpent<(k?6:prior?4:5);
    g.selectedSaveSpell(s,id,{name:"chainLightning",slot:6,amount:dice(10,8),total,useLR,weakenPenalty:penalty(id)});stats.slots++;return;
   }
-  const point=g.footprint(s,"boss").find(q=>dist(p.pos,q)<=60&&ids.every(x=>!a(x).pos||!active(x)||dist(a(x).pos,q)>5));
+  if(fullBattle&&r==="wizard"){
+   const slot=[5,4,3].find(n=>p.slots[n]);
+   if(slot){
+    const direction=g.footprint(s,"boss").map(q=>q.map((x,i)=>x-p.pos[i])).find(d=>g.lightningLine(s,id,d));
+    if(direction){const total=d20(k?1:0)+(k?0:2),useLR=total<17&&s.lrSpent<(k?6:prior?4:5)&&slot>=4;g.selectedSaveSpell(s,id,{name:"lightningBolt",slot,point:direction,amount:dice(slot+5,6),total,useLR,weakenPenalty:penalty(id)});return}
+   }
+   const low=[5,4,3,2,1].find(n=>p.slots[n]);
+   if(low&&(!k||s.appetiteSuppressedUntil>s.clock)){g.missile(s,id,{slot:low,amount:dice(low+2,4)+low+2,weakenPenalty:penalty(id)});return}
+  }
+  const point=g.footprint(s,"boss").find(q=>dist(p.pos,q)<=60&&ids.every(x=>!a(x).pos||(fullBattle?a(x).dead:!active(x))||dist(a(x).pos,q)>5));
   if(point){
    const probe=structuredClone(s);
    const spec={name:"acidSplash",point,amount:dice(3,6),total:d20(k?1:0)+(k?0:2),weakenPenalty:penalty(id)};
@@ -256,8 +278,8 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
    g.selectedSaveSpell(s,id,spec);
   }
  }
- for(let r=0;r<rounds&&a("boss").hp&&ids.some(id=>expanded?a(id).hp>0:active(id));r++){
-  g.beginRound(s);if(g.liveExposure(s)&&g.liveInterrupt(s)){stats.coverage++;if(ids.every(id=>a(id).sealUntil>s.clock))stats.fullCoverage++}if(expanded)for(const id of ids)if(a(id).banished)a(id).returnPos=g.returnBanishSquare(s,id);g.startTurn(s,"boss",{acid:dice(16,6),recharge:expanded?die(6):null});bossTurn();g.endTurn(s);
+ for(let r=0;r<rounds&&a("boss").hp&&ids.some(id=>fullBattle?!a(id).dead&&(a(id).hp>0||!a(id).stable||inside(id)):expanded?a(id).hp>0:active(id));r++){
+  g.beginRound(s);if(fullBattle){stats.sealExpired=ids.filter(id=>a(id).sealIssued&&!a(id).sealUntil).length;stats.exposureExpired=Number(s.exposureUntil>0&&s.exposureUntil<=s.clock);stats.interruptExpired=Number(Object.values(s.interrupts).some(t=>t<=s.clock))}if(g.liveExposure(s)&&g.liveInterrupt(s)){stats.coverage++;if(ids.every(id=>a(id).sealUntil>s.clock))stats.fullCoverage++}if(expanded)for(const id of ids)if(a(id).banished)a(id).returnPos=g.returnBanishSquare(s,id);g.startTurn(s,"boss",{acid:dice(16,6),recharge:expanded?die(6):null});bossTurn();g.endTurn(s);
   const order=[...ids].sort((x,y)=>a(y).initiative-a(x).initiative||x.localeCompare(y));
   function audit(){
    if(k||s.auditRound===s.round)return;
@@ -267,9 +289,12 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
   }
   for(const id of order){
    if(!a("boss").hp)break;if(!k&&a(id).initiative<20)audit();
-   if(!active(id))continue;
-   g.startTurn(s,id);partyTurn(id);
-   // On this short policy only, reserve a resistance for actual triggered ejection;
+   if(!active(id)&&(!fullBattle||a(id).dead||a(id).banished))continue;
+   g.startTurn(s,id);
+   if(fullBattle&&!a(id).hp&&!a(id).stable){g.deathSave(s,id,die(20));stats.deathSaves++}
+   if(active(id))partyTurn(id);
+   if(fullBattle&&k&&!a("boss").hp&&active(id)&&inside(id)&&s.turn.move>=20){const free=g.freeAdjacent(s,id);if(free)g.corpseEscape(s,id,free)}
+   // On this selected policy only, reserve a resistance for actual triggered ejection;
    // if exhausted, enumerate legal nonoverlapping ejection squares.
    if(k&&s.insideDamage>=60&&a("boss").hp){
     const conTotal=die(20)+10;
@@ -282,6 +307,28 @@ export function opening({boss="kevin",party="balanced",mask=7,prior=true,preissu
    if(a("boss").hp)legendary();
   }
   if(!k&&a("boss").hp)audit();
+ }
+ if(fullBattle){
+  stats.combatRounds=s.round;
+  // One explicit post-defeat movement window only if a conscious victim remains inside Kevin.
+  // No free healing/recovery or automatic evacuation of unconscious victims.
+  if(k&&!a("boss").hp&&s.swallowed.some(id=>active(id))){
+   g.beginRound(s);
+   for(const id of [...ids].sort((x,y)=>a(y).initiative-a(x).initiative||x.localeCompare(y))){
+    if(a(id).dead||a(id).banished)continue;
+    g.startTurn(s,id);if(!a(id).hp&&!a(id).stable){g.deathSave(s,id,die(20));stats.deathSaves++}
+    if(active(id)&&inside(id)&&s.turn.move>=20){const free=g.freeAdjacent(s,id);if(free)g.corpseEscape(s,id,free)}
+    g.endTurn(s);
+   }
+  }
+  stats.slots=initialSlots-ids.reduce((n,id)=>n+a(id).slots.reduce((x,y)=>x+y,0),0);
+  stats.deaths=ids.filter(id=>a(id).dead).length;
+  stats.revived=s.log.filter(e=>e.type==="revived").length;
+  stats.smite=s.log.filter(e=>e.type==="smite").length;
+  stats.lay=s.log.filter(e=>e.type==="lay").reduce((n,e)=>n+e.amount,0);
+  stats.unrescuedInside=s.swallowed.filter(id=>!a(id).dead).length;
+  stats.consciousOutside=ids.filter(id=>active(id)&&!inside(id)).length;
+  stats.outcome=!a("boss").hp?(stats.consciousOutside?"boss-defeated":"boss-defeated-no-conscious-outside"):stats.deaths===ids.length?"party-dead":ids.every(id=>a(id).dead||!a(id).hp&&a(id).stable&&!inside(id))?"party-incapacitated":"round-limit";
  }
  stats.downed=ids.filter(id=>!a(id).hp).length;stats.devicesDestroyed=Object.values(s.devices).filter(d=>!d.hp).length;
  return {s,stats,bossDamage:a("boss").max-a("boss").hp,active:ids.filter(active).length,pending:[...pending]};
