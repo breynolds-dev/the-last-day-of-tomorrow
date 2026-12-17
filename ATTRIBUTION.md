@@ -356,3 +356,5 @@ Phase 8C.4D.10D Citadel travel fixture: original selected conditional passage/tr
 Phase 8C.4D.10E authorized NPC support: original trusted runtime and directed fixtures grounded in campaign ENC-08 F-P13/F4, R9, A8, M-G, E8, C9, K-G and Phase6. No new standard mechanics, canonical exceptions, or imported text/assets. Scope in playtests/phase-8c4d10e-npc-support.md.
 
 Phase 8C.4D.10F Kevin feed: original trusted runtime and directed fixtures grounded in existing K-G and Phase6 energy-mechanics, CI-01/CI-05 and SC-09. Prior-demonstration branch only, no new standard mechanics, canonical exceptions, source text or imported assets. See playtests/phase-8c4d10f-kevin-feed.md.
+
+Phase 8C.4D.10G metered compatibility sample: original trusted runtime and directed tests implementing the existing K-G/Phase6 1-DEU metered sample, first-interval rate and finite ledger. No new standard mechanics, canonical exceptions, external text or imported assets. See playtests/phase-8c4d10g-kevin-sample.md.

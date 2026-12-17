@@ -1,4 +1,4 @@
-import {recordKevinFeed,reconcileKevinFeed,kevinFeedAvailable} from "./kevin-feed.mjs";
+import {recordKevinFeed,reconcileKevinFeed,kevinSetupAvailable,selectKevinFeed,consumeKevinCredit,recordKevinSample,emptyKevinSample,closeKevinWindow} from "./kevin-feed.mjs";
 import {recordNpcSupport} from "./support.mjs";
 import {freeze, expireEffects} from "./world.mjs";
 import {emptyControlWork,controlAction,ableOperator,availableOperator,cancelUnavailableWork,describeWork,incrementalOperatorAvailable} from "./control-work.mjs";
@@ -18,7 +18,7 @@ export function createRuntime({config,events,allowedFlags,baseline,persistent={}
  check(!Object.values(baseline.npcs??{}).some(n=>Object.hasOwn(n,"support")),"Support must be recruited in actual loop, not morning baseline");
  const morning=copy({...baseline,flags:[...new Set(initialFlags)]});
  const durable=copy({facts:[],notes:[],mastery:{},gifts:{},permanentLevels:{},recipes:[],...persistent});
- const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],controlWork:emptyControlWork(),kevinFeed:null,decisions:[],log:[],history:[],status:"active",revision:0};
+ const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],controlWork:emptyControlWork(),kevinFeed:null,kevinSample:emptyKevinSample(),decisions:[],log:[],history:[],status:"active",revision:0};
  s.energy.transfer=null;
  processBoundary(s,{config,events,allowedFlags});
  return s
@@ -40,17 +40,18 @@ export function assertEnergy(s){
 function flow(s,config){
  const e=s.energy;if(s.status!=="active")return;
  reconcileKevinFeed(s);
+ const sampleCredit=consumeKevinCredit(s);
  const band=config.flow.find(b=>s.clock>=seconds(b.from)&&s.clock<seconds(b.until));
  const incoming=e.sourceConnected?(band?.perMinute??0):0;e.stored+=incoming;e.drawn+=incoming;
  if(e.transfer&&s.sinkEnabled[e.transfer]){
  const spec=config.sinks.find(x=>x.id===e.transfer),key={return:"returned",contain:"contained",kevin:"consumed",disperse:"dispersed"}[spec.id];
- const n=Math.min(e.stored,spec.perMinute,Math.max(0,s.sinkCapacity[spec.id]-e[key]));e[key]+=n;e.stored-=n;
+ const n=Math.min(e.stored,spec.perMinute-(spec.id==="kevin"?sampleCredit:0),Math.max(0,s.sinkCapacity[spec.id]-e[key]));e[key]+=n;e.stored-=n;
  if(e[key]>=s.sinkCapacity[spec.id])e.transfer=null;
  }
  assertEnergy(s)
 }
 
-function requestReset(s,reason){s.status="reset-required";s.resetReason=reason;log(s,"reset-required",{reason});s.pending=[];s.controlWork=emptyControlWork()}
+function requestReset(s,reason){s.status="reset-required";s.resetReason=reason;log(s,"reset-required",{reason});s.pending=[];s.controlWork=emptyControlWork();closeKevinWindow(s,reason)}
 
 function applyCompletion(s,a,ctx){
  const {config,allowedFlags}=ctx;
@@ -65,14 +66,14 @@ function applyCompletion(s,a,ctx){
    if(done===d.required){s.energy.sourceConnected=false;s.controlWork.primary=s.controlWork.fallback=0}
    else s.controlWork[a.control]=done;
   }else{
-   if(done===d.required){s.energy.transfer=a.sink;s.controlWork.outlet=null}
+   if(done===d.required){if(a.sink==="kevin")selectKevinFeed(s,a);else s.energy.transfer=a.sink;s.controlWork.outlet=null}
    else s.controlWork.outlet={sink:a.sink,done};
   }
   log(s,"control-work-complete",{id:a.id,actor:a.actor,operation:a.operation,control:a.control,sink:a.sink,done,required:d.required});synchronize(s);return;
  }
  if(a.type==="source-off"){s.energy.sourceConnected=false;s.controlWork??=emptyControlWork();s.controlWork.primary=s.controlWork.fallback=0;}
  else if(a.type==="source-on"){s.energy.sourceConnected=true;s.controlWork??=emptyControlWork();s.controlWork.primary=s.controlWork.fallback=0;}
- else if(a.type==="outlet"){if(!s.sinkEnabled[a.sink]){log(s,"action-invalidated",{id:a.id,reason:"outlet unavailable"});return}s.energy.transfer=a.sink;s.controlWork??=emptyControlWork();s.controlWork.outlet=null;}
+ else if(a.type==="outlet"){if(!s.sinkEnabled[a.sink]){log(s,"action-invalidated",{id:a.id,reason:"outlet unavailable"});return}if(a.sink==="kevin")selectKevinFeed(s,a);else s.energy.transfer=a.sink;s.controlWork??=emptyControlWork();s.controlWork.outlet=null;}
  else if(a.type==="stop-outlet"){s.energy.transfer=null;}
  else if(a.type==="extension"){if(s.world.flags.includes("deadline-extended")||s.clock>=s.deadline){log(s,"action-invalidated",{id:a.id,reason:"extension unavailable"});return}flag(s,"deadline-extended",true);s.deadline=seconds(config.clock.extendedDeadline);}
  else if(a.type==="release"){if(!safe(s)){log(s,"action-invalidated",{id:a.id,reason:"unsafe ledger"});return}s.status="victory";s.energy.safeguardDisengaged=true;s.pending=[];s.controlWork=emptyControlWork();log(s,"victory");}
@@ -114,7 +115,7 @@ export function schedule(s,action,ctx){
  const supported=["source-off","source-on","outlet","stop-outlet","extension","release","flags","note"];check(supported.includes(a.type),"Unknown action");
  if(a.type==="source-off")check(a.seconds>=12,"Two Utilize actions required; outside combat use 60 seconds");
  if(a.type==="source-on")check(a.seconds>=24,"Four Utilize actions required");
- if(a.type==="outlet"){const spec=ctx.config.sinks.find(x=>x.id===a.sink);check(spec&&a.seconds>=spec.setupMinutes*60,"Full outlet setup required");if(a.sink==="kevin")check(kevinFeedAvailable(s)&&s.world.pcs.find(p=>p.id===a.actor).location===spec.location,"Verified Kevin feed and actual console operator required");}
+ if(a.type==="outlet"){const spec=ctx.config.sinks.find(x=>x.id===a.sink);check(spec&&a.seconds>=spec.setupMinutes*60,"Full outlet setup required");if(a.sink==="kevin")check(kevinSetupAvailable(s)&&s.world.pcs.find(p=>p.id===a.actor).location===spec.location,"Verified Kevin feed and actual console operator required");}
  if(a.type==="release")check(a.consent===true&&a.warned===true,"Consent and Tock warning required");
  if(a.type==="extension")check(a.itemVerified===true,"Actual charged Hourglass required");
  if(controlAction(a)){check(!s.pending.some(controlAction),"Only one pending control operation in this foundation");const p=s.world.pcs.find(p=>p.id===a.actor);check(ableOperator(p),"Eligible living conscious control operator required");delete a.locationAtStart;if(p.location!==undefined)a.locationAtStart=p.location;}
@@ -140,6 +141,7 @@ export function queueControlWork(s,a,ctx){
  const pending={id:a.id,actor:a.actor,type:"control-work",...(a.operatorKind==="npc"?{operatorKind:"npc",npcAction:true}:{}),operation:a.operation,control:a.control,...(a.sink===undefined?{}:{sink:a.sink}),location:d.location,expectedDone:d.done,start:s.clock,end:s.clock+6,dmApproved:true,evidence:a.evidence};
  s.controlWork??=emptyControlWork();s.pending.push(pending);log(s,"action-scheduled",{id:a.id,actor:a.actor,action:"control-work",end:pending.end});s.revision++;return s;
 }
+export function adjudicateKevinSample(s,a){recordKevinSample(s,a);synchronize(s);assertEnergy(s);return s}
 export function adjudicateKevinFeed(s,a){return recordKevinFeed(s,a)}
 export function adjudicateNpcSupport(s,a){return recordNpcSupport(s,a,cancelUnavailableWork)}
 export function interruptControlWork(s,a){
@@ -150,13 +152,15 @@ export function interruptControlWork(s,a){
 export function invalidateControlWork(s,a){
  workApproval(s,a);check(a.componentChanged===true&&["primary","fallback","outlet"].includes(a.component),"Actual changed component required");
  const w=s.controlWork??emptyControlWork(),match=x=>x.type==="control-work"&&(a.component==="outlet"?x.operation==="outlet":x.operation==="source-off"&&x.control===a.component);
- check(w[a.component]||s.pending.some(match),"No work to invalidate");
+ check(w[a.component]||s.pending.some(match)||a.component==="outlet"&&s.kevinSample?.window,"No work to invalidate");
+ if(a.component==="outlet")closeKevinWindow(s,"actual outlet component changed");
  s.controlWork=w;s.pending=s.pending.filter(x=>!match(x));w[a.component]=a.component==="outlet"?null:0;log(s,"control-work-invalidated",{component:a.component,evidence:a.evidence});s.revision++;return s;
 }
 
 export function advance(s,target,ctx){
  check(s.status==="active","Loop is not active");check(!s.decisions.length,"Resolve outstanding event notices first");check(Number.isInteger(target)&&target>=s.clock&&(target-s.clock)%6===0,"Target must be on six-second grid");
- while(s.clock<target&&s.status==="active"&&!s.decisions.length){flow(s,ctx.config);s.clock+=6;if(s.world.pcs.every(p=>Array.isArray(p.effects)))expireEffects(s);processBoundary(s,ctx);assertEnergy(s)}
+ check(!s.kevinSample?.window||target===s.clock,"Resolve the Kevin sample at the completed setup boundary first");
+ while(s.clock<target&&s.status==="active"&&!s.decisions.length&&!s.kevinSample?.window){flow(s,ctx.config);s.clock+=6;if(s.world.pcs.every(p=>Array.isArray(p.effects)))expireEffects(s);processBoundary(s,ctx);assertEnergy(s)}
  s.revision++;return s
 }
 
@@ -168,6 +172,7 @@ export function adjudicate(s,change,ctx){
  const next=copy(s);
  if(change.pc){const p=next.world.pcs.find(p=>p.id===change.pc.id);check(p,"Unknown PC");const {hp,dead}=change.pc;check(Number.isInteger(hp)&&hp>=0&&hp<=p.maxHp&&typeof dead==="boolean"&&(!dead||hp===0),"Invalid HP/death");p.hp=hp;p.dead=dead;cancelUnavailableWork(next);if(dead)next.pending=next.pending.filter(a=>a.actor!==p.id)}
  if(change.sink){const {id,enabled,capacity}=change.sink;const spec=ctx.config.sinks.find(x=>x.id===id);check(spec&&typeof enabled==="boolean"&&Number.isInteger(capacity)&&capacity>=0&&capacity<=spec.capacity*10,"Invalid outlet edit");const key={return:"returned",contain:"contained",kevin:"consumed",disperse:"dispersed"}[id];check(capacity>=next.energy[key],"Filled sink breach requires explicit separate adjudication; unsupported in v1");if(capacity!==next.sinkCapacity[id]){
+  if(id==="kevin")closeKevinWindow(next,"capacity component changed");
   const matches=a=>a.type==="control-work"&&a.operation==="outlet"&&a.sink===id;
   if(next.controlWork?.outlet?.sink===id||next.pending.some(matches)){next.controlWork??=emptyControlWork();if(next.controlWork.outlet?.sink===id)next.controlWork.outlet=null;next.pending=next.pending.filter(a=>!matches(a));log(next,"control-work-invalidated",{component:"outlet",sink:id,evidence:change.evidence})}
  }
@@ -181,4 +186,4 @@ export function adjudicate(s,change,ctx){
 
 export function voluntaryReset(s,consentingIds,{combatTurnComplete=false,inCombat=false}={}){check(s.status==="active","Loop is not active");check(s.world.pcs.every(p=>consentingIds.includes(p.id)),"Unanimous consent required, including Echo players");check(!inCombat||combatTurnComplete,"Wait for end of current turn");requestReset(s,"voluntary");s.revision++;return s}
 
-export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.controlWork=emptyControlWork();s.kevinFeed=null;s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}
+export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.controlWork=emptyControlWork();s.kevinFeed=null;s.kevinSample=emptyKevinSample();s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}
