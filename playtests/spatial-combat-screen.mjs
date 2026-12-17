@@ -27,14 +27,14 @@ function ray(a,b){
  for(let i=1;i<steps;i++){const p=a.map((v,j)=>5*Math.round((v+(b[j]-v)*i/steps)/5));if(!equal(p,a)&&!equal(p,b)&&!out.some(x=>equal(x,p)))out.push(p)}
  return out;
 }
-export function create(boss,{pcs,anchor,solid=[],difficult=[],halter=false,fore=false,hind=false,hostileAudit=true,lifeCycle=false}={}){
+export function create(boss,{pcs,anchor,solid=[],difficult=[],halter=false,fore=false,hind=false,hostileAudit=true,lifeCycle=false,tacticalSeed=null}={}){
  const map=mapSpecs[boss];check(map,"unknown boss");
  const actors={boss:{id:"boss",size:"Gargantuan",pos:anchor??map.anchor,hp:boss==="kevin"?697:546,max:boss==="kevin"?697:546,ac:boss==="kevin"?25:22,speed:boss==="kevin"?60:40,side:"boss",reach:boss==="kevin"?30:15,conditions:[],reaction:true,initiative:boss==="kevin"?28:26,conc:false,temp:0,slots:[0,0,0,0],items:[]}};
  for(const p of pcs??[{id:"p1",pos:[20,20]},{id:"p2",pos:[25,20]},{id:"p3",pos:[20,25]}]){
   check(p.id&&!actors[p.id],"duplicate actor");
   actors[p.id]={id:p.id,size:p.size??"Medium",pos:p.pos,hp:p.hp??100,max:p.hp??100,ac:p.ac??18,speed:p.speed??30,side:"party",reach:p.reach??5,conditions:[],reaction:true,initiative:p.initiative??10,attackLimit:p.attackLimit??1,conc:!!p.conc,temp:p.temp??0,sealUntil:p.sealUntil??0,slots:p.slots??[0,4,3,3],items:clone(p.items??[])};
  }
- const s={boss,lifeCycle,map:{bounds:map.bounds,solid:[...map.solid,...solid],difficult:[...map.difficult,...difficult]},actors,devices:clone(map.devices),turn:null,serial:0,clock:0,round:0,turned:[],lastInitiative:Infinity,halter,fore,hind,grapples:[],swallowed:[],insideDamage:0,legendary:boss==="kevin"?3:4,shakeUsed:false,banishUsed:false,bellowReady:true,fireReady:true,flameStrikeUsed:false,legendarySpent:0,lrSpent:0,hostileAudit,auditLast:null,auditRound:-1,auditEffects:[],plateDisconnected:false,exposureUntil:0,interrupts:{},mat:null,log:[],endedActor:null,legendaryAfter:null};
+ const s={boss,lifeCycle,tacticalSeed,map:{bounds:map.bounds,solid:[...map.solid,...solid],difficult:[...map.difficult,...difficult]},actors,devices:clone(map.devices),turn:null,serial:0,clock:0,round:0,turned:[],lastInitiative:Infinity,halter,fore,hind,grapples:[],swallowed:[],insideDamage:0,legendary:boss==="kevin"?3:4,shakeUsed:false,banishUsed:false,bellowReady:true,fireReady:true,flameStrikeUsed:false,legendarySpent:0,lrSpent:0,hostileAudit,auditLast:null,auditRound:-1,auditEffects:[],plateDisconnected:false,exposureUntil:0,interrupts:{},mat:null,log:[],endedActor:null,legendaryAfter:null};
  for(const id of ["westCabinet","eastCabinet"])s.devices[id].stock=3;
  if(lifeCycle)for(const p of Object.values(actors).filter(a=>a.side==="party"))Object.assign(p,{dead:false,stable:false,deathFails:0,deathSuccess:0});
  for(const a of Object.values(actors))check(validFootprint(s,a,a.pos,true),"illegal starting footprint "+a.id);
@@ -74,8 +74,35 @@ const visible=(s,a,b)=>!cover(s,a,b).total;
 const ready=(s,id)=>{check(s.turn?.id===id&&available(actor(s,id)),"not active actor");return s.turn};
 function use(s,id,kind="action"){const t=ready(s,id);check(t[kind],"no "+kind+" remaining");t[kind]=false}
 const log=(s,type,data={})=>s.log.push({round:s.round,turn:s.turn?.id??null,type,...clone(data)});
+// Separate deterministic support-roll stream survives transactional clones.
+function supportDie(s,n){s.tacticalSeed=(Math.imul(s.tacticalSeed,1664525)+1013904223)>>>0;return 1+Math.floor(s.tacticalSeed/4294967296*n)}
+const tactical=s=>s.tacticalSeed!==null;
+export function aura(s,id){
+ const a=actor(s,id);if(!tactical(s)||a.side!=="party"||!a.pos||a.banished||inside(s,id))return 0;
+ return Object.values(s.actors).some(p=>p.role==="paladin"&&available(p)&&p.pos&&!inside(s,p.id)&&reach(s,p.id,id)<=10&&visible(s,p.id,id))?3:0;
+}
+export function blessed(s,id){return tactical(s)&&Object.values(s.actors).some(p=>p.conc&&available(p)&&p.blessUntil>s.clock&&p.blessTargets?.includes(id))}
+export function saveBonus(s,id){return aura(s,id)+(blessed(s,id)?supportDie(s,4):0)}
+export function castBless(s,id,targets,slot=1){
+ const a=actor(s,id),t=ready(s,id);
+ check(tactical(s)&&["paladin","cleric"].includes(a.role)&&[1,2,3].includes(slot)&&a.slots[slot]>0&&t.action&&!t.slotted&&!inside(s,id),"bless unavailable");
+ check(targets.length>0&&targets.length<=slot+2&&new Set(targets).size===targets.length&&targets.every(x=>{const b=actor(s,x);return b.side==="party"&&!b.dead&&!b.banished&&!inside(s,x)&&reach(s,id,x)<=30&&visible(s,id,x)}),"bless targets unavailable");
+ use(s,id);a.slots[slot]--;t.slotted=true;a.conc=true;a.blessUntil=s.clock+60;a.blessTargets=[...targets];log(s,"bless",{id,targets,slot});
+}
+function shieldedHit(s,from,to,roll,bonus,ac){
+ const b=actor(s,to),total=roll+bonus;
+ if(!tactical(s)||b.role!=="wizard")return roll===20||roll!==1&&total>=ac;
+ if(roll===20)return true;if(roll===1)return false;
+ const armor=ac+(b.shield?5:0);
+ if(total<armor)return false;
+ // Selected conservative policy: no reaction slot on own turn, only if it prevents the hit.
+ if(!b.shield&&available(b)&&b.reaction&&b.slots[1]>0&&s.turn?.id!==to&&total<armor+5){
+  b.slots[1]--;b.reaction=false;b.shield=true;log(s,"shield",{id:to,from,total});return false;
+ }
+ return true;
+}
 function expire(s){
- for(const a of Object.values(s.actors)){if(a.sealUntil&&a.sealUntil<=s.clock){a.temp=0;a.sealUntil=0}if(a.weakenUntil&&a.weakenUntil<=s.clock)delete a.weakenUntil}
+ for(const a of Object.values(s.actors)){if(a.blessUntil&&a.blessUntil<=s.clock){a.conc=false;delete a.blessUntil;delete a.blessTargets;log(s,"bless-expired",{id:a.id})}if(a.sealUntil&&a.sealUntil<=s.clock){a.temp=0;a.sealUntil=0}if(a.weakenUntil&&a.weakenUntil<=s.clock)delete a.weakenUntil}
 }
 const seal=(s,a)=>a.side==="party"&&a.sealUntil>s.clock;
 export function beginRound(s){check(!s.turn,"turn open");s.round++;s.turned=[];s.lastInitiative=Infinity;s.clock=(s.round-1)*6;expire(s);log(s,"round")}
@@ -86,7 +113,7 @@ export function startTurn(s,id,{acid=56,recharge=null}={}){
  if(id==="boss")for(const p of Object.values(s.actors))if(p.banished)check(p.returnPos&&validFootprint(s,p,p.returnPos,true),"actual banish return square required");
  s.turned.push(id);s.lastInitiative=a.initiative;
  s.serial++;s.endedActor=null;s.turn={id,action:true,bonus:true,move:effectiveSpeed(s,a),moveUsed:0,disengage:false,attacks:0,startedDown:s.lifeCycle&&a.side==="party"&&!a.hp};
- a.reaction=available(a);s.insideDamage=0;
+ a.reaction=available(a);if(tactical(s))a.shield=false;s.insideDamage=0;
  if(id==="boss"){
   s.legendary=legendaryCap(s);s.legendarySpent=0;s.shakeUsed=false;s.banishUsed=false;
   for(const p of Object.values(s.actors))if(p.banished){p.banished=false;check(p.returnPos&&validFootprint(s,p,p.returnPos,true),"actual banish return square required");p.pos=p.returnPos;delete p.returnPos;if(!s.lifeCycle||p.hp>0)remove(p,"incapacitated")}
@@ -117,6 +144,10 @@ function damage(s,id,parts,{direct=false,source=null,critical=false}={}){
   else if(!before){a.stable=false;a.deathFails+=critical?2:1;if(a.deathFails>=3)markDead(s,a,"damage at zero");}
   else if(!a.hp){a.stable=false;a.deathFails=0;a.deathSuccess=0;add(a,"unconscious");add(a,"incapacitated");add(a,"prone");a.reaction=false;log(s,"down",{id});if(s.turn?.id===id){s.turn.action=false;s.turn.bonus=false;s.turn.move=0}}
  }
+ if(tactical(s)&&a.conc&&a.hp>0&&total>0){
+  const dc=Math.min(30,Math.max(10,Math.floor(total/2))),roll=supportDie(s,20)+(a.role==="fighter"?7: a.role==="wizard"?2:3)+saveBonus(s,id);
+  if(roll<dc)a.conc=false;log(s,"concentration-save",{id,dc,roll,held:a.conc});
+ }
  if(id==="boss"&&source&&inside(s,source)&&s.turn?.id===source)s.insideDamage+=total;
  if(!a.hp){a.conc=false;if(id==="boss"){
    for(const p of s.grapples){remove(actor(s,p),"grappled");remove(actor(s,p),"restrained")}s.grapples=[];
@@ -142,7 +173,7 @@ function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee
  // roll is the already adjudicated d20 after advantage/disadvantage; no free rolls.
  const prism=s.boss==="aurelius"&&liveExposure(s);
  const ac=to==="boss"?(s.boss==="kevin"&&s.exposureUntil>s.clock?15:prism?14:b.ac):b.ac;
- const hit=roll===20||roll!==1&&roll+w.bonus>=ac+Math.max(c.half?2:0,coverBonus);
+ const hit=shieldedHit(s,from,to,roll,w.bonus+(blessed(s,from)?supportDie(s,4):0),ac+Math.max(c.half?2:0,coverBonus));
  if(!hit){delete b.guidedUntil;log(s,"miss",{from,to,name});if(s.lifeCycle&&a.role==="fighter"&&to==="boss")damage(s,to,[["slashing",5]],{source:from});return false}
  check(Number.isInteger(amount)&&amount>=w.min&&amount<=w.max,"damage outside fixture bound");
  // For Rend, explicit components supplied by caller (physical/fire resistance is per component).
@@ -153,7 +184,7 @@ function attack(s,from,to,name,{roll=20,damage:amount=0,coverBonus=0,mode="melee
   const level=smite.slot||1,m=roll===20?2:1;
   check([1,2,3].includes(level)&&Number.isInteger(smite.amount)&&smite.amount>=(level+1)*m&&smite.amount<=(level+1)*m*8&&(smite.slot?a.slots[level]>0:a.freeSmite),"invalid smite resource");
   // Spell's radiant addition belongs to the same hit, with a single weakening roll.
-  use(s,from,"bonus");if(smite.slot)a.slots[level]--;else a.freeSmite=false;
+  use(s,from,"bonus");if(smite.slot){check(!tactical(s)||!s.turn.slotted,"slotted spell already cast");a.slots[level]--;if(tactical(s))s.turn.slotted=true}else a.freeSmite=false;
   parts.push(["radiant",smite.amount]);log(s,"smite",{id:from,slot:smite.slot});
  }
  const reduced=reduceDamage(s,from,parts,weakenPenalty);delete b.guidedUntil;
@@ -375,8 +406,8 @@ export function issueSeal(s,id,device,{preissue=false,elapsed=0}={}){
 export function selectedHeal(s,id,target,{amount,slot=0,bonus=false,range=5}){
  const a=actor(s,id),b=actor(s,target);
  check(b.side==="party"&&a.side==="party"&&!b.dead&&!b.banished&&!inside(s,id)&&!inside(s,target)&&reach(s,id,target)<=range&&visible(s,id,target),"healing target unavailable");
- check(Number.isInteger(amount)&&amount>0&&(!slot||a.slots[slot]>0),"healing resource unavailable");
- use(s,id,bonus?"bonus":"action");if(slot)a.slots[slot]--;healParty(s,b,amount);log(s,"heal",{id,target,amount,slot});
+ check(Number.isInteger(amount)&&amount>0&&(!slot||a.slots[slot]>0&&(!tactical(s)||!s.turn?.slotted)),"healing resource unavailable");
+ use(s,id,bonus?"bonus":"action");if(slot){a.slots[slot]--;if(tactical(s))s.turn.slotted=true}healParty(s,b,amount);log(s,"heal",{id,target,amount,slot});
 }
 export function actionSurge(s,id){
  const a=actor(s,id),t=ready(s,id);check(!t.action&&a.surge>0,"surge unavailable");a.surge--;t.action=true;log(s,"surge",{id});
@@ -384,7 +415,7 @@ export function actionSurge(s,id){
 export function selectedSaveSpell(s,id,{name,slot=0,amount,total,useLR=false,point=null,weakenPenalty=0}){
  const a=actor(s,id);
  const spec={sacredFlame:{range:60,type:"radiant",level:0,half:false,min:8,max:29},chainLightning:{range:150,type:"lightning",level:6,half:true,min:10,max:80},acidSplash:{range:60,type:"acid",level:0,half:false,min:3,max:18},lightningBolt:s.lifeCycle&&[3,4,5].includes(slot)?{range:100,type:"lightning",level:slot,half:true,min:slot+5,max:6*(slot+5)}:null}[name];
- check(spec&&slot===spec.level&&(!slot||a.slots[slot]>0)&&canTarget(s,id,"boss",spec.range),"spell target/resource unavailable");
+ check(spec&&slot===spec.level&&(!slot||a.slots[slot]>0&&(!tactical(s)||!s.turn?.slotted))&&canTarget(s,id,"boss",spec.range),"spell target/resource unavailable");
  check(Number.isInteger(amount)&&amount>=spec.min&&amount<=spec.max&&Number.isInteger(total),"resolved spell roll required");
  if(name==="acidSplash"){
   check(point&&cells(bossActor(s)).some(p=>equal(p,point))&&minDist(cells(a),[point])<=60&&!sightCells(s,cells(a),[point],id,"boss").total,"invalid splash origin");
@@ -393,7 +424,7 @@ export function selectedSaveSpell(s,id,{name,slot=0,amount,total,useLR=false,poi
  if(name==="lightningBolt")check(lightningLine(s,id,point),"lightning line blocked or would affect ally");
  if(useLR)check(total<17&&currentLR(s)>0,"invalid legendary resistance");
  const reduced=reduceDamage(s,id,[[spec.type,amount]],weakenPenalty)[0][1];
- use(s,id);if(slot)a.slots[slot]--;if(useLR)lr(s);
+ use(s,id);if(slot){a.slots[slot]--;if(tactical(s))s.turn.slotted=true}if(useLR)lr(s);
  damage(s,"boss",[[spec.type,total>=17||useLR?spec.half?Math.floor(reduced/2):0:reduced]],{source:id});log(s,"spell",{id,name,slot});
 }
 export function selectedBossAttack(s,choose){
@@ -538,7 +569,7 @@ function guidingBolt(s,id,{roll,amount}){
  check(Number.isInteger(roll)&&roll>=1&&roll<=20,"invalid guiding attack");
  const crit=roll===20;check(Number.isInteger(amount)&&amount>=(crit?14:7)&&amount<=(crit?84:42),"invalid guiding damage");
  const a=actor(s,id),coverBonus=cover(s,"boss",id).half?2:0;
- const hit=crit||roll!==1&&roll+16>=a.ac+coverBonus;
+ const hit=shieldedHit(s,"boss",id,roll,16,a.ac+coverBonus);
  delete a.guidedUntil;
  if(hit){damage(s,id,[["radiant",amount]],{direct:true,source:"boss",critical:crit});if(a.hp)a.guidedUntil=s.round+1}
  log(s,"guiding-bolt",{id,hit});return hit;
@@ -588,7 +619,7 @@ export function deathSave(s,id,roll){
  const a=actor(s,id);check(s.lifeCycle&&s.turn?.id===id&&a.side==="party"&&!a.hp&&!a.dead&&!a.stable&&!s.turn.deathSaved,"death save unavailable");
  check(Number.isInteger(roll)&&roll>=1&&roll<=20,"invalid death save");s.turn.deathSaved=true;
  if(roll===20){healParty(s,a,1);s.turn.action=true;s.turn.bonus=true;s.turn.move=effectiveSpeed(s,a);a.reaction=true}
- else if(roll===1||roll<10){a.deathFails+=roll===1?2:1;if(a.deathFails>=3)markDead(s,a,"death saves")}
+ else if(roll===1||roll+saveBonus(s,id)<10){a.deathFails+=roll===1?2:1;if(a.deathFails>=3)markDead(s,a,"death saves")}
  else{a.deathSuccess++;if(a.deathSuccess>=3){a.stable=true;a.deathFails=0;a.deathSuccess=0}}
  log(s,"death-save",{id,roll,dead:a.dead,stable:a.stable});
 }
@@ -597,10 +628,10 @@ export function layOnHands(s,id,target,amount){
  selectedHeal(s,id,target,{amount,bonus:true,range:5});a.lay-=amount;log(s,"lay",{id,target,amount});
 }
 export function missile(s,id,{slot,amount,weakenPenalty=0}){
- const a=actor(s,id);check(s.lifeCycle&&Number.isInteger(slot)&&slot>=1&&slot<=5&&a.slots[slot]>0&&canTarget(s,id,"boss",120),"missile unavailable");
+ const a=actor(s,id);check(s.lifeCycle&&Number.isInteger(slot)&&slot>=1&&slot<=5&&a.slots[slot]>0&&(!tactical(s)||!s.turn?.slotted)&&canTarget(s,id,"boss",120),"missile unavailable");
  check(Number.isInteger(amount)&&amount>=(slot+2)*2&&amount<=(slot+2)*5,"invalid missile damage");
  const parts=reduceDamage(s,id,[["force",amount]],weakenPenalty);
- use(s,id);a.slots[slot]--;
+ use(s,id);a.slots[slot]--;if(tactical(s))s.turn.slotted=true;
  if(s.boss==="kevin"&&!(s.appetiteSuppressedUntil>s.clock)){const b=bossActor(s);b.hp=Math.min(b.max,b.hp+10*slot);log(s,"appetite",{id,slot})}
  else damage(s,"boss",parts,{source:id});
  log(s,"spell",{id,name:"magicMissile",slot});
