@@ -1,6 +1,7 @@
+import {npcActionUsed,recordNpcCombatAction} from "./npc-combat.mjs";
 import {recordKevinFeed,reconcileKevinFeed,kevinSetupAvailable,selectKevinFeed,consumeKevinCredit,recordKevinSample,emptyKevinSample,closeKevinWindow} from "./kevin-feed.mjs";
 import {recordNpcSupport} from "./support.mjs";
-import {freeze, expireEffects} from "./world.mjs";
+import {freeze, expireEffects,applyWorldTransaction} from "./world.mjs";
 import {emptyControlWork,controlAction,ableOperator,availableOperator,cancelUnavailableWork,describeWork,incrementalOperatorAvailable} from "./control-work.mjs";
 
 export function seconds(hhmm){if(!/^\d\d:\d\d$/.test(hhmm))throw Error("Invalid time");const [h,m]=hhmm.split(":").map(Number);if(h>23||m>59)throw Error("Invalid time");return h*3600+m*60}
@@ -15,7 +16,7 @@ export function createRuntime({config,events,allowedFlags,baseline,persistent={}
  check(new Set(baseline.pcs.map(p=>p.id)).size===baseline.pcs.length&&baseline.pcs.every(p=>typeof p.id==="string"&&p.id&&Number.isInteger(p.hp)&&Number.isInteger(p.maxHp)&&p.hp>=0&&p.hp<=p.maxHp&&typeof p.dead==="boolean"&&(!p.dead||p.hp===0)),"Invalid PC baseline");
  const initialFlags=baseline.flags??["seal-intact"];
  check(initialFlags.every(f=>allowedFlags.includes(f)&&!["victory","deadline-extended","ritual-stopped","energy-safe"].includes(f)),"Invalid morning flags");
- check(!Object.values(baseline.npcs??{}).some(n=>Object.hasOwn(n,"support")),"Support must be recruited in actual loop, not morning baseline");
+ check(!Object.values(baseline.npcs??{}).some(n=>Object.hasOwn(n,"support")||Object.hasOwn(n,"combat")),"Support and combat snapshots must be recorded in actual loop, not morning baseline");
  const morning=copy({...baseline,flags:[...new Set(initialFlags)]});
  const durable=copy({facts:[],notes:[],mastery:{},gifts:{},permanentLevels:{},recipes:[],...persistent});
  const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],controlWork:emptyControlWork(),kevinFeed:null,kevinSample:emptyKevinSample(),decisions:[],log:[],history:[],status:"active",revision:0};
@@ -135,7 +136,7 @@ export function queueControlWork(s,a,ctx){
  check(typeof a.id==="string"&&a.id&&!s.pending.some(x=>x.id===a.id)&&!s.log.some(x=>x.type==="action-scheduled"&&x.id===a.id),"Unique action ID required");
  check(!s.pending.some(x=>x.actor===a.actor||controlAction(x)),"Actor or control occupied");
  check([undefined,"pc","npc"].includes(a.operatorKind),"Unknown operator kind");
- check(a.operatorKind!=="npc"||a.npcAction===true&&!s.world.pcs.some(p=>p.id===a.actor),"Actual NPC Utilize action required");
+ check(a.operatorKind!=="npc"||a.npcAction===true&&!s.world.pcs.some(p=>p.id===a.actor)&&!npcActionUsed(s,a.actor),"Actual unspent NPC Utilize action required");
  const d=describeWork(s,a,ctx);
  check(incrementalOperatorAvailable(s,a,d.location),"Eligible operator at actual control required");
  const pending={id:a.id,actor:a.actor,type:"control-work",...(a.operatorKind==="npc"?{operatorKind:"npc",npcAction:true}:{}),operation:a.operation,control:a.control,...(a.sink===undefined?{}:{sink:a.sink}),location:d.location,expectedDone:d.done,start:s.clock,end:s.clock+6,dmApproved:true,evidence:a.evidence};
@@ -143,6 +144,14 @@ export function queueControlWork(s,a,ctx){
 }
 export function adjudicateKevinSample(s,a){recordKevinSample(s,a);synchronize(s);assertEnergy(s);return s}
 export function adjudicateKevinFeed(s,a){return recordKevinFeed(s,a)}
+export function adjudicateNpcCombatAction(s,a,reg){
+ // Optional actual outcomes are committed with the spend, never derived from the ability name.
+ if(a?.operations===undefined)return recordNpcCombatAction(s,a);
+ check(reg&&Array.isArray(a.operations)&&a.operations.length>0&&a.operations.every(o=>['pc-health','conditions','effect-add','effect-remove','npc-health','npc-conditions','pc-move','npc-state'].includes(o.type)),"Actual supported combat outcomes required");
+ const next=copy(s);recordNpcCombatAction(next,a);
+ applyWorldTransaction(next,{dmApproved:true,expectedRevision:next.revision,evidence:a.evidence,operations:a.operations},reg);
+ next.baseline=s.baseline;Object.assign(s,next);return s;
+}
 export function adjudicateNpcSupport(s,a){return recordNpcSupport(s,a,cancelUnavailableWork)}
 export function interruptControlWork(s,a){
  workApproval(s,a);const p=s.pending.find(x=>x.id===a.id&&x.type==="control-work");

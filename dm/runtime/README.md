@@ -105,3 +105,42 @@ adjudicateKevinSample(state, {
 Only the trusted host can report an actual accepted sample; there must be at least 10 integer tenths stored and 10 tenths remaining capacity. Success immediately moves 10 tenths from stored to consumed, records `testedAt`, changes the feed record to `metered-sample`, and enables passive transfer if capacity remains. The next six-second interval has a 40-tenth maximum rather than the ordinary 50, so the first interval's combined total is at most 50. All subsequent intervals use the normal rate. If consent or other prerequisites are lost after the sample but before the first interval, the accepted 10 stay consumed and the unused first-interval allowance expires; they are not refunded or debited again. A newly approved record may cite `metered-sample` in the same loop after the actual recorded test, followed by ordinary new setup if selection stopped. The proof does not survive reset. Manual approval cannot set `metered-sample` without the real recorded sample, nor repeat the sample in that loop.
 
 If no energy was accepted, the DM can report `accepted:false` with actual evidence; the window closes without a debit, compatibility remains unproven, and a new setup is needed to attempt again. Do not use this branch for an accepted or partially metered but uncertain outcome; only the canonical exact 1-DEU accepted sample or no acceptance is currently supported. Actual withdrawal, handler loss, component invalidation, or sink disablement before sample adjudication closes the window without automatic debit; DM must record the outcome at the physical setup boundary before advancing or changing state. The same ledger and readiness constraints apply to both compatibility paths. CLI `kevin-sample SAVE OUTCOME.json`; `advance` returns the earlier clock and window if stopped. Save validity covers the current window, unique sample log, and first-interval credit; prior-demo saves from Phase 8C.4D.10F remain readable without sample fields. Neither sample adjudication nor feed approval is an AI proposal type. Actual recruitment, card reading, sample observation, approach, and all NPC combat tactics remain external DM adjudication.
+
+## Selected finite NPC combat support (Phase 8C.4D.10H)
+
+This is a trusted action/resource ledger, **not** an automatic NPC combat simulator. Use supported NPC IDs from ENC-01 and ENC-03–08. Before tracking an NPC's combat assistance, initialize a single actual per-loop snapshot via world transaction, even if partially depleted by an earlier encounter. HP maxima and selected finite use ceilings derive from the existing encounter records, not invented NPC slots. Supply actual HP, conditions and every selected pool's remaining uses, not guessed defaults. Example Mortimer:
+```js
+applyWorldTransaction(state, {
+  expectedRevision: state.revision, dmApproved: true,
+  evidence:'Actual current body HP and prior expenditure verified',
+  operations:[{type:'npc-combat-init', id:'NPC-mortimer', hp:41,
+    conditions:[], resources:{fly:1,teleport:1,mistyStep:2,protectiveMagic:1}}]
+}, registry);
+```
+Selected resources (remaining-use counters, maximum in parentheses):
+
+| NPC | Max HP | Selected finite use pools |
+|---|---:|---|
+| Reginald | 285 | None in this increment |
+| Kevin | 697 | None; health gates feed |
+| Aurelius | 546 | flameStrike (1), wordOfRecall (1) |
+| Mortimer | 170 | fly (2), teleport (1), mistyStep (3), protectiveMagic (3 shared Shield/Counterspell) |
+| Executioner | 297 | divineAid (3 shared Cure Wounds/Lesser Restoration/Remove Curse), dispelEvilAndGood (1) |
+| Archivist | 199 | dispelMagic (1), greaterRestoration (1), counterspell (3) |
+| Malachar | 450 | dispelMagic (3), counterspell (3) |
+
+All named spell-use counts come from current campaign records; the Archivist's Counterspell/Malachar's innate spells are existing campaign overrides. No general spell-slot pool, new action, or extra damage is created. Further abilities (legendary actions/resistance, recharge, Reginald material inventories, full spellcasting and special restoration) are external and must still be accounted for by the DM.
+
+After actual recruitment/consent/authority/coverage, trusted host can record an actual selected support action:
+```js
+adjudicateNpcCombatAction(state, {
+  actor:'NPC-mortimer', location:'LOC-CI-05', ability:'counterspell', npcAction:true,
+  expectedRevision:state.revision, dmApproved:true,
+  evidence:'Actual legal reaction trigger, casting rules and scoped defensive duty; outcome adjudicated'
+}, registry);
+```
+`guard` denotes an independently adjudicated ordinary protective action, not a new ability; it is available to Reginald, Aurelius, Executioner and Archivist only with protect/escort scope. `readOpening` and `flameStrike` also require protective scope; existing authorized operators/advisors may use only selected supported spells consistent with their actual assignment. Kevin's participant role is not a combat assignment. Names for spells correspond to the lower-camel-case pool names; Mortimer's `shield` and `counterspell` share protectiveMagic, Executioner's `cureWounds`, `lesserRestoration` and `removeCurse` share divineAid. Actual reactions, actions, bonus actions, targets, ranges, components, durations and outcomes still need DM adjudication. One action-category use per six-second interval is a conservative shared-clock limit, not exact initiative simulation. Main actions and incremental NPC control work share that limit even if control is interrupted; no refund. Actual NPC action approval does not grant a turn or advance clock.
+
+Optional `operations` on action adjudication commits supported actual health, condition, movement and PC effect outcomes atomically with spending; pass registry. These are explicit outcomes, not automatic spells or attack resolution. An invalid outcome rolls back the spend. `npc-health` sets actual HP/death (zero HP alone need not mean death), `npc-conditions` sets actual conditions, and `npc-resource-spent` with positive `count` and known `key` records actual external expenditure not otherwise captured (no action grant, no refill; do not double-count). Only use `npc-resource-spent` for actual independently adjudicated expenditure. NPC death, downing, blocking conditions or movement invalidate readiness and cancel pending work; fresh actual support approval needed. A tracked death cannot be undone by a bare NPC movement/state update; actual restoration must explicitly set health and legal location. No automatic resurrection or refresh; retained resources persist through body return. Kevin's tracked incapacitation also stops feed. NPCs without combat snapshots retain legacy support behavior until initialized.
+
+CLI `npc-combat-action SAVE ACTION.json` and ordinary trusted transaction command. Private projection includes nearby actual combat state. New NPC combat operations and action adjudication are not AI proposal types. Prior saves remain readable without snapshots; snapshots are excluded from morning baseline and cleared on reset. Actual per-loop recovery such as Long Rest, full initiative/legendary/recharge timing and NPC effects are not automated in this increment.
