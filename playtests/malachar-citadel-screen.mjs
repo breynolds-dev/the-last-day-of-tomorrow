@@ -1,9 +1,13 @@
 // Conditional local geometry + real Phase6 ledger; no access or route grants.
 import {readFileSync} from 'node:fs';
+import {shortest} from '../finale/routes/route-engine.mjs';
+import {initializeWorld,applyWorldTransaction} from '../dm/runtime/world.mjs';
 import {createMalachar,malacharStep} from './malachar-turn-screen.mjs';
 import {createRuntime,schedule,advance,adjudicate,acknowledge,assertEnergy,seconds,queueControlWork,interruptControlWork} from '../dm/runtime/state.mjs';
 const read=x=>JSON.parse(readFileSync(new URL('../'+x,import.meta.url),'utf8'));
-const ctx={config:read('finale/energy-config.json'),events:read('timeline/events.json'),allowedFlags:read('world/travel.json').flags};
+const travelGraph=read('world/travel.json'),locations=read('world/locations.json');
+const ctx={config:read('finale/energy-config.json'),events:read('timeline/events.json'),allowedFlags:travelGraph.flags};
+const fixtureReg={locations:locations.map(x=>x.id),items:[],npcs:[],facts:[]};
 export const G='LOC-CI-03',T='LOC-CI-04',E='LOC-CI-05';
 const check=(v,m)=>{if(!v)throw Error(m)},actor=(s,id)=>id==='boss'?s.combat.boss:s.combat.pcs[id],ids=s=>s.combat.order;
 const pos=(s,id)=>s.pos[id],distance=(a,b)=>Math.max(...a.map((x,i)=>Math.abs(x-b[i]))),eye=p=>[p[0],p[1],p[2]+5];
@@ -11,14 +15,17 @@ const box=(x,y,h)=>({lo:[x-2.5,y-2.5,0],hi:[x+2.5,y+2.5,h]});
 const boards={[G]:{size:[80,60],solids:[box(30,20,15),box(50,40,15)]},[T]:{size:[100,80],solids:[box(20,20,10),box(80,20,10),box(20,60,10),box(80,60,10),box(50,65,10)]},[E]:{size:[60,60],solids:[]}};
 export const housings={life:[15,15,0],form:[65,15,0],power:[15,45,0],rule:[65,45,0]};
 const controls={[T]:[50,35,0],[E]:[30,30,0]};
+// Interior gate-adjacent cells; energy chamber arrivals are explicit sample hypotheses.
+export const passages={[G]:{[T]:[40,55,0],[E]:[75,30,0]},[T]:{[G]:[50,5,0],[E]:[95,40,0]},[E]:{[G]:[5,25,0],[T]:[30,5,0]}};
+const inTransit=(s,id)=>!!s.transit?.[id];
 const inside=(p,b)=>p.every((x,i)=>x>=b.lo[i]&&x<=b.hi[i]);
 function crosses(a,b,box){let lo=0,hi=1;for(let i=0;i<3;i++){const d=b[i]-a[i];if(!d){if(a[i]<box.lo[i]||a[i]>box.hi[i])return false;continue}const u=(box.lo[i]-a[i])/d,v=(box.hi[i]-a[i])/d;lo=Math.max(lo,Math.min(u,v));hi=Math.min(hi,Math.max(u,v));if(lo>hi)return false}return true}
 const solids=(s,id)=>boards[actor(s,id).scene].solids;
 const clear=(s,id,a,b)=>!solids(s,id).some(o=>crosses(a,b,o));
 const legal=(s,id,p)=>{const board=boards[actor(s,id).scene];return board&&Array.isArray(p)&&p.length===3&&p.every(x=>Number.isInteger(x)&&x%5===0)&&p[0]>=5&&p[0]<=board.size[0]-5&&p[1]>=5&&p[1]<=board.size[1]-5&&p[2]>=0&&p[2]<=(id==='boss'?20:0)&&!board.solids.some(b=>inside(p,b))&&!ids(s).some(k=>k!==id&&!actor(s,k).dead&&actor(s,k).scene===actor(s,id).scene&&distance(pos(s,k),p)===0)};
 const measurePoint=(s,id,p)=>({distance:distance(pos(s,id),p),visible:clear(s,id,eye(pos(s,id)),eye(p)),cover:0});
-export const measure=(s,a,b)=>actor(s,a).scene===actor(s,b).scene?measurePoint(s,a,pos(s,b)):{distance:Infinity,visible:false,cover:0};
-const ready=(s,id)=>{const c=s.combat,p=actor(s,id);check(c.turn?.id===id&&p.hp>0&&!p.dead&&(id==='boss'||!p.incapUntil||p.incapUntil<p.turnNumber),'actor not ready');return c.turn};
+export const measure=(s,a,b)=>!inTransit(s,a)&&!inTransit(s,b)&&actor(s,a).scene===actor(s,b).scene?measurePoint(s,a,pos(s,b)):{distance:Infinity,visible:false,cover:0};
+const ready=(s,id)=>{const c=s.combat,p=actor(s,id);check(!inTransit(s,id)&&c.turn?.id===id&&p.hp>0&&!p.dead&&(id==='boss'||!p.incapUntil||p.incapUntil<p.turnNumber),'actor not ready');return c.turn};
 const spend=(s,id)=>{const t=ready(s,id);check(t.action,'action spent');t.action=false};
 const canStep=(s,id,a,b)=>legal(s,id,b)&&clear(s,id,a,b)&&(s.combat.turn.disengaged||!ids(s).some(k=>k!==id&&(id==='boss')!==(k==='boss')&&actor(s,k).hp>0&&actor(s,k).scene===actor(s,id).scene&&distance(a,pos(s,k))<=(k==='boss'?10:5)&&distance(b,pos(s,k))>(k==='boss'?10:5)));
 export function pathTo(s,id,goal,range){const t=ready(s,id),start=pos(s,id);if(actor(s,id).prone)return [];const q=[{p:start,path:[]}],seen=new Set([start.join()]);let best=q[0];for(let i=0;i<q.length;i++){const {p,path}=q[i];if(distance(p,goal)<=range&&clear(s,id,eye(p),eye(goal)))return path;if(distance(p,goal)<distance(best.p,goal))best=q[i];if(path.length*5>=t.move)continue;for(const dx of [-5,0,5])for(const dy of [-5,0,5])for(const dz of id==='boss'?[-5,0,5]:[0]){if(!dx&&!dy&&!dz)continue;const b=[p[0]+dx,p[1]+dy,p[2]+dz];if(seen.has(b.join())||!canStep(s,id,p,b))continue;seen.add(b.join());q.push({p:b,path:[...path,b]})}}return best.path}
@@ -29,12 +36,14 @@ function sync(s){const r=s.runtime;for(const p of Object.values(s.combat.pcs)){i
  if(s.incremental&&r.status==='active'){const work=r.pending.find(x=>x.type==='control-work');if(work){const p=s.combat.pcs[work.actor];if(p.incapUntil>0&&p.incapUntil>=p.turnNumber)interruptControlWork(r,{id:work.id,dmApproved:true,expectedRevision:r.revision,evidence:'actual fixture incapacitation before interval completion'})}}
 }
 function bell(s){const c=s.combat,h=c.bell.holder;if(c.bell.spent)malacharStep(c,{type:'bellRange',verified:true,inRange:measure(s,h,'boss').visible&&measure(s,h,'boss').distance<=30})}
-export function createCitadel({party,bossPos,returnPos=[40,30,0],start=seconds('17:00'),incremental=false,...options}){
+export function createCitadel({party,bossPos,returnPos=[40,30,0],start=seconds('17:00'),incremental=false,travelEnabled=false,verifiedRoutes=[],...options}){
  check(options.verified===true&&options.sourceConnected!==false,'conditional actual prior access and connected start required');
- const combat=createMalachar({party,...options}),baseline={pcs:party.map(p=>({id:p.id,hp:p.hp,maxHp:p.hp,dead:false,location:p.scene??options.scene})),flags:['seal-intact'],npcs:{},items:{}};
- const runtime=createRuntime({...ctx,baseline});until(runtime,start);
+ const combat=createMalachar({party,...options}),baseline={pcs:party.map(p=>({id:p.id,hp:p.hp,maxHp:p.hp,dead:false,location:combat.pcs[p.id].scene})),flags:['seal-intact'],npcs:{},items:{}};
+ check(!travelEnabled||incremental,'travel fixture requires incremental control work');
+ check(verifiedRoutes.every(x=>Array.isArray(x)&&x.length===2&&passages[x[0]]?.[x[1]]),'invalid verified route');
+ const runtime=createRuntime({...ctx,baseline:travelEnabled?initializeWorld(baseline.pcs,fixtureReg):baseline});until(runtime,start);
  check(runtime.status==='active'&&start>=seconds('16:00'),'invalid starting time');
- const s={combat,runtime,pos:{boss:[...bossPos],...Object.fromEntries(party.map(p=>[p.id,[...p.pos]]))},returnPos,start,completed:0,job:null,serial:0,operations:0,incremental};
+ const s={combat,runtime,pos:{boss:[...bossPos],...Object.fromEntries(party.map(p=>[p.id,[...p.pos]]))},returnPos,start,completed:0,job:null,serial:0,operations:0,incremental,travelEnabled,verifiedRoutes:structuredClone(verifiedRoutes),transit:{},journeys:[]};
  for(const id of ids(s))check(legal(s,id,pos(s,id)),'invalid cell '+id);return s
 }
 function control(s,e){const c=s.combat,r=s.runtime,p=actor(s,e.id),point=controls[p.scene];check(point&&measurePoint(s,e.id,point).visible&&distance(pos(s,e.id),point)<=5,'control inaccessible');const spec= e.operation==='source-off'?{rounds:2}:e.operation==='outlet'&&['return','contain','disperse'].includes(e.sink)&&p.scene===E?{rounds:100,sink:e.sink}:e.operation==='release'&&p.scene===E&&e.consent===true&&e.warned===true?{rounds:1,consent:true,warned:true}:null;
@@ -45,13 +54,44 @@ function control(s,e){const c=s.combat,r=s.runtime,p=actor(s,e.id),point=control
  if(!s.job){check(e.operation!=='source-off'||r.energy.sourceConnected,'already isolated');const id='citadel-'+(++s.serial);schedule(r,{id,actor:e.id,type:e.operation,seconds:spec.rounds*6,dmApproved:true,evidence:'conditional known procedure, actual adjacent intact control and verified operator access',...spec},ctx);s.job={id,actor:e.id,operation:e.operation,sink:e.sink,rounds:spec.rounds,work:0,last:0};}
  const j=s.job;check(j.actor===e.id&&j.operation===e.operation&&j.sink===e.sink&&j.last!==c.round,'operator or operation mismatch');j.last=c.round;j.work++;s.operations++;
 }
+function depart(s,e){
+ const c=s.combat,r=s.runtime,id=e.id,p=actor(s,id),t=ready(s,id),from=p.scene,to=e.scene,gate=passages[from]?.[to];
+ check(s.travelEnabled&&e.verified===true&&s.verifiedRoutes.some(x=>x[0]===from&&x[1]===to),'actual passage access required');
+ check(gate&&distance(pos(s,id),gate)===0&&t.move>=5&&!p.prone,'must reach passage and have movement');
+ check(t.disengaged||!ids(s).some(k=>k!==id&&(id==='boss')!==(k==='boss')&&c.hostile&&actor(s,k).hp>0&&actor(s,k).scene===from&&distance(gate,pos(s,k))<=(k==='boss'?10:5)),'unresolved opportunity attack at departure');
+ const route=shortest(travelGraph,locations,from,to,r.world.flags);
+ check(route&&route.path.length===2&&route.minutes>0,'direct route unavailable');
+ const note='journey-'+(++s.serial),arrive=r.clock+route.minutes*60;
+ if(id!=='boss')schedule(r,{id:note,actor:id,type:'note',seconds:route.minutes*60,dmApproved:true,evidence:'verified unobstructed direct passage, no corridor encounter assumed'},ctx);
+ s.transit[id]={from,to,depart:r.clock,arrive,note};p.scene='transit:'+id;t.move=0;t.action=false;t.bonus=false;s.journeys.push({type:'depart',id,from,to,clock:r.clock,arrive});bell(s);
+}
+function arrivals(s){
+ const r=s.runtime,c=s.combat;
+ if(r.status!=='active')return;
+ for(const [id,j] of Object.entries(s.transit)){
+  if(r.clock<j.arrive)continue;
+  const p=actor(s,id);
+  if(p.dead||p.hp<=0)continue; // no automatic corpse transport or rescue
+  if(id!=='boss')check(r.log.some(x=>x.type==='action-complete'&&x.id===j.note),'travel completion not recorded');
+  const gate=passages[j.to][j.from],old=p.scene;p.scene=j.to;const vacant=legal(s,id,gate);p.scene=old;
+  if(!vacant)continue; // doorway occupied; wait outside until a legal arrival cell is available.
+  malacharStep(c,{type:'travel',id,scene:j.to,verified:true,actualTravel:true});
+  if(id!=='boss')applyWorldTransaction(r,{expectedRevision:r.revision,dmApproved:true,evidence:'actual elapsed direct journey and vacant arrival gate',operations:[{type:'pc-move',id,location:j.to}]},fixtureReg);
+  s.pos[id]=[...gate];delete s.transit[id];s.journeys.push({type:'arrive',id,scene:j.to,clock:r.clock});bell(s);
+ }
+}
 function apply(s,e){const c=s.combat,r=s.runtime,id=e.id;
  check(r.status==='active','runtime ended');
  if(e.type!=='start'&&e.type!=='roundBoundary')check(s.completed<c.round,'no active round');
+ if(s.travelEnabled&&!['start','end','roundBoundary','deathSave'].includes(e.type)){
+  const source=['teleport','catastrophe','scepter','legendScepter','rebuke','explain','pwk','disintegrate'].includes(e.type)?'boss':id;
+  check(!inTransit(s,source)&&!inTransit(s,e.target),'traveler unavailable in local scene');
+ }
  if(e.type==='roundBoundary'){check(!c.turn&&c.cursor===0&&c.round===s.completed+1,'incomplete round');if(s.job){const j=s.job;check(j.last===c.round,'interrupted operation: fixture requires explicit interruption adjudication');check(j.work===j.rounds||r.pending.find(x=>x.id===j.id).end>r.clock+6,'insufficient actual work')}
   if(s.incremental){const a=r.pending.find(x=>x.type==='control-work');if(a){const p=actor(s,a.actor),point=controls[p.scene];if(!point||distance(pos(s,a.actor),point)>5||!measurePoint(s,a.actor,point).visible)interruptControlWork(r,{id:a.id,dmApproved:true,expectedRevision:r.revision,evidence:'operator left actual control before boundary'})}}
-  until(r,r.clock+6);s.completed++;check(r.clock===s.start+s.completed*6,'clock drift');if(s.job&&!r.pending.some(x=>x.id===s.job.id))s.job=null;malacharStep(c,{type:'sourceState',verified:true,connected:r.energy.sourceConnected});assertEnergy(r);return}
- if(e.type==='start'){check(c.cursor!==0||s.completed===c.round,'advance shared round before next turn');const old=c.boss.body;bell(s);malacharStep(c,e);if(c.boss.body!==old){check(legal(s,'boss',s.returnPos),'Life return cell not available');s.pos.boss=[...s.returnPos];bell(s)}c.turn.move=id==='boss'?120:30;return}
+  until(r,r.clock+6);s.completed++;if(s.travelEnabled)arrivals(s);check(r.clock===s.start+s.completed*6,'clock drift');if(s.job&&!r.pending.some(x=>x.id===s.job.id))s.job=null;malacharStep(c,{type:'sourceState',verified:true,connected:r.energy.sourceConnected});assertEnergy(r);return}
+ if(e.type==='start'){check(c.cursor!==0||s.completed===c.round,'advance shared round before next turn');const old=c.boss.body;bell(s);malacharStep(c,e);if(c.boss.body!==old){check(legal(s,'boss',s.returnPos),'Life return cell not available');s.pos.boss=[...s.returnPos];bell(s)}c.turn.move=id==='boss'?120:30;if(inTransit(s,id)){c.turn.move=0;c.turn.action=false;c.turn.bonus=false}return}
+ if(e.type==='depart'){depart(s,e);return}
  if(e.type==='control'){control(s,e);return}
  if(e.type==='move'){const t=ready(s,id);check(!actor(s,id).prone&&Array.isArray(e.path)&&e.path.length*5<=t.move,'movement unavailable');for(const p of e.path){check(distance(pos(s,id),p)===5&&canStep(s,id,pos(s,id),p),'illegal step or unresolved opportunity attack');s.pos[id]=[...p];c.turn.move-=5;bell(s)}return}
  if(e.type==='disengage'){spend(s,id);c.turn.disengaged=true;return}
@@ -65,6 +105,6 @@ function apply(s,e){const c=s.combat,r=s.runtime,id=e.id;
  else if(e.type==='bell')e={...e,inRange:measure(s,id,'boss').visible&&measure(s,id,'boss').distance<=30};
  else check(['end','deathSave'].includes(e.type),'unsupported spatial event');
  if(e.counter)e={...e,counter:{...e.counter,...measure(s,id,'boss')}};
- malacharStep(c,e);sync(s);bell(s);
+ malacharStep(c,e);if(e.type==='end'&&inTransit(s,id))c.after=null;sync(s);bell(s);
 }
 export function citadelStep(s,e){const n=structuredClone(s);apply(n,e);Object.assign(s,n);return s}
