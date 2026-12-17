@@ -1,3 +1,4 @@
+import {npcCombatAble} from "./npc-combat.mjs";
 // Existing K-G and Phase6 physical feed route. This API records actual DM facts;
 // it never recruits, transports, calms, trains or infers the residue test.
 const APRON='LOC-CI-01', CONSOLE='LOC-CI-05', KEVIN='NPC-kevin';
@@ -6,7 +7,7 @@ const check=(v,m)=>{if(!v)throw Error(m)};
 const disables=new Set(['incapacitated','unconscious','paralyzed','petrified','stunned']);
 const support=(s,id,role)=>{
  const n=s.world.npcs?.[id],w=n?.support;
- return !!n&&!n.dead&&n.location===APRON&&w?.location===APRON&&w.ref==='K-G'&&w.role===role&&['access','authority','consent','coverage','ready'].every(k=>w[k]===true);
+ return npcCombatAble(n)&&n.location===APRON&&w?.location===APRON&&w.ref==='K-G'&&w.role===role&&['access','authority','consent','coverage','ready'].every(k=>w[k]===true);
 };
 function factsAvailable(s,f){
  if(!f||!fields.every(k=>f[k]===true)||s.clock<16*3600||!s.world.flags.includes('citadel-open')||!s.sinkEnabled.kevin||!support(s,KEVIN,'participant'))return false;
