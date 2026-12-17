@@ -352,3 +352,5 @@ Phase 8C.4D.10B Citadel fixture: original conditional spatial and real-runtime s
 Phase 8C.4D.10C control work: original deterministic runtime/fixture implementing existing Phase6 interrupted setup and ENC-08 split-team operations. Standard incapacitating conditions rechecked against official 2024 Basic Rules glossary; scope and limitations in playtests/phase-8c4d10c-control-work.md. No new canon or imported text/assets.
 
 Phase 8C.4D.10D Citadel travel fixture: original selected conditional passage/transit, actual simultaneous ledger and initiative, arrival and retreat checks derived from ENC-08 and Phase2/6. Standard Disengage fact rechecked against official 2024 Basic Rules glossary. Energy gate-adjacent coordinates are fixture hypotheses; no canonical changes or imported source text/assets. See playtests/phase-8c4d10d-citadel-transit.md.
+
+Phase 8C.4D.10E authorized NPC support: original trusted runtime and directed fixtures grounded in campaign ENC-08 F-P13/F4, R9, A8, M-G, E8, C9, K-G and Phase6. No new standard mechanics, canonical exceptions, or imported text/assets. Scope in playtests/phase-8c4d10e-npc-support.md.
