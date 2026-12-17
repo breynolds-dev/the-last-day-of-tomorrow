@@ -1,4 +1,5 @@
 import {freeze, expireEffects} from "./world.mjs";
+import {emptyControlWork,controlAction,ableOperator,availableOperator,cancelUnavailableWork,describeWork} from "./control-work.mjs";
 
 export function seconds(hhmm){if(!/^\d\d:\d\d$/.test(hhmm))throw Error("Invalid time");const [h,m]=hhmm.split(":").map(Number);if(h>23||m>59)throw Error("Invalid time");return h*3600+m*60}
 
@@ -14,7 +15,7 @@ export function createRuntime({config,events,allowedFlags,baseline,persistent={}
  check(initialFlags.every(f=>allowedFlags.includes(f)&&!["victory","deadline-extended","ritual-stopped","energy-safe"].includes(f)),"Invalid morning flags");
  const morning=copy({...baseline,flags:[...new Set(initialFlags)]});
  const durable=copy({facts:[],notes:[],mastery:{},gifts:{},permanentLevels:{},recipes:[],...persistent});
- const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],decisions:[],log:[],history:[],status:"active",revision:0};
+ const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],controlWork:emptyControlWork(),decisions:[],log:[],history:[],status:"active",revision:0};
  s.energy.transfer=null;
  processBoundary(s,{config,events,allowedFlags});
  return s
@@ -45,18 +46,32 @@ function flow(s,config){
  assertEnergy(s)
 }
 
-function requestReset(s,reason){s.status="reset-required";s.resetReason=reason;log(s,"reset-required",{reason});s.pending=[]}
+function requestReset(s,reason){s.status="reset-required";s.resetReason=reason;log(s,"reset-required",{reason});s.pending=[];s.controlWork=emptyControlWork()}
 
 function applyCompletion(s,a,ctx){
  const {config,allowedFlags}=ctx;
  const pc=s.world.pcs.find(p=>p.id===a.actor);
  if(!pc||pc.dead){log(s,"action-invalidated",{id:a.id,reason:"actor unavailable"});return}
- if(a.type==="source-off"){s.energy.sourceConnected=false;}
- else if(a.type==="source-on"){s.energy.sourceConnected=true;}
- else if(a.type==="outlet"){if(!s.sinkEnabled[a.sink]){log(s,"action-invalidated",{id:a.id,reason:"outlet unavailable"});return}s.energy.transfer=a.sink;}
+ if(a.type==="control-work"){
+  const d=describeWork(s,a,ctx);
+  if(!availableOperator(pc,a.location)||d.done!==a.expectedDone){log(s,"control-interrupted",{id:a.id,reason:"work invalidated"});return}
+  s.controlWork??=emptyControlWork();
+  const done=d.done+1;
+  if(a.operation==="source-off"){
+   if(done===d.required){s.energy.sourceConnected=false;s.controlWork.primary=s.controlWork.fallback=0}
+   else s.controlWork[a.control]=done;
+  }else{
+   if(done===d.required){s.energy.transfer=a.sink;s.controlWork.outlet=null}
+   else s.controlWork.outlet={sink:a.sink,done};
+  }
+  log(s,"control-work-complete",{id:a.id,actor:a.actor,operation:a.operation,control:a.control,sink:a.sink,done,required:d.required});synchronize(s);return;
+ }
+ if(a.type==="source-off"){s.energy.sourceConnected=false;s.controlWork??=emptyControlWork();s.controlWork.primary=s.controlWork.fallback=0;}
+ else if(a.type==="source-on"){s.energy.sourceConnected=true;s.controlWork??=emptyControlWork();s.controlWork.primary=s.controlWork.fallback=0;}
+ else if(a.type==="outlet"){if(!s.sinkEnabled[a.sink]){log(s,"action-invalidated",{id:a.id,reason:"outlet unavailable"});return}s.energy.transfer=a.sink;s.controlWork??=emptyControlWork();s.controlWork.outlet=null;}
  else if(a.type==="stop-outlet"){s.energy.transfer=null;}
  else if(a.type==="extension"){if(s.world.flags.includes("deadline-extended")||s.clock>=s.deadline){log(s,"action-invalidated",{id:a.id,reason:"extension unavailable"});return}flag(s,"deadline-extended",true);s.deadline=seconds(config.clock.extendedDeadline);}
- else if(a.type==="release"){if(!safe(s)){log(s,"action-invalidated",{id:a.id,reason:"unsafe ledger"});return}s.status="victory";s.energy.safeguardDisengaged=true;s.pending=[];log(s,"victory");}
+ else if(a.type==="release"){if(!safe(s)){log(s,"action-invalidated",{id:a.id,reason:"unsafe ledger"});return}s.status="victory";s.energy.safeguardDisengaged=true;s.pending=[];s.controlWork=emptyControlWork();log(s,"victory");}
  else if(a.type==="flags"){for(const f of a.set??[])flag(s,f,true);for(const f of a.clear??[])flag(s,f,false);}
  else if(a.type==="note"){/* completed externally adjudicated task; log only */}
  synchronize(s);log(s,"action-complete",{id:a.id,action:a.type,evidence:a.evidence})
@@ -65,6 +80,7 @@ function applyCompletion(s,a,ctx){
 function processBoundary(s,ctx){
  if(s.status!=="active")return;
  if(s.energy.stored>ctx.config.thresholds.hardCapacity*10){requestReset(s,"hard-capacity");return}
+ cancelUnavailableWork(s);
  const due=s.pending.filter(a=>a.end===s.clock);s.pending=s.pending.filter(a=>a.end!==s.clock);
  for(const a of due){if(s.status!=="active")break;applyCompletion(s,a,ctx)}
  if(s.status!=="active")return;
@@ -96,9 +112,37 @@ export function schedule(s,action,ctx){
  if(a.type==="outlet"){const spec=ctx.config.sinks.find(x=>x.id===a.sink);check(spec&&a.seconds>=spec.setupMinutes*60,"Full outlet setup required");}
  if(a.type==="release")check(a.consent===true&&a.warned===true,"Consent and Tock warning required");
  if(a.type==="extension")check(a.itemVerified===true,"Actual charged Hourglass required");
- if(["source-off","source-on","release","outlet","stop-outlet"].includes(a.type))check(!s.pending.some(p=>["source-off","source-on","release","outlet","stop-outlet"].includes(p.type)),"Only one pending control operation in this foundation");
+ if(controlAction(a)){check(!s.pending.some(controlAction),"Only one pending control operation in this foundation");const p=s.world.pcs.find(p=>p.id===a.actor);check(ableOperator(p),"Eligible living conscious control operator required");delete a.locationAtStart;if(p.location!==undefined)a.locationAtStart=p.location;}
+ if(a.type==="outlet")check(!s.controlWork?.outlet,"Incremental outlet work unfinished; resume or adjudicate actual component change");
  if(a.type==="flags"){for(const f of [...(a.set??[]),...(a.clear??[])])check(ctx.allowedFlags.includes(f)&&!["victory","ritual-stopped","energy-safe","deadline-extended","citadel-open"].includes(f),"Protected or unknown flag "+f)}
  a.start=s.clock;a.end=s.clock+a.seconds;s.pending.push(a);log(s,"action-scheduled",{id:a.id,action:a.type,actor:a.actor,end:a.end});s.revision++;return s
+}
+
+// One actual six-second Utilize interval, not a timer for the whole project.
+// Trusted DM verifies range, component state, action and (Kevin) continuing consent.
+function workApproval(s,a,queue=false){
+ check(s.status==="active"&&a?.dmApproved===true&&a.expectedRevision===s.revision&&typeof a.evidence==="string"&&a.evidence.trim(),"Current DM work approval required");
+ if(queue)check(!s.decisions.length,"Resolve outstanding event notices first");
+}
+export function queueControlWork(s,a,ctx){
+ workApproval(s,a,true);
+ check(typeof a.id==="string"&&a.id&&!s.pending.some(x=>x.id===a.id)&&!s.log.some(x=>x.type==="action-scheduled"&&x.id===a.id),"Unique action ID required");
+ check(!s.pending.some(x=>x.actor===a.actor||controlAction(x)),"Actor or control occupied");
+ const d=describeWork(s,a,ctx);
+ check(availableOperator(s.world.pcs.find(p=>p.id===a.actor),d.location),"Eligible operator at actual control required");
+ const pending={id:a.id,actor:a.actor,type:"control-work",operation:a.operation,control:a.control,...(a.sink===undefined?{}:{sink:a.sink}),location:d.location,expectedDone:d.done,start:s.clock,end:s.clock+6,dmApproved:true,evidence:a.evidence};
+ s.controlWork??=emptyControlWork();s.pending.push(pending);log(s,"action-scheduled",{id:a.id,actor:a.actor,action:"control-work",end:pending.end});s.revision++;return s;
+}
+export function interruptControlWork(s,a){
+ workApproval(s,a);const p=s.pending.find(x=>x.id===a.id&&x.type==="control-work");
+ check(p,"No pending work interval");s.pending=s.pending.filter(x=>x!==p);
+ log(s,"control-interrupted",{id:p.id,actor:p.actor,reason:a.evidence});s.revision++;return s;
+}
+export function invalidateControlWork(s,a){
+ workApproval(s,a);check(a.componentChanged===true&&["primary","fallback","outlet"].includes(a.component),"Actual changed component required");
+ const w=s.controlWork??emptyControlWork(),match=x=>x.type==="control-work"&&(a.component==="outlet"?x.operation==="outlet":x.operation==="source-off"&&x.control===a.component);
+ check(w[a.component]||s.pending.some(match),"No work to invalidate");
+ s.controlWork=w;s.pending=s.pending.filter(x=>!match(x));w[a.component]=a.component==="outlet"?null:0;log(s,"control-work-invalidated",{component:a.component,evidence:a.evidence});s.revision++;return s;
 }
 
 export function advance(s,target,ctx){
@@ -113,8 +157,13 @@ export function adjudicate(s,change,ctx){
  check(s.status==="active","Loop is not active");check(change.dmApproved===true&&typeof change.evidence==="string"&&change.evidence.trim(),"Explicit DM adjudication required");
  // Transactional edits only to explicitly supported state fields.
  const next=copy(s);
- if(change.pc){const p=next.world.pcs.find(p=>p.id===change.pc.id);check(p,"Unknown PC");const {hp,dead}=change.pc;check(Number.isInteger(hp)&&hp>=0&&hp<=p.maxHp&&typeof dead==="boolean"&&(!dead||hp===0),"Invalid HP/death");p.hp=hp;p.dead=dead;if(dead)next.pending=next.pending.filter(a=>a.actor!==p.id)}
- if(change.sink){const {id,enabled,capacity}=change.sink;const spec=ctx.config.sinks.find(x=>x.id===id);check(spec&&typeof enabled==="boolean"&&Number.isInteger(capacity)&&capacity>=0&&capacity<=spec.capacity*10,"Invalid outlet edit");const key={return:"returned",contain:"contained",kevin:"consumed",disperse:"dispersed"}[id];check(capacity>=next.energy[key],"Filled sink breach requires explicit separate adjudication; unsupported in v1");next.sinkEnabled[id]=enabled;next.sinkCapacity[id]=capacity;if(!enabled&&next.energy.transfer===id)next.energy.transfer=null;}
+ if(change.pc){const p=next.world.pcs.find(p=>p.id===change.pc.id);check(p,"Unknown PC");const {hp,dead}=change.pc;check(Number.isInteger(hp)&&hp>=0&&hp<=p.maxHp&&typeof dead==="boolean"&&(!dead||hp===0),"Invalid HP/death");p.hp=hp;p.dead=dead;cancelUnavailableWork(next);if(dead)next.pending=next.pending.filter(a=>a.actor!==p.id)}
+ if(change.sink){const {id,enabled,capacity}=change.sink;const spec=ctx.config.sinks.find(x=>x.id===id);check(spec&&typeof enabled==="boolean"&&Number.isInteger(capacity)&&capacity>=0&&capacity<=spec.capacity*10,"Invalid outlet edit");const key={return:"returned",contain:"contained",kevin:"consumed",disperse:"dispersed"}[id];check(capacity>=next.energy[key],"Filled sink breach requires explicit separate adjudication; unsupported in v1");if(capacity!==next.sinkCapacity[id]){
+  const matches=a=>a.type==="control-work"&&a.operation==="outlet"&&a.sink===id;
+  if(next.controlWork?.outlet?.sink===id||next.pending.some(matches)){next.controlWork??=emptyControlWork();if(next.controlWork.outlet?.sink===id)next.controlWork.outlet=null;next.pending=next.pending.filter(a=>!matches(a));log(next,"control-work-invalidated",{component:"outlet",sink:id,evidence:change.evidence})}
+ }
+ if(!enabled){const removed=next.pending.filter(a=>a.type==="control-work"&&a.operation==="outlet"&&a.sink===id);next.pending=next.pending.filter(a=>!removed.includes(a));for(const a of removed)log(next,"control-interrupted",{id:a.id,reason:"outlet unavailable"})}
+ next.sinkEnabled[id]=enabled;next.sinkCapacity[id]=capacity;if(!enabled&&next.energy.transfer===id)next.energy.transfer=null;}
  if(change.baysOpen!==undefined){check(typeof change.baysOpen==="boolean","Invalid bay state");next.baysOpen=change.baysOpen}
  if(change.durable!==undefined){check(typeof change.durable==="boolean","Invalid durability");next.durable=change.durable}
  if(change.fact!==undefined){check(typeof change.fact==="string"&&/^[KO]\d\d$/.test(change.fact),"Invalid fact ID syntax");if(!next.persistent.facts.includes(change.fact))next.persistent.facts.push(change.fact)}
@@ -123,4 +172,4 @@ export function adjudicate(s,change,ctx){
 
 export function voluntaryReset(s,consentingIds,{combatTurnComplete=false,inCombat=false}={}){check(s.status==="active","Loop is not active");check(s.world.pcs.every(p=>consentingIds.includes(p.id)),"Unanimous consent required, including Echo players");check(!inCombat||combatTurnComplete,"Wait for end of current turn");requestReset(s,"voluntary");s.revision++;return s}
 
-export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}
+export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.controlWork=emptyControlWork();s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}

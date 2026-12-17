@@ -1,7 +1,7 @@
 // Conditional local geometry + real Phase6 ledger; no access or route grants.
 import {readFileSync} from 'node:fs';
 import {createMalachar,malacharStep} from './malachar-turn-screen.mjs';
-import {createRuntime,schedule,advance,adjudicate,acknowledge,assertEnergy,seconds} from '../dm/runtime/state.mjs';
+import {createRuntime,schedule,advance,adjudicate,acknowledge,assertEnergy,seconds,queueControlWork,interruptControlWork} from '../dm/runtime/state.mjs';
 const read=x=>JSON.parse(readFileSync(new URL('../'+x,import.meta.url),'utf8'));
 const ctx={config:read('finale/energy-config.json'),events:read('timeline/events.json'),allowedFlags:read('world/travel.json').flags};
 export const G='LOC-CI-03',T='LOC-CI-04',E='LOC-CI-05';
@@ -25,18 +25,23 @@ export function pathTo(s,id,goal,range){const t=ready(s,id),start=pos(s,id);if(a
 export function coneTargets(s,aim){check(Array.isArray(aim)&&aim.length===3&&aim.every(Number.isFinite),'invalid aim');const from=pos(s,'boss'),v=aim.map((x,i)=>x-from[i]),len=Math.hypot(...v);check(len>0,'zero cone direction');return Object.keys(s.combat.pcs).filter(id=>{if(actor(s,id).dead||!measure(s,'boss',id).visible)return false;const delta=pos(s,id).map((x,i)=>x-from[i]),ax=delta.reduce((n,x,i)=>n+x*v[i]/len,0);return ax>0&&ax<=60&&Math.hypot(...delta.map((x,i)=>x-ax*v[i]/len))<=ax/2+1e-9})}
 const ack=r=>{for(const d of [...r.decisions])acknowledge(r,d.id,'conditional fixture: DM notice reviewed; no further world changes')};
 function until(r,target){while(r.status==='active'&&r.clock<target){ack(r);advance(r,target,ctx)}ack(r)}
-function sync(s){const r=s.runtime;for(const p of Object.values(s.combat.pcs)){if(r.status!=='active')break;const q=r.world.pcs.find(x=>x.id===p.id);if(p.hp!==q.hp||p.dead!==q.dead)adjudicate(r,{pc:{id:p.id,hp:p.hp,dead:p.dead},dmApproved:true,evidence:'actual fixture combat HP/death'},ctx)}if(s.job&&!r.pending.some(x=>x.id===s.job.id))s.job=null}
+function sync(s){const r=s.runtime;for(const p of Object.values(s.combat.pcs)){if(r.status!=='active')break;const q=r.world.pcs.find(x=>x.id===p.id);if(p.hp!==q.hp||p.dead!==q.dead)adjudicate(r,{pc:{id:p.id,hp:p.hp,dead:p.dead},dmApproved:true,evidence:'actual fixture combat HP/death'},ctx)}if(s.job&&!r.pending.some(x=>x.id===s.job.id))s.job=null;
+ if(s.incremental&&r.status==='active'){const work=r.pending.find(x=>x.type==='control-work');if(work){const p=s.combat.pcs[work.actor];if(p.incapUntil>0&&p.incapUntil>=p.turnNumber)interruptControlWork(r,{id:work.id,dmApproved:true,expectedRevision:r.revision,evidence:'actual fixture incapacitation before interval completion'})}}
+}
 function bell(s){const c=s.combat,h=c.bell.holder;if(c.bell.spent)malacharStep(c,{type:'bellRange',verified:true,inRange:measure(s,h,'boss').visible&&measure(s,h,'boss').distance<=30})}
-export function createCitadel({party,bossPos,returnPos=[40,30,0],start=seconds('17:00'),...options}){
+export function createCitadel({party,bossPos,returnPos=[40,30,0],start=seconds('17:00'),incremental=false,...options}){
  check(options.verified===true&&options.sourceConnected!==false,'conditional actual prior access and connected start required');
- const combat=createMalachar({party,...options}),baseline={pcs:party.map(p=>({id:p.id,hp:p.hp,maxHp:p.hp,dead:false})),flags:['seal-intact'],npcs:{},items:{}};
+ const combat=createMalachar({party,...options}),baseline={pcs:party.map(p=>({id:p.id,hp:p.hp,maxHp:p.hp,dead:false,location:p.scene??options.scene})),flags:['seal-intact'],npcs:{},items:{}};
  const runtime=createRuntime({...ctx,baseline});until(runtime,start);
  check(runtime.status==='active'&&start>=seconds('16:00'),'invalid starting time');
- const s={combat,runtime,pos:{boss:[...bossPos],...Object.fromEntries(party.map(p=>[p.id,[...p.pos]]))},returnPos,start,completed:0,job:null,serial:0,operations:0};
+ const s={combat,runtime,pos:{boss:[...bossPos],...Object.fromEntries(party.map(p=>[p.id,[...p.pos]]))},returnPos,start,completed:0,job:null,serial:0,operations:0,incremental};
  for(const id of ids(s))check(legal(s,id,pos(s,id)),'invalid cell '+id);return s
 }
 function control(s,e){const c=s.combat,r=s.runtime,p=actor(s,e.id),point=controls[p.scene];check(point&&measurePoint(s,e.id,point).visible&&distance(pos(s,e.id),point)<=5,'control inaccessible');const spec= e.operation==='source-off'?{rounds:2}:e.operation==='outlet'&&['return','contain','disperse'].includes(e.sink)&&p.scene===E?{rounds:100,sink:e.sink}:e.operation==='release'&&p.scene===E&&e.consent===true&&e.warned===true?{rounds:1,consent:true,warned:true}:null;
  check(spec,'unsupported or unauthorized operation');spend(s,e.id);
+ if(s.incremental&&e.operation!=='release'){
+  queueControlWork(r,{id:'citadel-'+(++s.serial),actor:e.id,operation:e.operation,control:p.scene===T?'primary':'fallback',...(e.sink?{sink:e.sink}:{}),dmApproved:true,expectedRevision:r.revision,evidence:'actual fixture adjacent console Utilize action, verified access'},ctx);s.operations++;return;
+ }
  if(!s.job){check(e.operation!=='source-off'||r.energy.sourceConnected,'already isolated');const id='citadel-'+(++s.serial);schedule(r,{id,actor:e.id,type:e.operation,seconds:spec.rounds*6,dmApproved:true,evidence:'conditional known procedure, actual adjacent intact control and verified operator access',...spec},ctx);s.job={id,actor:e.id,operation:e.operation,sink:e.sink,rounds:spec.rounds,work:0,last:0};}
  const j=s.job;check(j.actor===e.id&&j.operation===e.operation&&j.sink===e.sink&&j.last!==c.round,'operator or operation mismatch');j.last=c.round;j.work++;s.operations++;
 }
@@ -44,6 +49,7 @@ function apply(s,e){const c=s.combat,r=s.runtime,id=e.id;
  check(r.status==='active','runtime ended');
  if(e.type!=='start'&&e.type!=='roundBoundary')check(s.completed<c.round,'no active round');
  if(e.type==='roundBoundary'){check(!c.turn&&c.cursor===0&&c.round===s.completed+1,'incomplete round');if(s.job){const j=s.job;check(j.last===c.round,'interrupted operation: fixture requires explicit interruption adjudication');check(j.work===j.rounds||r.pending.find(x=>x.id===j.id).end>r.clock+6,'insufficient actual work')}
+  if(s.incremental){const a=r.pending.find(x=>x.type==='control-work');if(a){const p=actor(s,a.actor),point=controls[p.scene];if(!point||distance(pos(s,a.actor),point)>5||!measurePoint(s,a.actor,point).visible)interruptControlWork(r,{id:a.id,dmApproved:true,expectedRevision:r.revision,evidence:'operator left actual control before boundary'})}}
   until(r,r.clock+6);s.completed++;check(r.clock===s.start+s.completed*6,'clock drift');if(s.job&&!r.pending.some(x=>x.id===s.job.id))s.job=null;malacharStep(c,{type:'sourceState',verified:true,connected:r.energy.sourceConnected});assertEnergy(r);return}
  if(e.type==='start'){check(c.cursor!==0||s.completed===c.round,'advance shared round before next turn');const old=c.boss.body;bell(s);malacharStep(c,e);if(c.boss.body!==old){check(legal(s,'boss',s.returnPos),'Life return cell not available');s.pos.boss=[...s.returnPos];bell(s)}c.turn.move=id==='boss'?120:30;return}
  if(e.type==='control'){control(s,e);return}

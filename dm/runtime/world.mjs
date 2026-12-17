@@ -1,3 +1,4 @@
+import {cancelUnavailableWork,emptyControlWork} from "./control-work.mjs";
 function clone(x){return JSON.parse(JSON.stringify(x))}
 
 function requireThat(ok,msg){if(!ok)throw Error(msg)}
@@ -50,8 +51,8 @@ export function applyWorldTransaction(s,tx,reg){
  }
  }
  validateWorld(w,reg);
- next.pending=next.pending.filter(a=>!w.pcs.find(p=>p.id===a.actor)?.dead);
- if(w.pcs.every(p=>p.dead)){next.status="reset-required";next.resetReason="total-party-death";next.pending=[]}
+ cancelUnavailableWork(next);next.pending=next.pending.filter(a=>!w.pcs.find(p=>p.id===a.actor)?.dead);
+ if(w.pcs.every(p=>p.dead)){next.status="reset-required";next.resetReason="total-party-death";next.pending=[];next.controlWork=emptyControlWork()}
  next.log.push({clock:next.clock,type:"world-transaction",evidence:tx.evidence,operations:clone(tx.operations)});
  next.revision++;
  // Baseline remains the original frozen object; replace only after full validation.
