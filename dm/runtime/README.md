@@ -49,3 +49,26 @@ Each call queues only one interval; completion after the six-second boundary cre
 No new queued interval means progress pauses naturally. A move out of the control location, zero HP, death or recorded incapacitating condition cancels in-flight work before completion; prior completed work stays. For interruption not represented in world state (e.g. leaving console reach within same scene), call `interruptControlWork(state, {id, expectedRevision, dmApproved:true, evidence})`. A different eligible operator at the same component can then work. Actual component changes require `invalidateControlWork(state, {component:'primary'|'fallback'|'outlet', componentChanged:true, expectedRevision, dmApproved:true, evidence})`; sink capacity changes also invalidate affected setup, while temporary disablement cancels only in-flight work and retains accumulated actions. Interrupt/invalidate are allowed while an event notice is unresolved; queueing new work is not. A completed interval is not retroactively removed by interruption. In-flight intervals are conservatively cancelled if operator leaves or becomes unavailable before the shared boundary.
 
 Legacy uninterrupted `schedule` remains supported but does not infer partial work; timed controls now cancel on loss of operator eligibility or recorded location change. Do not mix a timed outlet setup with unfinished incremental setup. Source restart, release, stop-outlet, manual valve locations, non-PC operators and full path/action adjudication remain external or use existing approved controls; no new automatic authority. Reset/victory clear unfinished work. The private DM projection includes progress, but the AI proposal interface does not expose these new trusted mutation functions.
+
+## Authorized NPC support (Phase 8C.4D.10E)
+
+NPCs are not PCs and cannot release Tock's safeguard. The trusted DM host may record actual assistance after the respective canon requirements have been fulfilled, using `adjudicateNpcSupport(state, payload)`:
+```js
+adjudicateNpcSupport(state, {
+  actor: 'NPC-mortimer', ref: 'M-G', role: 'operator',
+  location: 'LOC-CI-05', access: true, authority: true, consent: true,
+  coverage: true, ready: true,
+  expectedRevision: state.revision, dmApproved: true,
+  evidence: 'Actual consultation/agreement, duty coverage, travel, reachable console'
+});
+queueControlWork(state, {
+  id: 'unique-npc-utilize-action', actor: 'NPC-mortimer', operatorKind: 'npc',
+  npcAction: true, operation: 'outlet', control: 'fallback', sink: 'contain',
+  expectedRevision: state.revision, dmApproved: true,
+  evidence: 'Actual NPC turn at console; actual Utilize action'
+}, ctx);
+advance(state, state.clock + 6, ctx);
+```
+Requirements and specific assignments still follow the source encounters (R9, M-G, F4, A8, E8, C9, K-G); the booleans are trusted DM attestations, not automated recruitment, checks or proofs of availability. Selected ordinary-control operators are Reginald, Mortimer and voluntarily cooperating Malachar under F4. Other named roles can be recorded but do not automatically get control actions, bonus turns, spell effects, custody, capacity or access. Margaret and Kevin's participation records do not establish the special feed prerequisites; NPC incremental work does not select KEVIN in this version. Existing PC/DM-adjudicated KEVIN procedure remains unchanged. F5 or other valid cooperation and additional eligible ordinary operators are still externally adjudicated; this selected API is not an exhaustive list of canonical solutions.
+
+Each NPC action must be explicitly approved and is serialized with PC control work. Actual NPC location, applicable support role and ready/consenting/authorized/covered/access status must match. Movement/death invalidates readiness and cancels pending work; renewed presence requires fresh support adjudication. Incapacitation or withdrawal not otherwise represented in the NPC world record must be recorded by setting `ready:false` (and `consent:false` if withdrawn) with current evidence. Prior completed component work stays unless actual invalidation occurs. No automatic NPC health/slot/condition model, NPC movement scheduler, negotiation or pursuit. Track actual NPC resources and combat externally; ordinary Utilize action consumes one real interval, not a spell slot. No generic timed NPC action or PC-only safeguard release, flags, extension, reset consent, source-on, or stop-outlet through this API. NPC support is per-loop, excluded from morning baseline and cleared by reset. CLI `support SAVE APPROVAL.json` and existing `work` commands; private projection includes nearby support status. New mutation remains trusted-host only, not a model proposal tool.

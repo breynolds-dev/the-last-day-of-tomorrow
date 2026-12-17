@@ -9,10 +9,11 @@ export function validateSave(s,ctx,reg){
  if(s.version!==1||!Number.isSafeInteger(s.revision)||s.revision<0||!Number.isSafeInteger(s.loop)||s.loop<1)throw Error('Invalid state header');
  if(!['active','reset-required','victory'].includes(s.status)||!Number.isInteger(s.clock)||s.clock%6||s.clock<seconds(ctx.config.clock.start)||![seconds(ctx.config.clock.deadline),seconds(ctx.config.clock.extendedDeadline)].includes(s.deadline)||s.clock>s.deadline)throw Error('Invalid clock/status');
  validateWorld(s.baseline,reg);validateWorld(s.world,reg);assertEnergy(s);
+ if(Object.values(s.baseline.npcs).some(n=>Object.hasOwn(n,"support")))throw Error("Support cannot be granted in morning baseline");
  if(s.world.pcs.map(p=>p.id).join('|')!==s.baseline.pcs.map(p=>p.id).join('|'))throw Error('Changed PC roster');
  if(!Array.isArray(s.world.flags)||s.world.flags.some(f=>!ctx.allowedFlags.includes(f)))throw Error('Invalid flags');
  if(!Array.isArray(s.persistent?.facts)||s.persistent.facts.some(f=>!reg.facts.includes(f)))throw Error('Unknown fact');
- if(!Array.isArray(s.pending)||new Set(s.pending.map(a=>a.actor)).size!==s.pending.length||s.pending.some(a=>a.end<=s.clock||a.end%6||!s.world.pcs.some(p=>p.id===a.actor&&!p.dead)))throw Error('Invalid pending queue');
+ if(!Array.isArray(s.pending)||new Set(s.pending.map(a=>a.actor)).size!==s.pending.length||s.pending.some(a=>a.end<=s.clock||a.end%6||!(a.type==="control-work"&&a.operatorKind==="npc"?a.npcAction===true&&Object.hasOwn(s.world.npcs,a.actor)&&!s.world.npcs[a.actor].dead&&!s.world.pcs.some(p=>p.id===a.actor):s.world.pcs.some(p=>p.id===a.actor&&!p.dead))))throw Error('Invalid pending queue');
  validateControlWork(s,ctx);
  if(!Array.isArray(s.eventsDone)||new Set(s.eventsDone).size!==s.eventsDone.length||s.eventsDone.some(id=>!ctx.events.some(e=>e.id===id&&seconds(e.time)<=s.clock)))throw Error('Invalid event history');
  if(!Array.isArray(s.decisions)||s.decisions.some(d=>!s.eventsDone.includes(d.id)||d.clock!==s.clock))throw Error('Invalid event decisions');

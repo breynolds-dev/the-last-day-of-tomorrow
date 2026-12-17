@@ -1,5 +1,6 @@
+import {recordNpcSupport} from "./support.mjs";
 import {freeze, expireEffects} from "./world.mjs";
-import {emptyControlWork,controlAction,ableOperator,availableOperator,cancelUnavailableWork,describeWork} from "./control-work.mjs";
+import {emptyControlWork,controlAction,ableOperator,availableOperator,cancelUnavailableWork,describeWork,incrementalOperatorAvailable} from "./control-work.mjs";
 
 export function seconds(hhmm){if(!/^\d\d:\d\d$/.test(hhmm))throw Error("Invalid time");const [h,m]=hhmm.split(":").map(Number);if(h>23||m>59)throw Error("Invalid time");return h*3600+m*60}
 
@@ -13,6 +14,7 @@ export function createRuntime({config,events,allowedFlags,baseline,persistent={}
  check(new Set(baseline.pcs.map(p=>p.id)).size===baseline.pcs.length&&baseline.pcs.every(p=>typeof p.id==="string"&&p.id&&Number.isInteger(p.hp)&&Number.isInteger(p.maxHp)&&p.hp>=0&&p.hp<=p.maxHp&&typeof p.dead==="boolean"&&(!p.dead||p.hp===0)),"Invalid PC baseline");
  const initialFlags=baseline.flags??["seal-intact"];
  check(initialFlags.every(f=>allowedFlags.includes(f)&&!["victory","deadline-extended","ritual-stopped","energy-safe"].includes(f)),"Invalid morning flags");
+ check(!Object.values(baseline.npcs??{}).some(n=>Object.hasOwn(n,"support")),"Support must be recruited in actual loop, not morning baseline");
  const morning=copy({...baseline,flags:[...new Set(initialFlags)]});
  const durable=copy({facts:[],notes:[],mastery:{},gifts:{},permanentLevels:{},recipes:[],...persistent});
  const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],controlWork:emptyControlWork(),decisions:[],log:[],history:[],status:"active",revision:0};
@@ -51,10 +53,10 @@ function requestReset(s,reason){s.status="reset-required";s.resetReason=reason;l
 function applyCompletion(s,a,ctx){
  const {config,allowedFlags}=ctx;
  const pc=s.world.pcs.find(p=>p.id===a.actor);
- if(!pc||pc.dead){log(s,"action-invalidated",{id:a.id,reason:"actor unavailable"});return}
+ if(a.type!=="control-work"&&(!pc||pc.dead)){log(s,"action-invalidated",{id:a.id,reason:"actor unavailable"});return}
  if(a.type==="control-work"){
   const d=describeWork(s,a,ctx);
-  if(!availableOperator(pc,a.location)||d.done!==a.expectedDone){log(s,"control-interrupted",{id:a.id,reason:"work invalidated"});return}
+  if(!incrementalOperatorAvailable(s,a,a.location)||d.done!==a.expectedDone){log(s,"control-interrupted",{id:a.id,reason:"work invalidated"});return}
   s.controlWork??=emptyControlWork();
   const done=d.done+1;
   if(a.operation==="source-off"){
@@ -106,6 +108,7 @@ export function schedule(s,action,ctx){
  check(!s.pending.some(p=>p.actor===a.actor),"Actor already occupied");
  check(typeof a.evidence==="string"&&a.evidence.trim()&&a.dmApproved===true,"DM-approved actual access and prerequisites required");
  check(Number.isInteger(a.seconds)&&a.seconds>0&&a.seconds%6===0,"Duration must be positive multiple of six seconds");
+ check(a.operatorKind===undefined&&a.npcAction===undefined,"NPC actions require dedicated trusted support API");
  const supported=["source-off","source-on","outlet","stop-outlet","extension","release","flags","note"];check(supported.includes(a.type),"Unknown action");
  if(a.type==="source-off")check(a.seconds>=12,"Two Utilize actions required; outside combat use 60 seconds");
  if(a.type==="source-on")check(a.seconds>=24,"Four Utilize actions required");
@@ -128,11 +131,14 @@ export function queueControlWork(s,a,ctx){
  workApproval(s,a,true);
  check(typeof a.id==="string"&&a.id&&!s.pending.some(x=>x.id===a.id)&&!s.log.some(x=>x.type==="action-scheduled"&&x.id===a.id),"Unique action ID required");
  check(!s.pending.some(x=>x.actor===a.actor||controlAction(x)),"Actor or control occupied");
+ check([undefined,"pc","npc"].includes(a.operatorKind),"Unknown operator kind");
+ check(a.operatorKind!=="npc"||a.npcAction===true&&!s.world.pcs.some(p=>p.id===a.actor),"Actual NPC Utilize action required");
  const d=describeWork(s,a,ctx);
- check(availableOperator(s.world.pcs.find(p=>p.id===a.actor),d.location),"Eligible operator at actual control required");
- const pending={id:a.id,actor:a.actor,type:"control-work",operation:a.operation,control:a.control,...(a.sink===undefined?{}:{sink:a.sink}),location:d.location,expectedDone:d.done,start:s.clock,end:s.clock+6,dmApproved:true,evidence:a.evidence};
+ check(incrementalOperatorAvailable(s,a,d.location),"Eligible operator at actual control required");
+ const pending={id:a.id,actor:a.actor,type:"control-work",...(a.operatorKind==="npc"?{operatorKind:"npc",npcAction:true}:{}),operation:a.operation,control:a.control,...(a.sink===undefined?{}:{sink:a.sink}),location:d.location,expectedDone:d.done,start:s.clock,end:s.clock+6,dmApproved:true,evidence:a.evidence};
  s.controlWork??=emptyControlWork();s.pending.push(pending);log(s,"action-scheduled",{id:a.id,actor:a.actor,action:"control-work",end:pending.end});s.revision++;return s;
 }
+export function adjudicateNpcSupport(s,a){return recordNpcSupport(s,a,cancelUnavailableWork)}
 export function interruptControlWork(s,a){
  workApproval(s,a);const p=s.pending.find(x=>x.id===a.id&&x.type==="control-work");
  check(p,"No pending work interval");s.pending=s.pending.filter(x=>x!==p);
