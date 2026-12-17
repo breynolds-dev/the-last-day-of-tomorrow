@@ -1,3 +1,4 @@
+import {reconcileKevinFeed,kevinFeedAvailable} from "./kevin-feed.mjs";
 import {npcWorkAvailable} from "./support.mjs";
 // Shared control-work guards. Only the trusted state API creates work intervals.
 const check=(ok,msg)=>{if(!ok)throw Error(msg)};
@@ -9,6 +10,7 @@ export const ableOperator=p=>!!p&&!p.dead&&p.hp>0&&!(p.conditions??[]).some(c=>d
 export const availableOperator=(p,location)=>ableOperator(p)&&p.location===location;
 export const incrementalOperatorAvailable=(s,a,location)=>a.operatorKind==="npc"?npcWorkAvailable(s,a,location):availableOperator(s.world.pcs.find(p=>p.id===a.actor),location);
 export function cancelUnavailableWork(s){
+ reconcileKevinFeed(s);
  const removed=s.pending.filter(a=>{if(!controlAction(a))return false;const p=s.world.pcs.find(p=>p.id===a.actor);return a.type==='control-work'?!incrementalOperatorAvailable(s,a,a.location):!ableOperator(p)||(a.locationAtStart!==undefined&&p.location!==a.locationAtStart)});
  if(removed.length){s.pending=s.pending.filter(a=>!removed.includes(a));for(const a of removed)s.log.push({clock:s.clock,type:'control-interrupted',id:a.id,reason:'operator unavailable',actor:a.actor})}
 }
@@ -22,6 +24,7 @@ export function describeWork(s,a,ctx){
  }
  check(a.control==='fallback','Outlet setup at energy console required');
  const sink=config.sinks.find(x=>x.id===a.sink);check(sink&&s.sinkEnabled[a.sink],'Outlet unavailable');
+ if(a.sink==='kevin')check(kevinFeedAvailable(s),'Verified Kevin feed required');
  check(!progress.outlet||progress.outlet.sink===a.sink,'Different outlet setup unfinished; actual component change must be adjudicated');
  return {location,required:sink.setupMinutes*10,done:progress.outlet?.done??0};
 }

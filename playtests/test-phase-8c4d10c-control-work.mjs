@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {createRuntime,queueControlWork,interruptControlWork,invalidateControlWork,schedule,advance,acknowledge,adjudicate,seconds,safe,assertEnergy,reset,voluntaryReset} from '../dm/runtime/state.mjs';
+import {createRuntime,adjudicateNpcSupport,adjudicateKevinFeed,queueControlWork,interruptControlWork,invalidateControlWork,schedule,advance,acknowledge,adjudicate,seconds,safe,assertEnergy,reset,voluntaryReset} from '../dm/runtime/state.mjs';
 import {registry,initializeWorld,applyWorldTransaction} from '../dm/runtime/world.mjs';
 import {encodeSave,decodeSave,validateSave} from '../dm/runtime/persistence.mjs';
 import {compactState,prepareProposal} from '../dm/ai/interface.mjs';
@@ -20,6 +20,12 @@ const queue=(s,actor,operation,control='fallback',sink,extra={})=>queueControlWo
 const tick=s=>until(s,s.clock+6);
 const work=(s,...args)=>{queue(s,...args);tick(s)};
 const tx=(s,operations)=>applyWorldTransaction(s,{...approval(s),operations},reg);
+const prepareKevin=s=>{
+ const location='LOC-CI-01';
+ tx(s,['NPC-kevin','NPC-margaret'].map(id=>({type:'npc-state',id,location,dead:false,override:true})));
+ for(const [actor,role] of [['NPC-kevin','participant'],['NPC-margaret','handler']])adjudicateNpcSupport(s,approval(s,{actor,role,ref:'K-G',location,access:true,authority:true,consent:true,coverage:true,ready:true}));
+ adjudicateKevinFeed(s,approval(s,{handler:'NPC-margaret',handlerKind:'npc',compatibility:'prior-demo',calm:true,willing:true,connected:true,communication:true,access:true,trained:true,ready:true,evidence:'conditional actual ten-minute prior compatible residue demonstration and gateway passage, caretaker at apron'}));
+};
 const change=(s,patch)=>adjudicate(s,{...approval(s),...patch},ctx);
 const timed=(s,actor,type,duration,extra={})=>schedule(s,{id:'timed-'+(++serial),actor,type,seconds:duration,dmApproved:true,evidence:'fixture actual uninterrupted approved duration',...extra},ctx);
 const roundtrip=s=>{const n=decodeSave(encodeSave(s,ctx,reg),ctx,reg);assert.deepEqual(s,n);return n};
@@ -86,7 +92,7 @@ const roundtrip=s=>{const n=decodeSave(encodeSave(s,ctx,reg),ctx,reg);assert.dee
 {
  const s=make('16:30');work(s,'c','source-off');work(s,'c','source-off');timed(s,'c','outlet',600,{sink:'return'});until(s,s.clock+600);
  assert.equal(s.energy.transfer,'return');
- work(s,'c','outlet','fallback','kevin');const stored=s.energy.stored;
+ prepareKevin(s);work(s,'c','outlet','fallback','kevin');const stored=s.energy.stored;
  until(s,s.clock+60);assert.equal(s.energy.stored,stored-300);assert.equal(s.controlWork.outlet.done,1);
  for(let i=0;i<49;i++)work(s,'d','outlet','fallback','kevin');assert.equal(s.energy.transfer,'kevin');assert.equal(s.energy.consumed,0);
  tick(s);assert.equal(s.energy.consumed,50);assertEnergy(s);
@@ -135,7 +141,7 @@ const roundtrip=s=>{const n=decodeSave(encodeSave(s,ctx,reg),ctx,reg);assert.dee
 const blocks=['Incapacitated','Unconscious','Paralyzed','Petrified','Stunned'];
 let profiles=0;
 for(const sink of ctx.config.sinks)for(const condition of blocks){
- const s=make('16:00');const steps=sink.setupMinutes*10,cut=1+((profiles*17)%(steps-1));
+ const s=make('16:00');if(sink.id==='kevin')prepareKevin(s);const steps=sink.setupMinutes*10,cut=1+((profiles*17)%(steps-1));
  for(let i=0;i<cut;i++)work(s,'c','outlet','fallback',sink.id);
  queue(s,'c','outlet','fallback',sink.id);tx(s,[{type:'conditions',id:'c',values:[condition]}]);tick(s);
  assert.equal(s.controlWork.outlet.done,cut);reject(s,()=>queue(s,'c','outlet','fallback',sink.id));

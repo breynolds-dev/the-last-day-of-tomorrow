@@ -20,8 +20,8 @@ export const npcWorkAvailable=(s,a,location)=>{
  const n=Object.hasOwn(s.world.npcs??{},a.actor)?s.world.npcs[a.actor]:null,w=n?.support;
  if(!n||n.dead||!w||n.location!==location||w.location!==location||w.role!=='operator'||!keys.every(k=>w[k]))return false;
  const spec=Object.hasOwn(assignments,a.actor)?assignments[a.actor]:null;
- // Only ordinary controls. Kevin setup has distinct handler/participant/port prerequisites.
- return !!spec&&spec.roles.includes('operator')&&w.ref===spec.ref&&(a.operation==='source-off'||a.operation==='outlet'&&['return','contain','disperse'].includes(a.sink));
+ // Kevin setup additionally requires separate physical feed guards in describeWork.
+ return !!spec&&spec.roles.includes('operator')&&w.ref===spec.ref&&(a.operation==='source-off'||a.operation==='outlet'&&['return','contain','disperse','kevin'].includes(a.sink));
 };
 export function recordNpcSupport(s,a,cancelUnavailableWork){
  check(s.status==='active'&&a?.dmApproved===true&&a.expectedRevision===s.revision,'Current DM support approval required');
