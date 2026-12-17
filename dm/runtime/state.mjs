@@ -1,3 +1,4 @@
+import {recordKevinFeed,reconcileKevinFeed,kevinFeedAvailable} from "./kevin-feed.mjs";
 import {recordNpcSupport} from "./support.mjs";
 import {freeze, expireEffects} from "./world.mjs";
 import {emptyControlWork,controlAction,ableOperator,availableOperator,cancelUnavailableWork,describeWork,incrementalOperatorAvailable} from "./control-work.mjs";
@@ -17,7 +18,7 @@ export function createRuntime({config,events,allowedFlags,baseline,persistent={}
  check(!Object.values(baseline.npcs??{}).some(n=>Object.hasOwn(n,"support")),"Support must be recruited in actual loop, not morning baseline");
  const morning=copy({...baseline,flags:[...new Set(initialFlags)]});
  const durable=copy({facts:[],notes:[],mastery:{},gifts:{},permanentLevels:{},recipes:[],...persistent});
- const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],controlWork:emptyControlWork(),decisions:[],log:[],history:[],status:"active",revision:0};
+ const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],controlWork:emptyControlWork(),kevinFeed:null,decisions:[],log:[],history:[],status:"active",revision:0};
  s.energy.transfer=null;
  processBoundary(s,{config,events,allowedFlags});
  return s
@@ -38,6 +39,7 @@ export function assertEnergy(s){
 
 function flow(s,config){
  const e=s.energy;if(s.status!=="active")return;
+ reconcileKevinFeed(s);
  const band=config.flow.find(b=>s.clock>=seconds(b.from)&&s.clock<seconds(b.until));
  const incoming=e.sourceConnected?(band?.perMinute??0):0;e.stored+=incoming;e.drawn+=incoming;
  if(e.transfer&&s.sinkEnabled[e.transfer]){
@@ -112,7 +114,7 @@ export function schedule(s,action,ctx){
  const supported=["source-off","source-on","outlet","stop-outlet","extension","release","flags","note"];check(supported.includes(a.type),"Unknown action");
  if(a.type==="source-off")check(a.seconds>=12,"Two Utilize actions required; outside combat use 60 seconds");
  if(a.type==="source-on")check(a.seconds>=24,"Four Utilize actions required");
- if(a.type==="outlet"){const spec=ctx.config.sinks.find(x=>x.id===a.sink);check(spec&&a.seconds>=spec.setupMinutes*60,"Full outlet setup required");}
+ if(a.type==="outlet"){const spec=ctx.config.sinks.find(x=>x.id===a.sink);check(spec&&a.seconds>=spec.setupMinutes*60,"Full outlet setup required");if(a.sink==="kevin")check(kevinFeedAvailable(s)&&s.world.pcs.find(p=>p.id===a.actor).location===spec.location,"Verified Kevin feed and actual console operator required");}
  if(a.type==="release")check(a.consent===true&&a.warned===true,"Consent and Tock warning required");
  if(a.type==="extension")check(a.itemVerified===true,"Actual charged Hourglass required");
  if(controlAction(a)){check(!s.pending.some(controlAction),"Only one pending control operation in this foundation");const p=s.world.pcs.find(p=>p.id===a.actor);check(ableOperator(p),"Eligible living conscious control operator required");delete a.locationAtStart;if(p.location!==undefined)a.locationAtStart=p.location;}
@@ -138,6 +140,7 @@ export function queueControlWork(s,a,ctx){
  const pending={id:a.id,actor:a.actor,type:"control-work",...(a.operatorKind==="npc"?{operatorKind:"npc",npcAction:true}:{}),operation:a.operation,control:a.control,...(a.sink===undefined?{}:{sink:a.sink}),location:d.location,expectedDone:d.done,start:s.clock,end:s.clock+6,dmApproved:true,evidence:a.evidence};
  s.controlWork??=emptyControlWork();s.pending.push(pending);log(s,"action-scheduled",{id:a.id,actor:a.actor,action:"control-work",end:pending.end});s.revision++;return s;
 }
+export function adjudicateKevinFeed(s,a){return recordKevinFeed(s,a)}
 export function adjudicateNpcSupport(s,a){return recordNpcSupport(s,a,cancelUnavailableWork)}
 export function interruptControlWork(s,a){
  workApproval(s,a);const p=s.pending.find(x=>x.id===a.id&&x.type==="control-work");
@@ -173,9 +176,9 @@ export function adjudicate(s,change,ctx){
  if(change.baysOpen!==undefined){check(typeof change.baysOpen==="boolean","Invalid bay state");next.baysOpen=change.baysOpen}
  if(change.durable!==undefined){check(typeof change.durable==="boolean","Invalid durability");next.durable=change.durable}
  if(change.fact!==undefined){check(typeof change.fact==="string"&&/^[KO]\d\d$/.test(change.fact),"Invalid fact ID syntax");if(!next.persistent.facts.includes(change.fact))next.persistent.facts.push(change.fact)}
- synchronize(next);if(next.world.pcs.every(p=>p.dead))requestReset(next,"total-party-death");log(next,"dm-adjudication",{change});next.revision++;next.baseline=freeze(s.baseline);Object.assign(s,next);return s
+ cancelUnavailableWork(next);synchronize(next);if(next.world.pcs.every(p=>p.dead))requestReset(next,"total-party-death");log(next,"dm-adjudication",{change});next.revision++;next.baseline=freeze(s.baseline);Object.assign(s,next);return s
 }
 
 export function voluntaryReset(s,consentingIds,{combatTurnComplete=false,inCombat=false}={}){check(s.status==="active","Loop is not active");check(s.world.pcs.every(p=>consentingIds.includes(p.id)),"Unanimous consent required, including Echo players");check(!inCombat||combatTurnComplete,"Wait for end of current turn");requestReset(s,"voluntary");s.revision++;return s}
 
-export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.controlWork=emptyControlWork();s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}
+export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.controlWork=emptyControlWork();s.kevinFeed=null;s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}

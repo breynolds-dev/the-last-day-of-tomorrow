@@ -354,3 +354,5 @@ Phase 8C.4D.10C control work: original deterministic runtime/fixture implementin
 Phase 8C.4D.10D Citadel travel fixture: original selected conditional passage/transit, actual simultaneous ledger and initiative, arrival and retreat checks derived from ENC-08 and Phase2/6. Standard Disengage fact rechecked against official 2024 Basic Rules glossary. Energy gate-adjacent coordinates are fixture hypotheses; no canonical changes or imported source text/assets. See playtests/phase-8c4d10d-citadel-transit.md.
 
 Phase 8C.4D.10E authorized NPC support: original trusted runtime and directed fixtures grounded in campaign ENC-08 F-P13/F4, R9, A8, M-G, E8, C9, K-G and Phase6. No new standard mechanics, canonical exceptions, or imported text/assets. Scope in playtests/phase-8c4d10e-npc-support.md.
+
+Phase 8C.4D.10F Kevin feed: original trusted runtime and directed fixtures grounded in existing K-G and Phase6 energy-mechanics, CI-01/CI-05 and SC-09. Prior-demonstration branch only, no new standard mechanics, canonical exceptions, source text or imported assets. See playtests/phase-8c4d10f-kevin-feed.md.
