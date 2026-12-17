@@ -53,9 +53,10 @@ function bossDamage(s,parts,lethal=true){
 function claw(s,e){
  check(eligible(s,e.target),"not an eligible enemy");distance(s,e.target,e,5);
  const p=s.pcs[e.target],adv=paralyzed(s,p)||p.prone||bound(s,p)||e.adv===true,r=roll(e,adv,e.dis===true);
- const critical=r===20||paralyzed(s,p)&&r!==1&&r+12>=p.ac;
+ check([0,2,5].includes(e.cover??0),"invalid claw cover");const ac=p.ac+(e.cover??0);
+ const critical=r===20||paralyzed(s,p)&&r!==1&&r+12>=ac;
  check(int(e.damage,critical?14:10,critical?54:30),"invalid claw dice");
- if(r===20||r!==1&&r+12>=p.ac)damage(s,e.target,e.damage,critical);log(s,"claw",{id:e.target,critical,hit:r===20||r!==1&&r+12>=p.ac});
+ if(r===20||r!==1&&r+12>=ac)damage(s,e.target,e.damage,critical);log(s,"claw",{id:e.target,critical,hit:r===20||r!==1&&r+12>=ac});
 }
 function legendary(s,cost){check(!s.turn&&s.after&&s.after!=="boss"&&alive(s.boss)&&s.boss.legendary>=cost,"legendary unavailable");s.after=null;s.boss.legendary-=cost;s.boss.legendarySpent+=cost}
 function hostileAct(s,id){const p=s.pcs[id];p.hostile=true;p.attacked=true;p.duty=false;if(s.undertaking){s.undertaking=null;log(s,"undertaking-ended",{id})}}
