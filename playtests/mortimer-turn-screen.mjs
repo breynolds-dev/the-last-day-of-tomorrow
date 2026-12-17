@@ -64,6 +64,13 @@ function localFixture(s,e){
  check(d&&e.key!=="M5"&&d.hp>0&&local(s,e.id,isDevice?endpoints[e.key]:OFFICE)&&e.access===true&&int(e.distance,0,5),"fixture not physically accessible");
  return {d,isDevice};
 }
+function pcHit(s,e){
+ const b=s.boss;
+ check(s.pcs[e.id]&&alive(s)&&int(e.roll,1,20)&&int(e.bonus,-5,30)&&int(e.damage,0,300)&&typeof e.lethal==="boolean","invalid attack");
+ check([5,120,150].includes(e.range),"selected reach/range");geometry(s,e.id,"boss",e,e.range);
+ const cover=e.cover??0;check([0,2,5].includes(cover),"invalid cover");const total=e.roll+e.bonus;shield(s,total,e.roll,cover);
+ if(e.roll!==1&&(e.roll===20||total>=17+cover+(b.shield?5:0)))hurtBoss(s,e.damage,e.lethal);
+}
 function mutate(s,e){
  const b=s.boss;
  switch(e.type){
@@ -106,12 +113,13 @@ function mutate(s,e){
   if(e.ally!==undefined){check(e.ally!==e.id&&s.pcs[e.ally]?.hp>0&&e.hears===true,"ally unavailable");geometry(s,e.id,e.ally,{visible:true,distance:e.allyDistance},30)}
   action(s,e.id);for(const k of [e.id,e.ally].filter(Boolean))if(!s.warnings[k])s.warnings[k]=e.id;log(s,"study",{id:e.id,ally:e.ally});break;
  }
+ case "pcMulti":{
+  check(s.office&&Array.isArray(e.attacks)&&e.attacks.length>0&&e.attacks.length<=(s.pcs[e.id]?.attackLimit??0),"invalid selected multiattack");
+  action(s,e.id);
+  for(const attack of e.attacks){if(!alive(s))break;pcHit(s,{...attack,id:e.id});}break;
+ }
  case "pcAttack":{
-  check(s.pcs[e.id]&&alive(s)&&int(e.roll,1,20)&&int(e.bonus,-5,30)&&int(e.damage,0,300)&&typeof e.lethal==="boolean","invalid attack");
-  check([5,150].includes(e.range),"selected reach/range");geometry(s,e.id,"boss",e,e.range);action(s,e.id);
-  const cover=e.cover??0;check([0,2,5].includes(cover),"invalid cover");const total=e.roll+e.bonus;shield(s,total,e.roll,cover);
-  if(e.roll!==1&&(e.roll===20||total>=17+cover+(b.shield?5:0)))hurtBoss(s,e.damage,e.lethal);
-  break;
+  action(s,e.id);pcHit(s,e);break;
  }
  case "pcSpell":{
   // A selected visible spell targeting Mortimer, all save/damage adjudication supplied.
