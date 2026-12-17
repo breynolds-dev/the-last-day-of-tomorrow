@@ -1,4 +1,4 @@
-import {reconcileKevinFeed,kevinFeedAvailable} from "./kevin-feed.mjs";
+import {reconcileKevinFeed,kevinSetupAvailable} from "./kevin-feed.mjs";
 import {npcWorkAvailable} from "./support.mjs";
 // Shared control-work guards. Only the trusted state API creates work intervals.
 const check=(ok,msg)=>{if(!ok)throw Error(msg)};
@@ -24,7 +24,7 @@ export function describeWork(s,a,ctx){
  }
  check(a.control==='fallback','Outlet setup at energy console required');
  const sink=config.sinks.find(x=>x.id===a.sink);check(sink&&s.sinkEnabled[a.sink],'Outlet unavailable');
- if(a.sink==='kevin')check(kevinFeedAvailable(s),'Verified Kevin feed required');
+ if(a.sink==='kevin')check(kevinSetupAvailable(s),'Verified Kevin feed required');
  check(!progress.outlet||progress.outlet.sink===a.sink,'Different outlet setup unfinished; actual component change must be adjudicated');
  return {location,required:sink.setupMinutes*10,done:progress.outlet?.done??0};
 }
