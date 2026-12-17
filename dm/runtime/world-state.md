@@ -14,3 +14,8 @@ Transaction input: {expectedRevision:0,dmApproved:true,evidence:"actual evidence
 
 ## Validation
 Nine executed pure JS fixture tests cover registry counts, rollback, revisions, custody, charges, retired items, simultaneous deaths, baseline protection, unknown references and expiry. Standalone Node integration/save test provided but not executed. Remaining known issues from 7B.1: simultaneous event notices evaluated before DM consequences, explicit false-guard outcome handling limited, action completion revalidation beyond live actor limited. No claim of full runtime world simulation. Phase7C checkpoint management follows, with those runtime boundaries maintained.
+
+### Incremental finale work
+The save v1 state may include `controlWork` with separate primary/fallback source-step progress and an unfinished outlet record. Old saves lacking this optional field use empty progress, provided their remaining invariants (including control-operator eligibility) pass. Pending six-second work is checked for matching progress, position, operator, timing and known control. SHA256 remains accidental corruption detection, not authentication. Transactions that down, incapacitate or move an operator out of the control location cancel its unfinished interval; no prior completed intervals are lost. This does not automate combat effects or roll authority.
+
+CLI: `work SAVE ACTION.json`, `interrupt-work SAVE ACTION.json`, `invalidate-work SAVE ACTION.json` accept the trusted payloads described in [runtime README](README.md). `tick SAVE` advances exactly six seconds, subject to normal event notices. `status` includes control work. Only the DM may issue these commands; no new AI mutation proposal type.

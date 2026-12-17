@@ -30,3 +30,22 @@ Next 7B.2: transactional state operations, actual item custody, NPC positions/ov
 [Phase7B.2 world state and persistence](world-state.md) adds transaction and save APIs, frozen baseline and explicit resource/custody tracking. The limitations of event adjudication and contextual action verification remain.
 
 [Checkpoint manager](../../checkpoints/runtime.md) supports versioned recipes, preflight and restricted batch replay.
+
+## Incremental finale control work (Phase 8C.4D.10C)
+
+For interrupted activity in initiative, the trusted DM host can use:
+```js
+import {queueControlWork, interruptControlWork, invalidateControlWork, advance} from './state.mjs';
+// Current revision, actual adjacent console, known procedure and eligible PC.
+queueControlWork(state, {
+  id: 'unique-work-action-id', actor: 'PC1', operation: 'outlet',
+  control: 'fallback', sink: 'contain', expectedRevision: state.revision,
+  dmApproved: true, evidence: 'Actual Utilize turn at intact console'
+}, ctx);
+advance(state, state.clock + 6, ctx);
+```
+Each call queues only one interval; completion after the six-second boundary credits exactly one action. Source isolation uses operation `source-off`, control `primary` or `fallback`, no sink; the two steps are tracked separately at each location and never pooled across devices. A completed isolation clears both partial isolation records. Outlet setup uses `outlet` at the fallback console, one active incomplete outlet project, 100 intervals (RETURN/CONTAIN/GROUND) or 50 (KEVIN). Changing to a different unfinished outlet requires actual component-change adjudication; it does not automatically destroy prior work. Previous active transfer continues during preparation. DM must verify control adjacency, knowledge, intact components, available actions, permission and continuing outlet prerequisites (including Kevin's consent/compatibility). The runtime checks PC location, positive HP, living status and explicitly recorded incapacitating conditions; it does not derive conditions from arbitrary effects or adjudicate all tactical restrictions.
+
+No new queued interval means progress pauses naturally. A move out of the control location, zero HP, death or recorded incapacitating condition cancels in-flight work before completion; prior completed work stays. For interruption not represented in world state (e.g. leaving console reach within same scene), call `interruptControlWork(state, {id, expectedRevision, dmApproved:true, evidence})`. A different eligible operator at the same component can then work. Actual component changes require `invalidateControlWork(state, {component:'primary'|'fallback'|'outlet', componentChanged:true, expectedRevision, dmApproved:true, evidence})`; sink capacity changes also invalidate affected setup, while temporary disablement cancels only in-flight work and retains accumulated actions. Interrupt/invalidate are allowed while an event notice is unresolved; queueing new work is not. A completed interval is not retroactively removed by interruption. In-flight intervals are conservatively cancelled if operator leaves or becomes unavailable before the shared boundary.
+
+Legacy uninterrupted `schedule` remains supported but does not infer partial work; timed controls now cancel on loss of operator eligibility or recorded location change. Do not mix a timed outlet setup with unfinished incremental setup. Source restart, release, stop-outlet, manual valve locations, non-PC operators and full path/action adjudication remain external or use existing approved controls; no new automatic authority. Reset/victory clear unfinished work. The private DM projection includes progress, but the AI proposal interface does not expose these new trusted mutation functions.
