@@ -1,0 +1,26 @@
+# Phase 8C.4D.10L — Full-day directed runtime integration
+
+Run `node playtests/test-phase-8c4d10l-full-day.mjs`. This is an integration fixture, not a deterministic player route, an autonomous town scheduler, or a certified replay recipe. Four actual PCs start at LOC-IN-02 at 06:00, with selected verified morning stocks, ordinary finite resources and no acquired clues. Every PC travel leg is executed through trusted depart/advance/verified arrive; no direct PC move transaction. Explicit passage is conditional DM evidence, never inferred from graph distance.
+
+## Results
+
+| Route | Victory or outcome | DEU (tenths) | PC leg arrivals | Clue interactions | Reviewed notices |
+|---|---|---:|---:|---:|---:|
+| ROUTE-01 | 16:52:36, END-05 (also END-08) | 8220 contained | 28 | 1 | 58 |
+| ROUTE-06 | 17:24:48, END-01 (also END-06, END-08) | 8320 returned | 44 | 3 | 59 |
+| ROUTE-05 | 17:40:06, END-05 (also END-07, END-08) | 9240 contained | 76 | 2 | 60 |
+| Unsafe route-01 release | 18:00 deadline reset, no ending | No safe disposition | — | 1 | — |
+
+Compare the actual release clock and actual integer-tenth energy destination to the existing Phase6D result, not merely to estimated graph travel. Successful cases have 148 individual verified PC leg arrivals, exact save/load roundtrips, and no active journeys at release. All three satisfy the original three victory conditions; no extra victory gate.
+
+### Selected shared day state
+- Read actual CL-22, CL-28, CL-51 and CL-99 as appropriate, validating source location, window, duration, actors, explicit prerequisites and canonical fact grants. Do not preload route facts. Known records do not substitute for access or physical evidence.
+- Background fixture dispatches the canonical Bernard, Ambassador, Reginald/Flint, Mortimer and Margaret journeys through actual direct travel. At noon and 12:45, arrivals precede departure and live coverage is checked. EVT-06 records the Ambassador's actual death, rather than merely acknowledging it. EVT-07/28 trigger Kevin's actual conditional escape travel, and EVT-08 starts unchanged Executioner travel to the stage; no PC accepts a title, so no compulsory pursuit. These are selected baseline outcomes; no assumptions about other branches or damage.
+- Actual unclaimed elixir destruction at EVT-03, actual Nana sandwich creation/consumption at EVT-22/48; no duplicate custody. Other timeline notices are reviewed but unmodeled local consequences are expressly not certified. Actual selected access to the Citadel requires EVT-12; an attempted early entry fails. The selected passage avoids optional ENC-17; it does not assume passage through an active sentinel.
+- Runtime uses a six-second clock, serializes control work, consumes two actual Utilize intervals during the exploration isolation minute and 100 actual outlet intervals, then verifies safe release. Actual reset returns verified morning stocks and NPC status and retains acquired knowledge.
+- ROUTE-06 uses three physically collected records and a capacity/rate check, a ten-minute F4 discussion and verified willing Malachar; real NPC support authorization plus two actual primary control intervals prove compliance. No combat or automatic influence success. PC completes RETURN and actual release; END-06 secondary tag comes from actual compliance.
+- ROUTE-05 verifies Sword loan, retrieval and qualifying Short Rest with free attunement slot, stays in custody, then uses an optional actual interdistrict ENC-10 detour during the waiting allowance. Selected external DM outcome resolves an acid injury, subsequent Healing Word slot and partial healing, and withdrawal with staff safe. This is conditional outcome input, not an ooze combat simulation. Resource and HP persist into the existing actual-turn Malachar fixture; Life and Form disconnect via four actual Utilize actions, not pre-cut flags, while Malachar remains in throne room. After verified gallery-to-throne travel, selected legal scepter/attack rolls spend Sword's only charge and defeat his body with Life inactive and no pending restoration. Actual wounds/custody/death commit to runtime. No recharge or automatic victory from boss death; no END-07 without actual Life/restoration evidence. Independent later restoration is not guaranteed absent beyond this selected case.
+- Failure case actually attempts release while source connected/ledger unsafe, rejects release, reaches ordinary deadline, cannot classify an ending, resets and verifies retained knowledge versus restored physical baseline.
+
+## Limits
+No production or canon changes. The helper's job list, clue checks, conditional outcomes, combat anchor state and ending evidence live in the fixture, not an autonomous persistent campaign subsystem. Save roundtrips verify the runtime state, not serialization of the external DM/fixture schedule or tactical context. Ordinary unresolved city consequences, full investigation/combat permutations, checks and player choices have not been simulated. Exact endpoint parity demonstrates these selected conditional routes, not universal survivability, balance, access, consent or replayability. ROUTE-02/03/04/07/08, failed access and materially delayed/alternate outlet routes remain for follow-up.

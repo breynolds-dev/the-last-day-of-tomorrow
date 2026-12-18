@@ -22,3 +22,6 @@ Eight example schedules checked against current travel graph and clue windows, w
 
 ## Phase 8B.4 audit
 Route evidence synchronized with current canonical scenes; group inventory/flags are conditional projections, not executable saves. All waits at embassy require actual event adjudication. Eight original energy endpoints retained; no route is certified playable solely by arithmetic. See ../../playtests/phase-8b4.md for audit scope.
+
+## Phase 8C.4D.10L selected integration
+ROUTE-01, ROUTE-05 and ROUTE-06 now have directed whole-day production-runtime fixtures with actual direct-leg departures/arrivals, conditional selected NPC/event outcomes and physical control work. All three match their existing conditional ledger endpoints, and an unsafe early release reaches actual deadline reset. These are not universally safe or automatically unlocked routes; the fixture uses explicit DM access, combat and evidence adjudication. See [integration results](../../playtests/phase-8c4d10l-full-day.md). No route timings or canonical mechanics changed.
