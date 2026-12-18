@@ -16,5 +16,7 @@ Use [Tarrasque-derived combat block](../kevin.md#combat-reference-and-overrides)
 - **Good Boy:** toy, trained cue and no active harm calm him without a save. Panic from fireworks is behavior, not the Frightened condition. Give room to flee. The existing Sword can execute on an actual eligible hit; killing is not required.
 - Use normal cover, real barriers and rescues. The later halter, boots, mats, harness, beacons and protection-seal stat-modifier catalog is not default combat accounting.
 
+For extra caretaker and pet reactions, see [Margaret and Kevin's character beats](../kevin.md#additional-character-beats--margaret-and-kevin).
+
 **Outcome:** if 11:00 fireworks actually occur and he is alive, present and uncalmed, resolve escape along the existing schedule (SA-01 then MK-01, arrival 11:40 unless changed). Track actual location and calm, not merely toy delivery. His death ends panic but costs a potential ally; Margaret grieves.
 
