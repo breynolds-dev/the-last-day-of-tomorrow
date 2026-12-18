@@ -23,5 +23,7 @@ Use [Archmage combat reference](../mortimer.md#combat-reference) (AC 17, HP 170)
 | M5 Contract | TE-03; Mortis lawful cancellation |
 | M6 Body | OL-06 residence; valve |
 
+For scholarly banter and reactions, see [reactive dialogue](../mortimer.md#reactive-dialogue-and-performance).
+
 **Outcome:** winning one body in an agreed challenge counts, even if he returns; no need for six kills. Losing a match leaves other challenges and public research. Record permission, actual return location if relevant, and useful discoveries.
 
