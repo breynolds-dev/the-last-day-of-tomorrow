@@ -1,4 +1,4 @@
-import {inTransit,advanceTravel,reconcileTravel,recordTravel} from "./travel.mjs";
+import {inTransit,advanceTravel,reconcileTravel,recordTravel,contactPending} from "./travel.mjs";
 import {npcActionUsed,recordNpcCombatAction} from "./npc-combat.mjs";
 import {recordKevinFeed,reconcileKevinFeed,kevinSetupAvailable,selectKevinFeed,consumeKevinCredit,recordKevinSample,emptyKevinSample,closeKevinWindow} from "./kevin-feed.mjs";
 import {recordNpcSupport} from "./support.mjs";
@@ -153,7 +153,17 @@ export function adjudicateNpcCombatAction(s,a,reg){
  applyWorldTransaction(next,{dmApproved:true,expectedRevision:next.revision,evidence:a.evidence,operations:a.operations},reg);
  next.baseline=s.baseline;Object.assign(s,next);return s;
 }
-export function adjudicateTravel(s,a){recordTravel(s,a);cancelUnavailableWork(s);return s}
+export function adjudicateTravel(s,a,reg){
+ if(a?.operation!=="contact-outcome"){check(a?.operations===undefined,"Actual contact outcomes require dedicated operation");recordTravel(s,a);cancelUnavailableWork(s);return s}
+ const w=(s.travelWatches??[]).find(w=>w.phase==="engaged"&&w.actors.includes(a.actor));
+ const allowed=new Set(w?.actors??[]);
+ for(const [id,j] of Object.entries(s.travel??{}))if(allowed.has(j.carriedBy))allowed.add(id);
+ const types=['pc-health','npc-health','conditions','npc-conditions','resource','npc-resource-spent','effect-add','effect-remove'];
+ check(reg&&w&&Array.isArray(a.operations)&&a.operations.length>0&&a.operations.every(o=>o&&allowed.has(o.id)&&types.includes(o.type)),"Actual contact outcomes limited to involved actors and supported operations");
+ const next=copy(s);recordTravel(next,a);
+ applyWorldTransaction(next,{dmApproved:true,expectedRevision:next.revision,evidence:a.evidence,operations:a.operations},reg);
+ next.baseline=s.baseline;Object.assign(s,next);return s;
+}
 export function adjudicateNpcSupport(s,a){return recordNpcSupport(s,a,cancelUnavailableWork)}
 export function interruptControlWork(s,a){
  workApproval(s,a);const p=s.pending.find(x=>x.id===a.id&&x.type==="control-work");
@@ -170,8 +180,9 @@ export function invalidateControlWork(s,a){
 
 export function advance(s,target,ctx){
  check(s.status==="active","Loop is not active");check(!s.decisions.length,"Resolve outstanding event notices first");check(Number.isInteger(target)&&target>=s.clock&&(target-s.clock)%6===0,"Target must be on six-second grid");
+ check(!contactPending(s)||target===s.clock,"Resolve pending corridor contact first");
  check(!s.kevinSample?.window||target===s.clock,"Resolve the Kevin sample at the completed setup boundary first");
- while(s.clock<target&&s.status==="active"&&!s.decisions.length&&!s.kevinSample?.window){flow(s,ctx.config);s.clock+=6;advanceTravel(s);if(s.world.pcs.every(p=>Array.isArray(p.effects)))expireEffects(s);processBoundary(s,ctx);assertEnergy(s)}
+ while(s.clock<target&&s.status==="active"&&!s.decisions.length&&!s.kevinSample?.window&&!contactPending(s)){flow(s,ctx.config);s.clock+=6;advanceTravel(s);if(s.world.pcs.every(p=>Array.isArray(p.effects)))expireEffects(s);processBoundary(s,ctx);assertEnergy(s)}
  s.revision++;return s
 }
 
@@ -197,4 +208,4 @@ export function adjudicate(s,change,ctx){
 
 export function voluntaryReset(s,consentingIds,{combatTurnComplete=false,inCombat=false}={}){check(s.status==="active","Loop is not active");check(s.world.pcs.every(p=>consentingIds.includes(p.id)),"Unanimous consent required, including Echo players");check(!inCombat||combatTurnComplete,"Wait for end of current turn");requestReset(s,"voluntary");s.revision++;return s}
 
-export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.travel={};s.controlWork=emptyControlWork();s.kevinFeed=null;s.kevinSample=emptyKevinSample();s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}
+export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.travel={};s.travelWatches=[];s.controlWork=emptyControlWork();s.kevinFeed=null;s.kevinSample=emptyKevinSample();s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}

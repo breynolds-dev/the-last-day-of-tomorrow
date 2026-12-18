@@ -1,4 +1,4 @@
-import {inTransit} from "./travel.mjs";
+import {inTransit,contactPending} from "./travel.mjs";
 function check(ok,msg){if(!ok)throw Error(msg)}
 
 function clone(x){return JSON.parse(JSON.stringify(x))}
@@ -86,7 +86,7 @@ export function planBatch(s,r,c,reg){
  validateRecipe(r,reg);
  if(c.status!=="ready"||s.loop!==c.loop||r.id!==c.id||r.version!==c.version||s.revision!==c.expectedRevision)return {status:"stopped",reason:"Cursor or revision mismatch"};
  if(s.status!=="active")return {status:"stopped",reason:"Loop inactive"};
- if(s.decisions.length)return {status:"paused",reason:"Resolve actual event notices"};
+ if(s.decisions.length||contactPending(s))return {status:"paused",reason:"Resolve actual event or corridor notices"};
  if(c.batch>=r.batches.length)return {status:"complete"};
  const b=r.batches[c.batch];
  for(const a of b.steps){const reason=unmet(s,a);if(reason)return {status:"stopped",step:a.id,reason};if(a.mode==="manual")return {status:"manual",step:a.id,reason:"Resolve actual check or contextual action"}}
@@ -103,7 +103,7 @@ export function replayBatch(s,r,c,ctx,reg,api,approval){
  // Preflight all operations on a scratch state with actual completion times.
  for(const end of [...new Set(plan.steps.map(a=>plan.start+a.seconds))].sort((a,b)=>a-b)){
  api.advance(scratch,end,ctx);
- check(scratch.status==="active"&&scratch.clock===end&&!scratch.decisions.length,"Runtime stopped before completion");
+ check(scratch.status==="active"&&scratch.clock===end&&!scratch.decisions.length&&!contactPending(scratch),"Runtime stopped before completion");
  const due=plan.steps.filter(a=>plan.start+a.seconds===end);
  const ops=due.flatMap(a=>a.operations);
  if(ops.length)api.applyWorldTransaction(scratch,{expectedRevision:scratch.revision,dmApproved:true,evidence:approval.evidence,operations:ops},reg);
@@ -121,7 +121,7 @@ export function resumeAfterManual(s,r,c,reg,confirmation){
  check(confirmation?.dmApproved===true&&confirmation.expectedRevision===s.revision&&confirmation.batch===c.batch&&typeof confirmation.evidence==="string"&&confirmation.evidence.trim(),"Actual manual resolution required");
  // Manual completion only advances cursor; it never applies recorded results.
  check(confirmation.completed===true&&s.revision>c.expectedRevision,"Record actual action(s) and outcomes first");
- check(!s.pending.length&&!s.decisions.length,"Outstanding actions or events");
+ check(!s.pending.length&&!s.decisions.length&&!contactPending(s),"Outstanding actions, events or corridor contacts");
  s.log.push({clock:s.clock,type:"checkpoint-manual-completion",recipe:r.id,batch:c.batch,evidence:confirmation.evidence});s.revision++;c.batch++;c.expectedRevision=s.revision;if(c.batch===r.batches.length)c.status="complete";return c
 }
 
