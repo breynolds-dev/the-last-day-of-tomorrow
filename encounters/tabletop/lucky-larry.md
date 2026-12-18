@@ -12,8 +12,8 @@ LOC-MK-02 · NPC-larry
 
 ## If combat starts
 AC 10, HP 9, Speed 30, initiative −2; longsword −1 to hit, 1d8−1 Slashing (minimum 0). [Full block and physical incident inventory](../lucky-larry.md#custom-block).
-- **Fortuna's Favorite:** use the existing [six d20 reaction tables](../lucky-larry-reaction-tables.md) unchanged. Six sparks per loop, one mechanical spark per round, no rerolls. Actual physical incidents can substitute using that same budget. Cosmetic effects never spend sparks or change the rules.
-- A complete safe isolation, legitimate suppression/revocation or exhausted sparks means ordinary Larry. No invented escape or new hazard. He seeks to flee, apologize or help bystanders rather than fight.
+- **Fortuna's Favorite:** use the existing [six d20 reaction tables](../lucky-larry-reaction-tables.md) unchanged. Six sparks per loop, one mechanical spark per round, no rerolls. Actual physical incidents can substitute using that same budget. Spontaneous momentary manifestations are allowed even if not previously in the area (a falling anvil, a thief intercepting a hit, random magic); use the entry as written, not a new combatant, reward or extra turn. Cosmetic effects never spend sparks or change the rules.
+- A complete safe isolation, legitimate suppression/revocation or exhausted sparks means ordinary Larry. No invented escape or new mechanical hazard after protection ends. He seeks to flee, apologize or help bystanders rather than fight.
 
 **Outcome:** approved nomination or duty reassignment earns the voucher; stealing the cup or defeating Larry does not. Record actual prize holder and duty replacement. He can help civilian evacuation willingly, never as a disposable shield.
 
