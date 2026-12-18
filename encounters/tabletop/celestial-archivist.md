@@ -16,5 +16,7 @@ Use [Sphinx of Valor combat reference](../celestial-archivist.md#combat) (AC 17,
 - **Library Jurisdiction:** cannot deliberately attack authorized staff performing actual assigned duties except self-defense. Warn unauthorized visitors and allow departure before escalating. A badge is not invulnerability.
 - Physical shelves and doors, ordinary cover and actual item custody; no invented wards.
 
+For library comedy and reactive lines, see [reactive dialogue](../celestial-archivist.md#reactive-dialogue-and-performance).
+
 **Outcome:** proper access yields research and permission to request a Bell/Quill loan; only actual loan or taking changes item custody. Rejection reveals missing field. Other public clues remain independent; no required fight.
 
