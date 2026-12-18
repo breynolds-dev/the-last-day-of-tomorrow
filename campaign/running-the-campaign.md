@@ -11,7 +11,7 @@ A three-hour session can have a short recap, play, a break and a debrief. Cut be
 - Copy morning character sheets once. At reset restore them and the original world; retain discoveries and agreed permanent progression. Do not count resets as Long Rests.
 - Keep a short list of changes from the [baseline timeline](../timeline/master.md), not a location ledger for every NPC.
 - Summarize reliably mastered scenes with their actual elapsed time, costs and access; do not automatically repeat a chance-based success or require a written recipe.
-- Knowledge is the main progression. A meaningful breakthrough can earn ordinary Heroic Inspiration; mastery ranks and extra temporal gifts are not required. Agree before using optional legacy progression.
+- Knowledge is the main progression. A meaningful breakthrough can earn ordinary Heroic Inspiration. At each of the three [Temporal Gift milestones](../progression/temporal-gifts.md), each PC chooses one new gift. Track gifts on character sheets and reliable routines in plain language; no mastery ranks.
 
 ## Unexpected choices
 | Situation | Response |

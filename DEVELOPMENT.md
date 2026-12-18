@@ -1,11 +1,13 @@
 # Development roadmap — KISS
 
 ## Current direction: tabletop simplification
+
+KISS-01 progression clarification: retain the original 18 Temporal Gifts and three discovery milestones as active tabletop progression. Replace the rank ladder with remembered facts and demonstrated routines. No runtime or gift-effect changes; human balance testing remains pending.
 Owner instruction: keep this a simple tabletop adventure. **Cancel Phase 8C.4D.10P and further simulation expansion.** Earlier technical phases, candidate routes, regression counts and numeric model are historical compatibility work, not proof of table fun or active rules.
 
 | Pass | Goal | Status |
 |---|---|---|
-| KISS-01 | Active three-objective finale, qualitative outlets, simple clock, no default mastery ranks/gifts or checkpoint recipes, concise DM entry points | Implemented; needs human table feedback |
+| KISS-01 | Active three-objective finale, qualitative outlets, simple clock, no mastery ranks or checkpoint recipes; Temporal Gifts retained at three milestones, concise DM entry points | Implemented; needs human table feedback |
 | KISS-02 | Condense the eight major encounter sheets: hook, motive, telegraph, meaningful preparation, peaceful options, relevant combat stat block and outcomes; reduce special counters/gear combinations | Next |
 | KISS-03 | Simplify artifact cards and optional quest/festival instructions, preserving identity and core clues | Planned |
 | KISS-04 | Run human session playtests focusing on enjoyment, pacing, difficulty and DM workload; revise based on observations | Planned |

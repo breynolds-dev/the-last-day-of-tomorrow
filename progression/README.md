@@ -1,2 +1,2 @@
 # Progression
-Canonical Phase 1: [mastery](mastery.md) and [Temporal Gifts](temporal-gifts.md). Design complete; playtesting pending.
+Tabletop progression: remember [discoveries and reliable routines](mastery.md) and pick [Temporal Gifts](temporal-gifts.md) at three campaign milestones. No numerical mastery ranks. Gift balance awaits table playtesting.

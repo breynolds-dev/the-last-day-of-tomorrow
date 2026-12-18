@@ -1,8 +1,15 @@
-# Temporal Gifts — normative homebrew v1
+# Temporal Gifts — campaign progression
 
-> **Optional legacy rewards, not default progression.** Discoveries and reliable routines are the default reward; ordinary Heroic Inspiration can recognize meaningful breakthroughs. Only use these gifts by prior group agreement; do not silently revoke previously awarded gifts.
+Each PC chooses one new Temporal Gift at each of these three party milestones, whenever they actually occur:
 
-Additional campaign rewards, not feats or Epic Boons. At three campaign milestones (first reliable route, understanding divine depletion, understanding actual victory condition) each PC chooses one distinct gift. No death farming. Gifts earned mid-loop activate immediately unless morning-only; uses restore next reset, not Short/Long Rest. Permanent levels optional after major milestone, cap 13; apply next reset, record separately.
+- [ ] Establish the first reliable route.
+- [ ] Understand divine depletion.
+- [ ] Understand the actual victory condition.
+
+Mark each milestone once for the party. Each PC may choose a gift they do not already have; different PCs may choose the same gift. Gifts are additional campaign rewards, not feats or Epic Boons. Record gifts on character sheets; they persist through resets. Gifts earned mid-loop activate immediately unless morning-only. Once-per-loop uses refresh at the next reset, not a Short or Long Rest. No death farming.
+
+Permanent level advancement remains optional after a major milestone, to a maximum of level 13. Apply it at the next reset and record it separately. No mastery rank is required.
+
 | Gift | Precise effect |
 |---|---|
 | Perfect Recall | Automatically recall confirmed facts; no new knowledge |

@@ -11,7 +11,7 @@ Ask players whether they want reconnaissance, diplomacy, sabotage or direct reso
 Use actual Citadel access, optional ENC-17 security, ENC-08 anchor telegraphs and the console labels. Present the three [finale objectives](../../finale/tabletop.md) and possible solutions. If the operator dies, show that the danger can remain. No forced failed attempt.
 
 ## Finish or redirect
-Understanding the victory condition is a meaningful breakthrough; celebrate the discovery. If actual release succeeds, run ending now; otherwise record exact missing condition and possible next run.
+When the party first understands the actual victory condition, each PC chooses a Temporal Gift (once per campaign). If actual release succeeds, run ending now; otherwise record exact missing condition and possible next run.
 
 ## Debrief
 Has the ritual stopped? Is the stored power safe? Can Tock’s safeguard be released? What remains in the way?

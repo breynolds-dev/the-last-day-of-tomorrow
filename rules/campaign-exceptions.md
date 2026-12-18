@@ -2,7 +2,7 @@
 Normative design decisions; not playtested. All standard rules not listed remain 2024 SRD.
 | ID | Exception | Authority |
 |---|---|---|
-| EX-01 | World-state restoration, not Long Rest; retains knowledge/gifts/mastery | TL-01 |
+| EX-01 | World-state restoration, not Long Rest; retains knowledge, gifts and reliable routines | TL-01 |
 | EX-02 | Reset triggers and permanent victory preserves actual world | TL-02 |
 | EX-03 | Echo participation after actual death | DE-01 |
 | EX-04 | Bounded planar/time travel and Wish | DL-01 |
@@ -10,7 +10,7 @@ Normative design decisions; not playtested. All standard rules not listed remain
 | EX-06 | Designated divine effects resist antimagic | DL-03 |
 | EX-07 | Divine energy conservation | DL-04 |
 | EX-08 | Unique items and non-copyable enhancements | DL-05 |
-| EX-09 | Temporal mastery and Gifts in addition to normal feats | progression |
+| EX-09 | Temporal Gifts in addition to normal feats; remembered routines without mastery ranks | progression |
 | EX-10 | Deterministic checkpoint replay | checkpoints |
 | EX-11 | Item-specific action/attunement/slot exceptions | artifact interactions |
 | EX-12 | Time Stop consumes campaign deadline | spell interactions |
