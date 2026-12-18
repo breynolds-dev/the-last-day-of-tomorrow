@@ -1,4 +1,7 @@
 # Phase 6A — Divine energy mechanics
+
+> **Historical numerical model — not active tabletop rules.** For the KISS adventure use [the tabletop finale](tabletop.md). All quantities, rates, cell accounting and numeric timings below apply only to the retained simulation.
+
 Normative campaign homebrew, v1; numerical ledger scenarios executed in JS during development, not table-tested. [Machine config](energy-config.json). This is a fictional abstract resource, not HP, damage, spell slots, or physical energy. DL-04 and TL-02 remain foundational.
 
 ## The three objectives

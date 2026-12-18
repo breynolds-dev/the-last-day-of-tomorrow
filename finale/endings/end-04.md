@@ -5,7 +5,7 @@ narrative design; conditional selection tested; tabletop and full route feasibil
 temporary divine status materially used during a completed finale operation. Outlet: any. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
-Activate ART-06 at actual chair or use independently established lawful deity tag; no new generic appointment mechanism. Use actual active status to bypass Form damage immunity or make another legally permitted operation feasible. No authority or sink capacity from tag alone. Source, outlet and release unchanged.
+Activate ART-06 at actual chair or use independently established lawful deity tag; no new generic appointment mechanism. Use actual active status to bypass Form damage immunity or make another legally permitted operation feasible. No unrelated authority or automatic safety from a title alone. Source, outlet and release unchanged.
 
 ## Scene
 For a brief moment the mortals stand among powers that once seemed impossibly distant. Then the last stolen light leaves the vessel, and the sky belongs to everyone again.

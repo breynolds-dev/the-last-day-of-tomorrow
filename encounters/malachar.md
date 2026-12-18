@@ -1,4 +1,7 @@
 # ENC-08 — Malachar, Minor God of Ambition
+
+> **At the table:** [KISS finale](../finale/tabletop.md) governs shutdown/disposition and supersedes all numerical energy, outlet and engineering requirements here. Use only the relevant defenses and stat block; optional preparation is not a checklist.
+
 NPC-malachar; LOC-CI-03/04/05. Playable boss design, unplaytested; final catastrophe energy ledger and ending scripts Phase 6. Original homebrew deity inspired by Solar and lich-style external restoration, no assigned CR/XP. Do not treat defeating body as victory.
 ## Objective and presentation
 Stop dangerous accumulation and safely resolve stored divine energy, then disengage Tock's safeguard (TL-02/DL-04). Malachar believes the pantheon has underestimated him. He built a dangerously overloaded redistribution ritual; he is arrogant, not deliberately seeking universal annihilation. At 16:45 he rehearses a 47-minute speech beneath dozens of statues of himself. In the throne room the statues' shadows stretch toward a fractured sky. "I am not stealing divinity. I am consolidating underperforming departments." Then a distant scream stops mid-note. Stakes are real.

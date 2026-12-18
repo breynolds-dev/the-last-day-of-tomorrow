@@ -2,10 +2,10 @@
 narrative design; conditional selection tested; tabletop and full route feasibility pending
 
 ## Eligibility (after valid release only)
-contained + dispersed > 0. Outlet: contain or disperse. Other applicable modules can be combined. See [selection](README.md).
+The heroes safely contained or grounded the power. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
-Use existing cold-storage cells or grounding pylons. Inspect actual capacities, setup and isolation. Repair or alternative engineered sink only with measured compatibility, rate, finite capacity and durable safety under Phase6A; mundane gadgets do not magically absorb energy.
+Use the existing intact storage or grounding array. A credible alternative can work if genuinely safe. No calculations or engineering tracker.
 
 ## Scene
 The needle falls toward zero. A last harmless shimmer passes through the conduit. Somewhere a small warning label peels off, and the world stubbornly continues to exist.

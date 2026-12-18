@@ -1,4 +1,7 @@
 # Major encounters (draft)
+
+> **KISS table use:** prioritize hook, motive, danger telegraph, meaningful preparation/peaceful choices, outcome and the actual stat block. The historical optimization and statistical screening appendices are optional background, not a required checklist.
+
 | ID | Name | SRD 2024 foundation | Alternate solutions |
 |---|---|---|---|
 |ENC-01|[Sir Reginald](sir-reginald.md)|Original martial transmuter|authorization, 472-B, lunch, transfer, independent gauntlet inspections, family contest, recruitment|

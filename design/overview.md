@@ -9,4 +9,4 @@ Morning: burnt toast, wizard chicken, falling cabbages, festivities. Afternoon: 
 4. The Gods Must Be Incompetent: fallen gods, contracts and divine energy.
 5. How Not to Kill a God: celestial fortress; killing Malachar is insufficient.
 6. The Perfectly Normal Apocalypse: optimized heist, save the city, see tomorrow.
-Flexible pacing across 6–8 sessions. No mandatory linear quest sequence. Ordinary encounters show the heroes are competent; puzzle encounters reward observation over force. Final victory requires stopping energy accumulation and safely handling stored energy, not necessarily killing Malachar.
+KISS: straightforward D&D scenes, a simple clock, useful clues and meaningful choices, no simulation engine. Flexible pacing across 6–8 sessions. No mandatory linear quest sequence. Ordinary encounters show the heroes are competent; puzzle encounters reward observation over force. Final victory requires stopping energy accumulation and safely handling stored energy, not necessarily killing Malachar.

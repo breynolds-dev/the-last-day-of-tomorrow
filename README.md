@@ -1,33 +1,14 @@
 # The Last Day of Tomorrow
+A D&D 2024 / SRD 5.2.1 time-loop adventure for 3–6 level 11 heroes in Everwick. **DM spoilers.** Draft campaign, not yet tested with a live table.
 
-D&D 2024 / SRD 5.2.1 time-loop mini-campaign for level 11 heroes. **Public repository: DM spoilers.** Development scaffold, not a complete or playtested adventure.
+## Start here
+- [DM campaign guide](campaign/README.md) — flexible six-session adventure.
+- [At-table quick reference](dm/quick-reference.md) — the essentials at a glance.
+- [The finale](finale/tabletop.md) — three objectives, multiple solutions, no energy accounting.
+- [Player introduction](player-handouts/campaign-intro.md) and [festival program](player-handouts/festival-program.md) — spoiler-light.
 
-- [Campaign design](design/overview.md)
-- [Agent instructions](AGENTS.md)
-- [Roadmap](DEVELOPMENT.md)
-- [Configuration](campaign-config.json)
-- [Time loop](rules/time-loop.md)
-- [Divine laws](rules/divine-laws.md)
-- [Timeline](timeline/master.md)
-- [Knowledge matrix](knowledge/matrix.md)
-- [Encounters](encounters/README.md)
-- [Artifacts](artifacts/README.md)
-- [Quests](quests/README.md)
-- [SRD references](srd/README.md)
-- [Creative inspirations and source attribution](ATTRIBUTION.md)
-- [Licensing and SRD attribution](licenses/README.md)
+## Adventure references
+[Design](design/overview.md) · [Time loop](rules/time-loop.md) · [Divine laws](rules/divine-laws.md) · [Timeline](timeline/master.md) · [Everwick atlas](world/README.md) · [NPC schedules](npcs/README.md) · [Clues](knowledge/README.md) · [Encounters](encounters/README.md) · [Artifacts](artifacts/README.md) · [Quests](quests/README.md) · [Endings](finale/endings/README.md).
 
-- [Everwick world atlas](world/README.md)
-- [NPC schedules](npcs/README.md)
-- [Conditional timeline](timeline/conditional-events.md)
-- [Artifact placements](artifacts/placements.md)
-- [Phase 2 checks](playtests/phase-2.md)
-
-- [Investigation guide](knowledge/README.md)
-- [False leads](quests/false-leads/README.md)
-- [Phase 3 validation](playtests/phase-3.md)
-
-## Running the adventure
-[DM campaign guide](campaign/README.md), [player introduction](player-handouts/campaign-intro.md), [festival program](player-handouts/festival-program.md). DM guide contains spoilers.
-
-[DM quick reference and lookup tools](dm/README.md) (DM spoilers).
+## Development
+**KISS:** the tabletop rules above govern play. Earlier DEU-based mechanics, machine records, runtime tools and numerical regression results are retained as historical optional technical work, not requirements for running this adventure. No simulation engine is needed. See [agent instructions](AGENTS.md), [current roadmap](DEVELOPMENT.md), [SRD references](srd/README.md), [attribution](ATTRIBUTION.md) and [licensing](licenses/README.md).

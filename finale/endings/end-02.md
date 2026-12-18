@@ -2,10 +2,10 @@
 narrative design; conditional selection tested; tabletop and full route feasibility pending
 
 ## Eligibility (after valid release only)
-consumed > 0. Outlet: kevin. Other applicable modules can be combined. See [selection](README.md).
+Kevin willingly helped resolve the stored power. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
-Recruit and test Kevin under ENC-03 and Phase6A; bring actual willing animal to landing apron, connect feed and verify capacity. Protect handler and feed line while transferring. Other outlets may resolve remainder. Source must be isolated and release completed.
+Recruit Kevin under ENC-03, demonstrate compatibility, bring him willingly to the landing apron, connect the feed and protect the handler. Use another safe outlet if needed. Stop the ritual and release the safeguard.
 
 ## Scene
 The great beast swallows the last luminous stream. The sky steadies. Kevin looks toward his handler, sits, and gives one enormous, earth-shaking wag of his tail.

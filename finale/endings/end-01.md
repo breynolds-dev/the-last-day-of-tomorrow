@@ -2,7 +2,7 @@
 narrative design; conditional selection tested; tabletop and full route feasibility pending
 
 ## Eligibility (after valid release only)
-returned > 0 and all drawn energy returned. Outlet: return. Other applicable modules can be combined. See [selection](README.md).
+The heroes returned stolen power to its original owners. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
 Use actual RETURN setup and original recipient channels; no required audience. Source can be shut down at either control. Complete release. No required Malachar disposition.

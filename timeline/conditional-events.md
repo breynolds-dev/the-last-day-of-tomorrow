@@ -13,8 +13,8 @@ Canonical [interventions](interventions.json) and [events](events.json). Set a f
 | I-09 Accept hero title | 09:00–09:30 | hero-title | EVT-08 | Optional acceptance, later resignation clears flag; no title means no title-targeting. |
 | I-10 Invoke inspection | any time Reginald present | reginald-inspection | EVT-47, EVT-49 | Authenticated order; 10-minute deputy handoff if needed, 15-minute travel each way, 30-minute inspection; clear on return. |
 | I-11 Authorize treasury | 06:00–18:00; appointments from 09:20 | treasury-authorized | EVT-34 | Legitimate permission or corrected contract; access and dragon audit distinct. |
-| I-12 Stop accumulation | once accessible, or proven remote mechanism | ritual-stopped | EVT-09, EVT-10, EVT-11, EVT-13 | Finale method TBD; no new energy; stored energy remains. |
-| I-13 Resolve stored energy | once compatible sink or distribution established | energy-safe | EVT-14, EVT-15, EVT-66, EVT-67 | Finale method TBD; if both ritual-stopped and energy-safe and safeguard disengages set victory. |
+| I-12 Stop accumulation | once accessible, or proven remote mechanism | ritual-stopped | EVT-09, EVT-10, EVT-11, EVT-13 | Use labeled source controls, negotiation or credible other method. Stored power remains. |
+| I-13 Resolve stored energy | once compatible sink or distribution established | energy-safe | EVT-14, EVT-15, EVT-66, EVT-67 | Use the safe outlets or another credible solution. Release Tock’s safeguard after both objectives. |
 | I-14 Extend deadline | before current deadline, wherever artifact held | deadline-extended | EVT-14, EVT-15, EVT-66, EVT-67 | Procrastination Hourglass once per loop, deadline becomes 18:30; location is initial clue only. |
 | I-15 Archive permit | 06:00–18:00 | archive-permit | EVT-45 | Public visitor application; normal research access, not restricted collection. |
 | I-16 Discover laundry map | any time workshop accessible | laundry-map | EVT-19 | Resolve missing sock quest or negotiate access. |
@@ -36,4 +36,4 @@ Phase 4A celestial batch: [overrides](celestial-overrides.md) govern individual 
 
 Phase 4C: [optional combat hooks](conventional-combat.md) follow actual event conditions; encounter-local resolved state is tracked separately from intervention flags.
 
-Phase6A: [divine energy mechanics](../finale/energy-mechanics.md) defines source rates and storage independently of operator, EVT-13 rate change, EVT-63 conditional release, actual I-12/I-13 and safeguard release. Hard-capacity destruction can precede extended deadline. No event times changed.
+Tabletop: [KISS finale](../finale/tabletop.md) governs I-12/I-13 and release. EVT-13 intensifies if source connected; EVT-63 may release its existing roster if source connected and bays open. No numerical threshold or hidden early collapse. Event times unchanged.

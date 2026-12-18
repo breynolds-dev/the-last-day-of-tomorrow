@@ -39,7 +39,7 @@ Prompt: What was the device designed to do?
 ## R06 — Death is not a shutdown
 Facts: K12, K13, K16, K25, K26. Candidate scenes: CL-25, CL-26, CL-28, CL-31, CL-48, CL-49, CL-92, CL-99.
 
-Actual ledger/diagram shows remaining energy, outlet capacity and release. Give facts without mandatory roll. No forced false victory.
+The diagram explains the source, safe outlets and release. Give facts without mandatory rolls or numerical accounting. No forced false victory.
 
 Prompt: What remains to be done if he dies now?
 

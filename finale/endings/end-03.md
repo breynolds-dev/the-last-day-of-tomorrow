@@ -2,7 +2,7 @@
 narrative design; conditional selection tested; tabletop and full route feasibility pending
 
 ## Eligibility (after valid release only)
-effective legal suspension was recorded and complied with. Outlet: any. Other applicable modules can be combined. See [selection](README.md).
+A valid lawful suspension materially helped stop the ritual. Outlet: any. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
 Obtain valid Justicar order under the procedure in authority.md, present to Malachar or implement through authorized control operator. Actual suspension and physical shutdown recorded; choose any adequate outlet and release. Aurelius inquiry is useful evidence but not a compulsory document.

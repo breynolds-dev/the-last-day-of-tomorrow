@@ -1,4 +1,7 @@
 # ENC-18 — Reality Is Coming Apart
+
+> **At the table:** [KISS finale](../../finale/tabletop.md) governs the 17:15 event: source still connected and bays open. Ignore numerical thresholds and use the actual roster and existing prevention options.
+
 LOC-CI-05 · EVT-63 · 17:15
 
 Unstable conduits vent elemental shapes while the room's shadows lose their owners.

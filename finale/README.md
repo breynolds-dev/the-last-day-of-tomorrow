@@ -1,4 +1,6 @@
-# Finale — Phase 6B
-[Energy mechanics](energy-mechanics.md), [machine config](energy-config.json), [Malachar](../encounters/malachar.md), [authority and negotiation](authority.md), [eight alternate endings](endings/README.md). Complete three independent objectives before narrative classification. No mandatory boss kill, artifact, NPC or ending label. Phase6A numerical and Phase6B selection scenarios executed; full-day route, combat feasibility and tabletop remain pending. [Campaign guide](../campaign/README.md) provides session pacing. Next Phase6D route/checkpoint validation.
+# Finale
+**Use [the tabletop finale](tabletop.md).** Three objectives: stop the ritual, make the stored power safe, release Tock's safeguard. No mandatory boss kill, unique artifact, NPC or numerical resource ledger.
 
-Phase6D: [eight conditional route schedules](routes/README.md), [candidate checkpoints](../checkpoints/route-templates.md), [results](../playtests/phase-6d-results.json). Full tactical and world-state validation remains Phase8.
+Optional references: [Malachar](../encounters/malachar.md), [negotiation and authority](authority.md), [narrative endings](endings/README.md).
+
+Historical technical material (not active tabletop rules): [numerical energy mechanics](energy-mechanics.md), [machine config](energy-config.json), [conditional route schedules](routes/README.md), [candidate checkpoints](../checkpoints/route-templates.md). Their regression results are not human tabletop playtests.
