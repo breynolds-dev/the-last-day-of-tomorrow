@@ -17,5 +17,8 @@ For 3–6 level11 heroes (recommended4), six sessions suggested, expandable to e
 
 Sessions7–8 are optional extension space: one investigation/reconciliation loop and one finale attempt, or whatever the group actually needs. Never make players spend an extra loop solely to reach a target session count. If victorious earlier, end or play voluntary epilogue. If not victorious after eight, agree whether to continue or close with an unresolved ending; no fabricated success.
 
+## Progression
+Record discoveries and [reliable routines](../progression/mastery.md). Each PC chooses a [Temporal Gift](../progression/temporal-gifts.md) at each of three discovery milestones, independent of session or loop count. No mastery ranks; permanent levels are optional.
+
 ## Finale
 Use [the tabletop finale](../finale/tabletop.md), [authority](../finale/authority.md) and [narrative endings](../finale/endings/README.md). No energy accounting or engineering minigame. The party can win by a credible route of their own choosing.

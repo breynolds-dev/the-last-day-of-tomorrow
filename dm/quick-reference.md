@@ -17,6 +17,8 @@ DM only. Print or keep open; no software or energy ledger needed.
 
 **Finale:** Stop ritual → make stored power safe → release Tock's safeguard with party consent. Normally one 15-minute scene handles power once source isolated and outlet selected. Don't require killing Malachar or a unique item.
 
-**Reset:** Restore the morning world and resources; retain knowledge and agreed persistent changes. Summarize demonstrated reliable routines at their actual cost, not chance-based successes. No punishment for extra loops.
+**Progression:** First reliable route, understanding divine depletion, understanding victory condition: each earns every PC one new [Temporal Gift](../progression/temporal-gifts.md). No mastery ranks.
+
+**Reset:** Restore the morning world and resources; retain knowledge, earned gifts and agreed persistent changes. Refresh gift uses. Summarize demonstrated reliable routines at their actual cost, not chance-based successes. No punishment for extra loops.
 
 **End tonight:** note loop/time, location, discoveries, major changes, actual resources and next decision. 
