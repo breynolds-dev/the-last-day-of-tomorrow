@@ -373,3 +373,9 @@ Seven conditional disrupted-route scenarios using actual 06:00 baseline and shar
 Separate local adverse probe found an unfinished-outlet switch blocker when a broken outlet is disabled without changing nominal capacity: one completed RETURN setup interval remains and CONTAIN is rejected. Future runtime work should distinguish recoverable pause from actual abandonment/component change; no workaround or capacity fabrication in this phase.
 
 Local Node v24.24.0 aggregate 57/57 passed (56 JS suites plus six Python tests), reconstructed main 9058c3002bacf2857e09d59b21ecc4c93c57962c plus this patch. No Actions triggered.
+
+## Phase 8C.4D.10O — Production energy failure recovery
+
+Explicit trusted abandonment and actual component-change invalidation at unchanged capacity close the 10N partial setup blocker without destroying paused progress or unrelated passive transfer. Ordered 400/350/250 DEU physical cell accounting, sealed damage preserves exact balance, verified safety return moves existing energy to vessel, failed line blocks safe release until actual recovery or independently verified uncontrolled release reset. Immediate hard-capacity priority, bounded aggregate compatibility, verified legacy adoption, save/reset, trusted CLI and DM-only AI projection. Directed victories 16:52:48 (822 contained), 17:19:06 (40 contained / 782 returned), 17:15:18 (472 contained / 350 returned); actual unsafe release and late 1256-DEU hard-capacity failures. No new canon, automated engineering/combat, or filled non-containment breach support. See playtests/phase-8c4d10o-energy-recovery.md. Actions inactive.
+
+Local Node v24.24.0 aggregate 58/58 passed (57 JS suites plus six Python tests), reconstructed main d85427066c7b47db877ccfb15e1e2f30dfda99d6 plus this patch. Final directed hard-capacity and CLI coverage also reran independently. No Actions triggered.
