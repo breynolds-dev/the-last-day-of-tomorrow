@@ -1,3 +1,4 @@
+import {inTransit,reconcileTravel} from "./travel.mjs";
 import {reconcileKevinFeed,kevinSetupAvailable} from "./kevin-feed.mjs";
 import {npcWorkAvailable} from "./support.mjs";
 // Shared control-work guards. Only the trusted state API creates work intervals.
@@ -8,8 +9,9 @@ export const workLocation=(a,config)=>config.controls[a.control]?.location;
 const disables=new Set(['incapacitated','unconscious','paralyzed','petrified','stunned']);
 export const ableOperator=p=>!!p&&!p.dead&&p.hp>0&&!(p.conditions??[]).some(c=>disables.has(c.toLowerCase()));
 export const availableOperator=(p,location)=>ableOperator(p)&&p.location===location;
-export const incrementalOperatorAvailable=(s,a,location)=>a.operatorKind==="npc"?npcWorkAvailable(s,a,location):availableOperator(s.world.pcs.find(p=>p.id===a.actor),location);
+export const incrementalOperatorAvailable=(s,a,location)=>!inTransit(s,a.actor)&&(a.operatorKind==="npc"?npcWorkAvailable(s,a,location):availableOperator(s.world.pcs.find(p=>p.id===a.actor),location));
 export function cancelUnavailableWork(s){
+ reconcileTravel(s);
  reconcileKevinFeed(s);
  const removed=s.pending.filter(a=>{if(!controlAction(a))return false;const p=s.world.pcs.find(p=>p.id===a.actor);return a.type==='control-work'?!incrementalOperatorAvailable(s,a,a.location):!ableOperator(p)||(a.locationAtStart!==undefined&&p.location!==a.locationAtStart)});
  if(removed.length){s.pending=s.pending.filter(a=>!removed.includes(a));for(const a of removed)s.log.push({clock:s.clock,type:'control-interrupted',id:a.id,reason:'operator unavailable',actor:a.actor})}

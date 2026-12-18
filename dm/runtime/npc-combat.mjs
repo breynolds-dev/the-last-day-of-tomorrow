@@ -1,3 +1,4 @@
+import {inTransit} from "./travel.mjs";
 // Selected verified ENC-01/03–08 health and finite spell-use ledger.
 // No attack, spell effect, restoration, recruitment or actual turn is inferred.
 const check=(v,m)=>{if(!v)throw Error(m)};
@@ -36,7 +37,7 @@ export function npcActionUsed(s,id,kind='action'){
 export function recordNpcCombatAction(s,a){
  check(s.status==='active'&&a?.dmApproved===true&&a.expectedRevision===s.revision&&!s.decisions.length&&typeof a.evidence==='string'&&a.evidence.trim()&&a.npcAction===true,'Current DM approval of actual NPC action required');
  const n=Object.hasOwn(s.world.npcs??{},a.actor)?s.world.npcs[a.actor]:null,w=n?.support,spec=profile(a.actor);
- check(n?.combat&&!s.world.pcs.some(p=>p.id===a.actor)&&npcCombatAble(n)&&w&&w.location===n.location&&a.location===n.location&&['access','authority','consent','coverage','ready'].every(k=>w[k]===true),'Actual ready qualified NPC at assigned location required');
+ check(!inTransit(s,a.actor)&&n?.combat&&!s.world.pcs.some(p=>p.id===a.actor)&&npcCombatAble(n)&&w&&w.location===n.location&&a.location===n.location&&['access','authority','consent','coverage','ready'].every(k=>w[k]===true),'Actual ready qualified NPC at assigned location required');
  check(['protect','escort','operator','advise'].includes(w.role),'NPC role does not authorize this support action');
  const ability=spec&&Object.hasOwn(spec.actions,a.ability)?spec.actions[a.ability]:null;
  check(ability,'Unsupported selected NPC ability');
