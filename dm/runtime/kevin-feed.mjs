@@ -1,3 +1,4 @@
+import {inTransit} from "./travel.mjs";
 import {npcCombatAble} from "./npc-combat.mjs";
 // Existing K-G and Phase6 physical feed route. This API records actual DM facts;
 // it never recruits, transports, calms, trains or infers the residue test.
@@ -7,13 +8,13 @@ const check=(v,m)=>{if(!v)throw Error(m)};
 const disables=new Set(['incapacitated','unconscious','paralyzed','petrified','stunned']);
 const support=(s,id,role)=>{
  const n=s.world.npcs?.[id],w=n?.support;
- return npcCombatAble(n)&&n.location===APRON&&w?.location===APRON&&w.ref==='K-G'&&w.role===role&&['access','authority','consent','coverage','ready'].every(k=>w[k]===true);
+ return !inTransit(s,id)&&npcCombatAble(n)&&n.location===APRON&&w?.location===APRON&&w.ref==='K-G'&&w.role===role&&['access','authority','consent','coverage','ready'].every(k=>w[k]===true);
 };
 function factsAvailable(s,f){
  if(!f||!fields.every(k=>f[k]===true)||s.clock<16*3600||!s.world.flags.includes('citadel-open')||!s.sinkEnabled.kevin||!support(s,KEVIN,'participant'))return false;
  if(f.handlerKind==='npc')return f.handler==='NPC-margaret'&&support(s,f.handler,'handler');
  const p=s.world.pcs.find(p=>p.id===f.handler);
- return f.handlerKind==='pc'&&!!p&&!p.dead&&p.hp>0&&p.location===APRON&&!(p.conditions??[]).some(c=>disables.has(c.toLowerCase()));
+ return f.handlerKind==='pc'&&!inTransit(s,f.handler)&&!!p&&!p.dead&&p.hp>0&&p.location===APRON&&!(p.conditions??[]).some(c=>disables.has(c.toLowerCase()));
 }
 const proof=(s,f)=>f?.compatibility==='prior-demo'||f?.compatibility==='metered-sample'&&Number.isInteger(s.kevinSample?.testedAt);
 export const kevinFeedAvailable=s=>factsAvailable(s,s.kevinFeed)&&proof(s,s.kevinFeed);

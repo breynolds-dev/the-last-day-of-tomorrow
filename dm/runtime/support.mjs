@@ -1,3 +1,4 @@
+import {inTransit} from "./travel.mjs";
 import {npcCombatAble} from "./npc-combat.mjs";
 // Conditional, DM-recorded F-P13/F4 support; no recruitment or arrival is inferred.
 const check=(v,m)=>{if(!v)throw Error(m)};
@@ -19,7 +20,7 @@ export function validateSupportRecord(id,w,locations){
 }
 export const npcWorkAvailable=(s,a,location)=>{
  const n=Object.hasOwn(s.world.npcs??{},a.actor)?s.world.npcs[a.actor]:null,w=n?.support;
- if(!npcCombatAble(n)||!w||n.location!==location||w.location!==location||w.role!=='operator'||!keys.every(k=>w[k]))return false;
+ if(inTransit(s,a.actor)||!npcCombatAble(n)||!w||n.location!==location||w.location!==location||w.role!=='operator'||!keys.every(k=>w[k]))return false;
  const spec=Object.hasOwn(assignments,a.actor)?assignments[a.actor]:null;
  // Kevin setup additionally requires separate physical feed guards in describeWork.
  return !!spec&&spec.roles.includes('operator')&&w.ref===spec.ref&&(a.operation==='source-off'||a.operation==='outlet'&&['return','contain','disperse','kevin'].includes(a.sink));
@@ -30,6 +31,6 @@ export function recordNpcSupport(s,a,cancelUnavailableWork){
  check(n&&!n.dead&&a.location===n.location,'Actual living NPC at recorded location required');
  const support={ref:a.ref,role:a.role,location:a.location,...Object.fromEntries(keys.map(k=>[k,a[k]])),evidence:a.evidence};
  validateSupportRecord(a.actor,support);
- check(!support.ready||npcCombatAble(n),"Incapacitated NPC cannot be ready");
+ check(!support.ready||!inTransit(s,a.actor)&&npcCombatAble(n),"Incapacitated NPC cannot be ready");
  n.support=support;cancelUnavailableWork(s);s.log.push({clock:s.clock,type:'npc-support-recorded',actor:a.actor,support:JSON.parse(JSON.stringify(support))});s.revision++;return s;
 }

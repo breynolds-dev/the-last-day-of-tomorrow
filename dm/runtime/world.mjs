@@ -1,6 +1,7 @@
 import {initializeNpcCombat,validateNpcCombat,invalidateCombatReadiness,npcCombatAble} from "./npc-combat.mjs";
 import {closeKevinWindow} from "./kevin-feed.mjs";
 import {validateSupportRecord} from "./support.mjs";
+import {inTransit} from "./travel.mjs";
 import {cancelUnavailableWork,emptyControlWork} from "./control-work.mjs";
 function clone(x){return JSON.parse(JSON.stringify(x))}
 
@@ -39,8 +40,8 @@ export function applyWorldTransaction(s,tx,reg){
  for(const o of tx.operations){
  switch(o.type){
  case "pc-health":{const p=pc(o.id);p.hp=o.hp;p.dead=o.dead;break}
- case "pc-move":{const p=pc(o.id);requireThat(!p.dead,"Dead PC cannot move physically");location(o.location);p.location=o.location;break}
- case "npc-state":{const n=npc(o.id);location(o.location);requireThat(typeof o.dead==="boolean"&&typeof o.override==="boolean","NPC state must be explicit");if(n.support&&(n.location!==o.location||n.dead!==o.dead))n.support.ready=false;if(n.combat){requireThat(!n.dead||o.dead,"Tracked NPC restoration requires explicit health outcome");if(o.dead)n.combat.hp=0}Object.assign(n,{location:o.location,dead:o.dead,override:o.override});invalidateCombatReadiness(n);break}
+ case "pc-move":{const p=pc(o.id);requireThat(!p.dead&&!inTransit(next,o.id),"Dead PC or active traveler cannot move directly");location(o.location);p.location=o.location;break}
+ case "npc-state":{const n=npc(o.id);requireThat(!inTransit(next,o.id)||n.location===o.location,"Active traveler cannot move directly");location(o.location);requireThat(typeof o.dead==="boolean"&&typeof o.override==="boolean","NPC state must be explicit");if(n.support&&(n.location!==o.location||n.dead!==o.dead))n.support.ready=false;if(n.combat){requireThat(!n.dead||o.dead,"Tracked NPC restoration requires explicit health outcome");if(o.dead)n.combat.hp=0}Object.assign(n,{location:o.location,dead:o.dead,override:o.override});invalidateCombatReadiness(n);break}
  case "npc-combat-init":{const n=npc(o.id);initializeNpcCombat(o.id,n,o);invalidateCombatReadiness(n);break}
  case "npc-health":{const n=npc(o.id);requireThat(n.combat&&typeof o.dead==="boolean","Tracked NPC health and death required");if(n.support&&n.dead!==o.dead)n.support.ready=false;n.combat.hp=o.hp;n.dead=o.dead;invalidateCombatReadiness(n);break}
  case "npc-resource-spent":{const n=npc(o.id);requireThat(n.combat&&Object.hasOwn(n.combat.resources,o.key)&&Number.isInteger(o.count)&&o.count>0,"Recorded actual finite NPC expenditure required");n.combat.resources[o.key]-=o.count;break}

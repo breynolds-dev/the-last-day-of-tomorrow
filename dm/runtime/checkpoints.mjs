@@ -1,3 +1,4 @@
+import {inTransit} from "./travel.mjs";
 function check(ok,msg){if(!ok)throw Error(msg)}
 
 function clone(x){return JSON.parse(JSON.stringify(x))}
@@ -45,14 +46,14 @@ export function validateRecipe(r,reg){
 
 function unmet(s,a){
  const pc=s.world.pcs.find(p=>p.id===a.actor);
- if(!pc||pc.dead||pc.hp===0||pc.location!==a.location)return "Actor unavailable or wrong location";
+ if(!pc||inTransit(s,pc.id)||pc.dead||pc.hp===0||pc.location!==a.location)return "Actor unavailable or wrong location";
  if(s.pending.some(p=>p.actor===a.actor))return "Actor occupied";
  for(const p of a.requires){
  let ok=false;
  switch(p.type){
  case "fact":ok=s.persistent.facts.includes(p.id);break;
  case "flag":ok=s.world.flags.includes(p.id)===(p.present!==false);break;
- case "npc":{const n=s.world.npcs[p.id];ok=!!n&&!n.dead&&n.location===p.location;break}
+ case "npc":{const n=s.world.npcs[p.id];ok=!!n&&!inTransit(s,p.id)&&!n.dead&&n.location===p.location;break}
  case "item":{const i=s.world.items[p.id];ok=!!i&&i.status===p.status&&i.holder===(p.holder??null)&&i.location===(p.location??null)&&(p.minimumCharges===undefined||i.charges!==null&&i.charges>=p.minimumCharges);break}
  case "resource":ok=(pc.resources[p.key]?.current??-1)>=p.minimum;break;
  case "condition-absent":ok=!pc.conditions.includes(p.id);break;

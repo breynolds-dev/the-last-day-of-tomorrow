@@ -1,3 +1,4 @@
+import {validateTravel} from "./travel.mjs";
 import {validateKevinFeed} from "./kevin-feed.mjs";
 import {createHash} from 'node:crypto';
 import {readFileSync,writeFileSync,renameSync,unlinkSync} from 'node:fs';
@@ -15,6 +16,7 @@ export function validateSave(s,ctx,reg){
  if(!Array.isArray(s.world.flags)||s.world.flags.some(f=>!ctx.allowedFlags.includes(f)))throw Error('Invalid flags');
  if(!Array.isArray(s.persistent?.facts)||s.persistent.facts.some(f=>!reg.facts.includes(f)))throw Error('Unknown fact');
  if(!Array.isArray(s.pending)||new Set(s.pending.map(a=>a.actor)).size!==s.pending.length||s.pending.some(a=>a.end<=s.clock||a.end%6||!(a.type==="control-work"&&a.operatorKind==="npc"?a.npcAction===true&&Object.hasOwn(s.world.npcs,a.actor)&&!s.world.npcs[a.actor].dead&&!s.world.pcs.some(p=>p.id===a.actor):s.world.pcs.some(p=>p.id===a.actor&&!p.dead))))throw Error('Invalid pending queue');
+ validateTravel(s);
  validateControlWork(s,ctx);
  validateKevinFeed(s);
  if(!Array.isArray(s.eventsDone)||new Set(s.eventsDone).size!==s.eventsDone.length||s.eventsDone.some(id=>!ctx.events.some(e=>e.id===id&&seconds(e.time)<=s.clock)))throw Error('Invalid event history');

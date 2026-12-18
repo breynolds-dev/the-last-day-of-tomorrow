@@ -1,3 +1,4 @@
+import {inTransit,advanceTravel,reconcileTravel,recordTravel} from "./travel.mjs";
 import {npcActionUsed,recordNpcCombatAction} from "./npc-combat.mjs";
 import {recordKevinFeed,reconcileKevinFeed,kevinSetupAvailable,selectKevinFeed,consumeKevinCredit,recordKevinSample,emptyKevinSample,closeKevinWindow} from "./kevin-feed.mjs";
 import {recordNpcSupport} from "./support.mjs";
@@ -19,7 +20,7 @@ export function createRuntime({config,events,allowedFlags,baseline,persistent={}
  check(!Object.values(baseline.npcs??{}).some(n=>Object.hasOwn(n,"support")||Object.hasOwn(n,"combat")),"Support and combat snapshots must be recorded in actual loop, not morning baseline");
  const morning=copy({...baseline,flags:[...new Set(initialFlags)]});
  const durable=copy({facts:[],notes:[],mastery:{},gifts:{},permanentLevels:{},recipes:[],...persistent});
- const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],controlWork:emptyControlWork(),kevinFeed:null,kevinSample:emptyKevinSample(),decisions:[],log:[],history:[],status:"active",revision:0};
+ const s={version:1,loop:1,clock:seconds(config.clock.start),deadline:seconds(config.clock.deadline),baseline:freeze(morning),world:copy(morning),persistent:durable,energy:copy(config.initial),sinkCapacity:Object.fromEntries(config.sinks.map(x=>[x.id,x.capacity*10])),sinkEnabled:Object.fromEntries(config.sinks.map(x=>[x.id,true])),durable:true,baysOpen:true,eventsDone:[],pending:[],travel:{},controlWork:emptyControlWork(),kevinFeed:null,kevinSample:emptyKevinSample(),decisions:[],log:[],history:[],status:"active",revision:0};
  s.energy.transfer=null;
  processBoundary(s,{config,events,allowedFlags});
  return s
@@ -100,7 +101,7 @@ function processBoundary(s,ctx){
  log(s,"event",{id:e.id,guardPassed:pass,outcome:outcome.outcome});
  if(pass&&!["EVT-12","EVT-13","EVT-15","EVT-67"].includes(e.id))s.decisions.push({id:e.id,clock:s.clock,outcome:outcome.outcome});
  }
- synchronize(s);
+ synchronize(s);reconcileTravel(s);
  if(s.clock>=s.deadline)requestReset(s,"deadline");
 }
 
@@ -109,7 +110,7 @@ export function schedule(s,action,ctx){
  check(!s.decisions.length,"Resolve outstanding event notices first");
  const a=copy(action);check(typeof a.id==="string"&&a.id&&!s.pending.some(p=>p.id===a.id)&&!s.log.some(l=>l.id===a.id&&l.type==="action-scheduled"),"Unique action ID required");
  check(s.world.pcs.some(p=>p.id===a.actor&&!p.dead),"Living actor required");
- check(!s.pending.some(p=>p.actor===a.actor),"Actor already occupied");
+ check(!inTransit(s,a.actor)&&!s.pending.some(p=>p.actor===a.actor),"Actor already occupied or in transit");
  check(typeof a.evidence==="string"&&a.evidence.trim()&&a.dmApproved===true,"DM-approved actual access and prerequisites required");
  check(Number.isInteger(a.seconds)&&a.seconds>0&&a.seconds%6===0,"Duration must be positive multiple of six seconds");
  check(a.operatorKind===undefined&&a.npcAction===undefined,"NPC actions require dedicated trusted support API");
@@ -152,6 +153,7 @@ export function adjudicateNpcCombatAction(s,a,reg){
  applyWorldTransaction(next,{dmApproved:true,expectedRevision:next.revision,evidence:a.evidence,operations:a.operations},reg);
  next.baseline=s.baseline;Object.assign(s,next);return s;
 }
+export function adjudicateTravel(s,a){recordTravel(s,a);cancelUnavailableWork(s);return s}
 export function adjudicateNpcSupport(s,a){return recordNpcSupport(s,a,cancelUnavailableWork)}
 export function interruptControlWork(s,a){
  workApproval(s,a);const p=s.pending.find(x=>x.id===a.id&&x.type==="control-work");
@@ -169,7 +171,7 @@ export function invalidateControlWork(s,a){
 export function advance(s,target,ctx){
  check(s.status==="active","Loop is not active");check(!s.decisions.length,"Resolve outstanding event notices first");check(Number.isInteger(target)&&target>=s.clock&&(target-s.clock)%6===0,"Target must be on six-second grid");
  check(!s.kevinSample?.window||target===s.clock,"Resolve the Kevin sample at the completed setup boundary first");
- while(s.clock<target&&s.status==="active"&&!s.decisions.length&&!s.kevinSample?.window){flow(s,ctx.config);s.clock+=6;if(s.world.pcs.every(p=>Array.isArray(p.effects)))expireEffects(s);processBoundary(s,ctx);assertEnergy(s)}
+ while(s.clock<target&&s.status==="active"&&!s.decisions.length&&!s.kevinSample?.window){flow(s,ctx.config);s.clock+=6;advanceTravel(s);if(s.world.pcs.every(p=>Array.isArray(p.effects)))expireEffects(s);processBoundary(s,ctx);assertEnergy(s)}
  s.revision++;return s
 }
 
@@ -195,4 +197,4 @@ export function adjudicate(s,change,ctx){
 
 export function voluntaryReset(s,consentingIds,{combatTurnComplete=false,inCombat=false}={}){check(s.status==="active","Loop is not active");check(s.world.pcs.every(p=>consentingIds.includes(p.id)),"Unanimous consent required, including Echo players");check(!inCombat||combatTurnComplete,"Wait for end of current turn");requestReset(s,"voluntary");s.revision++;return s}
 
-export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.controlWork=emptyControlWork();s.kevinFeed=null;s.kevinSample=emptyKevinSample();s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}
+export function reset(s,ctx){check(s.status==="reset-required","Reset not authorized");const archive={loop:s.loop,clock:s.clock,reason:s.resetReason,log:copy(s.log),facts:copy(s.persistent.facts)};s.history.push(archive);s.loop++;s.clock=seconds(ctx.config.clock.start);s.deadline=seconds(ctx.config.clock.deadline);s.world=copy(s.baseline);s.energy=copy(ctx.config.initial);s.sinkCapacity=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,x.capacity*10]));s.sinkEnabled=Object.fromEntries(ctx.config.sinks.map(x=>[x.id,true]));s.durable=true;s.baysOpen=true;s.eventsDone=[];s.pending=[];s.travel={};s.controlWork=emptyControlWork();s.kevinFeed=null;s.kevinSample=emptyKevinSample();s.decisions=[];s.log=[];s.status="active";delete s.resetReason;s.revision++;processBoundary(s,ctx);return s}
