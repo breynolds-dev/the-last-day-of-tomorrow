@@ -16,5 +16,7 @@ Use [ancient gold dragon combat reference](../aurelius.md#base-combat-quick-refe
 - **Treasury Audit:** on initiative 20 (losing ties), alternate between Late Penalty (visible target within 60 ft, DC20 Wis, 6d8 Psychic half on success) and Asset Seizure (DC20 Dex, Restrained by ledger chains until next initiative 20; action DC20 Athletics/Acrobatics frees). Valid exemption/correction ends the hostile audit; ordinary antimagic suppresses it. Do not track item suppression, spell-slot garnishment, separate conduit arrays, seal or later emergency reserve modifiers.
 - Do not add a dragon phase or new defenses when a clever plan succeeds.
 
+For extra dry accounting jokes and reactions, see [reactive dialogue](../aurelius.md#reactive-dialogue-and-performance).
+
 **Outcome:** lawful clearance releases the actual reward and allows inspection of the defective shelf (Crown ART-02 acquisition separate). Theft is not permission. If the dragon dies or is absent, public records and royal authorization remain available.
 
