@@ -2,19 +2,19 @@
 Optional pacing guide; not a session gate.
 
 ## Purpose
-Make the Citadel understandable as a physical system, not a mandatory boss fight.
+Make the Citadel understandable as a place with choices, not a mandatory boss fight.
 
 ## Opening
 Ask players whether they want reconnaissance, diplomacy, sabotage or direct resolution. Gateway opens16:00; no extra access gate based on session number.
 
 ## Playable beats
-Use actual Citadel access; ENC-17 optional security, ENC-08 four anchors, console diagram. Offer actual shutdown and outlets. If operator dies, show continued gauge only if actual stored balance/source warrant it. No forced failed attempt.
+Use actual Citadel access, optional ENC-17 security, ENC-08 anchor telegraphs and the console labels. Present the three [finale objectives](../../finale/tabletop.md) and possible solutions. If the operator dies, show that the danger can remain. No forced failed attempt.
 
 ## Finish or redirect
-Understanding actual victory condition earns third gift milestone when established. If actual release succeeds, run ending now; otherwise record exact missing condition and possible next run.
+Understanding the victory condition is a meaningful breakthrough; celebrate the discovery. If actual release succeeds, run ending now; otherwise record exact missing condition and possible next run.
 
 ## Debrief
-What are source state, stored balance, durable outlet, release condition? Which actual obstruction remains?
+Has the ritual stopped? Is the stored power safe? Can Tock’s safeguard be released? What remains in the way?
 
 ## Retrieve only as needed
 Facts: K10, K12, K13, K16, K25, K26, K28. Events: EVT-12, EVT-60, EVT-61, EVT-62, EVT-13, EVT-63. Encounters: ENC-08, ENC-17, ENC-18.

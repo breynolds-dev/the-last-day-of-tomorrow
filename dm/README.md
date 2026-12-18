@@ -1,4 +1,7 @@
 # DM reference tools — Phase 7A
+
+> **For the adventure:** begin with [the at-table quick reference](quick-reference.md). The historical read-only lookup and runtime tools below are optional; any older numerical record is superseded by [KISS tabletop rules](../finale/tabletop.md).
+
 DM-only; contains spoilers. Read-only lookup over canonical source records, with optional local index and directory generation. No external dependencies beyond Node.js.
 
 ```sh

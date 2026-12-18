@@ -1,4 +1,7 @@
 # Phase 7D — model-agnostic DM integration
+
+> **Optional technical adapter documentation.** For tabletop advice follow [KISS](../../AGENTS.md) and [the active finale](../../finale/tabletop.md); do not require the runtime ledger.
+
 An adapter library and prompt contract, not a deployed agent or MCP server. No model credentials, external packages, or network calls. Existing reference.mjs and runtime state/world modules remain authoritative.
 
 ## Host integration

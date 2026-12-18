@@ -2,10 +2,10 @@
 narrative design; conditional selection tested; tabletop and full route feasibility pending
 
 ## Eligibility (after valid release only)
-valid release; fallback or multiple nonzero outlet categories. Outlet: hybrid. Other applicable modules can be combined. See [selection](README.md).
+Any valid release, especially mixed or creative solutions. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
-Use any lawful shutdown and durable compatible outlet combination. Record actual allocations and contributions; no required artifact or boss kill. Resolve any remaining balance, then release. Use this as base ending if no named approach fits or as primary framing for mixed dispositions.
+Use any successful shutdown and safe solution; narrate contributions and consequences. No required artifact, boss kill or numerical allocation.
 
 ## Scene
 The bells ring. A second passes. Then another. Nothing breaks, no light rewinds, and nobody wakes up in the inn. Tomorrow has finally begun to be possible.

@@ -11,7 +11,7 @@ Begin with shortened breakfast callback; ask one changed action per player. Esta
 Offer Larry and Reginald through actual public leads, or missing shoes/sock mysteries. CL-04,07,09,11,36,45,47; use one local conventional encounter if desired. Demonstrate actual evidence of failed attack or contract, not scripted failure.
 
 ## Finish or redirect
-One reliable reproducible route or meaningful technique, if earned; first gift milestone on actual reliable route. A party that bypasses every puzzle may investigate the ritual instead.
+One reliable routine or meaningful technique, if earned; note it in plain language. A party that bypasses every puzzle may investigate the ritual instead.
 
 ## Debrief
 Which step was reproducible, which depended on chance? What physical item or permission must be reacquired?

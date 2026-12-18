@@ -1,4 +1,7 @@
 # Checkpoint mechanics — normative homebrew v1
+
+> **Optional historical recipe subsystem.** Default tabletop mode uses plain-language notes for mastered reliable routines, actual elapsed time and normal costs; no recipe validator or automatic replay required.
+
 A checkpoint is a recipe for replay from 06:00, not an independent save game or teleport. Persistent recipe, transient resulting snapshot. Name variants; no mandatory linear route. 
 ## Record schema
 ID/version, name, parent recipe (optional), morning baseline version, ordered or parallel actions, actors, starting locations, prerequisites (facts, gear, conditions, event guards), duration in seconds, resource deltas (HP/slots/uses/charges/coins/consumables/attunement), world deltas (NPC location/alive/allegiance, doors, events), ongoing effects with absolute expiry, endpoint time/location and unresolved risk. Every action references an encounter/scene ID. Shared resources identified by unique holder.

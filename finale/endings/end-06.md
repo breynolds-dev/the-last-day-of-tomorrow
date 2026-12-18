@@ -5,7 +5,7 @@ narrative design; conditional selection tested; tabletop and full route feasibil
 Malachar voluntarily complied with shutdown before release. Outlet: any. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
-Use ENC-08 F4 negotiation with actual corroborated failure evidence and credible safe alternative; 10 min outside combat or three meaningful exchanges on separate actions in combat if no active attack, as clarified in authority.md. Actual compliant action isolates inlet or relinquishes controls while heroes isolate. Any safe outlet, actual release.
+Use ENC-08 F4 negotiation with actual corroborated failure evidence and credible safe alternative; about ten minutes outside combat or meaningful ordinary exchanges on turns if no active attack, as clarified in authority.md. Actual compliant action isolates inlet or relinquishes controls while heroes isolate. Any safe outlet, actual release.
 
 ## Scene
 Malachar looks at the empty vessel. For the first time he has nothing prepared to say. He folds the pages of his speech and puts them down.

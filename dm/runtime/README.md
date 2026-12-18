@@ -1,4 +1,7 @@
 # Phase 7B.1 — runtime foundation
+
+> **Optional historical simulation tools.** The active tabletop adventure uses [the KISS finale](../../finale/tabletop.md), not the DEU runtime, and needs no software.
+
 Dependency-free JavaScript module; no LLM required. Current scope is deterministic shared clock, pending completion queue, event guard notices, integer-tenth energy accounting, explicit DM-approved operations and reset lifecycle. Not an autonomous DM or full world simulator.
 
 ## Integration

@@ -11,7 +11,7 @@ Use actual known evidence to name open questions; no unsolicited exposition of u
 Public manuscript, dossier and charter establish Malachar and original network; shrine voices and gold tears corroborate; archive visitor/loans optional. Show individual title immunity/resignation if desired. At15:00 gods manifest where actually scheduled.
 
 ## Finish or redirect
-Understanding divine depletion earns second gift milestone only if actually established. Confirm that stopping a god is not the same as stopping machinery if evidence obtained. Early finale attempts welcome.
+Understanding divine depletion is a meaningful breakthrough. Confirm that stopping a god is not the same as stopping machinery if evidence obtained. Early finale attempts welcome.
 
 ## Debrief
 Who is stealing energy? Why does authority matter? What is the distinction between source and storage?

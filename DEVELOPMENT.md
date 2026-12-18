@@ -1,4 +1,19 @@
-# Development roadmap
+# Development roadmap — KISS
+
+## Current direction: tabletop simplification
+Owner instruction: keep this a simple tabletop adventure. **Cancel Phase 8C.4D.10P and further simulation expansion.** Earlier technical phases, candidate routes, regression counts and numeric model are historical compatibility work, not proof of table fun or active rules.
+
+| Pass | Goal | Status |
+|---|---|---|
+| KISS-01 | Active three-objective finale, qualitative outlets, simple clock, no default mastery ranks/gifts or checkpoint recipes, concise DM entry points | Implemented; needs human table feedback |
+| KISS-02 | Condense the eight major encounter sheets: hook, motive, telegraph, meaningful preparation, peaceful options, relevant combat stat block and outcomes; reduce special counters/gear combinations | Next |
+| KISS-03 | Simplify artifact cards and optional quest/festival instructions, preserving identity and core clues | Planned |
+| KISS-04 | Run human session playtests focusing on enjoyment, pacing, difficulty and DM workload; revise based on observations | Planned |
+
+### Design decisions in KISS-01
+No DEU or substitute resource tracker in active play. One approximate 15-minute discharge scene for any viable outlet, ordinary single Utilize control actions, no hidden numerical collapse threshold. 17:15 overload uses source-connected/open-bays prevention. Preserve the 06:00 reset, 16:00 gate, 18:00 deadline, actual catastrophe and multiple endings. These are table-first design choices, not a claim that the prior numerical fixtures validate new timings. No active runtime requirement; old machine files remain unchanged. Existing specific standard D&D stats, unique artifact effects, geography, critical clue IDs and NPC identity retained. High-complexity encounters/artifacts remain for the next focused passes rather than being silently rewritten.
+
+## Historical development record (the numerical simulation, not the active tabletop design)
 Status: Phase 6D conditional route calculations complete; full world and tabletop validation pending.
 | Task | Dependencies | Acceptance criteria | Status |
 |---|---|---|---|
@@ -379,3 +394,6 @@ Local Node v24.24.0 aggregate 57/57 passed (56 JS suites plus six Python tests),
 Explicit trusted abandonment and actual component-change invalidation at unchanged capacity close the 10N partial setup blocker without destroying paused progress or unrelated passive transfer. Ordered 400/350/250 DEU physical cell accounting, sealed damage preserves exact balance, verified safety return moves existing energy to vessel, failed line blocks safe release until actual recovery or independently verified uncontrolled release reset. Immediate hard-capacity priority, bounded aggregate compatibility, verified legacy adoption, save/reset, trusted CLI and DM-only AI projection. Directed victories 16:52:48 (822 contained), 17:19:06 (40 contained / 782 returned), 17:15:18 (472 contained / 350 returned); actual unsafe release and late 1256-DEU hard-capacity failures. No new canon, automated engineering/combat, or filled non-containment breach support. See playtests/phase-8c4d10o-energy-recovery.md. Actions inactive.
 
 Local Node v24.24.0 aggregate 58/58 passed (57 JS suites plus six Python tests), reconstructed main d85427066c7b47db877ccfb15e1e2f30dfda99d6 plus this patch. Final directed hard-capacity and CLI coverage also reran independently. No Actions triggered.
+
+## KISS-01 verification
+Reviewed primary entry-point relative links (17 documents, no unresolved links), tabletop guide and campaign/ending consistency: source isolation alone is not victory; Kevin's refusal or damaged storage allows another credible outlet; a denied ruling leaves independent access/control possible; prevention at 17:15 is honored; uncompleted release at ordinary deadline resets; mixed outcomes may share ending scenes. These are desk walkthroughs, not live playtests. Historical aggregate run on Node v24.24.0: 58/58 passed (57 JS suites plus six Python unit tests), no runtime changes or Actions triggered. Old numerical tests establish historical compatibility only.

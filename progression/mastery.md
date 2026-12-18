@@ -1,4 +1,7 @@
 # Mastery — normative homebrew v1
+
+> **Historical optional subsystem.** Default tabletop play uses a note for a demonstrated reliable routine and its actual costs; no rank tracking or numeric mastery bonuses. Previous rules below are retained for groups that explicitly choose them.
+
 Track party-wide encounter-specific rank and named insights. After each meaningful distinct experiment or attempt that reveals a new useful fact or reliable technique, DM awards at most one rank per encounter per loop. No reward for repeating identical failures, farming deaths or trivial rolls. Successful encounter may unlock a replay without grinding ranks. Apply to participating time-bound heroes, including those briefed by party before next attempt.
 | Rank | Effect |
 |---|---|

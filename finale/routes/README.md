@@ -1,4 +1,7 @@
 # Phase 6D — route feasibility
+
+> **Historical technical route fixtures.** Not a required replay, running order or active timing model. Use [the tabletop finale](../tabletop.md) and actual choices.
+
 Eight example schedules checked against current travel graph and clue windows, with integer-tenth DEU calculations. This is a **conditional timing check**, not a full event/NPC/combat simulator. Graph reachability does not establish room access. No route is an unlocked checkpoint until demonstrated at table. Baseline assumes safe passage to distribution chamber, no hostile reconnection, intact outlet, consent and a living operator. Public gateway opens16:00; no new shortcuts. No unique item needed for routes01/02. Detour adds10 min where applicable; rerun ledger if changed. Group A/B briefing simultaneous; group C starts only after both arrive and brief.
 
 | Route | Conditional result | Endpoint |

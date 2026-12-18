@@ -5,10 +5,10 @@ Optional pacing guide; not a session gate.
 Let the party choose which final timeline they want to preserve.
 
 ## Opening
-Review known recipe prerequisites, actual actor/time/item constraints, risk and personal priorities. Rebuild morning baseline only on actual reset. No automatic grant of final-run gear.
+Review what the heroes learned, known reliable routines, available items and their personal priorities. Rebuild morning baseline only on actual reset. No automatic grant of final-run gear.
 
 ## Playable beats
-Use actual planned actions, allow deviations, run ledger and simultaneous groups. Confirm Tock warning and consent at safe release. Apply actual ending classifier and relevant consequence modules.
+Use the [three finale objectives](../../finale/tabletop.md), allowing deviations and concurrent groups. Confirm Tock’s warning and consent at safe release. Choose ending scenes based on what actually happened.
 
 ## Finish or redirect
 Successful release ends looping. If not achieved, extend to sessions7–8 or continue if group wants; never grant victory for schedule convenience. Do not force reset if safe timeline can be finished now.

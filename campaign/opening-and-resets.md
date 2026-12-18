@@ -18,7 +18,7 @@ Point to festival program and available exits. The uneven table can be examined 
 - 13:00: gold tears at Temple Square if siphon remains active. Let witness investigate actual CL scene; no fabricated effect after source isolation.
 - 15:00: gods manifest only at actual scheduled places and state. Aletheia's memory can fail mid-sentence; use available evidence, not hidden exposition.
 - 17:30: sun hesitates if unresolved and visible. Explain impending deadline if party knows it; no new arbitrary damage.
-- 17:59: if normal deadline unresolved, describe actual visible unraveling. Extension uses established cues; hard capacity may destroy reality sooner. Never trigger early purely for drama.
+- 17:59: if normal deadline unresolved, describe actual visible unraveling. An extension delays the final cue; actual destruction can still reset the world. Never trigger early purely for drama.
 
 ## First actual reset
 Resolve TL-02 trigger, including pending simultaneous effects and individual death Echo rules. Do not force a first-loop loss. At 06:00 restore snapshot; preserve only persistent ledger. Read opening motifs again, shortened:
@@ -30,7 +30,7 @@ Ask players what they remember. Tock's first explanation (bound temporal communi
 Explain actual reset triggers, morning restoration and retained knowledge. The source of the catastrophe is not automatically revealed. If asked why heroes, banner and emergency safeguard are the established premise; no secret chosen-one prophecy. Tock does not grant new items, information or free actions outside existing rules. Explain individual death/Echo when first relevant, voluntary reset requires unanimity and actual marks. For a party that already knows the loop at session zero, shorten dialogue, not mechanics.
 
 ## Later resets
-Use one motif or contrast rather than repeating full narration. Examples: "The rooster again." "You know exactly when the bell will ring." "Brenda reaches for the toast. What do you do before it burns?" If players changed routine, describe that change only after actual actions. On total party death avoid graphic replay unless wanted. Log cause/time, facts, mastery, gifts, recipes, unresolved questions. A reset is not a Long Rest. Never force players to repeat a solved conversation verbatim; execute valid recipe with actual time and dependencies.
+Use one motif or contrast rather than repeating full narration. Examples: "The rooster again." "You know exactly when the bell will ring." "Brenda reaches for the toast. What do you do before it burns?" If players changed routine, describe that change only after actual actions. On total party death avoid graphic replay unless wanted. Note cause/time, discoveries, useful routines and unresolved questions. A reset is not a Long Rest. Summarize a solved conversation with actual time, costs and prerequisites, without forcing repetition.
 
 ## Tock's voice
 Sarcastic about administration, sincere about lives. Use one short response to actual questions:
