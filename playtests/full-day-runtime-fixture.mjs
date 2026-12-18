@@ -118,7 +118,8 @@ function isolate(d,actor,control){
 }
 function outlet(d,actor,sink){for(let i=0;i<ctx.config.sinks.find(x=>x.id===sink).setupMinutes*10;i++)work(d,actor,'outlet','fallback',sink);assert.equal(d.s.energy.transfer,sink)}
 function release(d,actor){
- while(!safe(d.s))to(d,d.s.clock+6);
+ while(d.s.status==='active'&&!safe(d.s))to(d,d.s.clock+6);
+ assert(d.s.status==='active'&&safe(d.s),'No safe release before actual loop failure');
  at(d,[actor],E);schedule(d.s,approval(d,'Actual Tock warning, party informed consent and safeguard press',{id:'release-'+d.serial++,actor,type:'release',seconds:60,consent:true,warned:true}),ctx);to(d,d.s.clock+60);
  assert.equal(d.s.status,'victory');assertEnergy(d.s);
 }

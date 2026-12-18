@@ -28,3 +28,6 @@ ROUTE-01, ROUTE-05 and ROUTE-06 now have directed whole-day production-runtime f
 
 ## Phase 8C.4D.10M remaining integration
 ROUTE-02/03/04/07/08 now also have directed full-day fixtures; all eight original routes match exact selected resultant clocks and energy destinations using the runtime. Kevin consent/escort, authenticated Rule application, simultaneous clue work and charged Hourglass extension have explicit conditional evidence. The late route records actual overload but uses a selected external DM access/withdrawal outcome, not simulated hostile combat. See [results and limitations](../../playtests/phase-8c4d10m-full-day.md). No automatic checkpoint promotion, route guarantee or canon change.
+
+## Phase 8C.4D.10N directed adversity
+Seven additional shared-clock scenarios exercise missed clues, incomplete negotiation, denied lawful authority, withdrawn Kevin consent, changed finite storage components, interrupted RETURN and actual deadline reset followed by second-loop success. Alternative routes use actual evidence, independent access and finite energy disposition; no guaranteed hostile passage or automatic replay. See [adverse-day results](../../playtests/phase-8c4d10n-adversarial-day.md).
