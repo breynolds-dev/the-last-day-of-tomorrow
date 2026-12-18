@@ -1,4 +1,6 @@
 # ENC-02 — Lucky Larry, the Fortunate Fool
+
+> **Default tabletop play:** use the [short encounter sheet](tabletop/lucky-larry.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 Status: playable design, unbalanced/unplaytested homebrew. NPC-larry; LOC-MK-02. SRD inspiration Commoner (imported index AC10 HP4 CR0 XP10). Larry's custom statistics below; no validated CR/XP while blessed.
 ## Objective and tone
 Obtain the Grand Festival Prize: a mundane gold-plated champion's cup plus a steward-signed voucher for an escorted royal service visit (not treasury permission). Voucher issued to a legitimate winner or designated deputy, not merely someone who steals cup. It is useful access, not required for any main path. Larry sincerely wants to help, thinks he is terrible at guarding things (correct), and thinks his luck is normal (incorrect).

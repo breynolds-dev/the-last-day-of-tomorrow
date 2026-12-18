@@ -1,5 +1,7 @@
 # ENC-08 — Malachar, Minor God of Ambition
 
+> **Default tabletop play:** use the [short encounter sheet](tabletop/malachar.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
+
 > **At the table:** [KISS finale](../finale/tabletop.md) governs shutdown/disposition and supersedes all numerical energy, outlet and engineering requirements here. Use only the relevant defenses and stat block; optional preparation is not a checklist.
 
 NPC-malachar; LOC-CI-03/04/05. Playable boss design, unplaytested; final catastrophe energy ledger and ending scripts Phase 6. Original homebrew deity inspired by Solar and lich-style external restoration, no assigned CR/XP. Do not treat defeating body as victory.

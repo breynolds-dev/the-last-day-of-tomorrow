@@ -8,9 +8,12 @@ Owner instruction: keep this a simple tabletop adventure. **Cancel Phase 8C.4D.1
 | Pass | Goal | Status |
 |---|---|---|
 | KISS-01 | Active three-objective finale, qualitative outlets, simple clock, no mastery ranks or checkpoint recipes; Temporal Gifts retained at three milestones, concise DM entry points | Implemented; needs human table feedback |
-| KISS-02 | Condense the eight major encounter sheets: hook, motive, telegraph, meaningful preparation, peaceful options, relevant combat stat block and outcomes; reduce special counters/gear combinations | Next |
-| KISS-03 | Simplify artifact cards and optional quest/festival instructions, preserving identity and core clues | Planned |
+| KISS-02 | Condense the eight major encounter sheets: hook, motive, telegraph, meaningful preparation, peaceful options, relevant combat stat block and outcomes; reduce special counters/gear combinations | Implemented; needs human table feedback |
+| KISS-03 | Simplify artifact cards and optional quest/festival instructions, preserving identity and core clues | Next |
 | KISS-04 | Run human session playtests focusing on enjoyment, pacing, difficulty and DM workload; revise based on observations | Planned |
+
+### Design decisions in KISS-02
+Eight active short encounter sheets under encounters/tabletop/ link to the existing combat blocks, schedules and route detail. Reginald drops courtyard AC and material-unit accounting (actual stone still required); Aurelius retains two thematic audit effects without independent conduit tracking. Later supplemental combat gear/stat modifiers no longer apply by default. Larry retains EX-55 and his six reaction tables; Kevin retains animal-handling behavior, Mortimer restoration, Executioner jurisdiction/return, Archivist jurisdiction, and Malachar anchors. No runtime changes, new CR claims or numerical screening. Test pacing and difficulty at a real table.
 
 ### Design decisions in KISS-01
 No DEU or substitute resource tracker in active play. One approximate 15-minute discharge scene for any viable outlet, ordinary single Utilize control actions, no hidden numerical collapse threshold. 17:15 overload uses source-connected/open-bays prevention. Preserve the 06:00 reset, 16:00 gate, 18:00 deadline, actual catastrophe and multiple endings. These are table-first design choices, not a claim that the prior numerical fixtures validate new timings. No active runtime requirement; old machine files remain unchanged. Existing specific standard D&D stats, unique artifact effects, geography, critical clue IDs and NPC identity retained. High-complexity encounters/artifacts remain for the next focused passes rather than being silently rewritten.

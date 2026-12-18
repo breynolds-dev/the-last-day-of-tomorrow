@@ -1,17 +1,17 @@
-# Major encounters (draft)
+# Major encounters — tabletop sheets
 
-> **KISS table use:** prioritize hook, motive, danger telegraph, meaningful preparation/peaceful choices, outcome and the actual stat block. The historical optimization and statistical screening appendices are optional background, not a required checklist.
+> **Start with the short sheets below.** They govern tabletop play. Their linked original encounter records retain core stat blocks, schedules, clue/permission details and historical technical material. Do not apply retired support fixtures, preparation portfolios or screening calculations as default rules. Where old clue/fixture descriptions specify retired bonuses, keep the physical evidence and its safety or research purpose but do not promise the obsolete numerical effect. Resolve a player’s concrete intervention with ordinary rules and actual consequences; never require every fixture to be visited.
 
 | ID | Name | SRD 2024 foundation | Alternate solutions |
 |---|---|---|---|
-|ENC-01|[Sir Reginald](sir-reginald.md)|Original martial transmuter|authorization, 472-B, lunch, transfer, independent gauntlet inspections, family contest, recruitment|
-|ENC-02|[Lucky Larry](lucky-larry.md)|Commoner|coin, perfect trap, prize contest, voluntary departure, revoke blessing|
-|ENC-03|[Kevin](kevin.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
-|ENC-04|[Aurelius](aurelius.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
-|ENC-05|[Mortimer](mortimer.md)|Archmage|chess, security contract, disable six resurrection systems|
-|ENC-06|[Executioner](celestial-executioner.md)|Solar|change orders, resign title, diplomatic immunity, containment|
-|ENC-07|[Archivist](celestial-archivist.md)|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
-|ENC-08|[Malachar](malachar.md)|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
+|ENC-01|[Sir Reginald](tabletop/sir-reginald.md)|Original martial transmuter|authorization, 472-B, lunch, transfer, independent gauntlet inspections, family contest, recruitment|
+|ENC-02|[Lucky Larry](tabletop/lucky-larry.md)|Commoner|coin, perfect trap, prize contest, voluntary departure, revoke blessing|
+|ENC-03|[Kevin](tabletop/kevin.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
+|ENC-04|[Aurelius](tabletop/aurelius.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
+|ENC-05|[Mortimer](tabletop/mortimer.md)|Archmage|chess, security contract, disable six resurrection systems|
+|ENC-06|[Executioner](tabletop/celestial-executioner.md)|Solar|change orders, resign title, diplomatic immunity, containment|
+|ENC-07|[Archivist](tabletop/celestial-archivist.md)|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
+|ENC-08|[Malachar](tabletop/malachar.md)|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
 All custom CRs unvalidated. Ordinary encounters: animated laundry armor, cheese oozes, fire elementals, mimics, amateur necromancer, failed summoning. Verify XP against SRD before publication.
 
 Phase 4A benchmark batch: ENC-01 and ENC-02 playable design, no verified custom CR; historical first batch. [Template](benchmark-template.md), [acceptance cases](../playtests/phase-4a-benchmarks.md).
@@ -23,5 +23,5 @@ Phase 4A celestial batch: ENC-06/07/08 designed; 8/8 major encounters at design 
 ## Phase 4C
 [Conventional encounters](conventional/README.md): ENC-09–18, ten optional scenes and 30 fixed roster variants. Major encounter designs unchanged; conventional XP checked against pinned index, official trait audits and playtesting pending.
 
-## Revised balance target
-[Preparation-driven balance](preparation-balance.md) is the normative owner direction: unprepared fights Above High or effectively Impossible, multiple discoverable preparation levers, progressively easier combinations. Existing encounter stats are not yet certified against this target.
+## Historical balance target
+[Preparation-driven balance](preparation-balance.md) records the earlier technical design target: unprepared fights Above High or effectively Impossible, multiple discoverable preparation levers, progressively easier combinations. Existing encounter stats are not yet certified against this target.

@@ -1,4 +1,6 @@
 # ENC-04 — Auditor General Aurelius Goldscale
+
+> **Default tabletop play:** use the [short encounter sheet](tabletop/aurelius.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 NPC-aurelius, LOC-CR-03; playable design, unplaytested. Base srd:2024:monsters:ancient-gold-dragon; imported pinned record AC22 HP546 CR24 XP62000 (75000 in lair), not custom CR; official base checked against SRD 5.2.1 p.292.
 ## Objective and tone
 Obtain lawful treasury release or bypass custody; optionally discover Malachar's undeclared divine income. Aurelius is an ancient gold dragon who believes meticulous accounting prevents corruption. "Congratulations on saving the kingdom. According to our records, you owe 2,700,000 gold pieces, plus a modest processing fee." He is not secretly evil; he will honor correct law. Authorization to enter palace does not settle debt; treasury authorization I-11 lets party attend audit, not seize inventory.

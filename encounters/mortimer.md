@@ -1,4 +1,6 @@
 # ENC-05 — Professor Mortimer, Wizard Who Cannot Die
+
+> **Default tabletop play:** use the [short encounter sheet](tabletop/mortimer.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 NPC-mortimer; LOC-AC-04 and six linked devices. Playable design, unplaytested. Base srd:2024:monsters:archmage (AC17 HP170 CR12 XP8000, baseline numeric audit recorded in srd/validation.md). Custom restoration not included in base CR.
 ## Objective and tone
 Earn research/office access and learn ritual engineering, optionally disable restoration. Contract says "defeat Professor Mortimer in a challenge"; it does not specify combat. "I have died twelve times this week. Once was a paperwork error. Would you care for chess?" He is proud of his backups and enjoys genuinely losing a challenge more than being murdered. Not a secret agent of Malachar.

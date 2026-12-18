@@ -1,5 +1,7 @@
 # Preparation-driven encounter balance — owner direction
-Status: normative design target, not validated combat results. Supersedes earlier ordinary default difficulty recommendations for combat encounters ENC-01–18. Existing rosters, mechanics, clues and schedules remain unchanged until their individual remediation batches.
+> **Historical technical design target.** For tabletop play use the [short major encounter sheets](README.md); the older quantitative screening, portfolio requirements and gear modifiers below are not mandatory. Preserve dangerous unprepared encounters, rewarding investigation, credible alternatives and genuine peaceful solutions. Human table balance is untested.
+
+Previous status: normative design target, not validated combat results. Supersedes earlier ordinary default difficulty recommendations for combat encounters ENC-01–18. Existing rosters, mechanics, clues and schedules remain unchanged until their individual remediation batches.
 
 ## Difficulty progression
 Unprepared hostile engagement must be Above High or effectively Impossible for the intended 3–6 permanent level 11–13 PCs. Impossible means a demonstrated functional obstacle or overwhelming credible threat, not arbitrary immunity to player ingenuity. Low-risk noncombat activities, demonstrations, and ordinary NPC interactions need not become fights. No forced combat, no mandatory specific artifact, no retroactive counters or roster scaling during a loop.
