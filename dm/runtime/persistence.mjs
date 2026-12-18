@@ -5,7 +5,7 @@ import {readFileSync,writeFileSync,renameSync,unlinkSync} from 'node:fs';
 import {randomUUID} from 'node:crypto';
 import {freeze,validateWorld} from './world.mjs';
 import {validateControlWork} from "./control-work.mjs";
-import {assertEnergy,seconds} from './state.mjs';
+import {assertEnergy,seconds,safe} from './state.mjs';
 const hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 export function validateSave(s,ctx,reg){
  if(s.version!==1||!Number.isSafeInteger(s.revision)||s.revision<0||!Number.isSafeInteger(s.loop)||s.loop<1)throw Error('Invalid state header');
@@ -24,7 +24,7 @@ export function validateSave(s,ctx,reg){
  if(!Array.isArray(s.log)||!Array.isArray(s.history))throw Error('Missing logs');
  for(const spec of ctx.config.sinks){const key={return:'returned',contain:'contained',kevin:'consumed',disperse:'dispersed'}[spec.id],cap=s.sinkCapacity[spec.id];if(!Number.isInteger(cap)||cap< s.energy[key]||cap>spec.capacity*10||typeof s.sinkEnabled[spec.id]!=='boolean')throw Error('Invalid sink capacity');}
  if(s.energy.transfer!==null&&!ctx.config.sinks.some(x=>x.id===s.energy.transfer))throw Error('Invalid outlet');
- if(s.status==='victory'&&(!s.energy.safeguardDisengaged||s.energy.sourceConnected||s.energy.stored!==0||!s.durable))throw Error('Invalid victory');
+ if(s.status==='victory'&&(!s.energy.safeguardDisengaged||!safe(s)))throw Error('Invalid victory');
  if(s.status!=='victory'&&s.energy.safeguardDisengaged)throw Error('Invalid release');
  if(s.status==='active'&&(s.clock>=s.deadline||s.world.pcs.every(p=>p.dead)||s.energy.stored>ctx.config.thresholds.hardCapacity*10))throw Error('Invalid active state');
  return true;
