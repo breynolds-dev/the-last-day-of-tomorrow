@@ -9,7 +9,7 @@ DM only. Print or keep open; no software or energy ledger needed.
 |---|---|
 | Where / who / next event | [Atlas](../world/README.md), [NPC schedules](../npcs/README.md), [timeline](../timeline/master.md) |
 | Clues | [Investigation](../knowledge/README.md) — no successful roll required for core facts |
-| Encounter or item | [Encounters](../encounters/README.md), [artifacts](../artifacts/README.md) |
+| Encounter or item | [Short major encounter sheets](../encounters/README.md), [artifacts](../artifacts/README.md) |
 | Death and reset | [Death and Echoes](../rules/death-and-resurrection.md), [loop rules](../rules/time-loop.md) |
 | Finale | [Three objectives and alternatives](../finale/tabletop.md) |
 

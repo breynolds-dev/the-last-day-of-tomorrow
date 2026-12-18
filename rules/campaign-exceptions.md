@@ -1,4 +1,6 @@
 # Campaign exceptions registry
+
+> **Tabletop precedence:** ENC-01–08 use the [short encounter sheets](../encounters/README.md) and their explicit overrides. Earlier EX-13/15/34–38/47–55/58–59 technical encounter details apply only insofar as retained by those sheets; EX-55 Larry luck and existing artifact scopes remain in force. EX-26 numerical energy requirements remain superseded by the [tabletop finale](../finale/tabletop.md).
 Normative design decisions; not playtested. All standard rules not listed remain 2024 SRD.
 | ID | Exception | Authority |
 |---|---|---|

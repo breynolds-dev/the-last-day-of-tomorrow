@@ -378,3 +378,5 @@ Phase 8C.4D.10O energy recovery: original trusted runtime implementation of exis
 KISS-01 tabletop pivot: original campaign simplification of existing Everwick, TL-02/DL-04, ENC-03/08/18, CL investigation and END narratives. Removes DEU and technical precision from default play; uses existing action terminology and qualitative author-adjudicated resolutions. No new external source text, assets or standard rules imported. Previous numerical model remains historical; tabletop rules and timing changes require live table feedback.
 
 KISS-01 progression clarification: owner-approved retention of the original 18 Temporal Gifts and replacement of ranked mastery with remembered discoveries and reliable routines. No external material or changes to gift effects.
+
+KISS-02: tabletop condensation of ENC-01–08 using the original campaign characters, routes and previously verified base stat references. Original homebrew overrides simplify Reginald and Aurelius and retire supplemental gear modifiers from default play; EX-55 retained. No new external sources, SRD rules or assets imported. Human table balance pending.

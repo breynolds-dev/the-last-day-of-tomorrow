@@ -1,5 +1,7 @@
 # ENC-03 — Kevin, Devourer of Worlds
 
+> **Default tabletop play:** use the [short encounter sheet](tabletop/kevin.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
+
 > **At the table:** [KISS finale](../finale/tabletop.md) governs voluntary feeding. No DEU, rate or capacity tracking; the numeric feeding rules below are historical. Prioritize calm, consent and real handling, not gear checklists.
 
 NPC-kevin; LOC-SA-02; playable design, unplaytested. Base srd:2024:monsters:tarrasque, pinned source per srd/manifest.json. AC25 HP697 CR30 XP155000 are base values, not custom CR. Other baseline traits retrieved from upstream; official base stat block checked against SRD 5.2.1 pp.331–332. Do not balance this as a required level-11 fight.

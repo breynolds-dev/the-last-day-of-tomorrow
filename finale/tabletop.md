@@ -29,7 +29,7 @@ A broken or unsuitable outlet tells the heroes what is wrong; they may repair it
 - **18:00:** The normal loop ends if the three objectives are not complete. The Hourglass of Procrastination can extend the deadline to 18:30; other events stay at their usual times. Actual total party death or destruction of reality also resets the day. Warn before attempting to smash a charged vessel; no advance-forcing or hidden collapse threshold.
 
 ## Malachar without a mandatory battle
-Use [his encounter](../encounters/malachar.md) only for the defenses and actions relevant to the current scene. The four labeled anchors give him restoration, immunity, healing and command over bound constructs. The heroes can bypass or disable relevant anchors, but need not defeat all four to win. At an accessible labeled source control, use one Utilize action to isolate it (about a minute in exploration); use the manual fallback if the console is damaged.
+Use [his short encounter sheet](../encounters/tabletop/malachar.md) only for the defenses and actions relevant to the current scene. The four labeled anchors give him restoration, immunity, healing and command over bound constructs. The heroes can bypass or disable relevant anchors, but need not defeat all four to win. At an accessible labeled source control, use one Utilize action to isolate it (about a minute in exploration); use the manual fallback if the console is damaged.
 
 | Anchor | What the heroes notice | How to approach it |
 |---|---|---|
