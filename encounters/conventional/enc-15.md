@@ -1,4 +1,7 @@
 # ENC-15 — Academy Security Malfunction
+
+> For active play, start with the [quick tabletop card](tabletop.md#enc-15--academy-security-malfunction). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+
 LOC-AC-05 · EVT-52 · 13:30
 
 The security system identifies the laboratory as an unauthorized laboratory.
