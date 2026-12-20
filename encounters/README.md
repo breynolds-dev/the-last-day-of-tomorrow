@@ -1,4 +1,6 @@
-# Major encounters — tabletop sheets
+# Encounters — tabletop sheets
+
+For the ten ordinary scenes (ENC-09–18), use the [conventional quick tabletop cards](conventional/tabletop.md).
 
 > **Start with the short sheets below.** They govern tabletop play. Their linked original encounter records retain core stat blocks, schedules, clue/permission details and historical technical material. Do not apply retired support fixtures, preparation portfolios or screening calculations as default rules. Where old clue/fixture descriptions specify retired bonuses, keep the physical evidence and its safety or research purpose but do not promise the obsolete numerical effect. Resolve a player’s concrete intervention with ordinary rules and actual consequences; never require every fixture to be visited.
 
