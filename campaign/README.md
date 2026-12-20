@@ -1,6 +1,8 @@
 # The Last Day of Tomorrow — DM campaign guide
 For 3–6 level11 heroes (recommended4), six sessions suggested, expandable to eight. Use the KISS tabletop rules; older numerical simulation and optimization material is historical. No mandatory session/loop count, required puzzle order or required boss kill.
 
+For a ready-to-run opening, use [First session](first-session.md). For feedback during or after play, use [human tabletop playtesting](../playtests/tabletop.md).
+
 ## Before the first session
 - Agree on tone: absurd fantasy, escalating existential horror, repeated deaths, animal danger, and player control. Offer fade-to-black/skip options for repeated death, ask about boundaries, allow breaks. Never equate fictional reset with consent to distressing scenes.
 - Build 2024 PCs at level11; save a copy of the morning character sheets and jot down important world states. Choose conventional encounter variants before the first loop. Agree on a simple shared clock and how to summarize repeated routines. Explain time-loop mechanics as discovered (player-facing premise may disclose repetition if group prefers).

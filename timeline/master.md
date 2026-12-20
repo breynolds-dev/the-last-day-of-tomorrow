@@ -34,7 +34,7 @@ Canonical event data: [events.json](events.json), [interventions.json](intervent
 | 10:30 | EVT-27 | LOC-SA-04 | Firework sabotage | Margaret attempts cancellation; technician refuses without proof. |
 | 10:30 | EVT-41 | LOC-TR-04 | Missing left shoe | Fey trades information for harmless collection help. |
 | 10:45 | EVT-42 | LOC-OL-05 | Grand Archmage meeting | Binding appointment contract examined. |
-| 11:00 | EVT-07 | LOC-SA-04 | Fireworks | Fireworks trigger escape unless Kevin is calm or toy returned; resolve EVT-28. |
+| 11:00 | EVT-07 | LOC-SA-04 | Fireworks | Fireworks can trigger escape if Kevin is present, alive and uncalmed; actual calming, not merely toy receipt, prevents panic. Resolve EVT-28 per the short Kevin sheet. |
 | 11:00 | EVT-28 | LOC-SA-02 | Kevin's escape | Kevin escapes to SA-01, then heads toward MK-01 at 11:20; follow conditional route, no automatic death. |
 | 11:10 | EVT-43 | LOC-TR-05 | Cheese absorbs magic | Controlled low-energy test suggests sink principle. |
 | 11:20 | EVT-44 | LOC-TE-05 | Shrine whispers | Voice identifies drain without waiting for physical manifestation. |
@@ -62,7 +62,7 @@ Canonical event data: [events.json](events.json), [interventions.json](intervent
 | 16:30 | EVT-61 | LOC-CI-03 | Anchors flare | Observe independent protections; no mandatory battle. |
 | 16:45 | EVT-62 | LOC-CI-04 | Speech rehearsal | He boasts of mathematical calculations; records show design error. |
 | 17:00 | EVT-13 | LOC-CI-04 | Final ascension stage | Malachar attempts completion; stored energy still must be handled. |
-| 17:15 | EVT-63 | LOC-CI-05 | Energy conduit overload | Stored energy warning, conditional on unresolved energy; exact damage deferred. |
+| 17:15 | EVT-63 | LOC-CI-05 | Energy conduit overload | Tabletop: existing ENC-18 roster may release only if source remains connected and containment bays open. See tabletop finale below. |
 | 17:30 | EVT-64 | LOC-TE-06 | Sun hesitates | Ominous sign if victory not achieved. |
 | 17:50 | EVT-65 | LOC-OL-04 | Last portrait | Projected outcome available for final decision. |
 | 17:59 | EVT-14 | LOC-CI-05 | Reality unravels | Visible imminent collapse, not automatic damage unless scene defines it. |
