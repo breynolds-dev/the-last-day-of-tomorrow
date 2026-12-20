@@ -1,4 +1,7 @@
 # ENC-17 — The Citadel's Last Defense
+
+> For active play, start with the [quick tabletop card](tabletop.md#enc-17--the-citadels-last-defense). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+
 LOC-CI-02 · EVT-60 · 16:15
 
 A vast sentinel declares that the apocalypse is outside normal visiting hours.
