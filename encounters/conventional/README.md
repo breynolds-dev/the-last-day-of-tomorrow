@@ -15,12 +15,12 @@ Ten optional encounters; three fixed roster variants each. Select once before th
 | ENC-18 | [Reality Is Coming Apart](enc-18.md) | 5400 | 9000 | 12600 |
 
 ## Runtime
-Event opens an opportunity, not forced initiative. Apply existing event guards and actual scene trigger; no duplicate spawns. If no PCs present, resolve NPC evacuation/containment based on real actions, never assume all enemies automatically killed. Default unresolved creatures remain local unless actual movement occurs. Record encounter state separately from event flags, actual duration in rounds, costs and consequences. Existing critical clues stay independent. No encounter requires a unique artifact. Map dimensions are tactical sketches, not district travel distances. Phase6 ledger controls finale; no conventional fight ends loop by itself.
+Event opens an opportunity, not forced initiative. Apply existing event guards and actual scene trigger; no duplicate spawns. If no PCs present, resolve NPC evacuation/containment based on real actions, never assume all enemies automatically killed. Default unresolved creatures remain local unless actual movement occurs. Record encounter state separately from event flags, actual duration in rounds, costs and consequences. Existing critical clues stay independent. No encounter requires a unique artifact. Map dimensions are tactical sketches, not district travel distances. [Tabletop finale](../../finale/tabletop.md) governs all ritual outcomes; no numerical ledger or conventional fight alone ends loop.
 
 ## Official roster audit
 All 17 distinct creature bases and 30 variants checked against SRD 5.2.1. See [audit](../../srd/conventional-creature-audit.md) and individual scene notes. Standard creature-created entities are actual consequences, not arbitrary reinforcements. No roster resizing. Difficulty classification remains subject to 8C.4.
 
-See [Phase 8C.4A difficulty matrix](difficulty-matrix.md) for computed bands across permanent levels 11–13 and party sizes 3–6.
+Historical technical material (optional, not needed to run a session): see [Phase 8C.4A difficulty matrix](difficulty-matrix.md) for computed bands across permanent levels 11–13 and party sizes 3–6.
 
 Owner revision: the historical warm-up/below-Low combat recommendation is superseded by [preparation-driven balance](../preparation-balance.md). Existing rosters remain diagnostic baselines until individual redesign; noncombat activities remain optional and safe where appropriate.
 
