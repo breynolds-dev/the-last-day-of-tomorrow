@@ -1,4 +1,7 @@
 # ENC-11 — The Extremely Literal Fire Drill
+
+> For active play, start with the [quick tabletop card](tabletop.md#enc-11--the-extremely-literal-fire-drill). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+
 LOC-AC-02 · EVT-03 · 07:15
 
 A safety notice declares FIRE DRILL while the fire begins conducting its own drill.
