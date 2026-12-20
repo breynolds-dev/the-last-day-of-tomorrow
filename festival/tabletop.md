@@ -1,0 +1,139 @@
+# Festival — at the table
+
+Optional attractions, not a mandatory checklist. Actual hosts, location, schedule, safety and stock govern; no actor teleportation. Use the normal scene clock, listed prices and checks. Prize already claimed? Practice for fun, no identical replacement. Mark actual winners/paid rewards only if relevant and reset them in the morning. Cross-listed quest/encounter/item activities are one shared event; no double registration, cost or prize. No bookkeeping ledger required. [Quests](../quests/tabletop.md) · [Artifact acquisition](../artifacts/tabletop-acquisition.md) · [Player festival program](../player-handouts/festival-program.md).
+
+## [FEST-01 — Grand Melee Tournament](fest-01.md)
+LOC-MK-04 · 08:00–17:30 · NPC-archer
+
+> The judge holds up a wooden sword. 'Please remember: the medical tent is decorative.'
+
+Register 5 min/1 sp; three six-second exchanges, one melee attack each against actual AC using practice weapons. Use pinned Gladiator for opponent, no damage/hit-triggered powers. Most legal hits wins; tie draw; settle 5 min. 5 gp once per loop for legitimate win, free practice.
+
+**Clues:** CL-61 (linked record supplies their separate windows and handling times).
+
+## [FEST-02 — Archery Competition](fest-02.md)
+LOC-MK-02 · 08:00–09:00 · NPC-larry
+
+> Larry holds the bow backwards. 'I have been told this is technically against the rules.'
+
+Register 5 min/1 sp. Shoot three arrows at AC15 targets 60 ft away (18 sec); 2+ hits wins ribbon and 2 gp once per entrant per loop. Larry’s demonstration optional 5 min only if present; use ENC-02 quick tables for actual eligible events.
+
+**Clues:** CL-07, CL-36 (linked record supplies their separate windows and handling times).
+
+## [FEST-03 — Champion's Relay](fest-03.md)
+LOC-MK-02 · 08:00–17:30 · NPC-larry
+
+> Larry asks whether a relay can be completed in exchange for a sandwich.
+
+Same ENC-02 L2 relay: sandwich 1 sp or existing food, explain 5 min, register 5 min, observe 5 min; actual 30-ft cup course, genuine win allows voluntary nomination. If loss, duty deputy (5 min + steward approval); one cup and lawful service voucher, no treasury permission.
+
+**Clues:** CL-36, CL-97 (linked record supplies their separate windows and handling times).
+
+## [FEST-04 — Strength Championships](fest-04.md)
+LOC-MK-04 · 08:00–17:30 · NPC-archer
+
+> The judge points at a stone labelled PLEASE DO NOT LIFT THE FOUNDATION.
+
+Brick throw: 5 min/DC15 Athletics or buy 15 gp/5 min. Stone lift: 10 min/1 gp/DC20 Athletics or buy 100 gp/5 min or approved equal trade. Declare enhancements; legitimate win grants actual unclaimed ART-16 or ART-17 respectively; attunement separate.
+
+**Clues:** CL-61 (linked record supplies their separate windows and handling times).
+
+## [FEST-05 — Grappling Championships](fest-05.md)
+LOC-MK-04 · 08:00–17:30 · NPC-archer
+
+> The judge draws a line in the sand. 'The line is not a suggestion.'
+
+Same SQ-06: 5 min/1 sp register, choose willing PC or standard Gladiator; 20-ft ring. Three six-second rounds normal 2024 Unarmed Strike Grapple/Shove (target Str/Dex save vs 8+Strength mod+PB; class exceptions apply). Win by ring-out or retain grapple at end round three; both draw. Settle 5 min; 5 gp once for legitimate win.
+
+**Clues:** CL-61 (linked record supplies their separate windows and handling times).
+
+## [FEST-06 — Royal Cooking Competition](fest-06.md)
+LOC-MK-05 · 07:05–12:00 · NPC-cook
+
+> Nana tastes a spoonful and says, 'This one is legally indestructible.'
+
+ART-10 cooking challenge: 10 min/DC15 relevant tool/ability or purchase 2 gp/5 min. Finish acquisition by noon before unclaimed sandwich is eaten; no replacement. Ordinary food tasting optional 5 min; spoon/water separate.
+
+**Clues:** CL-58, CL-90 (linked record supplies their separate windows and handling times).
+
+## [FEST-07 — Competitive Cheese Exhibition](fest-07.md)
+LOC-MK-05 · 07:00–17:30 · NPC-cook
+
+> Two menus describe the rival cheese as 'technically a building material.'
+
+Compare rival menus (CL-70, 10 min); free optional tasting/judging 5 min. Ordinary sample if vendor agrees. Actual cellar demonstration CL-27 after 11:10 (10 min) separate. Spoiled ooze ENC-10 only if triggered.
+
+**Clues:** CL-70, CL-27 (linked record supplies their separate windows and handling times).
+
+## [FEST-08 — Impossible Lottery and Fortune Booth](fest-08.md)
+LOC-MK-06 · 08:10–17:30 · NPC-bookmaker
+
+> Pip declares the lottery fair and the universe deeply suspicious.
+
+Lottery: 1 sp/5 min, d6 result 6 wins 5 sp once per entrant per loop. Ring ART-23: demonstration 5 min, prediction DC20 Insight/10 min/1 gp or buy 50 gp/5 min. Fortune entertainment 5 min/1 sp; Gem loan separate.
+
+**Clues:** CL-07, CL-09, CL-65 (linked record supplies their separate windows and handling times).
+
+## [FEST-09 — Familiar Exhibition](fest-09.md)
+LOC-MK-04 · 07:45–08:15 · NPC-archer
+
+> The judge reads a certificate while a chicken looks down on every wizard in attendance.
+
+Certificate CL-18 (10 min); optional familiar safe trick 5 min, DC15 relevant Animal Handling only if uncertain. Shared SQ-09 ribbon course if actual chicken present; mundane ribbon, invitation lead, no divine title.
+
+**Clues:** CL-18, CL-63 (linked record supplies their separate windows and handling times).
+
+## [FEST-10 — Exotic Pet Show](fest-10.md)
+LOC-SA-05 · 08:00–10:15 · NPC-handler
+
+> A placard lists 'house-trained' and 'capable of eating a minor god' on adjacent lines.
+
+Read pet placard CL-32 (10 min); optional supervised Margaret demonstration at SA-02 (10 min, shared ENC-03). Toy and fireworks cancellation separate; no automatic calm or recruitment. Use public CL-12/31 if show unavailable.
+
+**Clues:** CL-12, CL-14, CL-32, CL-87 (linked record supplies their separate windows and handling times).
+
+## [FEST-11 — Academy Magical Demonstrations](fest-11.md)
+LOC-AC-02 · 07:00–07:15 · NPC-fizzlewick
+
+> Fizzlewick announces that the apparatus is completely safe. A small sign reads PROBABLY.
+
+Observe CL-34 during actual window (5 min). Prevent accident via cutoff: permission 5 min and real switch (ENC-05). Elixir retrieval separate, complete by 07:15 or prevent accident; no replacement bottle. Later 13:30 probability test separate.
+
+**Clues:** CL-33, CL-34, CL-35, CL-89 (linked record supplies their separate windows and handling times).
+
+## [FEST-12 — Antiquities Auction](fest-12.md)
+LOC-MK-07 · 08:30–10:30 · NPC-auction
+
+> The auctioneer describes a shield as 'pre-owned by someone who no longer needs protection.'
+
+Browse actual catalog CL-46/75 at listed handling cost. Shield ART-18 buy 75 gp/5 min or comparable magic trade 10 min with consent. Key stall FEST-14 same stock; mundane bidding 5 min optional. Ask about actual unsold stock after 10:30.
+
+**Clues:** CL-46, CL-75 (linked record supplies their separate windows and handling times).
+
+## [FEST-13 — Carnival Games](fest-13.md)
+LOC-MK-03 · 07:00–17:30 · NPC-carnival
+
+> The owner squeezes a duck. Everyone in the booth briefly feels underqualified.
+
+Duck ring toss: 1 sp/5 min, three DC12 Dexterity checks, two successes win actual unclaimed Duck. Buy 10 gp/5 min or equal prize trade 5 min. Other games 1 sp/5 min, one relevant DC12 check for mundane ribbon. Mimic safety/actual access governs.
+
+**Clues:** CL-57 (linked record supplies their separate windows and handling times).
+
+## [FEST-14 — Celestial Puzzle Box](fest-14.md)
+LOC-MK-07 · 08:30–10:30 · NPC-merchant
+
+> A little brass box reads 'OPEN WITHOUT REQUESTING ADMINISTRATIVE PRIVILEGES.'
+
+Puzzle: sliders sun, key, door. Inscription: 'First light reveals the key; the key opens the door.' Sun → key → door, then handle. 10 min total, DC15 Investigation only for hint if unfamiliar; logical/known sequence automatic. Buy key 25 gp/5 min instead; one actual ART-26.
+
+**Clues:** CL-75 (linked record supplies their separate windows and handling times).
+
+## [FEST-15 — Royal Ceremony and Feast](fest-15.md)
+LOC-MK-08 · 09:00–09:10 · NPC-herald
+
+> The herald introduces the heroes with at least one name pronounced spectacularly incorrectly.
+
+09:00 title ceremony 5 min for present group, independent acceptance/decline. Attending heroes get ordinary medal regardless; actual acceptance makes named target under ENC-06. Statue 09:10 if actual event; reward notice separate. Public noon food MK-05 1 sp/10 min, not royal kitchen access or rest.
+
+**Clues:** CL-39, CL-82, CL-73 (linked record supplies their separate windows and handling times).
+
