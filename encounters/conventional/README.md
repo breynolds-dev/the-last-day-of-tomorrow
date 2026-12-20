@@ -1,4 +1,6 @@
-# Conventional combat — Phase 4C
+# Conventional encounters
+
+> **Start with the [quick tabletop cards](tabletop.md).** Those cards govern active play; the roster reference and full scene records below retain details for lookup. Older mastery, runtime bookkeeping, and numerical finale requirements are not tabletop rules.
 Ten optional encounters; three fixed roster variants each. Select once before the first loop according to party size and desired difficulty, not retroactively in response to success. The standard variant is not always Moderate: several encounters intentionally below Low. All XP sums use pinned 2024 index, no multiplier. For level11 PCs per-character budget Low1900, Moderate2900, High4100. For mixed/changed levels consult official DM toolbox; do not count temporary Crown level20 as permanent party level. XP is a budget, not repeatable progression reward: campaign milestones govern permanent levels. Avoid stacking scheduled fights in one initiative unless actual locations and timing demand it; split parties use actual participating characters' budget. Above-high variant is explicit warning, not recommended default. Normal stat blocks via local SRD lookup and official source; no trait audit claim.
 
 | ID | Encounter | Light XP | Standard XP | Heavy XP |
