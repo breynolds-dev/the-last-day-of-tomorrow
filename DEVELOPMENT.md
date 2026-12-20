@@ -10,7 +10,10 @@ Owner instruction: keep this a simple tabletop adventure. **Cancel Phase 8C.4D.1
 | KISS-01 | Active three-objective finale, qualitative outlets, simple clock, no mastery ranks or checkpoint recipes; Temporal Gifts retained at three milestones, concise DM entry points | Implemented; needs human table feedback |
 | KISS-02 | Condense the eight major encounter sheets: hook, motive, telegraph, meaningful preparation, peaceful options, relevant combat stat block and outcomes; reduce special counters/gear combinations | Implemented; needs human table feedback |
 | KISS-03 | Simplify artifact cards and optional quest/festival instructions, preserving identity and core clues | Implemented; needs human table feedback |
-| KISS-04 | Run human session playtests focusing on enjoyment, pacing, difficulty and DM workload; revise based on observations | Next |
+| KISS-04 | Run human session playtests focusing on enjoyment, pacing, difficulty and DM workload; revise based on observations | First-session and practice guides ready; live player feedback pending |
+
+### KISS-04: ready for the table
+[First-session guide](campaign/first-session.md) and [human playtest notes](playtests/tabletop.md) are ready. The 3-hour session outline is a suggestion; isolated 15–40 minute practice scenes are optional and not saved campaign state. Opening route times checked against the public travel graph and actual clue/cutoff timing. No live session has been conducted and no balance or pacing claims are made. Next step: play with people, collect brief feedback and revise only demonstrated friction; no further subsystem expansion.
 
 ### Design decisions in KISS-03
 36 quick item cards and a separate DM acquisition reference, 30 optional quest hooks, 15 festival activities. Preserve all stable IDs, original source mechanics, clue windows, shared contest/prize identity and actual access/custody. Use ordinary scene time and state; no completion ledger, separate minigame or numerical energy accounting. Full records and machine files remain intact. Summary references are not new item effects or proof of balance; human playtesting remains pending.
