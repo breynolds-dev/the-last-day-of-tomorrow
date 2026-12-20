@@ -1,5 +1,7 @@
-# Festival of Divine Appreciation — Phase 5C
-Fifteen playable optional activities, not mandatory schedule stops. Individual JSON canonical, Markdown DM-facing. [Shared activity ledger](shared-state.json) prevents duplicate contests, costs and rewards across quests, items and encounters. Actual event, NPC presence, safety, permissions and custody govern; no actor relocation. Existing CL handling and acquisition rules remain authoritative. Earlier closing windows for optional entertainment are design defaults, not changes to independent item availability. Standard creature references from pinned index, official trait audit pending. No new scheduled NPC or unique magic item.
+# Festival of Divine Appreciation
+**Start here:** [15 at-table activities](tabletop.md), with hooks, basic play, costs and rewards. Keep actual winners, custody and payments when relevant; the machine ledger is historical optional tooling, not required for play.
+
+Fifteen playable optional activities, not mandatory schedule stops. Individual JSON canonical, Markdown DM-facing. Cross-listed contests are one actual activity, not additional costs or prizes; the [historical activity ledger](shared-state.json) is optional reference. Actual event, NPC presence, safety, permissions and custody govern; no actor relocation. Existing CL handling and acquisition rules remain authoritative. Earlier closing windows for optional entertainment are design defaults, not changes to independent item availability. Standard creature references from pinned index, official trait audit pending. No new scheduled NPC or unique magic item.
 
 | ID | Attraction | Location | Baseline window |
 |---|---|---|---|
