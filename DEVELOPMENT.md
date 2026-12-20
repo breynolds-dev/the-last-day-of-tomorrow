@@ -9,8 +9,11 @@ Owner instruction: keep this a simple tabletop adventure. **Cancel Phase 8C.4D.1
 |---|---|---|
 | KISS-01 | Active three-objective finale, qualitative outlets, simple clock, no mastery ranks or checkpoint recipes; Temporal Gifts retained at three milestones, concise DM entry points | Implemented; needs human table feedback |
 | KISS-02 | Condense the eight major encounter sheets: hook, motive, telegraph, meaningful preparation, peaceful options, relevant combat stat block and outcomes; reduce special counters/gear combinations | Implemented; needs human table feedback |
-| KISS-03 | Simplify artifact cards and optional quest/festival instructions, preserving identity and core clues | Next |
-| KISS-04 | Run human session playtests focusing on enjoyment, pacing, difficulty and DM workload; revise based on observations | Planned |
+| KISS-03 | Simplify artifact cards and optional quest/festival instructions, preserving identity and core clues | Implemented; needs human table feedback |
+| KISS-04 | Run human session playtests focusing on enjoyment, pacing, difficulty and DM workload; revise based on observations | Next |
+
+### Design decisions in KISS-03
+36 quick item cards and a separate DM acquisition reference, 30 optional quest hooks, 15 festival activities. Preserve all stable IDs, original source mechanics, clue windows, shared contest/prize identity and actual access/custody. Use ordinary scene time and state; no completion ledger, separate minigame or numerical energy accounting. Full records and machine files remain intact. Summary references are not new item effects or proof of balance; human playtesting remains pending.
 
 ### Design decisions in KISS-02
 Eight active short encounter sheets under encounters/tabletop/ link to the existing combat blocks, schedules and route detail. Reginald drops courtyard AC and material-unit accounting (actual stone still required); Aurelius retains two thematic audit effects without independent conduit tracking. Later supplemental combat gear/stat modifiers no longer apply by default. Larry retains EX-55 and his six reaction tables; Kevin retains animal-handling behavior, Mortimer restoration, Executioner jurisdiction/return, Archivist jurisdiction, and Malachar anchors. No runtime changes, new CR claims or numerical screening. Test pacing and difficulty at a real table.
