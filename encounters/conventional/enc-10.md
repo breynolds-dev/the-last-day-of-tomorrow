@@ -1,4 +1,7 @@
 # ENC-10 — Attack of the Killer Cheese
+
+> For active play, start with the [quick tabletop card](tabletop.md#enc-10--attack-of-the-killer-cheese). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+
 LOC-TR-05 · EVT-43 · 11:10
 
 The cheese has achieved mobility. One rival calls it a breakthrough; the other calls it a health violation.

@@ -13,6 +13,7 @@ Owner instruction: keep this a simple tabletop adventure. **Cancel Phase 8C.4D.1
 | KISS-04 | Run human session playtests focusing on enjoyment, pacing, difficulty and DM workload; revise based on observations | First-session and practice guides ready; live player feedback pending |
 
 ### KISS-04: ready for the table
+[Conventional quick tabletop cards](encounters/conventional/tabletop.md) cover ENC-09–18 with unchanged fixed rosters, existing local effects, peaceful alternatives, clues and DM lines. The earlier numeric release thresholds, mastery and preparation portfolios are not active play. This is a usability pass, not a new balance phase.
 [First-session guide](campaign/first-session.md) and [human playtest notes](playtests/tabletop.md) are ready. The 3-hour session outline is a suggestion; isolated 15–40 minute practice scenes are optional and not saved campaign state. Opening route times checked against the public travel graph and actual clue/cutoff timing. No live session has been conducted and no balance or pacing claims are made. Next step: play with people, collect brief feedback and revise only demonstrated friction; no further subsystem expansion.
 
 ### Design decisions in KISS-03

@@ -1,4 +1,7 @@
 # ENC-16 — Divine Civil Disagreement
+
+> For active play, start with the [quick tabletop card](tabletop.md#enc-16--divine-civil-disagreement). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+
 LOC-TE-01 · EVT-11 · 15:00
 
 Two celestial delegates disagree about whose department owns the apocalypse. Their glowing weapons are less funny than their argument.

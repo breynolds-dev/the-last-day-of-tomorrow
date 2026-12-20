@@ -1,4 +1,7 @@
 # ENC-14 — Unauthorized Celestial Visitors
+
+> For active play, start with the [quick tabletop card](tabletop.md#enc-14--unauthorized-celestial-visitors). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+
 LOC-TE-07 · EVT-06 · 10:00
 
 Two demons burst through a malfunctioning diplomatic parcel. The clerk asks whether they have an appointment.

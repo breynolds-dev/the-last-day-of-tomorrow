@@ -1,4 +1,7 @@
 # ENC-09 — The Animated Laundry
+
+> For active play, start with the [quick tabletop card](tabletop.md#enc-09--the-animated-laundry). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+
 LOC-TR-02 · EVT-19 · 06:30
 
 A laundry rack marches out wearing eight suits of armor; the foreman insists they are on a delivery route.

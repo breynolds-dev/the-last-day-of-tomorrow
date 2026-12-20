@@ -4,7 +4,7 @@ DM only. Use this with [SES-01](sessions/ses-01.md), not as a required route. Th
 ## Before players arrive (about 15 minutes of DM prep)
 - Ask players to bring level 11 D&D 2024 characters. Save their morning sheets; agree on starting equipment, comfort boundaries and whether the loop premise is known.
 - Give each player [Welcome to Everwick](../player-handouts/campaign-intro.md) and the [visitor program](../player-handouts/festival-program.md), not this file.
-- Keep [travel](../world/travel.md), [timeline](../timeline/master.md), [DM quick reference](../dm/quick-reference.md) and [optional scenes](../festival/tabletop.md) open. Pick the ordinary encounter variants once before the first loop from [the conventional roster](../encounters/conventional/README.md). Four players at level 11 are the recommended starting group; do not force a combat merely because a roster exists.
+- Keep [travel](../world/travel.md), [timeline](../timeline/master.md), [DM quick reference](../dm/quick-reference.md) and [optional scenes](../festival/tabletop.md) open. Pick the ordinary encounter variants once before the first loop from [the conventional quick cards](../encounters/conventional/tabletop.md). Four players at level 11 are the recommended starting group; do not force a combat merely because a roster exists.
 - Prepare only a couple of likely scenes from the choices below. Retrieve others if the players go there.
 
 ## Open at 06:00 — guest rooms (IN-02)
@@ -20,8 +20,8 @@ Offer two or three of these choices, based on actual time and location. Don't te
 | Player interest | Where and when | What to run |
 |---|---|---|
 | Clever magic | Academy gate AC-01, notices from 06:40; lab AC-02, demo 07:00–07:15 | [Academy demo](../festival/fest-11.md): CL-33 reveals cutoff and impending accident (10 min); real permission/switch access matter. |
-| Weird city errands | Laundry TR-02 from 06:30 | [Sock Brotherhood](../quests/false-leads/fl-01.md); actual rune and delivery lane [ENC-09](../encounters/conventional/enc-09.md). |
-| Carnival games | MK-03 from 07:00 | [Duck ring toss](../festival/fest-13.md); purchase/trade also valid. [Mimic props](../encounters/conventional/enc-12.md) only if actual trigger. |
+| Weird city errands | Laundry TR-02 from 06:30 | [Sock Brotherhood](../quests/false-leads/fl-01.md); actual rune and delivery lane [ENC-09](../encounters/conventional/tabletop.md#enc-09--the-animated-laundry). |
+| Carnival games | MK-03 from 07:00 | [Duck ring toss](../festival/fest-13.md); purchase/trade also valid. [Mimic props](../encounters/conventional/tabletop.md#enc-12--furniture-with-trust-issues) only if actual trigger. |
 | An absurd champion | Prize pavilion MK-02 from 08:00 | [Lucky Larry](../encounters/tabletop/lucky-larry.md), [relay](../festival/fest-03.md), [reaction tables](../encounters/lucky-larry-reaction-tables.md) if needed. |
 | Royal honors | Stage MK-08 at 09:00 | [Ceremony](../festival/fest-15.md). Each hero independently accepts or declines Protector title; medal is not contingent on acceptance. |
 | A very large pet | Menagerie SA-01/02; public pet show from 08:00 | [Kevin](../encounters/tabletop/kevin.md). Care board CL-12 (10 min) identifies the missing toy and fireworks risk. |
