@@ -2,9 +2,9 @@
 DM only. Use this with [SES-01](sessions/ses-01.md), not as a required route. The goal is to let players become attached to Everwick and make a few meaningful decisions before they encounter the mystery. A normal session can end before the first reset.
 
 ## Before players arrive (about 15 minutes of DM prep)
-- Ask players to bring level 11 D&D 2024 characters. Save their morning sheets; agree on starting equipment, comfort boundaries and whether the loop premise is known.
+- Ask players to bring level 5 D&D 2024 characters. Save their morning sheets; use the [level 5 starting package](level-5.md), agree on comfort boundaries and whether the loop premise is known.
 - Give each player [Welcome to Everwick](../player-handouts/campaign-intro.md) and the [visitor program](../player-handouts/festival-program.md), not this file.
-- Keep [travel](../world/travel.md), [timeline](../timeline/master.md), [DM quick reference](../dm/quick-reference.md) and [optional scenes](../festival/tabletop.md) open. Pick the ordinary encounter variants once before the first loop from [the conventional quick cards](../encounters/conventional/tabletop.md). Four players at level 11 are the recommended starting group; do not force a combat merely because a roster exists.
+- Keep [travel](../world/travel.md), [timeline](../timeline/master.md), [DM quick reference](../dm/quick-reference.md) and [optional scenes](../festival/tabletop.md) open. Pick the ordinary encounter variants once before the first loop from [the conventional quick cards](../encounters/conventional/tabletop.md). Four players at level 5 are the recommended starting group; do not force a combat merely because a roster exists.
 - Prepare only a couple of likely scenes from the choices below. Retrieve others if the players go there.
 
 ## Open at 06:00 — guest rooms (IN-02)

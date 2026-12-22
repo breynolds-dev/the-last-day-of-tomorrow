@@ -11,9 +11,7 @@ LOC-TE-07 / LOC-MK-08 · NPC-executioner
 - **Survive:** actual walls, opaque cover, healing and normal Death Ward; keep distance and offer verified evidence. If pursuing lethal victory, address restoration by revoking charter, destroying alcove or fighting inside it. No equipment review checklist.
 
 ## If combat starts
-Use [Solar combat block](../celestial-executioner.md#combat) (AC 21, HP 297). Slaying Bow: visible target within 600 ft, DC21 Dex; failed save with current HP 100 or less kills, otherwise listed damage. Telegraph before first use. No later bow calibrator, warrant clasp or transit brooch stat bonuses.
-- **Mandate:** gives eligible targets one round after warning to present proof or surrender; immediately stops pursuit of a verified ineligible target. Non-targets are not targets by default; ordinary self-defense remains.
-- **Local Restoration:** on actual death outside active restoration alcove, revive there at full HP immediately; no refreshed uses or pursuit teleport. Death inside, destroyed alcove or revoked charter prevents return. [Full scope and Bell interaction](../celestial-executioner.md#combat).
+Use [the level 5 Executioner profile](../level-5-major.md#enc-06--celestial-executioner); Sentence Bow replaces instant-death Slaying Bow. Mandate gives eligible targets one round after warning to present proof or surrender; immediately stops pursuit of verified ineligible targets. Non-targets are not targets by default; ordinary self-defense remains. Local Restoration: on actual death outside active restoration alcove, revive there at full profile HP immediately; no refreshed uses or pursuit teleport. Death inside, destroyed alcove or revoked charter prevents return. [Full scope and Bell interaction](../celestial-executioner.md#combat).
 
 For precise legalistic reactions, see [reactive dialogue](../celestial-executioner.md#reactive-dialogue-and-performance).
 

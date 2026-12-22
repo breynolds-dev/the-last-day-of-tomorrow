@@ -1,11 +1,12 @@
 # The Last Day of Tomorrow — DM campaign guide
-For 3–6 level11 heroes (recommended4), six sessions suggested, expandable to eight. Use the KISS tabletop rules; older numerical simulation and optimization material is historical. No mandatory session/loop count, required puzzle order or required boss kill.
+For 3–6 level 5 heroes (recommended4), six sessions suggested, expandable to eight. Use the KISS tabletop rules; older numerical simulation and optimization material is historical. No mandatory session/loop count, required puzzle order or required boss kill.
 
 For a ready-to-run opening, use [First session](first-session.md). For feedback during or after play, use [human tabletop playtesting](../playtests/tabletop.md).
 
 ## Before the first session
+- Use the [level 5 baseline](level-5.md) for gear, advancement and encounter selection.
 - Agree on tone: absurd fantasy, escalating existential horror, repeated deaths, animal danger, and player control. Offer fade-to-black/skip options for repeated death, ask about boundaries, allow breaks. Never equate fictional reset with consent to distressing scenes.
-- Build 2024 PCs at level11; save a copy of the morning character sheets and jot down important world states. Choose conventional encounter variants before the first loop. Agree on a simple shared clock and how to summarize repeated routines. Explain time-loop mechanics as discovered (player-facing premise may disclose repetition if group prefers).
+- Build 2024 PCs at level 5; save a copy of the morning character sheets and jot down important world states. Choose conventional encounter variants before the first loop. Agree on a simple shared clock and how to summarize repeated routines. Explain time-loop mechanics as discovered (player-facing premise may disclose repetition if group prefers).
 - Give [festival program](../player-handouts/festival-program.md) and [opening brief](../player-handouts/campaign-intro.md), not DM clue matrices or ending files.
 - Prepare [opening/reset script](opening-and-resets.md), [revelation guide](revelations.md), [table procedure](running-the-campaign.md). Keep [timeline](../timeline/master.md), [travel](../world/travel.json), [knowledge](../knowledge/README.md), [short encounter sheets](../encounters/README.md) available. Also keep [artifact cards](../artifacts/tabletop-cards.md), [item locations](../artifacts/tabletop-acquisition.md), [quest hooks](../quests/tabletop.md) and [festival activities](../festival/tabletop.md) at hand. Run only what the heroes choose.
 

@@ -1,7 +1,7 @@
 # At-table quick reference
 DM only. Print or keep open; no software or energy ledger needed.
 
-**Morning:** 06:00, level 11, 3–6 heroes (four recommended). Keep a copy of the starting character sheets.
+**Morning:** 06:00, level 5, 3–6 heroes (four recommended). Keep a copy of the starting character sheets. [Level 5 setup](../campaign/level-5.md).
 
 **Scene:** Who/where/when? What do players want? Reveal real clues, resolve uncertain outcomes with normal D&D rules, advance the shared clock and note important changes.
 
@@ -22,4 +22,4 @@ DM only. Print or keep open; no software or energy ledger needed.
 
 **Reset:** Restore the morning world and resources; retain knowledge, earned gifts and agreed persistent changes. Refresh gift uses. Summarize demonstrated reliable routines at their actual cost, not chance-based successes. No punishment for extra loops.
 
-**End tonight:** note loop/time, location, discoveries, major changes, actual resources and next decision. 
+**End tonight:** note loop/time, location, discoveries, major changes, actual resources and next decision.

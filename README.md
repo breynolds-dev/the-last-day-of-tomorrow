@@ -1,7 +1,8 @@
 # The Last Day of Tomorrow
-A D&D 2024 / SRD 5.2.1 time-loop adventure for 3–6 level 11 heroes in Everwick. **DM spoilers.** Draft campaign, not yet tested with a live table.
+A D&D 2024 / SRD 5.2.1 time-loop adventure for 3–6 level 5 heroes in Everwick. **DM spoilers.** Draft campaign, not yet tested with a live table.
 
 ## Start here
+- [Level 5 campaign baseline](campaign/level-5.md) — character creation, progression, and encounter selection.
 - [Run the first session](campaign/first-session.md) — quick start for the DM.
 - [DM campaign guide](campaign/README.md) — flexible six-session adventure.
 - [At-table quick reference](dm/quick-reference.md) — the essentials at a glance.
@@ -15,4 +16,6 @@ A D&D 2024 / SRD 5.2.1 time-loop adventure for 3–6 level 11 heroes in Everwick
 [Human playtest guide and feedback notes](playtests/tabletop.md). Ready for actual groups; no live results yet.
 
 ## Development
-**KISS:** the tabletop rules above govern play. Earlier DEU-based mechanics, machine records, runtime tools and numerical regression results are retained as historical optional technical work, not requirements for running this adventure. No simulation engine is needed. See [agent instructions](AGENTS.md), [current roadmap](DEVELOPMENT.md), [SRD references](srd/README.md), [attribution](ATTRIBUTION.md) and [licensing](licenses/README.md).
+**KISS:** the tabletop rules above govern play. The level-11 runtime configuration and earlier DEU-based mechanics, machine records, runtime tools and numerical regression results are retained as historical optional technical work, not requirements for running this adventure. No simulation engine is needed. See [agent instructions](AGENTS.md), [current roadmap](DEVELOPMENT.md), [SRD references](srd/README.md), [attribution](ATTRIBUTION.md) and [licensing](licenses/README.md).
+
+The historical `campaign-config.json`, machine JSON, runtime, and numerical tests still describe the former level-11 technical baseline; for tabletop character levels, stat blocks, cards and choices, the level-5 documents above supersede them.

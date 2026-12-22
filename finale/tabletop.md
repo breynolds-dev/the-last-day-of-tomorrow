@@ -38,7 +38,7 @@ Use [his short encounter sheet](../encounters/tabletop/malachar.md) only for the
 | Power | He regenerates from the ritual's feed | Open the breaker or stop the source. |
 | Rule | Bound constructs obey him | Remove the mandate plate or apply a valid ruling. |
 
-An accessible labeled anchor may be disabled with one Utilize action in tabletop play; tell the players any actual access obstruction. Use the existing stat block for damage, saves and spells. Ignore the old optional optimization matrices and overlapping preparation catalog unless the players actively seek a particular preparation. This is a dangerous battle, not a puzzle with a mandatory solution.
+An accessible labeled anchor may be disabled with one Utilize action in tabletop play; tell the players any actual access obstruction. Use [the level 5 Malachar combat profile](../encounters/level-5-major.md#enc-08--malachar) for damage, saves and attacks. Older level-11 stat blocks are historical. Ignore the old optional optimization matrices and overlapping preparation catalog unless the players actively seek a particular preparation. This is a dangerous battle, not a puzzle with a mandatory solution.
 
 He can be persuaded with proof that the vessel remains dangerous and a credible safe plan. Justicar can suspend his authority after actual evidence of misuse. [Negotiation and lawful access](authority.md) explain these options. Neither is mandatory. No secret credentials, numeric energy calculation or special artifact required. Public records at CL-22/23/28/92/99, the console itself and other real evidence still provide independent clues.
 

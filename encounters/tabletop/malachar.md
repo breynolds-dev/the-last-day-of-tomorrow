@@ -11,16 +11,16 @@ LOC-CI-03 / 04 / 05 · NPC-malachar
 - **Win:** follow [the three-objective tabletop finale](../../finale/tabletop.md). Stop source, make stored power safe, release Tock's safeguard. Killing Malachar does neither of the first two automatically.
 
 ## If combat starts
-Use [Malachar's custom stat block](../malachar.md#custom-stat-block) (AC 24, HP 450). Telegraph Catastrophe's crackling scepter and supernatural voice before their effects. No extra preparation modifiers or emergency subsystem.
+Use [the level 5 Malachar profile](../level-5-major.md#enc-08--malachar) (AC 18, HP 125 for four PCs). Telegraph Catastrophe and supernatural voice. No old stat block or extra preparation modifiers.
 
 | Anchor | Effect while active | Accessible control (one Utilize action) |
 |---|---|---|
-| Life | Restores full HP next scheduled turn after death | Disconnect conduit |
+| Life | Restores full profile HP next scheduled turn after death | Disconnect conduit |
 | Form | Immune to non-divine damage and designated execution | Open shutters |
-| Power | Heals 100 HP at start of own turn | Open breaker or stop source |
+| Power | Heals 15 HP at start of own turn | Open breaker or stop source |
 | Rule | Commands actually bound constructs | Remove mandate plate |
 
-Use existing [anchor and artifact scope](../malachar.md#four-independent-anchors) for genuine alternative effects and restoration timing; the tabletop action cost above supersedes older multi-action requirements. Mark only relevant anchors. Reconnection requires actual access and time; no magical auto-repair. No energy ledger.
+Use existing [anchor and artifact scope](../malachar.md#four-independent-anchors) for genuine alternative effects and restoration timing. One action per accessible control. No magical auto-repair. No energy ledger.
 
 For theatrical reactions and boasts, see [reactive dialogue](../malachar.md#reactive-dialogue-and-performance).
 

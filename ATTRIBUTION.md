@@ -380,3 +380,6 @@ KISS-01 tabletop pivot: original campaign simplification of existing Everwick, T
 KISS-01 progression clarification: owner-approved retention of the original 18 Temporal Gifts and replacement of ranked mastery with remembered discoveries and reliable routines. No external material or changes to gift effects.
 
 KISS-02: tabletop condensation of ENC-01–08 using the original campaign characters, routes and previously verified base stat references. Original homebrew overrides simplify Reginald and Aurelius and retire supplemental gear modifiers from default play; EX-55 retained. No new external sources, SRD rules or assets imported. Human table balance pending.
+
+## Level 5 tabletop conversion
+Original campaign homebrew: ENC-01, ENC-03–08, ENC-16/17 local profiles, ENC-09–18 reduced roster and field effects, ART-02/03/06/17 and Temporal Reservoir revisions. Unchanged standard monster names and references verified in the existing pinned `srd/index/monsters.json` (SRD 5.2.1, 5e-bits pinned index; see `srd/README.md`). All new profiles and numeric adjustments are original design; no official CR or live-playtest claim. Standard SRD attribution and license above remain applicable. Historical level-11 technical records retained.

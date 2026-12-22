@@ -2,7 +2,7 @@
 
 For the ten ordinary scenes (ENC-09–18), use the [conventional quick tabletop cards](conventional/tabletop.md).
 
-> **Start with the short sheets below.** They govern tabletop play. Their linked original encounter records retain core stat blocks, schedules, clue/permission details and historical technical material. Do not apply retired support fixtures, preparation portfolios or screening calculations as default rules. Where old clue/fixture descriptions specify retired bonuses, keep the physical evidence and its safety or research purpose but do not promise the obsolete numerical effect. Resolve a player’s concrete intervention with ordinary rules and actual consequences; never require every fixture to be visited.
+> **Start with the short sheets below.** They govern tabletop play. Use [level 5 major combat profiles](level-5-major.md) for combat. Their linked original encounter records retain historical core stat blocks, schedules, clue/permission details and historical technical material. Do not apply retired support fixtures, preparation portfolios or screening calculations as default rules. Where old clue/fixture descriptions specify retired bonuses, keep the physical evidence and its safety or research purpose but do not promise the obsolete numerical effect. Resolve a player’s concrete intervention with ordinary rules and actual consequences; never require every fixture to be visited.
 
 | ID | Name | SRD 2024 foundation | Alternate solutions |
 |---|---|---|---|
@@ -14,7 +14,7 @@ For the ten ordinary scenes (ENC-09–18), use the [conventional quick tabletop 
 |ENC-06|[Executioner](tabletop/celestial-executioner.md)|Solar|change orders, resign title, diplomatic immunity, containment|
 |ENC-07|[Archivist](tabletop/celestial-archivist.md)|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
 |ENC-08|[Malachar](tabletop/malachar.md)|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
-All custom CRs unvalidated. Ordinary encounters: animated laundry armor, cheese oozes, fire elementals, mimics, amateur necromancer, failed summoning. Verify XP against SRD before publication.
+All custom CRs unvalidated. The listed SRD foundations below identify historical inspiration, not the active level-5 combat profiles. Ordinary encounters: animated laundry armor, cheese oozes, fire elementals, mimics, amateur necromancer, failed summoning. Verify XP against SRD before publication.
 
 Phase 4A benchmark batch: ENC-01 and ENC-02 playable design, no verified custom CR; historical first batch. [Template](benchmark-template.md), [acceptance cases](../playtests/phase-4a-benchmarks.md).
 
@@ -22,7 +22,7 @@ Phase 4A batch 2: ENC-03/04/05 playable design; 5/8 major encounters designed. [
 
 Phase 4A celestial batch: ENC-06/07/08 designed; 8/8 major encounters at design level. [Acceptance cases](../playtests/phase-4a-celestial.md). Final catastrophe ledger and endings Phase6; item mechanics Phase4B; conventional combats Phase4C.
 
-## Phase 4C
+## Historical Phase 4C
 [Conventional encounters](conventional/README.md): ENC-09–18, ten optional scenes and 30 fixed roster variants. Major encounter designs unchanged; conventional XP checked against pinned index, official trait audits and playtesting pending.
 
 ## Historical balance target
