@@ -2,6 +2,8 @@
 
 Give out only the identified item’s card, not this entire DM reference. These abridged cards preserve existing effects. Full linked records govern special interactions. All 31 homebrew artifacts are unique; uses refresh on reset, never by copying, swapping holders or resting. Standard attunement applies where required; no card requires concentration itself. Ordinary magical effects are suppressed in antimagic (duration continues); explicit divine/completed exceptions noted. No artifact is required for victory. Use the [tabletop finale](../finale/tabletop.md) for all ritual and stored-power effects.
 
+For the level-5 disposition of all 36 items, see [item review](level-5-review.md).
+
 ## [ART-01 — Coin of Catastrophic Misfortune](core/art-01.md)
 A tarnished coin. The inscription reads, 'It could be worse.'
 

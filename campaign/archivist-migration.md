@@ -1,6 +1,6 @@
 # Eastwick migration and playtest readiness
 
-**GitHub tabletop source is authoritative.** Eastwick (former Everwick in historical source files), six registered level-5 PCs, 4–6 attending. Active documents: [baseline](level-5.md), [guide](README.md), [quick reference](../dm/quick-reference.md), [major profiles](../encounters/level-5-major.md), [conventional](../encounters/conventional/tabletop.md), [artifact cards](../artifacts/tabletop-cards.md), [Sparks](../progression/temporal-sparks.md), [shop](../progression/temporal-shop.md), [displacement](../rules/temporal-displacement.md), [SQ-11](../quests/standalone/sq-11.md), [finale](../finale/tabletop.md).
+**GitHub tabletop source is authoritative.** Eastwick (former Everwick in historical source files), six registered level-5 PCs, 4–6 attending. Active documents: [baseline](level-5.md), [guide](README.md), [quick reference](../dm/quick-reference.md), [major profiles](../encounters/level-5-major.md), [conventional](../encounters/conventional/tabletop.md), [artifact cards](../artifacts/tabletop-cards.md), [all-item review](../artifacts/level-5-review.md), [Sparks](../progression/temporal-sparks.md), [shop](../progression/temporal-shop.md), [displacement](../rules/temporal-displacement.md), [SQ-11](../quests/standalone/sq-11.md), [finale](../finale/tabletop.md).
 
 ## Import after approval
 1. Campaign pitch, private DM folders, public-safe handouts; six PCs only when actual character/player details are supplied. No fabricated PC mapping.

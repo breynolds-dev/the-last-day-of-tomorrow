@@ -82,7 +82,7 @@ LOC-AC-05 · EVT-52 · 13:30 · [Full record](enc-15.md)
 LOC-TE-01 · EVT-11 · 15:00 · [Full record](enc-16.md)
 
 - **Trigger:** Escorts disagree over duties; only hostile engagement activates wards. Their shared motive is protecting people.
-- **Roster:** 4 PCs: 2 × Divine Escort · 5 PCs: 3 × Divine Escort · 6 PCs: 4 × Divine Escort.
+- **Roster:** 4 PCs: 2 × Divine Escort (40 HP each) · 5 PCs: 2 × Divine Escort (50 HP each) · 6 PCs: 2 × Divine Escort (60 HP each).
 - **While unprepared:** Sanctuary lamp: 5 temporary HP at start of turn; procession standard: +1 AC; arbitration chime: +1d4 Radiant on first damaging attack per turn. Use the local escort profile below, not the Deva block.
 - **Choices:** Verify actual safe evacuation lane (5 min each); present evacuation plan (5 min discussion), or agree a written division of duties (5 min discussion each). No check for genuinely safe plan; if disputed, existing Influence DC 15. Consent or valid instruction required; can withdraw.
 - **Clues / aftermath:** CL-21/24/28; K09/K13; no deity access/status gated behind combat.
@@ -110,7 +110,7 @@ LOC-CI-05 · EVT-63 · 17:15 · [Full record](enc-18.md)
 
 
 ## Local homebrew profiles (no CR claim)
-**Divine Escort** (celestial, Medium): AC 15, HP 40, Speed 30/Fly 40; Str 14 Dex 14 Con 14 Int 12 Wis 14 Cha 14; no additional save proficiency. Radiant Sword +5 melee 5 ft, 1d8+3 Slashing plus 1d4 Radiant; or Radiant Bolt +5 ranged 60 ft, 2d6 Radiant. Each acts once per turn. No other combat action. Retain original roles, language, consent and local ward triggers.
+**Divine Escort** (celestial, Medium): AC 15, HP 40/50/60 for 4/5/6 attendees, Speed 30/Fly 40; Str 14 Dex 14 Con 14 Int 12 Wis 14 Cha 14; no additional save proficiency. Radiant Sword +5 melee 5 ft, 1d8+3 Slashing plus 1d4 Radiant; or Radiant Bolt +5 ranged 60 ft, 2d6 Radiant. Each acts once per turn. No other combat action. Retain original roles, language, consent and local ward triggers.
 
 **Citadel Sentinel** (construct, Large): AC 16, HP 78, Speed 25; Str 18 Dex 10 Con 16 Int 5 Wis 10 Cha 5; immune Poison damage and Poisoned condition; no additional save proficiency. Multiattack two Slams +6 melee reach 5 ft, 1d8+3 Bludgeoning each; or Bolt +6 ranged 60 ft, 2d8 Force. Bolt is the response relay attack. Actual authorization, maintenance, detour and cutoff effects unchanged. No other combat action or damage immunity.
 
