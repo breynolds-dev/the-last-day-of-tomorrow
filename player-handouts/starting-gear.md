@@ -19,3 +19,5 @@ Add mundane base cost for enchanted weapon, armor or shield. Example purchases: 
 | 4th+ | Not available at creation |
 
 Example 750 GP shopping: +1 Longsword 415 GP + Revivify diamond 300 GP = 715 GP; 35 GP left, in addition to free gear and potions. Normal eligibility to use scrolls and spells applies.
+
+Six characters are registered; sessions run with four to six attending. Earned upgrades from Tock are separate from starting gear and ordinary gold. No player is required to select a particular class or spell.

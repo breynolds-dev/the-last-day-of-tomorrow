@@ -1,4 +1,4 @@
-# Everwick — Phase 2 world atlas
+# Eastwick — Phase 2 world atlas
 Canonical machine-readable geography: [districts](districts.json), [locations](locations.json), [travel](travel.json). All locations are within the loop, including the Archives and Citadel. Phase 2 defines geography and scheduling; detailed battle maps and quest scripts remain Phase 3–5.
 ## City layout
 North: Academy Hill and Crown Quarter. East: Temple District and celestial embassy. Southeast: Menagerie Ward. South/west: Trades and Riverside, Old Town. Center: Festival Market; Hourglass Ward southwest of market. Archives are extradimensional via embassy or plumbing; Citadel is inaccessible by ordinary routes before 16:00.

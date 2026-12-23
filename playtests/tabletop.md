@@ -55,3 +55,6 @@ Copy the short notes below once per session or practice scene. Do not turn playt
 > **Next player goal:**
 
 Report only actual observations. A desk walkthrough or isolated practice is not a full campaign run; one clean route is not a balance guarantee. No personal information about players is needed. Revise a concrete pain point, try it again, then move on. If the table enjoys the adventure and can make meaningful choices, don't add systems simply because they could be modeled.
+
+## New optional tabletop checks
+Use four, five or six attending level-5 PCs; use established roster if continuing combat. In isolated tests: try each SQ-11 station, incorrect commit, correct first-time shutdown, active dawn on d4=1 and d4=2–4, repeat solved routine, absent/returning player and death in occupied body; no extra swap or reset on shutdown. Test Sparks for first success, duplicate achievement, absent hero, permanent item snapshot and attempted purchase while swapped. No actual results claimed.

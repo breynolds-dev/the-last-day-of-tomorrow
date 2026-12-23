@@ -2,7 +2,7 @@
 
 DM only. Ten optional encounters, not a required combat itinerary. Use these cards at the table with the linked original records for exact maps, stat references, local controls, access and unusual actions.
 
-- Select a fixed light (3 PCs), standard (4 PCs) or heavy (5–6 PCs) roster before the first loop; retain it on resets. Standard is not necessarily moderate. Use the selected 2024 creature stat blocks and the two local homebrew profiles below; original larger rosters are historical. No automatic scaling, respawns or mandatory fights.
+- Select the 4-, 5- or 6-PC roster by session attendance before an encounter is established. At a reset select the current attendance variant for the new loop; never rescale a revealed/ongoing encounter mid-loop, nor scale down for a split party. Standard is not necessarily moderate. Use the selected 2024 creature stat blocks and the two local homebrew profiles below; original larger rosters are historical. No automatic scaling, respawns or mandatory fights.
 - Telegraph the actual hazard and obvious controls before players commit. Each listed field effect is existing local homebrew, active only when its fixture is connected and the creature is in the stated encounter area. A cutoff removes only its matching effect (including remaining field temporary HP where applicable); ordinary antimagic suppresses magical effects. Departure removes local effects. No immediate reentry refill. Bonus damage dice follow normal critical rules; resistance does not stack.
 - Existing named fixture cutoffs take two Utilize actions within 5 ft, or 2 minutes outside combat, subject to actual access; destruction also disables them. If attacked, use the object stats in the linked record. Staff can authorize safe servicing as described there. No required portfolio, spare gear, extra modifiers or mastery ranks. Other clever preparations may work; use the actual world and ordinary D&D rules.
 - No successful check required for an established, feasible routine. Clue access/time and artifact custody are independent. On a reset restore the morning state and keep remembered facts. If an encounter is bypassed, describe actual NPC actions, not an automatic victory.
@@ -12,7 +12,7 @@ DM only. Ten optional encounters, not a required combat itinerary. Use these car
 LOC-TR-02 · EVT-19 · 06:30 · [Full record](enc-09.md)
 
 - **Trigger:** A mislabeled dispatch rune animates the stored armor; it attacks obstacles in its delivery lane. Cover the rune before dispatch to prevent it.
-- **Roster:** light: 2 × Animated Armor · standard: 4 × Animated Armor · heavy: 6 × Animated Armor.
+- **Roster:** 4 PCs: 4 × Animated Armor · 5 PCs: 5 × Animated Armor · 6 PCs: 6 × Animated Armor.
 - **While unprepared:** Shield spool: 5 temporary HP at start of turn; polishing spindle: +1 AC; dispatch amplifier: +1d4 Force on first damaging melee hit per turn.
 - **Choices:** Open master selector cover and switch OFF (two Utilize actions), or clear actual delivery lane to fenced yard (5 min plus actual movement). The foreman may authorize correction/manual dispatch. He wants deliveries and worker safety.
 - **Clues / aftermath:** Public counter CL-15/77; K06/O02; no automatic artifact loan.
@@ -22,7 +22,7 @@ LOC-TR-02 · EVT-19 · 06:30 · [Full record](enc-09.md)
 LOC-TR-05 · EVT-43 · 11:10 · [Full record](enc-10.md)
 
 - **Trigger:** The rival cheesemakers’ absorption test produces a separate spoiled batch of oozes. Stop the test or remove the spoiled batch beforehand.
-- **Roster:** light: 1 × Ochre Jelly; 1 × Gray Ooze · standard: 1 × Black Pudding; 1 × Gray Ooze · heavy: 1 × Black Pudding; 2 × Ochre Jelly.
+- **Roster:** 4 PCs: 1 × Black Pudding; 1 × Gray Ooze · 5 PCs: 1 × Black Pudding; 1 × Ochre Jelly · 6 PCs: 1 × Black Pudding; 2 × Ochre Jelly.
 - **While unprepared:** Whey valve: 5 temporary HP at start of turn; rind stabilizer: +1 AC; fermentation coil: +1d4 Acid on first damaging melee hit per turn. Use official Split; children inherit no field temporary HP and refresh only on their own turns.
 - **Choices:** Open drain (two Utilize actions), fit intact gapless settling chamber lining/plug (5 min), lure with real food and close only after actual entry. Quarantine, cancel or evacuate; food is not compulsion.
 - **Clues / aftermath:** CL-27/70; K13/O48; preserve legitimate sample separately from spoiled cheese; demonstration available without combat.
@@ -32,7 +32,7 @@ LOC-TR-05 · EVT-43 · 11:10 · [Full record](enc-10.md)
 LOC-AC-02 · EVT-03 · 07:15 · [Full record](enc-11.md)
 
 - **Trigger:** Only release if the actual regulator accident occurs; no second explosion. Prevent using existing regulator cutoff (ENC-05).
-- **Roster:** light: 1 × Fire Elemental · standard: 1 × Fire Elemental; 2 × Magmin · heavy: 2 × Fire Elemental.
+- **Roster:** 4 PCs: 1 × Fire Elemental; 2 × Magmin · 5 PCs: 1 × Fire Elemental; 4 × Magmin · 6 PCs: 2 × Fire Elemental.
 - **While unprepared:** Coolant bypass: 5 temporary HP at start of turn; pressure jacket: +1 AC; heat amplifier: +1d4 Fire on first damaging melee hit per turn.
 - **Choices:** Evacuate; operate two containment vessel valves (one Utilize each), offer quiet return with actual communication and heat; secure after actual entry. Actual water and standard Water Susceptibility, no automatic kills.
 - **Clues / aftermath:** CL-33/34/35/93; K17; unclaimed bench elixir destroyed by accident; staff cooperation after rescue.
@@ -42,7 +42,7 @@ LOC-AC-02 · EVT-03 · 07:15 · [Full record](enc-11.md)
 LOC-MK-03 · EVT-21 · 07:00 · [Full record](enc-12.md)
 
 - **Trigger:** Props are actual mimics; attacks begin only if handled or hungry mimics actually approach. Vendor wants safe performances.
-- **Roster:** light: 2 × Mimic · standard: 3 × Mimic · heavy: 4 × Mimic.
+- **Roster:** 4 PCs: 3 × Mimic · 5 PCs: 4 × Mimic · 6 PCs: 5 × Mimic.
 - **While unprepared:** Preservation lantern: +1 AC; varnish regulator: 5 temporary HP at start of turn; feeding bell: +1d4 Acid on first damaging Bite each turn. Actually fed mimic loses all field benefits for 30 minutes, no forced pacification.
 - **Choices:** Inspect inventory (2 min); get vendor feed (5 min, one portion per selected mimic), offer each within reach; willing mimic eats using its action or 1 min outside combat. Cordon lane; guide or avoid rather than attack.
 - **Clues / aftermath:** CL-57; O14; Duck acquisition independent except actual delay/closure.
@@ -52,7 +52,7 @@ LOC-MK-03 · EVT-21 · 07:00 · [Full record](enc-12.md)
 LOC-OL-05 · EVT-42 · 10:45 · [Full record](enc-13.md)
 
 - **Trigger:** Actual ceremony releases contestants; only fight on hostility. The amateur necromancer wants a convincing performance; performers want promised conclusion and recognition.
-- **Roster:** light: 1 × Priest; 2 × Skeleton · standard: 1 × Priest; 2 × Wight · heavy: 1 × Priest; 3 × Wight.
+- **Roster:** 4 PCs: 1 × Priest; 2 × Wight · 5 PCs: 1 × Priest; 2 × Wight; 2 × Skeleton · 6 PCs: 1 × Priest; 3 × Wight.
 - **While unprepared:** Memorial standard: +1 AC; rehearsal drum: +1d4 Necrotic on first damaging weapon attack per turn; reserve urn: 5 temporary HP at start of turn. Only original undead, not the caster or new Specters. Use Priest combat mechanics for the amateur necromancer's limited local casting; his identity and performance remain unchanged.
 - **Choices:** Prevent ceremony with the necromancer/controls; inspect contract (5 min), collect actual badges (5 min), return them and request closing announcement. Individual consent; evacuate or use real magical barriers if refused (an actual Specter crosses mundane obstacles).
 - **Clues / aftermath:** CL-18/63; K14/O56; invitation and chicken credentials obtainable without fighting; existing soul rule DE-04 unchanged.
@@ -62,7 +62,7 @@ LOC-OL-05 · EVT-42 · 10:45 · [Full record](enc-13.md)
 LOC-TE-07 · EVT-06 · 10:00 · [Full record](enc-14.md)
 
 - **Trigger:** Actual parcel ruptures; independent of Pell attack. Intercept with clerk approval and receiving cage (5 min each) before rupture.
-- **Roster:** light: 1 × Vrock · standard: 1 × Vrock; 2 × Dretch · heavy: 1 × Vrock; 1 × Bearded Devil.
+- **Roster:** 4 PCs: 1 × Vrock; 2 × Dretch · 5 PCs: 1 × Vrock; 4 × Dretch · 6 PCs: 1 × Vrock; 1 × Bearded Devil.
 - **While unprepared:** Transit seal: 5 temporary HP at start of turn; inspection seal: +1 AC; urgency seal: +1d4 Force on first damaging attack each turn.
 - **Choices:** Voluntary return: obtain manifest (5 min), open surviving return dial (two Utilize actions or 2 min) into local holding annex; actual entry and closure, willing clerk on duty. See full record for annex limits; ordinary Banishment/containment also valid under TL-05.
 - **Clues / aftermath:** CL-19/23/84; K09/K08; Pell's fate separate; no local restoration or mandatory fight.
@@ -72,7 +72,7 @@ LOC-TE-07 · EVT-06 · 10:00 · [Full record](enc-14.md)
 LOC-AC-05 · EVT-52 · 13:30 · [Full record](enc-15.md)
 
 - **Trigger:** Only if the actual probability test produces false alarm. Security constructs are assigned to this basement.
-- **Roster:** light: 1 × Flesh Golem · standard: 1 × Flesh Golem; 2 × Animated Armor · heavy: 1 × Flesh Golem; 4 × Animated Armor.
+- **Roster:** 4 PCs: 1 × Flesh Golem; 2 × Animated Armor · 5 PCs: 1 × Flesh Golem; 3 × Animated Armor · 6 PCs: 1 × Flesh Golem; 4 × Animated Armor.
 - **While unprepared:** Reserve cabinet: 5 temporary HP at start of turn; targeting array: +1 attack rolls; interlock: +1 AC. Animated Armor obeys the local maintenance controls; no Shield Guardian amulets needed in this variant.
 - **Choices:** Prevent test signal or maintenance panel reset (two Utilize actions). Ask supervisor for maintenance escort (5 min); local maintenance controls govern Animated Armor, not Flesh Golems. Creator may calm actual Berserk; no automatic stop.
 - **Clues / aftermath:** CL-40/41/42; K20; workshop/research access and M1 separate.
@@ -82,7 +82,7 @@ LOC-AC-05 · EVT-52 · 13:30 · [Full record](enc-15.md)
 LOC-TE-01 · EVT-11 · 15:00 · [Full record](enc-16.md)
 
 - **Trigger:** Escorts disagree over duties; only hostile engagement activates wards. Their shared motive is protecting people.
-- **Roster:** light: 1 × Divine Escort · standard: 2 × Divine Escort · heavy: 2 × Divine Escort; 1 × Air Elemental.
+- **Roster:** 4 PCs: 2 × Divine Escort · 5 PCs: 3 × Divine Escort · 6 PCs: 4 × Divine Escort.
 - **While unprepared:** Sanctuary lamp: 5 temporary HP at start of turn; procession standard: +1 AC; arbitration chime: +1d4 Radiant on first damaging attack per turn. Use the local escort profile below, not the Deva block.
 - **Choices:** Verify actual safe evacuation lane (5 min each); present evacuation plan (5 min discussion), or agree a written division of duties (5 min discussion each). No check for genuinely safe plan; if disputed, existing Influence DC 15. Consent or valid instruction required; can withdraw.
 - **Clues / aftermath:** CL-21/24/28; K09/K13; no deity access/status gated behind combat.
@@ -92,7 +92,7 @@ LOC-TE-01 · EVT-11 · 15:00 · [Full record](enc-16.md)
 LOC-CI-02 · EVT-60 · 16:15 · [Full record](enc-17.md)
 
 - **Trigger:** Local security activates unless actually disabled; earlier passage still subject to open gateway/access.
-- **Roster:** light: 1 × Citadel Sentinel · standard: 1 × Citadel Sentinel; 2 × Animated Armor · heavy: 1 × Citadel Sentinel; 4 × Animated Armor.
+- **Roster:** 4 PCs: 1 × Citadel Sentinel; 2 × Animated Armor · 5 PCs: 1 × Citadel Sentinel; 3 × Animated Armor · 6 PCs: 1 × Citadel Sentinel; 4 × Animated Armor.
 - **While unprepared:** Reserve bank: 5 temporary HP at start of turn; armor relay: +1 AC; response relay: at initiative 20 (loses ties), one able Citadel Sentinel makes one Bolt if a valid visible target is in range.
 - **Choices:** Genuine authorization, maintenance switch (two Utilize actions), or actual open service detour (+10 min). No response when off or all sentinels incapacitated. This is local security, not Malachar's Rule anchor.
 - **Clues / aftermath:** CL-48/49; K25/K26; no fight required for finale or automatic ritual effect from victory.
@@ -102,7 +102,7 @@ LOC-CI-02 · EVT-60 · 16:15 · [Full record](enc-17.md)
 LOC-CI-05 · EVT-63 · 17:15 · [Full record](enc-18.md)
 
 - **Trigger:** Warn beforehand: release may occur only if source is still connected and bays remain open. Follow tabletop finale, not numerical thresholds.
-- **Roster:** light: 1 × Air Elemental · standard: 1 × Air Elemental; 2 × Ice Mephit · heavy: 1 × Air Elemental; 1 × Water Elemental.
+- **Roster:** 4 PCs: 1 × Air Elemental; 2 × Ice Mephit · 5 PCs: 1 × Air Elemental; 4 × Ice Mephit · 6 PCs: 1 × Air Elemental; 1 × Water Elemental.
 - **While unprepared:** Pressure regulator: +1 AC; circulation loop: 5 temporary HP at start of turn; turbulence governor: +1d4 Thunder (air) or Cold (water/ice) on first damaging attack per turn.
 - **Choices:** Close existing bay gates before release (one Utilize action each within 5 ft) or isolate source. After release communicate, offer actual return and close intact bays after entry; avoid or protect operators while using controls. No mandatory fight.
 - **Clues / aftermath:** CL-25/28/85; K13/K26; clearing creatures does not make power safe. Three finale objectives still apply.

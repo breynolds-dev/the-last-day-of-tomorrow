@@ -256,7 +256,7 @@
     "district": "DIST-TE",
     "name": "Twilight observatory",
     "access": "public",
-    "hook": "Vesper, sunset warning"
+    "hook": "Vesper, sunset warning; optional Observatory of Unchosen Lives (SQ-11), within the same site"
   },
   {
     "id": "LOC-TE-07",

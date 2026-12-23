@@ -147,3 +147,6 @@ Location LOC-TE-06; 06:00–18:00; 10 min.
 Full vessel remains dangerous after operator death; discharge before sunset. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time.
 
 Reveals K12. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
+
+## Optional experimental chamber (SQ-11)
+The public observatory has a sign to its experimental apparatus downstairs. Its three local inscriptions and wiring diagram supply all puzzle information without checks; no critical K fact is gated by it. CL-24 and CL-48 retain original access/windows. See [the room](../../quests/standalone/sq-11.md).

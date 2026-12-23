@@ -383,3 +383,6 @@ KISS-02: tabletop condensation of ENC-01–08 using the original campaign charac
 
 ## Level 5 tabletop conversion
 Original campaign homebrew: ENC-01, ENC-03–08, ENC-16/17 local profiles, ENC-09–18 reduced roster and field effects, ART-02/03/06/17 and Temporal Reservoir revisions. Unchanged standard monster names and references verified in the existing pinned `srd/index/monsters.json` (SRD 5.2.1, 5e-bits pinned index; see `srd/README.md`). All new profiles and numeric adjustments are original design; no official CR or live-playtest claim. Standard SRD attribution and license above remain applicable. Historical level-11 technical records retained.
+
+## Eastwick level-5 extension
+Original owner-directed homebrew: Temporal Sparks, Tock's Secondhand Seconds, attendance/desynchronization, whole-sheet Soul Swap and SQ-11 three-stage observatory. New 4/5/6 roster and HP selections use existing pinned SRD references or marked local homebrew, without new external assets or official CR claims. No live playtest claim.

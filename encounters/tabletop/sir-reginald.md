@@ -2,7 +2,7 @@
 LOC-CR-02 · NPC-reginald
 
 **Hook:** A towering officer punches a stone into an ornate bust. “Seven generations of guardians stand behind this handshake! And now, your authorization, if you please.”
-**Want:** Protect Everwick and honor his family's service. He is courteous and proud, not cruel. He wears a decorated armored overcoat, not plate armor. He strips off coat and shirt to flex whenever appropriate; Flint catches the coat with practiced resignation. His coat never grants AC. React to a clever player move, hit, miss or compliment with a brief ancestral boast and dramatic pose; see [reaction lines and poses](../../npcs/reginald-roleplay.md).
+**Want:** Protect Eastwick and honor his family's service. He is courteous and proud, not cruel. He wears a decorated armored overcoat, not plate armor. He strips off coat and shirt to flex whenever appropriate; Flint catches the coat with practiced resignation. His coat never grants AC. React to a clever player move, hit, miss or compliment with a brief ancestral boast and dramatic pose; see [reaction lines and poses](../../npcs/reginald-roleplay.md).
 
 ## Choices
 - **Lawful access:** public records visitor pass (10 min after 08:40; present 5 min), royal invitation (09:00–09:30) or genuine 472-B inspection order (R1). Deputy coverage is real; lunch at noon is not an empty gate. Treasury permission is separate.

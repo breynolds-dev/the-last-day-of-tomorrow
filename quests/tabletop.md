@@ -343,3 +343,6 @@ Bernard's elderly customer mistakes the heroes for the prophesied repair crew de
 
 **Clues:** CL-22, CL-85 (use linked scene for actual handling/access).
 
+
+## [SQ-11 — Observatory of Unchosen Lives](standalone/sq-11.md)
+LOC-TE-06, public visitor gallery, 06:00–18:00. Three puzzles and an optional persistent Soul Swap malfunction. Incorrect confirmed submission activates the machine; first activation swaps eligible heroes, future active dawns d4 (1 normal, 2–4 swap). All three correct and safe shutdown permanently stop it. No critical clues gated; no mandatory reset. First successful shutdown earns one substantial side-quest Spark per registered PC.

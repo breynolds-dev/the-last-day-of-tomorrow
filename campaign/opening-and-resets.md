@@ -42,3 +42,6 @@ Sarcastic about administration, sincere about lives. Use one short response to a
 
 ## Last morning
 Only after valid release and actual passage to next morning. If inn and people survive, toast is perfect; Sir Cluckington steals it only if alive and nearby. Otherwise choose actual surviving familiar motif. No automatic repair or resurrection. See END-08 and other eligible endings.
+
+## If the observatory is active
+After ordinary dawn restoration roll d4 once: 1 original bodies; 2–4 Soul Swap. No roll if never activated or permanently shut down. See [displacement](../rules/temporal-displacement.md). Do not force an anomaly into the first reset. Tock: “I recognize every one of you. Just not necessarily in that order.”

@@ -1,7 +1,7 @@
 # ENC-06 — Celestial Executioner
 LOC-TE-07 / LOC-MK-08 · NPC-executioner
 
-**Hook:** At noon: “PROTECTORS OF EVERWICK. YOUR SERVICE IS APPRECIATED. YOUR EXECUTION HAS BEEN APPROVED.”
+**Hook:** At noon: “PROTECTORS OF EASTWICK. YOUR SERVICE IS APPRECIATED. YOUR EXECUTION HAS BEEN APPROVED.”
 **Want:** Execute only authenticated orders with precise jurisdiction. It is terrifyingly polite and genuinely welcomes correction. It is a celestial, not a deity.
 
 ## Choices

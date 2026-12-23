@@ -1,6 +1,6 @@
 # Temporal Gifts — campaign progression
 
-Each PC chooses one new Temporal Gift at each of these three party milestones, whenever they actually occur:
+Each of the six registered PCs chooses one new Temporal Gift (absent players choose on return) at each of these three party milestones, whenever they actually occur:
 
 - [ ] Establish the first reliable route.
 - [ ] Understand divine depletion.
@@ -30,4 +30,4 @@ Permanent advancement is optional: level 6 on understanding divine depletion, le
 | Temporal Awareness | Once/loop ask next known scheduled event time; no prediction of unknown events |
 | Temporal Efficiency | Once/loop reduce one flexible noncombat activity by 15 minutes, minimum 1 minute; cannot stack Master of Routine on same activity or shorten fixed times |
 | A Familiar Mistake | Once/loop after meaningful failed experiment DM provides additional useful clue if available |
-All gifts homebrew and pending balance testing. No gift duplication via Crown or magical copies.
+While swapped, gifts follow the consciousness; if a gift relies on a missing feature it cannot be used until the feature is available. Already-spent gift uses do not refresh on a swap. All gifts homebrew and pending balance testing. No gift duplication via Crown or magical copies.

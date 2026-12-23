@@ -46,3 +46,5 @@ He can be persuaded with proof that the vessel remains dangerous and a credible 
 Tock: "When you pull this, tomorrow is real. So is everything you have done today."
 
 Once the three objectives are complete, select or combine [ending scenes](endings/README.md) based on what happened: gods restored, Kevin helped, containment/grounding, lawful action, divine appointment, voluntary cooperation or permanent defeat. No extra reward for collecting labels. If Malachar can still return, do not narrate his permanent death. Let the players choose what tomorrow means.
+
+The optional observatory is never a fourth finale objective. Release ends any active Soul Swap effect without generating an extra reset, healing or resurrection. Use the occupied sheets' actual outcomes through release; restore identities in the epilogue with consent, preserving deaths and spent resources. See [displacement](../rules/temporal-displacement.md).
