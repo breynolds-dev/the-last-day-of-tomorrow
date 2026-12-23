@@ -1,7 +1,7 @@
 # At-table quick reference
 DM only. Print or keep open; no software or energy ledger needed.
 
-**Morning:** 06:00, level 11, 3–6 heroes (four recommended). Keep a copy of the starting character sheets.
+**Morning:** 06:00, level 5, six registered heroes (4–6 attending). Keep a copy of the starting character sheets. [Level 5 setup](../campaign/level-5.md).
 
 **Scene:** Who/where/when? What do players want? Reveal real clues, resolve uncertain outcomes with normal D&D rules, advance the shared clock and note important changes.
 
@@ -18,8 +18,8 @@ DM only. Print or keep open; no software or energy ledger needed.
 
 **Finale:** Stop ritual → make stored power safe → release Tock's safeguard with party consent. Normally one 15-minute scene handles power once source isolated and outlet selected. Don't require killing Malachar or a unique item.
 
-**Progression:** First reliable route, understanding divine depletion, understanding victory condition: each earns every PC one new [Temporal Gift](../progression/temporal-gifts.md). No mastery ranks.
+**Progression:** First reliable route, understanding divine depletion, understanding victory condition: each earns every PC one new [Temporal Gift](../progression/temporal-gifts.md). No mastery ranks. [Temporal Sparks](../progression/temporal-sparks.md) reward first achievements; record balances and purchased upgrades.
 
-**Reset:** Restore the morning world and resources; retain knowledge, earned gifts and agreed persistent changes. Refresh gift uses. Summarize demonstrated reliable routines at their actual cost, not chance-based successes. No punishment for extra loops.
+**Reset:** Restore the morning world and resources; retain knowledge, earned gifts and agreed persistent changes. Refresh gift uses. Summarize demonstrated reliable routines at their actual cost, not chance-based successes. No punishment for extra loops. [Desynchronization / Soul Swap](../rules/temporal-displacement.md): active machine only, d4 at dawn; 1 original bodies, 2–4 shuffle entire sheets.
 
-**End tonight:** note loop/time, location, discoveries, major changes, actual resources and next decision. 
+**End tonight:** note loop/time, location, discoveries, major changes, actual resources and next decision.

@@ -1,3 +1,9 @@
+# Active roadmap — Eastwick level 5 tabletop conversion
+
+Build on the existing level-5 branch: six registered PCs, 4–6 attending, explicit fixed encounter attendance variants, Temporal Sparks and a single whole-sheet Soul Swap anomaly. No runtime, CI, DEU or new numerical simulator. [Baseline](campaign/level-5.md) · [Sparks](progression/temporal-sparks.md) · [Displacement](rules/temporal-displacement.md) · [Observatory](quests/standalone/sq-11.md) · [Migration readiness](campaign/archivist-migration.md).
+
+The work below records earlier phases and is historical wherever it conflicts with these active decisions.
+
 # Development roadmap — KISS
 
 ## Current direction: tabletop simplification

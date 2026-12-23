@@ -11,8 +11,7 @@ LOC-AC-04 · NPC-mortimer
 - **Morning accident:** demo 07:00, sparks 07:10, accident 07:15. Known cutoff takes one Utilize action (1 min outside combat); staff permission normally 5 min, so plan ahead. See [academy accident](../mortimer.md#academy-accident) for elixir custody and consequences.
 
 ## If combat starts
-Use [Archmage combat reference](../mortimer.md#combat-reference) (AC 17, HP 170), normal spell limits, no legendary actions. No extra capacitor HP, focus-rack damage or switchboard reaction.
-- **Restoration:** death returns him at full HP to the first active unused contingency at the start of his next turn (6 seconds outside combat); one use each, no spell-use refresh or duplicated gear. If disabled before return, try the next active one at the next turn. See [device access and exact restoration rules](../mortimer.md#custom-restoration-network). Only mark boxes for devices actually used or disabled.
+Use [the level 5 Mortimer profile](../level-5-major.md#enc-05--mortimer). Restoration: death returns him at full profile HP to the first active unused contingency at the start of his next turn (6 seconds outside combat), one use each; no spell-use refresh or gear duplication. If disabled before return try next active one at next turn. [Device access and exact restoration rules](../mortimer.md#custom-restoration-network) remain.
 
 | Contingency | Location / approach |
 |---|---|

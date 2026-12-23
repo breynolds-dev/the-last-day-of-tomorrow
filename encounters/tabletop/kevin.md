@@ -11,10 +11,7 @@ LOC-SA-02 · NPC-kevin
 - **Recruit:** after calm and caretaker agreement (10 min), follow actual routes. For voluntary feeding at the Citadel follow [the tabletop finale](../../finale/tabletop.md); no DEU or gear checklist.
 
 ## If combat starts
-Use [Tarrasque-derived combat block](../kevin.md#combat-reference-and-overrides) (AC 25, HP 697). Normal attacks, Bellow, Swallow and legendary options apply. No mandatory fight.
-- **Magical Appetite:** Magic Missile and ranged spell attacks against Kevin instead heal 10 HP per spell level (5 for cantrip), once per casting; no reflection or protection against other area effects. Telegraph this on observation. Ordinary antimagic suppresses the custom trait.
-- **Good Boy:** toy, trained cue and no active harm calm him without a save. Panic from fireworks is behavior, not the Frightened condition. Give room to flee. The existing Sword can execute on an actual eligible hit; killing is not required.
-- Use normal cover, real barriers and rescues. The later halter, boots, mats, harness, beacons and protection-seal stat-modifier catalog is not default combat accounting.
+Use [the level 5 Kevin profile](../level-5-major.md#enc-03--kevin). Magical Appetite: Magic Missile and ranged spell attacks against Kevin instead heal 10 HP per spell level (5 for cantrips), once per casting; telegraph on observation. Ordinary antimagic suppresses this trait. Good Boy: toy, trained cue and no active harm calm him without a save; fireworks panic is behavior, not the Frightened condition. Give room to flee and release swallowed victims when calm. Sword execution remains valid; killing is not required.
 
 For extra caretaker and pet reactions, see [Margaret and Kevin's character beats](../kevin.md#additional-character-beats--margaret-and-kevin).
 

@@ -12,9 +12,7 @@ LOC-AR-02 / LOC-AR-03 · NPC-archivist
 - **Preparation:** normal cover, protective magic, withdrawal and proper staff authorization. No need to sabotage the collection to borrow something lawfully.
 
 ## If combat starts
-Use [Sphinx of Valor combat reference](../celestial-archivist.md#combat) (AC 17, HP 199). Telegraph the sequence of three Roars; second can paralyze. Keep original legendary rules, Counterspell (3/day at level 5) and Overdue Parchment (cost 2 legendary uses). No later citation shield, quiet-reading regulator, binding plate or acoustic-screen bonuses.
-- **Library Jurisdiction:** cannot deliberately attack authorized staff performing actual assigned duties except self-defense. Warn unauthorized visitors and allow departure before escalating. A badge is not invulnerability.
-- Physical shelves and doors, ordinary cover and actual item custody; no invented wards.
+Use [the level 5 Archivist profile](../level-5-major.md#enc-07--celestial-archivist), reduced roar, parchment and Counterspell. Telegraph the roar; no three-roar paralysis sequence. Library Jurisdiction: cannot deliberately attack authorized staff performing actual assigned duties except self-defense. Warn unauthorized visitors and allow departure before escalating. Badge is not invulnerability; ordinary physical cover, doors and actual custody matter.
 
 For library comedy and reactive lines, see [reactive dialogue](../celestial-archivist.md#reactive-dialogue-and-performance).
 

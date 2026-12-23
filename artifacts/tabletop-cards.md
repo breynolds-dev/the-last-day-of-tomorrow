@@ -2,6 +2,8 @@
 
 Give out only the identified item’s card, not this entire DM reference. These abridged cards preserve existing effects. Full linked records govern special interactions. All 31 homebrew artifacts are unique; uses refresh on reset, never by copying, swapping holders or resting. Standard attunement applies where required; no card requires concentration itself. Ordinary magical effects are suppressed in antimagic (duration continues); explicit divine/completed exceptions noted. No artifact is required for victory. Use the [tabletop finale](../finale/tabletop.md) for all ritual and stored-power effects.
 
+For the level-5 disposition of all 36 items, see [item review](level-5-review.md).
+
 ## [ART-01 — Coin of Catastrophic Misfortune](core/art-01.md)
 A tarnished coin. The inscription reads, 'It could be worse.'
 
@@ -14,14 +16,14 @@ An impressive golden crown engraved with 'Management Experience Not Required.'
 
 **Use:** Magic action while wearing; sincerely admit ignorance. **Attunement:** Immediate special attunement; one free slot required; reserved until reset. **Uses:** 1 per loop. **Duration:** Until reset or victory.
 
-Use the prepared level-20 version of your PC until reset/victory; first activation fills HP, Hit Point Dice, spell slots and class uses. Existing conditions and spent gifts/item charges remain. One recipient, one reserved attunement slot, no refill on removal or transfer. At victory return to permanent sheet without healing. The transformation survives antimagic.
+Use the prepared level-9 version of your PC until reset/victory; first activation fills HP, Hit Point Dice, spell slots and class uses. Existing conditions and spent gifts/item charges remain. One recipient, one reserved attunement slot, no refill on removal or transfer. At victory return to permanent sheet without healing. The transformation survives antimagic.
 
 ## [ART-03 — Elixir of Arcane Bankruptcy](core/art-03.md)
 A bubbling purple liquid with a label: 'Unlimited magic. Limited liability.'
 
 **Use:** Bonus Action drink; choose one class spell list for which drinker has Spellcasting/Pact Magic. **Attunement:** None; Spellcasting or Pact Magic feature required. **Uses:** 1 per loop. **Duration:** 20 minutes.
 
-Cast level 1–9 spells from one class list you qualify for without preparation, slots or Material components; normal time, Verbal/Somatic components, targeting and Wish restrictions. Maintain two Concentration spells with separate saves; a third requires ending one. At expiry or suppression choose one to retain. Cast must finish within the duration.
+Cast level 1–3 spells from one class list you qualify for without preparation, slots or Material components; normal time, Verbal/Somatic components, targeting restrictions. Maintain two Concentration spells with separate saves; a third requires ending one. At expiry or suppression choose one to retain. Cast must finish within the duration.
 
 ## [ART-04 — Sword of Absolutely Not](core/art-04.md)
 The blade has no maker's mark, only the words 'Absolutely Not.'
@@ -42,7 +44,7 @@ A disproportionately ornate office chair with a plaque: 'Acting Deputy Interim S
 
 **Use:** Magic action while seated; declare one absurd official title. **Attunement:** None. **Uses:** 1 per loop. **Duration:** 1 hour from activation.
 
-One time-bound PC gains divine status, AC 28, 400 maximum/current HP and fly 60 ft (hover); retain normal class abilities. Can leave chair, no extra authority or resource refill. On expiry/victory cap HP at underlying maximum. Crown does not refill Chair HP; no second recipient. Active transformation survives antimagic.
+One time-bound PC gains divine status, AC 20, 90 maximum/current HP and fly 60 ft (hover); retain normal class abilities. Can leave chair, no extra authority or resource refill. On expiry/victory cap HP at underlying maximum. Crown does not refill Chair HP; no second recipient. Active transformation survives antimagic.
 
 ## [ART-07 — Shears of Destiny](core/art-07.md)
 Silver dressmaking scissors that occasionally snip shadows instead of thread.
@@ -119,7 +121,7 @@ The stitching says 'LIFT WITH YOUR LEGS. OR THE CONTINENT.'
 
 **Use:** Passive while worn. **Attunement:** Required, standard attunement. **Uses:** Passive. **Duration:** While worn and attuned.
 
-While worn and attuned, Strength 40 (+15) unless already higher. Normal size and carrying, Grapple/Shove, jump and object movement restrictions apply.
+While worn and attuned, Strength 24 (+7) unless already higher. Normal size and carrying, Grapple/Shove, jump and object movement restrictions apply.
 
 ## [ART-18 — Shield of Return to Sender](additional/art-18.md)
 A polished shield with a little return-address label.

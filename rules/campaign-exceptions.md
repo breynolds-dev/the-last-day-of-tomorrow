@@ -89,3 +89,7 @@ EX-57 (ENC-12–18): additional local preparation, physical screening, actual co
 EX-58 (ENC-03): optional voluntary emergency grooming harness (AC15/no B/P/S resistance for one minute after actual activation, independent of removal), finite local rescue beacons (legendary suppression and Bite plus one limb attack in place of full Multiattack), and six single-use protection seals; actual access, range, actions, counters and expiry; no change to unprepared Tarrasque profile or peaceful rescue/energy capacity. See Kevin encounter.
 
 EX-59 (ENC-04): finite local inspection prism, priority interlock and six shelter seals; actual access, range, actions and expiry; no change to unprepared dragon profile, audit authority, peaceful routes or energy. See Aurelius encounter.
+
+## Active level-5 additions
+EX-L5-01: [Temporal Sparks](../progression/temporal-sparks.md) first-achievement currency and approved morning-snapshot upgrades; no reset/death farming; no ordinary cash conversion or artifact duplication.
+EX-L5-02: [Temporal Desynchronization and Identity Displacement](temporal-displacement.md) — absent PCs cannot participate or prevent reset; whole-sheet swaps only, first malfunction guarantees a swap when eligible, active dawn d4; no repeated swap per loop, permanent shutdown. The [observatory](../quests/standalone/sq-11.md) is optional. No normal spell, feat or class rule rewritten by these exceptions. Test at the table.

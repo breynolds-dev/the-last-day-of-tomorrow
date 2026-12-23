@@ -1,6 +1,6 @@
 # Temporal Gifts — campaign progression
 
-Each PC chooses one new Temporal Gift at each of these three party milestones, whenever they actually occur:
+Each of the six registered PCs chooses one new Temporal Gift (absent players choose on return) at each of these three party milestones, whenever they actually occur:
 
 - [ ] Establish the first reliable route.
 - [ ] Understand divine depletion.
@@ -8,7 +8,7 @@ Each PC chooses one new Temporal Gift at each of these three party milestones, w
 
 Mark each milestone once for the party. Each PC may choose a gift they do not already have; different PCs may choose the same gift. Gifts are additional campaign rewards, not feats or Epic Boons. Record gifts on character sheets; they persist through resets. Gifts earned mid-loop activate immediately unless morning-only. Once-per-loop uses refresh at the next reset, not a Short or Long Rest. No death farming.
 
-Permanent level advancement remains optional after a major milestone, to a maximum of level 13. Apply it at the next reset and record it separately. No mastery rank is required.
+Permanent advancement is optional: level 6 on understanding divine depletion, level 7 on understanding the victory condition. Default is level 5 throughout. Apply it at the next reset and record it separately. No mastery rank is required.
 
 | Gift | Precise effect |
 |---|---|
@@ -19,7 +19,7 @@ Permanent level advancement remains optional after a major milestone, to a maxim
 | Defiance of Fate | Once/loop after failed saving throw choose success, before consequences |
 | Temporal Reflexes | Advantage on Initiative |
 | Adaptive Soul | Choose one damage type at reset; Resistance until reset |
-| Temporal Reservoir | Magic action once/loop recover one spent slot of level 5 or lower |
+| Temporal Reservoir | Magic action once/loop recover one spent slot of level 3 or lower |
 | Professional Corpse | One additional Temporal Assistance use per loop |
 | Master of Routine | Once/loop halve elapsed noncombat time of one mastered activity (round up to minute); cannot shorten fixed casting times, rests or appointments |
 | Second Opinion | Once/loop ask Tock for a truthful useful clue about encountered obstacle; no action outside combat |
@@ -30,4 +30,4 @@ Permanent level advancement remains optional after a major milestone, to a maxim
 | Temporal Awareness | Once/loop ask next known scheduled event time; no prediction of unknown events |
 | Temporal Efficiency | Once/loop reduce one flexible noncombat activity by 15 minutes, minimum 1 minute; cannot stack Master of Routine on same activity or shorten fixed times |
 | A Familiar Mistake | Once/loop after meaningful failed experiment DM provides additional useful clue if available |
-All gifts homebrew and pending balance testing. No gift duplication via Crown or magical copies.
+While swapped, gifts follow the consciousness; if a gift relies on a missing feature it cannot be used until the feature is available. Already-spent gift uses do not refresh on a swap. All gifts homebrew and pending balance testing. No gift duplication via Crown or magical copies.

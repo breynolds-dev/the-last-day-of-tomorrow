@@ -24,4 +24,7 @@ A three-hour session can have a short recap, play, a break and a debrief. Cut be
 | Decline an offered title or reset | Respect the decision. No forced replacement title or reset. |
 
 ## Session handoff
-Record loop and approximate time, location, discoveries, important changed events, remaining character resources and the party's next decision. If in the finale, note the three objectives and actual unsolved obstacle. Continue from that state next session. No forced reset or cleanup. Offer summaries of repeated scenes; keep comedy character-driven and stakes sincere.
+Record loop and approximate time, location, discoveries, important changed events, remaining character resources and the party's next decision. If in the finale, note the three objectives and actual unsolved obstacle. Continue from that state next session. No forced reset or cleanup. Record active PCs, Sparks and observatory status only if relevant. Offer summaries of repeated scenes; keep comedy character-driven and stakes sincere.
+
+## Attendance and progression
+Use the 4-, 5- or 6-player variant for unestablished encounters. Keep revealed or active encounter facts fixed. [Desynchronization and Soul Swap](../rules/temporal-displacement.md) cover absences and the optional observatory; [Temporal Sparks](../progression/temporal-sparks.md) reward first achievements, not repeats. No mandatory role, item or high-level spell gates.

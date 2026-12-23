@@ -12,9 +12,7 @@ LOC-CR-03 · NPC-aurelius
 - **Preparation:** use valid exemption, actual Fire protection and cover or leave the treasury; leverage normal spells or creative access. Valid paperwork never needs a persuasion roll.
 
 ## If combat starts
-Use [ancient gold dragon combat reference](../aurelius.md#base-combat-quick-reference) (AC 22, HP 546), including breath, spells and ordinary legendary/lair use limits. Warn before breath; offer withdrawal first.
-- **Treasury Audit:** on initiative 20 (losing ties), alternate between Late Penalty (visible target within 60 ft, DC20 Wis, 6d8 Psychic half on success) and Asset Seizure (DC20 Dex, Restrained by ledger chains until next initiative 20; action DC20 Athletics/Acrobatics frees). Valid exemption/correction ends the hostile audit; ordinary antimagic suppresses it. Do not track item suppression, spell-slot garnishment, separate conduit arrays, seal or later emergency reserve modifiers.
-- Do not add a dragon phase or new defenses when a clever plan succeeds.
+Use [the level 5 Aurelius profile](../level-5-major.md#enc-04--aurelius), including its reduced breath and audit effects. Warn before breath; offer withdrawal. Valid exemption/correction ends hostile audit. Do not add further defenses or a dragon phase.
 
 For extra dry accounting jokes and reactions, see [reactive dialogue](../aurelius.md#reactive-dialogue-and-performance).
 

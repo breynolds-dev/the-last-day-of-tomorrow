@@ -32,7 +32,7 @@ Choose or improvise; do not run down the table sequentially. Heritage claims are
 | Party predicts his speech | "Our reputation travels even faster than I do!" | Tearful salute |
 | Party completes his family slogan | "You have studied the tradition! My heart is positively fortified!" | Hand over heart |
 | Ask about lunch | "A guardian cannot defend the kingdom on an inadequately seasoned stomach." | Inspection stance |
-| Offer food | "A contribution to the defense of Everwick! And to my protein intake." | Grateful salute |
+| Offer food | "A contribution to the defense of Eastwick! And to my protein intake." | Grateful salute |
 | Ask about paperwork | "My grandfather could complete this form with immaculate penmanship and one hand." | Holds form carefully |
 | Provide incorrect pass | "A most handsome document. A regrettably unrelated document." | Points to public records |
 | Provide valid pass | "Splendid! Excellence in administration deserves applause!" | One emphatic clap |

@@ -1,10 +1,10 @@
 # First session — ready to run
-DM only. Use this with [SES-01](sessions/ses-01.md), not as a required route. The goal is to let players become attached to Everwick and make a few meaningful decisions before they encounter the mystery. A normal session can end before the first reset.
+DM only. Use this with [SES-01](sessions/ses-01.md), not as a required route. The goal is to let players become attached to Eastwick and make a few meaningful decisions before they encounter the mystery. A normal session can end before the first reset.
 
 ## Before players arrive (about 15 minutes of DM prep)
-- Ask players to bring level 11 D&D 2024 characters. Save their morning sheets; agree on starting equipment, comfort boundaries and whether the loop premise is known.
-- Give each player [Welcome to Everwick](../player-handouts/campaign-intro.md) and the [visitor program](../player-handouts/festival-program.md), not this file.
-- Keep [travel](../world/travel.md), [timeline](../timeline/master.md), [DM quick reference](../dm/quick-reference.md) and [optional scenes](../festival/tabletop.md) open. Pick the ordinary encounter variants once before the first loop from [the conventional quick cards](../encounters/conventional/tabletop.md). Four players at level 11 are the recommended starting group; do not force a combat merely because a roster exists.
+- Ask players to bring level 5 D&D 2024 characters. Save their morning sheets; use the [level 5 starting package](level-5.md), agree on comfort boundaries, consent for temporary body swapping and whether the loop premise is known. Use [attendance rules](../rules/temporal-displacement.md).
+- Give each player [Welcome to Eastwick](../player-handouts/campaign-intro.md) and the [visitor program](../player-handouts/festival-program.md), not this file.
+- Keep [travel](../world/travel.md), [timeline](../timeline/master.md), [DM quick reference](../dm/quick-reference.md) and [optional scenes](../festival/tabletop.md) open. Choose the 4-, 5- or 6-PC attendance variant from [the conventional quick cards](../encounters/conventional/tabletop.md). Six registered players, four to six attending; do not force a combat merely because a roster exists.
 - Prepare only a couple of likely scenes from the choices below. Retrieve others if the players go there.
 
 ## Open at 06:00 — guest rooms (IN-02)
@@ -38,7 +38,7 @@ Example walking times, not a prescribed itinerary: inn hub → festival crossroa
 Show one actual consequence or ominous clue at a time. Ask where the players go next. Do not accelerate time to punish deliberation.
 
 ## If a reset really happens
-Use [opening and resets](opening-and-resets.md). Repeat the rooster and toast, then Tock explains memories and restoration. Restore morning state, keep confirmed discoveries and earned gifts. Ask for the next concrete experiment. If they demonstrate a reliable route, reward the first [Temporal Gift milestone](../progression/temporal-gifts.md); summarize it on a later loop at its actual time and cost. Do not require a reset, death, or preselected quest to finish the session.
+Use [opening and resets](opening-and-resets.md). Repeat the rooster and toast, then Tock explains memories and restoration. Restore morning state, keep confirmed discoveries, earned gifts, Sparks and approved persistent changes. Check the observatory only if activated. Ask for the next concrete experiment. If they demonstrate a reliable route, reward the first [Temporal Gift milestone](../progression/temporal-gifts.md); summarize it on a later loop at its actual time and cost. Do not require a reset, death, or preselected quest to finish the session.
 
 ## End the session
 For a three-hour session: roughly 10 minutes setup, 15 planning/introductions, 130 play, 10 break, 15 debrief (flexible). Record the actual loop, clock, party location, discoveries, material changes, remaining resources and next decision. Ask what the players enjoyed, what confused them and what they want to try. [Human playtest notes](../playtests/tabletop.md) are optional; no new checklist for players.
