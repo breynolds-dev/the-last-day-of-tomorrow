@@ -1,6 +1,8 @@
 # FEST-11 — Academy Magical Demonstrations
 LOC-AC-02 · 07:00–07:15 · NPC-fizzlewick (if present; otherwise actual host/sign as described)
 
+**Module chapter:** [The Academy Demonstration: A Very Literal Fire Drill](../campaign/academy-demonstration.md) owns the expanded shared scene, including read-aloud, actor notes, maps, prevention/containment, the elixir card and later consequences. This entry is the quick reference.
+
 > Fizzlewick announces that the apparatus is completely safe. A small sign reads PROBABLY.
 
 Existing EVT-02/23/03 regulator demonstration; no added explosion, elixir or mandatory show.
