@@ -4,7 +4,9 @@
 
 ## Where to resume
 
-**Start MOD-03 — Timeline: ceremony and noon approach (09:00–11:59).** MOD-02 is complete. Do not redo the opening, Academy pilot or morning timeline. Expand the 19 remaining late-morning events into runnable scenes, keeping overlapping major encounters and quests in their assigned later phases. Complete a coherent phase, verify, commit/merge and synchronize Eastwick as authorized.
+**Start MOD-04 — Timeline: afternoon through deadline (12:00–18:30).** MOD-02 and MOD-03 are complete. Do not redo the morning, Academy pilot or opening. Expand the 29 scheduled afternoon/deadline events into runnable scenes, keeping overlapping major encounters, quests, final maps and finale chapter in their assigned later phases. Complete a coherent phase, verify, commit/merge and synchronize Eastwick as authorized.
+
+**Conversation-length safeguard:** the owner asked for a warning near 75% of conversation limits. Exact context utilization is not available, so do not claim a measured percentage. Proactively recommend a fresh chat when the thread becomes long; keep this handoff current after every completed phase to allow clean continuation.
 
 ### Current verified checkpoint
 
@@ -16,37 +18,48 @@
 | MOD-01 — Opening and DM onboarding | Complete: [DM briefing](README.md), [first-session / Session 0](first-session.md), [opening, inn and resets](opening-and-resets.md), [SES-01](sessions/ses-01.md). [PR #106](https://github.com/breynolds-dev/the-last-day-of-tomorrow/pull/106) merged. 44 file-link targets checked, none missing. Six existing private Archivist journals updated/read back; no change to public records or actual sessions. |
 | MOD-14 — Video standard and pilot | Complete; owner confirmed the 8:35 Academy video works and approved it as the format. [Video catalog](video-index.md), [script](videos/p00-academy-transcript.md). Private Library MP4/transcript/captions linked in the existing FEST-11 Archivist journal, not public Git binaries. Technical decode tested; caption timing approximate, independent narration listening not available. |
 | MOD-02 — Morning timeline | Complete: [Eastwick in the morning](morning-timeline.md), fourteen new and five reused entries; PR #107 merged, 19/19 event IDs and 22 chapter file-link targets verified. Existing private morning journal fully expanded and read back; 28 related private journal navigation links verified with original editor nodes, folders and status preserved. No public record or session changes. |
-| MOD-03–13 / MOD-15–18 | Pending except portions reused from completed chapters. Live human playtesting is outstanding; no claim that static tests prove encounter balance. |
+| MOD-03 — Ceremony and noon approach | Complete: [Eastwick toward noon](late-morning-timeline.md), all 19 entries; PR #109 merged, 19/19 event IDs and 30 distinct chapter file-link targets verified. Existing private late-morning journal fully expanded and read back; 26 related private navigation links read back with original editor nodes, folders and draft status unchanged. No player-facing or session changes. |
+| MOD-04–13 / MOD-15–18 | Pending except portions reused from completed chapters. Live human playtesting is outstanding; no claim that static tests prove encounter balance. |
 
-Last substantive canonical commit before this handoff: `85784387c584f682b98597c1bf30d21b60bd85c8` (MOD-02 PR #107 merge; Archivist sync verified). Opening merge: `154ddd4c4d1638ade4d122e1477def14cd9e19d8`. Main is authoritative; don't base later work on these older commits if main has moved.
+Last substantive canonical commit before this handoff: `0917e1073098b7e9a2d479cf5b214655a93f7e2f` (MOD-03 PR #109 merge; Archivist sync verified). Opening merge: `154ddd4c4d1638ade4d122e1477def14cd9e19d8`. Main is authoritative; don't base later work on these older commits if main has moved.
 
-## Next-phase worklist — MOD-03
+## Next-phase worklist — MOD-04
 
-Late-morning coverage is **19 scheduled events**. Expand each timed entry and reuse local facts already prepared in the morning chapter; distinguish time, actual intervention, actor presence, permission, and custody. Do not claim the full overlapping encounters or quest chapters completed.
+Afternoon/deadline coverage is **29 scheduled events**, including the two extension-only cues. Expand each timed entry. Reuse local facts from already completed morning and late-morning chapters; separate actual source connection, stored power, active anchors, actor presence, deadline and voluntary safeguard release.
 
 | Time | Event | Action |
 |---|---|---|
-| 09:00 | EVT-05 Hero ceremony and treasury opening | Expand |
-| 09:10 | EVT-33 Commemorative statue unveiled | Expand |
-| 09:20 | EVT-34 Audit appointments | Expand |
-| 09:25 | EVT-35 Second failed ambush | Expand |
-| 09:45 | EVT-36 Diplomatic appointment | Expand |
-| 09:50 | EVT-37 Seal delivery | Expand |
-| 10:00 | EVT-06 Diplomatic attack and first celestial anomalies | Expand |
-| 10:10 | EVT-38 Portrait changes | Expand |
-| 10:15 | EVT-39 Clock demonstration | Expand |
-| 10:20 | EVT-40 Trouser curse ends | Expand |
-| 10:30 | EVT-27 Firework sabotage | Expand |
-| 10:30 | EVT-41 Missing left shoe | Expand |
-| 10:45 | EVT-42 Grand Archmage meeting | Expand |
-| 11:00 | EVT-07 Fireworks | Expand |
-| 11:00 | EVT-28 Kevin's escape | Expand |
-| 11:10 | EVT-43 Cheese absorbs magic | Expand |
-| 11:20 | EVT-44 Shrine whispers | Expand |
-| 11:30 | EVT-45 Permit queue | Expand |
-| 11:45 | EVT-46 Lunch preparations | Expand |
+| 12:00 | EVT-08 Celestial advance and independent shadows | Expand |
+| 12:00 | EVT-47 Lunch handover | Expand |
+| 12:00 | EVT-48 Lunch | Expand |
+| 12:45 | EVT-49 Guard returns | Expand |
+| 12:45 | EVT-50 Death paperwork | Expand |
+| 13:00 | EVT-09 Statues weep gold | Expand |
+| 13:15 | EVT-51 Portrait shows empty city | Expand |
+| 13:30 | EVT-52 Probability apparatus test | Expand |
+| 14:00 | EVT-10 Divine seal fractures | Expand |
+| 14:15 | EVT-53 Charter becomes disputed | Expand |
+| 14:30 | EVT-54 Archive research period | Expand |
+| 15:00 | EVT-11 Weakened gods manifest | Expand |
+| 15:10 | EVT-55 Fortuna's complaint | Expand |
+| 15:15 | EVT-56 Mortis manifests | Expand |
+| 15:20 | EVT-57 Twilight warning | Expand |
+| 15:30 | EVT-58 Knowledge returns briefly | Expand |
+| 15:45 | EVT-59 Service bridge survey | Expand |
+| 16:00 | EVT-12 Citadel gateway opens | Expand |
+| 16:15 | EVT-60 Celestial barriers activate | Expand |
+| 16:30 | EVT-61 Anchors flare | Expand |
+| 16:45 | EVT-62 Speech rehearsal | Expand |
+| 17:00 | EVT-13 Final ascension stage | Expand |
+| 17:15 | EVT-63 Energy conduit overload | Expand |
+| 17:30 | EVT-64 Sun hesitates | Expand |
+| 17:50 | EVT-65 Last portrait | Expand |
+| 17:59 | EVT-14 Reality unravels | Expand |
+| 18:00 | EVT-15 Default deadline | Expand |
+| 18:29 | EVT-66 Extended collapse cue | Expand |
+| 18:30 | EVT-67 Extended deadline | Expand |
 
-Check actual ceremony/titles, ambassador rescue and orders, timing and independent consequences, safety notice, cancellation versus actual Kevin calm, escape travel, actual actor presence, and permits. Preserve the same chapter structure as [morning timeline](morning-timeline.md), [Academy](academy-demonstration.md) and [opening](opening-and-resets.md). Use the 19-event worklist; do not invent a new chain. Read and synchronize the existing private late-morning journal and relevant existing cross-references. No new session or player-visible spoilers.
+Use the [morning chapter](morning-timeline.md) and [late-morning chapter](late-morning-timeline.md) for noon outcomes, named title immunity, actual guard handover, Nana's sandwich, Kevin and the embassy. Executioner activates at embassy at 12:00, travels to stage by 12:35 unless changed. Read the current tabletop finale and conditional events, not historical numerical energy or legacy combat rules. Distinguish ordinary 18:00 deadline from 18:30 extension, no forced reset or required boss kill. Synchronize existing 12:00–15:59 and 16:00–18:30 private journals and applicable cross-references. After written MOD-04, the owner accepted starting the downstream MOD-15 major scheduled event video work, reusing P00 and auditing earlier broad overview videos rather than duplicating them. Do not mark MOD-15 complete until actual media and privacy QA, nor delay the written timeline to create new videos.
 
 ## Design guardrails (owner preferences)
 
@@ -93,6 +106,6 @@ Use shorter focused videos after stable written chapters, usually 2–5 minutes 
 
 ## Copy/paste resume request
 
-> Continue development of The Last Day of Tomorrow / Eastwick using the latest main branch of breynolds-dev/the-last-day-of-tomorrow. Read campaign/handoff.md, campaign/module-expansion-roadmap.md, campaign/module-writing-standard.md, campaign/module-expansion-inventory.md and AGENTS.md. Resume at MOD-03 (19 events, 09:00–11:59). Reuse the completed morning, Academy and opening chapters as examples. Expand into self-contained original DM-ready scenes, preserve active level-5/4–6-PC KISS rules, verify and merge the work, synchronize existing private Eastwick Archivist journals without spoilers or duplication, update the roadmap and report completion or blockers. Continue with the next phase when I say carry on. The approved Academy video pilot is registered and should not be recreated.
+> Continue development of The Last Day of Tomorrow / Eastwick using the latest main branch of breynolds-dev/the-last-day-of-tomorrow. Read campaign/handoff.md, campaign/module-expansion-roadmap.md, campaign/module-writing-standard.md, campaign/module-expansion-inventory.md and AGENTS.md. Resume at MOD-04 (29 events, 12:00–18:30). Reuse completed morning, late-morning, Academy and opening chapters as examples. Expand into self-contained original DM-ready scenes, preserve active level-5/4–6-PC KISS rules, verify and merge, synchronize existing private Eastwick Archivist journals without spoilers or duplication, update roadmap and report completion or blockers. Once the written timeline is stable, start MOD-15 video coverage per the established approved P00 format. Continue when I say carry on.
 
 **End of checkpoint.** Update this handoff when advancing to a new conversation, not as a separate gameplay document.
