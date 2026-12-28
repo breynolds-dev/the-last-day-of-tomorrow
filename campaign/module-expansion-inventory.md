@@ -10,31 +10,33 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 - 18 gifts, 3 milestones, existing temporal shop, attendance and Soul Swap, 8 ending options, six suggested sessions plus two optional extensions.
 - Current pilot chapter (owner-accepted editorial/video pilot): Academy demonstration (Academy Gate 06:40 and lab 07:00–07:15, four event records, FEST-11, ENC-11, with adjacent ENC-05/ART-03 references). Later phases complete full Mortimer and item chapters; no claim that those complete entities have been rewritten.
 
-**MOD-01:** Opening / inn / first reset now have a detailed [owning chapter](opening-and-resets.md). EVT-01 is ready for reuse during MOD-02; the remaining morning entries still await their expansion. [Video pilot catalog](video-index.md) is downstream companion tracking.
+**MOD-01:** Opening / inn / first reset now have a detailed [owning chapter](opening-and-resets.md). EVT-01 is reused in MOD-02. [Video pilot catalog](video-index.md) is downstream companion tracking.
+
+**MOD-02 written coverage:** [Eastwick in the morning](morning-timeline.md) covers all nineteen morning entries, fourteen new, five reused; private Archivist synchronization must be verified before phase completion. Other owning phases remain open.
 
 ## Events — owning phase or pilot chapter
 
 | Time | Event | Location | Owner |
 |---|---|---|---|
 | 06:00 | EVT-01 — Breakfast burns; rooster, bell, first-loop greeting | Rusty Hourglass Inn | MOD-01 owning chapter, reuse for MOD-02 |
-| 06:05 | EVT-16 — Cabbage spill | Cabbage Lane | MOD-02 |
-| 06:15 | EVT-17 — Daily prophecy | Old Town crossroads | MOD-02 |
-| 06:20 | EVT-18 — Bakery opens | Dawn Bakery | MOD-02 |
-| 06:30 | EVT-19 — Laundry dispatch | Brotherhood laundry | MOD-02 |
+| 06:05 | EVT-16 — Cabbage spill | Cabbage Lane | MOD-02 — morning chapter written |
+| 06:15 | EVT-17 — Daily prophecy | Old Town crossroads | MOD-02 — morning chapter written |
+| 06:20 | EVT-18 — Bakery opens | Dawn Bakery | MOD-02 — morning chapter written |
+| 06:30 | EVT-19 — Laundry dispatch | Brotherhood laundry | MOD-02 — morning chapter written |
 | 06:40 | EVT-20 — Academy pamphlets | Academy gate | Pilot — Academy demonstration (draft ready) |
 | 07:00 | EVT-02 — Academy demonstration | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
-| 07:00 | EVT-21 — Carnival opens | Children's carnival | MOD-02 |
-| 07:05 | EVT-22 — Sandwich prepared | Cooking and cheese tents | MOD-02 |
+| 07:00 | EVT-21 — Carnival opens | Children's carnival | MOD-02 — morning chapter written |
+| 07:05 | EVT-22 — Sandwich prepared | Cooking and cheese tents | MOD-02 — morning chapter written |
 | 07:10 | EVT-23 — Regulator sparks | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
 | 07:15 | EVT-03 — Laboratory accident | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
-| 07:30 | EVT-24 — Toy delivery error | Mechanical workshop | MOD-02 |
-| 07:45 | EVT-25 — Familiar exhibition | Archery and melee grounds | MOD-02 |
-| 08:00 | EVT-04 — Festival competitions begin | Grand prize pavilion | MOD-02 |
-| 08:10 | EVT-26 — Lottery opens | Fortune and lottery row | MOD-02 |
-| 08:20 | EVT-29 — First failed ambush | Grand prize pavilion | MOD-02 |
-| 08:30 | EVT-30 — Antiquities auction | Antiquities auction | MOD-02 |
-| 08:40 | EVT-31 — Records desk opens | Royal records office | MOD-02 |
-| 08:50 | EVT-32 — Guard inspection notice | Palace gate | MOD-02 |
+| 07:30 | EVT-24 — Toy delivery error | Mechanical workshop | MOD-02 — morning chapter written |
+| 07:45 | EVT-25 — Familiar exhibition | Archery and melee grounds | MOD-02 — morning chapter written |
+| 08:00 | EVT-04 — Festival competitions begin | Grand prize pavilion | MOD-02 — morning chapter written |
+| 08:10 | EVT-26 — Lottery opens | Fortune and lottery row | MOD-02 — morning chapter written |
+| 08:20 | EVT-29 — First failed ambush | Grand prize pavilion | MOD-02 — morning chapter written |
+| 08:30 | EVT-30 — Antiquities auction | Antiquities auction | MOD-02 — morning chapter written |
+| 08:40 | EVT-31 — Records desk opens | Royal records office | MOD-02 — morning chapter written |
+| 08:50 | EVT-32 — Guard inspection notice | Palace gate | MOD-02 — morning chapter written |
 | 09:00 | EVT-05 — Hero ceremony and treasury opening | Royal festival stage | MOD-03 |
 | 09:10 | EVT-33 — Commemorative statue unveiled | Royal festival stage | MOD-03 |
 | 09:20 | EVT-34 — Audit appointments | Royal treasury | MOD-03 |
