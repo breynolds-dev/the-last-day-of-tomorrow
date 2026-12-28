@@ -1,5 +1,7 @@
 # Master timeline — Phase 2
 
+**Expanded module pilot:** [The Academy Demonstration: A Very Literal Fire Drill](../campaign/academy-demonstration.md) covers Academy pamphlets (EVT-20), demonstration (EVT-02), sparks (EVT-23), and accident (EVT-03), including full scene narration, consequences, map and item details. Baseline table and short guide remain available below.
+
 [Jump to the DM event guide](#dm-event-guide) for scene cues, consequences, player options and changed outcomes for all 67 events.
 
 Canonical event data: [events.json](events.json), [interventions.json](interventions.json). Baseline times EVT-01–15 preserved. All events run once at their timestamp if their guard passes; flags start false except seal-intact. TL-03 handles tie ordering; at 11:00 resolve fireworks EVT-07 before escape EVT-28. At deadline TL-02 overrides new actions. Stop processing after victory or reset. 18:29/18:30 events only with extension. Events do not automatically force NPC movement; check actual state. Personal scenes require NPC alive/present; environmental portions still occur. For contested events, resolve player interference first if completed before timestamp. Narrative outcomes are DM instructions, not an executable simulation.
