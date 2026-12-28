@@ -14,6 +14,8 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 
 **MOD-02 completed coverage:** [Eastwick in the morning](morning-timeline.md) covers all nineteen morning entries, fourteen new, five reused; PR #107 merged and existing private morning journal plus 28 cross-references synchronized/read back. Other owning phases remain open.
 
+**MOD-03 written coverage:** [Eastwick toward noon](late-morning-timeline.md), all nineteen events written, private synchronization pending before phase completion.
+
 ## Events — owning phase or pilot chapter
 
 | Time | Event | Location | Owner |
@@ -37,25 +39,25 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 | 08:30 | EVT-30 — Antiquities auction | Antiquities auction | MOD-02 — complete |
 | 08:40 | EVT-31 — Records desk opens | Royal records office | MOD-02 — complete |
 | 08:50 | EVT-32 — Guard inspection notice | Palace gate | MOD-02 — complete |
-| 09:00 | EVT-05 — Hero ceremony and treasury opening | Royal festival stage | MOD-03 |
-| 09:10 | EVT-33 — Commemorative statue unveiled | Royal festival stage | MOD-03 |
-| 09:20 | EVT-34 — Audit appointments | Royal treasury | MOD-03 |
-| 09:25 | EVT-35 — Second failed ambush | Grand prize pavilion | MOD-03 |
-| 09:45 | EVT-36 — Diplomatic appointment | Divine embassy | MOD-03 |
-| 09:50 | EVT-37 — Seal delivery | Divine embassy | MOD-03 |
-| 10:00 | EVT-06 — Diplomatic attack and first celestial anomalies | Divine embassy | MOD-03 |
-| 10:10 | EVT-38 — Portrait changes | Prophetic gallery | MOD-03 |
-| 10:15 | EVT-39 — Clock demonstration | Clockmaker's shop | MOD-03 |
-| 10:20 | EVT-40 — Trouser curse ends | Tailor's shop | MOD-03 |
-| 10:30 | EVT-27 — Firework sabotage | Fireworks field | MOD-03 |
-| 10:30 | EVT-41 — Missing left shoe | Cobbler and fey alley | MOD-03 |
-| 10:45 | EVT-42 — Grand Archmage meeting | Retired wizards' cellar | MOD-03 |
-| 11:00 | EVT-07 — Fireworks | Fireworks field | MOD-03 |
-| 11:00 | EVT-28 — Kevin's escape | Kevin's enclosure | MOD-03 |
-| 11:10 | EVT-43 — Cheese absorbs magic | Cheesemaker cellar | MOD-03 |
-| 11:20 | EVT-44 — Shrine whispers | Empty shrine | MOD-03 |
-| 11:30 | EVT-45 — Permit queue | Archive vestibule | MOD-03 |
-| 11:45 | EVT-46 — Lunch preparations | Royal kitchen | MOD-03 |
+| 09:00 | EVT-05 — Hero ceremony and treasury opening | Royal festival stage | MOD-03 — late-morning chapter written |
+| 09:10 | EVT-33 — Commemorative statue unveiled | Royal festival stage | MOD-03 — late-morning chapter written |
+| 09:20 | EVT-34 — Audit appointments | Royal treasury | MOD-03 — late-morning chapter written |
+| 09:25 | EVT-35 — Second failed ambush | Grand prize pavilion | MOD-03 — late-morning chapter written |
+| 09:45 | EVT-36 — Diplomatic appointment | Divine embassy | MOD-03 — late-morning chapter written |
+| 09:50 | EVT-37 — Seal delivery | Divine embassy | MOD-03 — late-morning chapter written |
+| 10:00 | EVT-06 — Diplomatic attack and first celestial anomalies | Divine embassy | MOD-03 — late-morning chapter written |
+| 10:10 | EVT-38 — Portrait changes | Prophetic gallery | MOD-03 — late-morning chapter written |
+| 10:15 | EVT-39 — Clock demonstration | Clockmaker's shop | MOD-03 — late-morning chapter written |
+| 10:20 | EVT-40 — Trouser curse ends | Tailor's shop | MOD-03 — late-morning chapter written |
+| 10:30 | EVT-27 — Firework sabotage | Fireworks field | MOD-03 — late-morning chapter written |
+| 10:30 | EVT-41 — Missing left shoe | Cobbler and fey alley | MOD-03 — late-morning chapter written |
+| 10:45 | EVT-42 — Grand Archmage meeting | Retired wizards' cellar | MOD-03 — late-morning chapter written |
+| 11:00 | EVT-07 — Fireworks | Fireworks field | MOD-03 — late-morning chapter written |
+| 11:00 | EVT-28 — Kevin's escape | Kevin's enclosure | MOD-03 — late-morning chapter written |
+| 11:10 | EVT-43 — Cheese absorbs magic | Cheesemaker cellar | MOD-03 — late-morning chapter written |
+| 11:20 | EVT-44 — Shrine whispers | Empty shrine | MOD-03 — late-morning chapter written |
+| 11:30 | EVT-45 — Permit queue | Archive vestibule | MOD-03 — late-morning chapter written |
+| 11:45 | EVT-46 — Lunch preparations | Royal kitchen | MOD-03 — late-morning chapter written |
 | 12:00 | EVT-08 — Celestial advance and independent shadows | Royal festival stage | MOD-04 |
 | 12:00 | EVT-47 — Lunch handover | Palace gate | MOD-04 |
 | 12:00 | EVT-48 — Lunch | Cooking and cheese tents | MOD-04 |
