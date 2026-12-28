@@ -45,6 +45,8 @@ If players stall, state what is observable and the next known decision. Offer tw
 
 **Morning scene chapter:** [Eastwick in the morning (06:00–08:59)](morning-timeline.md) provides fourteen new runnable scenes and links to the existing breakfast and Academy scenes.
 
+**Late-morning scene chapter:** [Eastwick toward noon (09:00–11:59)](late-morning-timeline.md) expands the ceremony, audit, embassy, Kevin and other events with conditional outcomes.
+
 **DM refresher videos:** see the [companion catalog](video-index.md), beginning with the approved Academy pilot; use written scenes as source.
 
 ## Before the first session
