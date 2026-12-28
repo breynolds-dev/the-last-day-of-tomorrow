@@ -1,5 +1,7 @@
 # Master timeline — Phase 2
 
+**Expanded late-morning module:** [Eastwick toward noon (09:00–11:59)](../campaign/late-morning-timeline.md) covers all nineteen events, including separate title, audit, embassy and Kevin intervention branches. The concise event guide remains below.
+
 **Expanded morning module:** [Eastwick in the morning (06:00–08:59)](../campaign/morning-timeline.md) covers all nineteen morning entries; fourteen newly expanded, breakfast and four Academy scenes reused. The quick guide below remains available.
 
 **Expanded module pilot:** [The Academy Demonstration: A Very Literal Fire Drill](../campaign/academy-demonstration.md) covers Academy pamphlets (EVT-20), demonstration (EVT-02), sparks (EVT-23), and accident (EVT-03), including full scene narration, consequences, map and item details. Baseline table and short guide remain available below.
