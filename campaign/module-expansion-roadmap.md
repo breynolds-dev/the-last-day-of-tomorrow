@@ -75,6 +75,7 @@ Owner direction: extend the module with short, narrated, DM-only refreshers that
 - Maintain the existing short quick references for fast live play. Use a single master inventory and status list; it is production tracking, never gameplay bookkeeping.
 
 ## Current status
+For a new chat/agent, start with the [current handoff checkpoint](handoff.md), then reread this roadmap and latest main.
 - **MOD-00:** pilot chapter and inventory delivered and synchronized; owner accepted editorial style; human playtest outstanding.
 - **MOD-14:** Academy video produced and owner reviewed/approved. See [DM companion video catalog](video-index.md) and [script](videos/p00-academy-transcript.md). Technical checks passed; captions approximate, independent listening not available. No public media upload.
 - **MOD-01:** expanded [DM campaign briefing](README.md), [first-session / Session 0 guide](first-session.md), [opening, inn and resets](opening-and-resets.md), and [SES-01 pacing](sessions/ses-01.md). Existing mechanics and public handouts preserved; static editorial review, not human playtest. Archivist synchronized and verified: expanded Opening, First Session, DM Campaign Guide and SES-01 journals; existing Session 0 and FEST-11 journals received source/video references. All six remain private drafts in their original folders; FEST-11 original editor nodes preserved. Link review: 44 relative file targets resolved, no missing targets. PR #106 merged.
