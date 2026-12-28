@@ -42,7 +42,7 @@ Reviewed all nine existing transcript titles and chapter scopes; not a fresh aud
 | Episode | Scheduled coverage | Source | Status |
 |---|---|---|---|
 | P00 Academy Demonstration | EVT-02/03 and linked EVT-20/23 | [Academy](academy-demonstration.md) | Approved; reuse |
-| P01 First morning and first reset | EVT-01, first actual reset | [Opening](opening-and-resets.md) | [Script/storyboard drafted](videos/p01-first-morning-storyboard.md); render pending |
+| P01 First morning and first reset | EVT-01, first actual reset | [Opening](opening-and-resets.md) | Produced and privately synchronized (6:08); [script/storyboard](videos/p01-first-morning-storyboard.md); technical QA passed; owner playback review pending |
 | P02 Festival competitions, Larry's prize and the failed ambushes | EVT-04 and linked sign/poison attempts | [Morning](morning-timeline.md), [late morning](late-morning-timeline.md) | Pending |
 | P03 Ceremony and audit | EVT-05 with named title/immunity and audit context | [Late morning](late-morning-timeline.md) | Pending |
 | P04 Embassy at ten | EVT-06 and actual Pell/seal intervention | [Late morning](late-morning-timeline.md) | Pending |
@@ -53,3 +53,28 @@ Reviewed all nine existing transcript titles and chapter scopes; not a fresh aud
 | P09 Ascension, overload and deadlines | EVT-13/14/15, EVT-63/64/65/66/67 | [Citadel](citadel-timeline.md) | Pending |
 
 Use the approved P00 visual grammar, not a new video format. Exact runtime/markers will be derived from actual media. No private IDs/links in Git. MOD-15 remains incomplete until actual videos, captions and verified private journal links are delivered.
+
+## P01 — First morning and first reset
+
+Source: [Opening and resets](opening-and-resets.md), opening chapter blob `741970b418d6d9797bebd9a20e78c697beba0343` verified unchanged on main. EVT-01, CL-45, CL-01, ART-01, first actual reset; 4–6 attending level-5 PCs. [Authored script/storyboard](videos/p01-first-morning-storyboard.md) retained; measured markers supersede its planning estimates.
+
+**Status:** Produced, technical QA passed, private synchronization verified 2026-12-28. Owner playback review pending (not approved yet). Twelve separate narration sections rendered in a single catalog narrator with approved dry documentary performance direction; exact P00 voice ID unavailable, so a selected matching-style voice was used (exact continuity not verified). No music; P00 navy/cream/teal/gold progressive cards, clock, non-tactical route/orientation and item diagrams. MP4 1600×900 H.264/AAC, 368 s, 12 chapters, optional English subtitle stream and 88-cue SRT. Full decode passed, final cards inspected, subtitle extraction matched authored script exactly (normalized whitespace); audio peak -0.5 dBFS. Actual spoken words, pronunciation, fidelity to P00 and precise caption sync not independently listened to or ASR-verified; timing estimated against measured speech activity. Written source governs; no claim of live playtest.
+
+**Private Library files:** Eastwick-P01-First-Morning-Refresher.mp4; Eastwick-P01-First-Morning-Transcript.md; Eastwick-P01-First-Morning-Captions.srt. Existing private Opening, Recurring Motifs and Resets; First Session — Ready to Run; and Key Events · 06:00–08:59 · Inn, Academy and market journals contain owner-only playback/transcript/caption links (9 total), read back with all 502 original editor nodes, folders and private draft status unchanged. No public media IDs in Git.
+
+| Actual time | Chapter |
+|---|---|
+| 00:00 | Starting in the guest rooms |
+| 00:29 | First-morning read-aloud |
+| 00:59 | The inn and Brenda |
+| 01:29 | The misfortune coin |
+| 01:58 | Using the coin |
+| 02:28 | Choices, timing and ripples |
+| 02:59 | What actually resets |
+| 03:31 | Tock's first explanation |
+| 04:04 | Restore, keep, reconnect |
+| 04:37 | Death and progression |
+| 05:09 | Learned routes and tomorrow |
+| 05:41 | Reference and quick checklist |
+
+Next production: P02 — Festival competitions, Larry's prize and the failed ambushes. Preserve P00 and P01 media; do not regenerate without a specific identified issue. P02–P09 remain pending.
