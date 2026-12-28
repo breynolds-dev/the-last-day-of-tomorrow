@@ -33,4 +33,23 @@
 4. Render private MP4 with timestamps, captions and transcript; inspect legibility, decode duration/audio/video, listen and compare where possible, note limitations. Owner reviews, then mark approved. If chapter changes, mark stale until reviewed against new content.
 5. Register filename, source version, episode duration, chapter markers, coverage IDs, owner-reviewed status and limitations here, cross-reference private journal and playback. Never expose private media IDs or hidden maps to public player records. Avoid large Git binary.
  
-Existing nine broad DM prep videos are useful prior overviews and should be audited for reuse in later phases; the event-specific catalog is not claiming their content is already revalidated. MOD-15–18 remain pending. MOD-02 and MOD-03 are complete; next written work: MOD-04 afternoon through deadline. P00 remains current and unchanged. After the full written timeline is stable, begin MOD-15 event-specific coverage per owner-approved sequencing; no new media is claimed yet.
+MOD-04 written timeline is complete (PR #111, both private journals verified). MOD-15 is now in production; P00 remains current and unchanged. Earlier broad prep videos E01–E09 and their transcripts exist in private Library; scope audit recorded below. No new rendered media claimed until technical and privacy checks pass.
+
+## MOD-15 scope audit and production queue
+
+Reviewed all nine existing transcript titles and chapter scopes; not a fresh audio/video playback review. Keep as broad supplemental prep, not substitutes for episode-specific conditional coverage. E01 (Welcome), E02 (Truth), E03 (People), E04 (Loop), E05 (Sparks/shop), E06 (Gifts; expressly no mastery ranks despite title), E07 (Encounters), E08 (Artifacts) and E09 (Finale) cover broad topics. E03's “celestial construct” description is imprecise; the written Executioner is a celestial, not a deity or construct. Do not copy that wording. Full scene scripts remain authoritative; retain earlier media privately, review again in MOD-16–18 as relevant. No redundant broad overview episodes.
+
+| Episode | Scheduled coverage | Source | Status |
+|---|---|---|---|
+| P00 Academy Demonstration | EVT-02/03 and linked EVT-20/23 | [Academy](academy-demonstration.md) | Approved; reuse |
+| P01 First morning and first reset | EVT-01, first actual reset | [Opening](opening-and-resets.md) | [Script/storyboard drafted](videos/p01-first-morning-storyboard.md); render pending |
+| P02 Festival competitions, Larry's prize and the failed ambushes | EVT-04 and linked sign/poison attempts | [Morning](morning-timeline.md), [late morning](late-morning-timeline.md) | Pending |
+| P03 Ceremony and audit | EVT-05 with named title/immunity and audit context | [Late morning](late-morning-timeline.md) | Pending |
+| P04 Embassy at ten | EVT-06 and actual Pell/seal intervention | [Late morning](late-morning-timeline.md) | Pending |
+| P05 Fireworks and Kevin | EVT-07, EVT-27/28 | [Late morning](late-morning-timeline.md) | Pending |
+| P06 Noon hunt | EVT-08, EVT-47/48/49 as applicable | [Afternoon](afternoon-timeline.md) | Pending |
+| P07 Divine depletion and manifestations | EVT-09/10/11 and relevant evidence, legal scene, gods and bridge | [Afternoon](afternoon-timeline.md) | Pending |
+| P08 Gateway and Citadel controls | EVT-12, EVT-60/61/62 | [Citadel](citadel-timeline.md) | Pending |
+| P09 Ascension, overload and deadlines | EVT-13/14/15, EVT-63/64/65/66/67 | [Citadel](citadel-timeline.md) | Pending |
+
+Use the approved P00 visual grammar, not a new video format. Exact runtime/markers will be derived from actual media. No private IDs/links in Git. MOD-15 remains incomplete until actual videos, captions and verified private journal links are delivered.
