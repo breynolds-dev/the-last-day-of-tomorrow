@@ -1,0 +1,358 @@
+# Module expansion coverage checklist (MOD-00)
+
+Production inventory only; not a gameplay ledger. This is a point-in-time baseline from the existing repo and 166 visible Archivist journals. No source identities changed. The [writing standard](module-writing-standard.md) and [roadmap](module-expansion-roadmap.md) govern completion. An entry assigned to a phase remains open until authored, checked and synchronized. Shared physical scenes have an owning module chapter; related short entries remain navigation/quick references. The pilot establishes this pattern. Other overlaps must be confirmed by each phase before drafting rather than blindly duplicating linked content.
+
+## Baseline coverage
+- 67 scheduled events (including both extension-only events).
+- 18 encounters, 31 optional quests, 15 festival attractions.
+- 61 locations in 10 districts; 57 scheduled NPCs including minor actors.
+- 36 unique world items, 84 facts and 100 clue scenes.
+- 18 gifts, 3 milestones, existing temporal shop, attendance and Soul Swap, 8 ending options, six suggested sessions plus two optional extensions.
+- Current pilot draft: Academy demonstration (Academy Gate 06:40 and lab 07:00–07:15, four event records, FEST-11, ENC-11, with adjacent ENC-05/ART-03 references). Later phases complete full Mortimer and item chapters; no claim that those complete entities have been rewritten.
+
+## Events — owning phase or pilot chapter
+
+| Time | Event | Location | Owner |
+|---|---|---|---|
+| 06:00 | EVT-01 — Breakfast burns; rooster, bell, first-loop greeting | Rusty Hourglass Inn | MOD-02 |
+| 06:05 | EVT-16 — Cabbage spill | Cabbage Lane | MOD-02 |
+| 06:15 | EVT-17 — Daily prophecy | Old Town crossroads | MOD-02 |
+| 06:20 | EVT-18 — Bakery opens | Dawn Bakery | MOD-02 |
+| 06:30 | EVT-19 — Laundry dispatch | Brotherhood laundry | MOD-02 |
+| 06:40 | EVT-20 — Academy pamphlets | Academy gate | Pilot — Academy demonstration (draft ready) |
+| 07:00 | EVT-02 — Academy demonstration | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
+| 07:00 | EVT-21 — Carnival opens | Children's carnival | MOD-02 |
+| 07:05 | EVT-22 — Sandwich prepared | Cooking and cheese tents | MOD-02 |
+| 07:10 | EVT-23 — Regulator sparks | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
+| 07:15 | EVT-03 — Laboratory accident | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
+| 07:30 | EVT-24 — Toy delivery error | Mechanical workshop | MOD-02 |
+| 07:45 | EVT-25 — Familiar exhibition | Archery and melee grounds | MOD-02 |
+| 08:00 | EVT-04 — Festival competitions begin | Grand prize pavilion | MOD-02 |
+| 08:10 | EVT-26 — Lottery opens | Fortune and lottery row | MOD-02 |
+| 08:20 | EVT-29 — First failed ambush | Grand prize pavilion | MOD-02 |
+| 08:30 | EVT-30 — Antiquities auction | Antiquities auction | MOD-02 |
+| 08:40 | EVT-31 — Records desk opens | Royal records office | MOD-02 |
+| 08:50 | EVT-32 — Guard inspection notice | Palace gate | MOD-02 |
+| 09:00 | EVT-05 — Hero ceremony and treasury opening | Royal festival stage | MOD-03 |
+| 09:10 | EVT-33 — Commemorative statue unveiled | Royal festival stage | MOD-03 |
+| 09:20 | EVT-34 — Audit appointments | Royal treasury | MOD-03 |
+| 09:25 | EVT-35 — Second failed ambush | Grand prize pavilion | MOD-03 |
+| 09:45 | EVT-36 — Diplomatic appointment | Divine embassy | MOD-03 |
+| 09:50 | EVT-37 — Seal delivery | Divine embassy | MOD-03 |
+| 10:00 | EVT-06 — Diplomatic attack and first celestial anomalies | Divine embassy | MOD-03 |
+| 10:10 | EVT-38 — Portrait changes | Prophetic gallery | MOD-03 |
+| 10:15 | EVT-39 — Clock demonstration | Clockmaker's shop | MOD-03 |
+| 10:20 | EVT-40 — Trouser curse ends | Tailor's shop | MOD-03 |
+| 10:30 | EVT-27 — Firework sabotage | Fireworks field | MOD-03 |
+| 10:30 | EVT-41 — Missing left shoe | Cobbler and fey alley | MOD-03 |
+| 10:45 | EVT-42 — Grand Archmage meeting | Retired wizards' cellar | MOD-03 |
+| 11:00 | EVT-07 — Fireworks | Fireworks field | MOD-03 |
+| 11:00 | EVT-28 — Kevin's escape | Kevin's enclosure | MOD-03 |
+| 11:10 | EVT-43 — Cheese absorbs magic | Cheesemaker cellar | MOD-03 |
+| 11:20 | EVT-44 — Shrine whispers | Empty shrine | MOD-03 |
+| 11:30 | EVT-45 — Permit queue | Archive vestibule | MOD-03 |
+| 11:45 | EVT-46 — Lunch preparations | Royal kitchen | MOD-03 |
+| 12:00 | EVT-08 — Celestial advance and independent shadows | Royal festival stage | MOD-04 |
+| 12:00 | EVT-47 — Lunch handover | Palace gate | MOD-04 |
+| 12:00 | EVT-48 — Lunch | Cooking and cheese tents | MOD-04 |
+| 12:45 | EVT-49 — Guard returns | Palace gate | MOD-04 |
+| 12:45 | EVT-50 — Death paperwork | Temple of Mortis | MOD-04 |
+| 13:00 | EVT-09 — Statues weep gold | Temple square | MOD-04 |
+| 13:15 | EVT-51 — Portrait shows empty city | Prophetic gallery | MOD-04 |
+| 13:30 | EVT-52 — Probability apparatus test | Probability laboratory | MOD-04 |
+| 14:00 | EVT-10 — Divine seal fractures | Divine embassy | MOD-04 |
+| 14:15 | EVT-53 — Charter becomes disputed | Hall of Divine Law | MOD-04 |
+| 14:30 | EVT-54 — Archive research period | Public research hall | MOD-04 |
+| 15:00 | EVT-11 — Weakened gods manifest | Temple square | MOD-04 |
+| 15:10 | EVT-55 — Fortuna's complaint | Temple of Fortuna | MOD-04 |
+| 15:15 | EVT-56 — Mortis manifests | Temple of Mortis | MOD-04 |
+| 15:20 | EVT-57 — Twilight warning | Twilight observatory | MOD-04 |
+| 15:30 | EVT-58 — Knowledge returns briefly | Empty shrine | MOD-04 |
+| 15:45 | EVT-59 — Service bridge survey | Service stacks | MOD-04 |
+| 16:00 | EVT-12 — Citadel gateway opens | Divine embassy | MOD-04 |
+| 16:15 | EVT-60 — Celestial barriers activate | Hall of minor inconveniences | MOD-04 |
+| 16:30 | EVT-61 — Anchors flare | Anchor gallery | MOD-04 |
+| 16:45 | EVT-62 — Speech rehearsal | Throne and ritual chamber | MOD-04 |
+| 17:00 | EVT-13 — Final ascension stage | Throne and ritual chamber | MOD-04 |
+| 17:15 | EVT-63 — Energy conduit overload | Energy distribution chamber | MOD-04 |
+| 17:30 | EVT-64 — Sun hesitates | Twilight observatory | MOD-04 |
+| 17:50 | EVT-65 — Last portrait | Prophetic gallery | MOD-04 |
+| 17:59 | EVT-14 — Reality unravels | Energy distribution chamber | MOD-04 |
+| 18:00 | EVT-15 — Default deadline | Energy distribution chamber | MOD-04 |
+| 18:29 | EVT-66 — Extended collapse cue | Energy distribution chamber | MOD-04 |
+| 18:30 | EVT-67 — Extended deadline | Energy distribution chamber | MOD-04 |
+
+## Encounters
+| Entry | Owner |
+|---|---|
+| ENC-01 — Sir Reginald Valebourne, the Royal Titan | MOD-05 |
+| ENC-02 — Lucky Larry, the Fortunate Fool | MOD-05 |
+| ENC-03 — Kevin, Devourer of Worlds | MOD-05 |
+| ENC-04 — Auditor General Aurelius Goldscale | MOD-05 |
+| ENC-05 — Professor Mortimer, Wizard Who Cannot Die | MOD-05 |
+| ENC-06 — Celestial Executioner | MOD-05 |
+| ENC-07 — Celestial Archivist | MOD-05 |
+| ENC-08 — Malachar, Minor God of Ambition | MOD-05 |
+| ENC-09 — The Animated Laundry | MOD-06 |
+| ENC-10 — Attack of the Killer Cheese | MOD-06 |
+| ENC-11 — The Extremely Literal Fire Drill | Pilot — Academy demonstration (draft ready) |
+| ENC-12 — Furniture With Trust Issues | MOD-06 |
+| ENC-13 — The Uncooperative Dead | MOD-06 |
+| ENC-14 — Unauthorized Celestial Visitors | MOD-06 |
+| ENC-15 — Academy Security Malfunction | MOD-06 |
+| ENC-16 — Divine Civil Disagreement | MOD-06 |
+| ENC-17 — The Citadel's Last Defense | MOD-06 |
+| ENC-18 — Reality Is Coming Apart | MOD-06 |
+
+## Mysteries
+| Entry | Owner |
+|---|---|
+
+
+## Standalone quests and attractions
+| Entry | Owner |
+|---|---|
+
+
+
+## Gazetteer / actors
+All following records assigned to MOD-09 unless a shared chapter already handles a scene. The scene author supplies the local usable actor facts first; the gazetteer pass reconciles full biographies, location chapters, and cross-links.
+
+### District locations
+- LOC-IN-01 — Rusty Hourglass Inn (DIST-IN)
+- LOC-IN-02 — Inn guest rooms (DIST-IN)
+- LOC-IN-03 — Cabbage Lane (DIST-IN)
+- LOC-IN-04 — Dawn Bakery (DIST-IN)
+- LOC-IN-05 — Municipal pump house (DIST-IN)
+- LOC-MK-01 — Festival crossroads (DIST-MK)
+- LOC-MK-02 — Grand prize pavilion (DIST-MK)
+- LOC-MK-03 — Children's carnival (DIST-MK)
+- LOC-MK-04 — Archery and melee grounds (DIST-MK)
+- LOC-MK-05 — Cooking and cheese tents (DIST-MK)
+- LOC-MK-06 — Fortune and lottery row (DIST-MK)
+- LOC-MK-07 — Antiquities auction (DIST-MK)
+- LOC-MK-08 — Royal festival stage (DIST-MK)
+- LOC-CR-01 — Palace forecourt (DIST-CR)
+- LOC-CR-02 — Palace gate (DIST-CR)
+- LOC-CR-03 — Royal treasury (DIST-CR)
+- LOC-CR-04 — Royal records office (DIST-CR)
+- LOC-CR-05 — Royal kitchen (DIST-CR)
+- LOC-CR-06 — Ambassador's reception (DIST-CR)
+- LOC-AC-01 — Academy gate (DIST-AC)
+- LOC-AC-02 — Experimental refreshments lab (DIST-AC)
+- LOC-AC-03 — Probability laboratory (DIST-AC)
+- LOC-AC-04 — Mortimer's office (DIST-AC)
+- LOC-AC-05 — Academy basement (DIST-AC)
+- LOC-AC-06 — Academy roof (DIST-AC)
+- LOC-AC-07 — Mechanical workshop (DIST-AC)
+- LOC-SA-01 — Sanctuary entrance (DIST-SA)
+- LOC-SA-02 — Kevin's enclosure (DIST-SA)
+- LOC-SA-03 — Feed store (DIST-SA)
+- LOC-SA-04 — Fireworks field (DIST-SA)
+- LOC-SA-05 — Exotic pet ring (DIST-SA)
+- LOC-TE-01 — Temple square (DIST-TE)
+- LOC-TE-02 — Temple of Fortuna (DIST-TE)
+- LOC-TE-03 — Temple of Mortis (DIST-TE)
+- LOC-TE-04 — Hall of Divine Law (DIST-TE)
+- LOC-TE-05 — Empty shrine (DIST-TE)
+- LOC-TE-06 — Twilight observatory (DIST-TE)
+- LOC-TE-07 — Divine embassy (DIST-TE)
+- LOC-TR-01 — Riverside junction (DIST-TR)
+- LOC-TR-02 — Brotherhood laundry (DIST-TR)
+- LOC-TR-03 — Tailor's shop (DIST-TR)
+- LOC-TR-04 — Cobbler and fey alley (DIST-TR)
+- LOC-TR-05 — Cheesemaker cellar (DIST-TR)
+- LOC-TR-06 — Public convenience (DIST-TR)
+- LOC-OL-01 — Old Town crossroads (DIST-OL)
+- LOC-OL-02 — Gerald's tavern (DIST-OL)
+- LOC-OL-03 — Clockmaker's shop (DIST-OL)
+- LOC-OL-04 — Prophetic gallery (DIST-OL)
+- LOC-OL-05 — Retired wizards' cellar (DIST-OL)
+- LOC-OL-06 — Mortimer's residence (DIST-OL)
+- LOC-OL-07 — Bernard's book stall (DIST-OL)
+- LOC-AR-01 — Archive vestibule (DIST-AR)
+- LOC-AR-02 — Public research hall (DIST-AR)
+- LOC-AR-03 — Restricted collection (DIST-AR)
+- LOC-AR-04 — Celestial waiting room (DIST-AR)
+- LOC-AR-05 — Service stacks (DIST-AR)
+- LOC-CI-01 — Citadel landing (DIST-CI)
+- LOC-CI-02 — Hall of minor inconveniences (DIST-CI)
+- LOC-CI-03 — Anchor gallery (DIST-CI)
+- LOC-CI-04 — Throne and ritual chamber (DIST-CI)
+- LOC-CI-05 — Energy distribution chamber (DIST-CI)
+
+### Actors
+- NPC-brenda — Brenda (innkeeper)
+- NPC-tock — Tock (time-bound deity)
+- NPC-cluckington — Sir Cluckington (chicken, Grand Archmage)
+- NPC-bernard — Bernard (false prophet)
+- NPC-gerald — Gerald (retired adventurer)
+- NPC-reginald — Sir Reginald (palace guardian)
+- NPC-aurelius — Aurelius Goldscale (royal auditor)
+- NPC-larry — Lucky Larry (prize guardian)
+- NPC-mortimer — Professor Mortimer (wizard)
+- NPC-margaret — Margaret (caretaker)
+- NPC-kevin — Kevin (cosmic pet)
+- NPC-executioner — Celestial Executioner (divine construct)
+- NPC-archivist — Celestial Archivist (librarian)
+- NPC-malachar — Malachar (minor God of Ambition)
+- NPC-fortuna — Fortuna (luck goddess)
+- NPC-mortis — Mortis (death god)
+- NPC-justicar — Justicar (law god)
+- NPC-aletheia — Aletheia (knowledge goddess)
+- NPC-vesper — Vesper (twilight deity)
+- NPC-clerk47 — Divine Clerk 47 (celestial clerk)
+- NPC-king — King Osric (king)
+- NPC-ambassador — Ambassador Pell (celestial diplomat)
+- NPC-assassin — Nils the Unfortunate (assassin)
+- NPC-clockmaker — Orla Tickwright (clockmaker)
+- NPC-painter — Ivo (artist)
+- NPC-tailor — Mabel Hem (tailor)
+- NPC-launderer — Sister Rinse (laundry leader)
+- NPC-chef — Chef Bastian (palace chef)
+- NPC-fizzlewick — Archmage Fizzlewick (demonstrator)
+- NPC-cook — Nana Crumb (cook)
+- NPC-bookmaker — Pip Odds (bookmaker)
+- NPC-merchant — Merrin Odds-and-Ends (merchant)
+- NPC-guard — Sergeant Della (retired guard)
+- NPC-deputy — Deputy Flint (palace guard)
+- NPC-clerk — Tamsin Ledger (records clerk)
+- NPC-cabbage — Cabbage merchant (minor recurring NPC)
+- NPC-baker — Baker (minor recurring NPC)
+- NPC-pump — Pump attendant (minor recurring NPC)
+- NPC-carnival — Carnival owner (minor recurring NPC)
+- NPC-archer — Archery judge (minor recurring NPC)
+- NPC-cheese — Cheesemaker (minor recurring NPC)
+- NPC-fortune — Fortune teller (minor recurring NPC)
+- NPC-auction — Auctioneer (minor recurring NPC)
+- NPC-herald — Royal herald (minor recurring NPC)
+- NPC-dentist — Royal dentist (minor recurring NPC)
+- NPC-porter — Palace porter (minor recurring NPC)
+- NPC-scribe — Academy student (minor recurring NPC)
+- NPC-mechanic — Mechanic (minor recurring NPC)
+- NPC-handler — Feed clerk (minor recurring NPC)
+- NPC-fireworks — Fireworks technician (minor recurring NPC)
+- NPC-priest — Fortuna priest (minor recurring NPC)
+- NPC-lawyer — Temple lawyer (minor recurring NPC)
+- NPC-embassy — Embassy attendant (minor recurring NPC)
+- NPC-cobbler — Cobbler (minor recurring NPC)
+- NPC-fey — Left-shoe fey (minor recurring NPC)
+- NPC-wizard — Disgraced wizard (minor recurring NPC)
+- NPC-librarian — Archive assistant (minor recurring NPC)
+
+### Clue scenes and facts
+- CL-01 — Tock's account at Rusty Hourglass Inn → K01, K15, K27
+- CL-02 — Dimensional clock at Clockmaker's shop → K01, K15, O22
+- CL-03 — Portrait cycle layers at Prophetic gallery → K01, K27, O55
+- CL-04 — Regulation handbook at Royal records office → K02, O34, O53
+- CL-05 — Della's service notes at Gerald's tavern → K02, O03
+- CL-06 — Forecourt notice at Palace forecourt → K02, O53
+- CL-07 — Lottery ledger at Fortune and lottery row → K03, K04, O23
+- CL-08 — Gerald's luck memoir at Gerald's tavern → K03, K18, O18, O36
+- CL-09 — Fortuna docket at Temple of Fortuna → K03, K04, K07, K18
+- CL-10 — Ambush traces at Grand prize pavilion → K04, K18, O44
+- CL-11 — Probability poster at Academy gate → K04, K06, K07, O54
+- CL-12 — Care notice at Sanctuary entrance → K05, K23
+- CL-13 — Toy receipt at Mechanical workshop → K05, O04, O50, O26, O31
+- CL-14 — Margaret demonstration at Kevin's enclosure → K05, K16, K23
+- CL-15 — Laundry log at Brotherhood laundry → K06, K15, O02, O29, O42
+- CL-16 — Plumbing test at Public convenience → K06, K15, O05
+- CL-17 — Divine charter at Hall of Divine Law → K07, K08, K14, K21
+- CL-18 — Chicken certificate at Archery and melee grounds → K07, K14, O56
+- CL-19 — Order abstract at Divine embassy → K08, K21, O07
+- CL-20 — Proclamation transcript at Royal festival stage → K08, K21
+- CL-21 — Shrine voice or illuminated inscription at Empty shrine → K09, K11, K13, K26
+- CL-22 — Ancient manuscript at Bernard's book stall → K09, K11, K12, O49
+- CL-23 — Pell public dossier at Divine embassy → K09, K10, K11, K13
+- CL-24 — Vesper warning at Twilight observatory → K10, K12, K26, K27
+- CL-25 — Archive plans at Public research hall → K10, K11, K12, K13, K26
+- CL-26 — Operator-death portrait plates at Prophetic gallery → K12, K26, O55
+- CL-27 — Cheese test at Cheesemaker cellar → K13, O48
+- CL-28 — Historic distribution register at Hall of Divine Law → K10, K11, K13, K16, K26, K27
+- CL-29 — Visitor guide at Divine embassy → K14, K22, K25, O07
+- CL-30 — Clerk desk instructions at Archive vestibule → K14, K22, O19, O20, O52
+- CL-31 — Feed history copy at Sanctuary entrance → K16, K05, O04
+- CL-32 — Pet exhibit placard at Exotic pet ring → K16, K23
+- CL-33 — Safety pamphlet at Academy gate → K17, O54
+- CL-34 — Regulator label at Experimental refreshments lab → K17
+- CL-35 — Repair schematic at Mechanical workshop → K17, O26, O31
+- CL-36 — Contest rules at Grand prize pavilion → K18
+- CL-37 — Reward contract at Royal records office → K19, O09, O34
+- CL-38 — Audit notice at Palace forecourt → K19, O09
+- CL-39 — Herald reward proclamation at Royal festival stage → K19, K21
+- CL-40 — Challenge policy at Academy gate → K20
+- CL-41 — Restoration invoices at Mechanical workshop → K20, O51
+- CL-42 — Death contract copy at Temple of Mortis → K20, O21
+- CL-43 — Portal return sign at Public convenience → K22, O05, O52
+- CL-44 — Fireworks permit at Fireworks field → K23
+- CL-45 — Wobbling table at Rusty Hourglass Inn → K24, O12
+- CL-46 — Merchant disposal ledger at Antiquities auction → K24, O25, O38
+- CL-47 — Relic receipt at Temple of Fortuna → K24, K07
+- CL-48 — Gateway chart at Twilight observatory → K25
+- CL-49 — Service map at Service stacks → K25, O06, O08, O30
+- CL-50 — Safeguard notes at Clockmaker's shop → K27, K26, O22
+- CL-51 — Gerald sword account at Gerald's tavern → K28, O18
+- CL-52 — Execution exception docket at Temple of Mortis → K28
+- CL-53 — Execution relic precedent at Hall of Divine Law → K28
+- CL-54 — Pump exterior notice at Municipal pump house → O01
+- CL-55 — Bakery doorstop at Dawn Bakery → O11
+- CL-56 — Cabbage bag at Cabbage Lane → O13
+- CL-57 — Duck prize board at Children's carnival → O14
+- CL-58 — Recipe card at Cooking and cheese tents → O15, O32, O41
+- CL-59 — Trouser curse demo at Tailor's shop → O16, K07
+- CL-60 — Defective inventory at Royal records office → O17, O35
+- CL-61 — Competition prizes at Archery and melee grounds → O24, O39
+- CL-62 — Fey collection at Cobbler and fey alley → O27, O28
+- CL-63 — Wizard contract meeting at Retired wizards' cellar → O10, O33, O56, K14
+- CL-64 — Lab inventory notice at Academy gate → O37, O40
+- CL-65 — Fortune spectacles at Fortune and lottery row → O43
+- CL-66 — Assassin target sketch at Gerald's tavern → O44, K04
+- CL-67 — Dentist service card at Palace forecourt → O45
+- CL-68 — Council minutes at Royal records office → O46
+- CL-69 — Mystery game poster at Archive vestibule → O47, O52
+- CL-70 — Cheese rivalry flyer at Cooking and cheese tents → O48
+- CL-71 — Mortis offer at Temple of Mortis → O21
+- CL-72 — Extension shelf at Clockmaker's shop → O22
+- CL-73 — Deputy duty card at Palace forecourt → O53, K02
+- CL-74 — Shipping label at Mechanical workshop → O50, O04
+- CL-75 — Auction catalog at Antiquities auction → O25, O38
+- CL-76 — Restricted catalog at Archive vestibule → O20
+- CL-77 — Sock demonstration at Brotherhood laundry → O29, O42, O02
+- CL-78 — Appointment docket at Divine embassy → K22, K14, O07
+- CL-79 — Alignment instrument at Clockmaker's shop → K25
+- CL-80 — Broom warning at Rusty Hourglass Inn → O12, K24
+- CL-81 — Golden statue flux at Temple square → K09
+- CL-82 — Title registry at Royal festival stage → K21
+- CL-83 — Observatory cycle record at Twilight observatory → K01, K27
+- CL-84 — Seal policy manual at Divine embassy → K08, K21
+- CL-85 — Priest appendix at Bernard's book stall → K26, K13
+- CL-86 — Historical sink case at Hall of Divine Law → K16
+- CL-87 — Municipal noise poster at Sanctuary entrance → K23
+- CL-88 — Retired guard registry at Gerald's tavern → O09, O03
+- CL-89 — Lab surplus listing at Mechanical workshop → O26, O31, O40
+- CL-90 — Cooking equipment list at Cooking and cheese tents → O32, O41, O48
+- CL-91 — Tailor's blessing repair order at Tailor's shop → K03, K18
+- CL-92 — Public engineering lecture diagram at Academy gate → K10, K12
+- CL-93 — Municipal safety inspection copy at Royal records office → K17
+- CL-94 — Festival safety circular at Festival crossroads → K23
+- CL-95 — Tailor's relic caution card at Tailor's shop → K28
+- CL-96 — Former pilgrim donation record at Temple of Fortuna → K03
+- CL-97 — Prize merchant service contract at Antiquities auction → K18
+- CL-98 — Artist anchor preparatory sketch at Prophetic gallery → K10
+- CL-99 — Observatory energy failsafe card at Twilight observatory → K12
+- CL-100 — Royal defense precedent at Royal records office → K08
+
+Critical and optional fact IDs: K01, K02, K03, K04, K05, K06, K07, K08, K09, K10, K11, K12, K13, K14, K15, K16, K17, K18, K19, K20, K21, K22, K23, K24, K25, K26, K27, K28, O01, O02, O03, O04, O05, O06, O07, O08, O09, O10, O11, O12, O13, O14, O15, O16, O17, O18, O19, O20, O21, O22, O23, O24, O25, O26, O27, O28, O29, O30, O31, O32, O33, O34, O35, O36, O37, O38, O39, O40, O41, O42, O43, O44, O45, O46, O47, O48, O49, O50, O51, O52, O53, O54, O55, O56. Preserve all independent sources and scopes; use human-readable meaning in scene prose.
+
+## Items — MOD-10
+
+
+## Other scope
+- MOD-01: introduction, session 0, first session / first reset, background and initial DM quick-start.
+- MOD-10: rules and all 18 existing Gifts, Sparks and shop, attendance/desynchronization, death and remembered routines.
+- MOD-11: map/illustration/handout production; Academy map DM and player vector schematics exist; final visual-art treatment is separate if desired.
+- MOD-12: finale and all eight narrative ending options.
+- MOD-13: six suggested sessions, two optional extensions, all companion references/player-safe handouts and final integration. Test as a module and distinguish static review from live human playtest.
+
+## Status
+Pilot chapter written and static review underway. No later module phase is complete merely because it has an assigned scope. Active baseline retained; no runtime change or Actions.
