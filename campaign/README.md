@@ -43,6 +43,8 @@ Morning is friendly human-scale comedy; as the day changes, let jokes give way t
 
 If players stall, state what is observable and the next known decision. Offer two currently accessible independent clues in the [revelation guide](revelations.md); do not give the answer for free or make a core fact contingent on a roll. If the group has already established a reliable routine, summarize it with real time and access. If players propose a safe alternative, honor actual effects rather than introduce a new gate. Six suggested sessions below are pacing suggestions only.
 
+**Morning scene chapter:** [Eastwick in the morning (06:00–08:59)](morning-timeline.md) provides fourteen new runnable scenes and links to the existing breakfast and Academy scenes.
+
 **DM refresher videos:** see the [companion catalog](video-index.md), beginning with the approved Academy pilot; use written scenes as source.
 
 ## Before the first session
