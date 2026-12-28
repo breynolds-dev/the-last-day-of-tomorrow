@@ -4,70 +4,24 @@
 
 ## Where to resume
 
-**Resume MOD-04 — Timeline: afternoon through deadline (12:00–18:30), from the existing draft PR.** MOD-02 and MOD-03 are complete. Do not redo the morning, Academy pilot, opening or the existing 29 drafted afternoon/deadline scenes. The owner requested a handoff before their conversation grows longer; MOD-04 is not yet complete.
-
-### Work preserved in progress
-
-- [Draft PR #111](https://github.com/breynolds-dev/the-last-day-of-tomorrow/pull/111), branch `mod-04-afternoon-handoff`, head `6210e8f37821e7fe5f0c25272ccc6f557b047b5b`, based on main `5f48142e5a215a6d7bea82c8dc0c4d22f17614bd`. Two written chapters: [afternoon, 17 events](https://github.com/breynolds-dev/the-last-day-of-tomorrow/blob/mod-04-afternoon-handoff/campaign/afternoon-timeline.md) and [Citadel, 12 events](https://github.com/breynolds-dev/the-last-day-of-tomorrow/blob/mod-04-afternoon-handoff/campaign/citadel-timeline.md). Both files fetched back byte-for-byte; all 29 event IDs/times matched `timeline/events.json`, no missing/duplicate table rows; 26 distinct chapter file-link targets resolved against main or the two drafts. No active rules changed. These are editorial drafts, not accepted canon until merged.
-- Next: reread latest main and draft PR; finish source/editorial review against active tabletop documents (especially timed permissions, artifact effects, combat profiles, actual triggers and travel), correct any discrepancies. Keep the 17+12 split; do not start over. Add chapter navigation to `campaign/README.md` and `timeline/master.md` and set pending-sync status in roadmap/inventory. Verify final branch content and IDs/links; mark PR ready, verify mergeability/head, merge using expected SHA. No GitHub Actions or new mechanics.
-- Then discover existing Eastwick campaign and existing private journals by title; update the two matching Key Events journals (12:00–15:59 The hunt and the gods; 16:00–18:30 Citadel and reset), preserving original quick guides, wikilinks, folder and private draft status. Convert relative chapter links into canonical GitHub links; target related private journal navigation, preserving original rich editor nodes. Read back all writes. No Archivist writes were made during this interrupted phase. No new public/player-facing records, session history, or campaign duplication. Do not mark MOD-04 complete until sync succeeds.
-- After verification, update roadmap/inventory/video index/handoff with actual merge and sync results. MOD-15 (major scheduled event videos) is next per owner-approved order; MOD-05–13 still pending. P00 remains unchanged; no new videos generated during this phase. Human playtest and final maps remain outstanding.
-
-**Conversation-length safeguard:** the owner asked for a warning near 75% of conversation limits. Exact context utilization is not available, so do not claim a measured percentage. Proactively recommend a fresh chat when the thread becomes long; keep this handoff current after every completed phase to allow clean continuation.
+**MOD-04 is complete. Resume MOD-15 — major scheduled-event companion videos.** Latest written timeline is authoritative; do not redo completed MOD-00–04 or MOD-14. [PR #111](https://github.com/breynolds-dev/the-last-day-of-tomorrow/pull/111) merged at `090c0ef8560baef9011b1122d9b8ff4ec1a801cb`. All 29 12:00–18:30 events retained (17 + 12), ID/time index verified, 26 distinct relative chapter link targets resolved, six PR files read back byte-for-byte. Editorial corrections restored exact artifact names, scope and clock tie priority; no active rules changed. Both existing private Eastwick Key Events journals expanded; original editor nodes, folder and draft status preserved; 37 related existing private journal links read back. No public entity or actual session changes. Human playtest and final graphical maps remain outstanding.
 
 ### Current verified checkpoint
 
 | Work | Status |
 |---|---|
-| Level-5 tabletop conversion | Completed. Older level-11 runtime, numerical balance, DEU and engineering material retained as historical; not the active play mode. |
-| Archivist initial five-phase import | Completed in existing Eastwick campaign; private DM folders/journals with spoiler boundaries, player-facing character/location summaries where safe. Do not reimport or duplicate campaign. |
-| MOD-00 — Module blueprint | Complete; [inventory](module-expansion-inventory.md), [editorial standard](module-writing-standard.md), [Academy pilot chapter](academy-demonstration.md), [DM map](maps/academy-lab-dm.svg), [player map](maps/academy-lab-player.svg). Owner approved richer adventure-module style. |
-| MOD-01 — Opening and DM onboarding | Complete: [DM briefing](README.md), [first-session / Session 0](first-session.md), [opening, inn and resets](opening-and-resets.md), [SES-01](sessions/ses-01.md). [PR #106](https://github.com/breynolds-dev/the-last-day-of-tomorrow/pull/106) merged. 44 file-link targets checked, none missing. Six existing private Archivist journals updated/read back; no change to public records or actual sessions. |
-| MOD-14 — Video standard and pilot | Complete; owner confirmed the 8:35 Academy video works and approved it as the format. [Video catalog](video-index.md), [script](videos/p00-academy-transcript.md). Private Library MP4/transcript/captions linked in the existing FEST-11 Archivist journal, not public Git binaries. Technical decode tested; caption timing approximate, independent narration listening not available. |
-| MOD-02 — Morning timeline | Complete: [Eastwick in the morning](morning-timeline.md), fourteen new and five reused entries; PR #107 merged, 19/19 event IDs and 22 chapter file-link targets verified. Existing private morning journal fully expanded and read back; 28 related private journal navigation links verified with original editor nodes, folders and status preserved. No public record or session changes. |
-| MOD-03 — Ceremony and noon approach | Complete: [Eastwick toward noon](late-morning-timeline.md), all 19 entries; PR #109 merged, 19/19 event IDs and 30 distinct chapter file-link targets verified. Existing private late-morning journal fully expanded and read back; 26 related private navigation links read back with original editor nodes, folders and draft status unchanged. No player-facing or session changes. |
-| MOD-04 | In progress: 29 entries written and preserved in draft PR #111; review/merge and Archivist synchronization pending. |
-| MOD-05–13 / MOD-15–18 | Pending except portions reused from completed chapters. Live human playtesting is outstanding; no claim that static tests prove encounter balance. |
+| Level-5 tabletop conversion | Complete. Older numerical / DEU / level-11 material historical. |
+| Archivist initial five-phase import | Complete in existing Eastwick campaign. Never duplicate. |
+| MOD-00 | Complete, owner-approved Academy pilot and inventory. |
+| MOD-01 | Complete: PR #106, six journals verified. |
+| MOD-02 | Complete: PR #107, 19 timed entries, morning journal + 28 navigation links. |
+| MOD-03 | Complete: PR #109, 19 timed entries, late-morning journal + 26 navigation links. |
+| MOD-04 | Complete: PR #111, 29 timed entries, two journals + 37 navigation links. |
+| MOD-14 | Complete: P00 Academy video owner-approved, unchanged. |
+| MOD-15 | In production: nine earlier broad-video transcripts audited by scope; P00 reused; [P01 storyboard/script](videos/p01-first-morning-storyboard.md) drafted, narration/render/caption QA pending. The previous narration reference ID was not exposed by Sound history; keep the approved clear, dry documentary delivery and resolve voice continuity before rendering. See [video index](video-index.md) for planned coverage and actual status. |
+| MOD-05–13 / MOD-16–18 | Pending; no claim of human playtest or final map completion. |
 
-Last substantive canonical commit before this handoff: `0917e1073098b7e9a2d479cf5b214655a93f7e2f` (MOD-03 PR #109 merge; Archivist sync verified). Opening merge: `154ddd4c4d1638ade4d122e1477def14cd9e19d8`. Main is authoritative; don't base later work on these older commits if main has moved.
-
-## MOD-04 coverage checklist — already drafted, verify rather than rewrite
-
-Afternoon/deadline coverage is **29 scheduled events**, including the two extension-only cues. Expand each timed entry. Reuse local facts from already completed morning and late-morning chapters; separate actual source connection, stored power, active anchors, actor presence, deadline and voluntary safeguard release.
-
-| Time | Event | Action |
-|---|---|---|
-| 12:00 | EVT-08 Celestial advance and independent shadows | Drafted; verify |
-| 12:00 | EVT-47 Lunch handover | Drafted; verify |
-| 12:00 | EVT-48 Lunch | Drafted; verify |
-| 12:45 | EVT-49 Guard returns | Drafted; verify |
-| 12:45 | EVT-50 Death paperwork | Drafted; verify |
-| 13:00 | EVT-09 Statues weep gold | Drafted; verify |
-| 13:15 | EVT-51 Portrait shows empty city | Drafted; verify |
-| 13:30 | EVT-52 Probability apparatus test | Drafted; verify |
-| 14:00 | EVT-10 Divine seal fractures | Drafted; verify |
-| 14:15 | EVT-53 Charter becomes disputed | Drafted; verify |
-| 14:30 | EVT-54 Archive research period | Drafted; verify |
-| 15:00 | EVT-11 Weakened gods manifest | Drafted; verify |
-| 15:10 | EVT-55 Fortuna's complaint | Drafted; verify |
-| 15:15 | EVT-56 Mortis manifests | Drafted; verify |
-| 15:20 | EVT-57 Twilight warning | Drafted; verify |
-| 15:30 | EVT-58 Knowledge returns briefly | Drafted; verify |
-| 15:45 | EVT-59 Service bridge survey | Drafted; verify |
-| 16:00 | EVT-12 Citadel gateway opens | Drafted; verify |
-| 16:15 | EVT-60 Celestial barriers activate | Drafted; verify |
-| 16:30 | EVT-61 Anchors flare | Drafted; verify |
-| 16:45 | EVT-62 Speech rehearsal | Drafted; verify |
-| 17:00 | EVT-13 Final ascension stage | Drafted; verify |
-| 17:15 | EVT-63 Energy conduit overload | Drafted; verify |
-| 17:30 | EVT-64 Sun hesitates | Drafted; verify |
-| 17:50 | EVT-65 Last portrait | Drafted; verify |
-| 17:59 | EVT-14 Reality unravels | Drafted; verify |
-| 18:00 | EVT-15 Default deadline | Drafted; verify |
-| 18:29 | EVT-66 Extended collapse cue | Drafted; verify |
-| 18:30 | EVT-67 Extended deadline | Drafted; verify |
-
-Use the [morning chapter](morning-timeline.md) and [late-morning chapter](late-morning-timeline.md) for noon outcomes, named title immunity, actual guard handover, Nana's sandwich, Kevin and the embassy. Executioner activates at embassy at 12:00, travels to stage by 12:35 unless changed. Read the current tabletop finale and conditional events, not historical numerical energy or legacy combat rules. Distinguish ordinary 18:00 deadline from 18:30 extension, no forced reset or required boss kill. Synchronize existing 12:00–15:59 and 16:00–18:30 private journals and applicable cross-references. After written MOD-04, the owner accepted starting the downstream MOD-15 major scheduled event video work, reusing P00 and auditing earlier broad overview videos rather than duplicating them. Do not mark MOD-15 complete until actual media and privacy QA, nor delay the written timeline to create new videos.
+**Conversation-length safeguard:** exact context utilization is not available. Warn when substantial sources accumulate and recommend fresh chat before a large batch; keep this checkpoint current after each completed phase.
 
 ## Design guardrails (owner preferences)
 
@@ -114,6 +68,6 @@ Use shorter focused videos after stable written chapters, usually 2–5 minutes 
 
 ## Copy/paste resume request
 
-> Continue development of The Last Day of Tomorrow / Eastwick using the latest main branch of breynolds-dev/the-last-day-of-tomorrow. Read campaign/handoff.md, campaign/module-expansion-roadmap.md, campaign/module-writing-standard.md, campaign/module-expansion-inventory.md and AGENTS.md. Resume MOD-04 from draft PR #111, not from scratch. Review the already-written 29 events, finish navigation and acceptance checks, merge the draft when verified, synchronize existing private Eastwick Archivist journals without spoilers or duplication, update roadmap and report completion or blockers. Preserve active level-5/4–6-PC KISS rules and established writing standard. Once the written timeline is stable, start MOD-15 video coverage per the established approved P00 format. Continue when I say carry on.
+> Continue development of The Last Day of Tomorrow / Eastwick using latest main of breynolds-dev/the-last-day-of-tomorrow. Read campaign/handoff.md, campaign/module-expansion-roadmap.md, campaign/module-writing-standard.md, campaign/module-expansion-inventory.md and AGENTS.md. MOD-04 PR #111 is merged and Archivist synchronized; do not repeat. Resume MOD-15 scheduled-event production from current video catalog. Preserve P00 format, existing private media, level-5 KISS mechanics, spoiler protections, source version and actual readback. Finish episode media, transcript/captions, QA and private links before marking complete. Update handoff after each completed phase. Warn as context grows.
 
-**End of checkpoint.** Update this handoff when advancing to a new conversation, not as a separate gameplay document.
+**End of checkpoint.**
