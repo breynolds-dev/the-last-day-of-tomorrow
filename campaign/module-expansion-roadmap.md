@@ -2,6 +2,8 @@
 
 Owner request: flesh out The Last Day of Tomorrow so a DM unfamiliar with the project can run it like a professionally written original D&D adventure. Add descriptive and procedural detail while keeping the game itself simple.
 
+The [module writing standard](module-writing-standard.md) records the four-reference structural review and detailed editorial acceptance criteria. Use it with this phased plan.
+
 ## Scope and editorial rules
 - Eastwick, D&D 2024 / SRD 5.2.1, six registered level-5 PCs, attendance variants for four, five or six. Keep optional level 6–7 progression as written. No change to encounter balance, event timings, rewards, facts or item mechanics unless a real conflict is found and resolved explicitly.
 - Preserve the time-loop premise, lighter character-driven humor, open investigation, noncombat approaches, difficult unprepared major encounters, and three-objective finale. No compulsory reset, linear scene order, extra tracking system or runtime development.
