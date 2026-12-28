@@ -8,13 +8,15 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 - 61 locations in 10 districts; 57 scheduled NPCs including minor actors.
 - 36 unique world items, 84 facts and 100 clue scenes.
 - 18 gifts, 3 milestones, existing temporal shop, attendance and Soul Swap, 8 ending options, six suggested sessions plus two optional extensions.
-- Current pilot draft: Academy demonstration (Academy Gate 06:40 and lab 07:00–07:15, four event records, FEST-11, ENC-11, with adjacent ENC-05/ART-03 references). Later phases complete full Mortimer and item chapters; no claim that those complete entities have been rewritten.
+- Current pilot chapter (owner-accepted editorial/video pilot): Academy demonstration (Academy Gate 06:40 and lab 07:00–07:15, four event records, FEST-11, ENC-11, with adjacent ENC-05/ART-03 references). Later phases complete full Mortimer and item chapters; no claim that those complete entities have been rewritten.
+
+**MOD-01:** Opening / inn / first reset now have a detailed [owning chapter](opening-and-resets.md). EVT-01 is ready for reuse during MOD-02; the remaining morning entries still await their expansion. [Video pilot catalog](video-index.md) is downstream companion tracking.
 
 ## Events — owning phase or pilot chapter
 
 | Time | Event | Location | Owner |
 |---|---|---|---|
-| 06:00 | EVT-01 — Breakfast burns; rooster, bell, first-loop greeting | Rusty Hourglass Inn | MOD-02 |
+| 06:00 | EVT-01 — Breakfast burns; rooster, bell, first-loop greeting | Rusty Hourglass Inn | MOD-01 owning chapter, reuse for MOD-02 |
 | 06:05 | EVT-16 — Cabbage spill | Cabbage Lane | MOD-02 |
 | 06:15 | EVT-17 — Daily prophecy | Old Town crossroads | MOD-02 |
 | 06:20 | EVT-18 — Bakery opens | Dawn Bakery | MOD-02 |
