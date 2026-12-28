@@ -4,7 +4,7 @@
 
 ## Where to resume
 
-**Start MOD-02 — Timeline: Morning (06:00–08:59).** Do not restart the migration or redo completed pilot material. The next task is expanding the 14 remaining morning events into individually runnable scenes; reuse the five already developed event entries. Then proceed to MOD-03 and MOD-04, followed by the other phases in the roadmap. The user often says “continue” or “carry on”; this means move to the next actual phase, not merely report a plan. Complete a coherent phase, verify, commit/merge and synchronize Eastwick as authorized.
+**Start MOD-03 — Timeline: ceremony and noon approach (09:00–11:59).** MOD-02 is complete. Do not redo the opening, Academy pilot or morning timeline. Expand the 19 remaining late-morning events into runnable scenes, keeping overlapping major encounters and quests in their assigned later phases. Complete a coherent phase, verify, commit/merge and synchronize Eastwick as authorized.
 
 ### Current verified checkpoint
 
@@ -15,37 +15,38 @@
 | MOD-00 — Module blueprint | Complete; [inventory](module-expansion-inventory.md), [editorial standard](module-writing-standard.md), [Academy pilot chapter](academy-demonstration.md), [DM map](maps/academy-lab-dm.svg), [player map](maps/academy-lab-player.svg). Owner approved richer adventure-module style. |
 | MOD-01 — Opening and DM onboarding | Complete: [DM briefing](README.md), [first-session / Session 0](first-session.md), [opening, inn and resets](opening-and-resets.md), [SES-01](sessions/ses-01.md). [PR #106](https://github.com/breynolds-dev/the-last-day-of-tomorrow/pull/106) merged. 44 file-link targets checked, none missing. Six existing private Archivist journals updated/read back; no change to public records or actual sessions. |
 | MOD-14 — Video standard and pilot | Complete; owner confirmed the 8:35 Academy video works and approved it as the format. [Video catalog](video-index.md), [script](videos/p00-academy-transcript.md). Private Library MP4/transcript/captions linked in the existing FEST-11 Archivist journal, not public Git binaries. Technical decode tested; caption timing approximate, independent narration listening not available. |
-| MOD-02–13 / MOD-15–18 | Pending except portions reused from completed chapters. Live human playtesting is outstanding; no claim that static tests prove encounter balance. |
+| MOD-02 — Morning timeline | Complete: [Eastwick in the morning](morning-timeline.md), fourteen new and five reused entries; PR #107 merged, 19/19 event IDs and 22 chapter file-link targets verified. Existing private morning journal fully expanded and read back; 28 related private journal navigation links verified with original editor nodes, folders and status preserved. No public record or session changes. |
+| MOD-03–13 / MOD-15–18 | Pending except portions reused from completed chapters. Live human playtesting is outstanding; no claim that static tests prove encounter balance. |
 
-Last substantive canonical commit before this handoff: `25e5012b6014682208d682fc4022e8f10de109b4` (verified MOD-01 / MOD-14 Archivist synchronization). Opening merge: `154ddd4c4d1638ade4d122e1477def14cd9e19d8`. Main is authoritative; don't base later work on these older commits if main has moved.
+Last substantive canonical commit before this handoff: `85784387c584f682b98597c1bf30d21b60bd85c8` (MOD-02 PR #107 merge; Archivist sync verified). Opening merge: `154ddd4c4d1638ade4d122e1477def14cd9e19d8`. Main is authoritative; don't base later work on these older commits if main has moved.
 
-## Next-phase worklist — MOD-02
+## Next-phase worklist — MOD-03
 
-Morning coverage is **19 scheduled events**, of which 5 already have a detailed owning chapter. Do not duplicate shared physical scenes: add short entry points and links to the owning detailed scene, explaining overlap. Check actual event names, NPC presence, schedules, clue handling, items, access, travel and conditions in the current sources.
+Late-morning coverage is **19 scheduled events**. Expand each timed entry and reuse local facts already prepared in the morning chapter; distinguish time, actual intervention, actor presence, permission, and custody. Do not claim the full overlapping encounters or quest chapters completed.
 
 | Time | Event | Action |
 |---|---|---|
-| 06:00 | EVT-01 Breakfast burns | Reuse opening/inn chapter |
-| 06:05 | EVT-16 Cabbage spill | Expand |
-| 06:15 | EVT-17 Daily prophecy | Expand |
-| 06:20 | EVT-18 Bakery opens | Expand |
-| 06:30 | EVT-19 Laundry dispatch | Expand |
-| 06:40 | EVT-20 Academy pamphlets | Reuse Academy chapter |
-| 07:00 | EVT-02 Academy demonstration | Reuse Academy chapter |
-| 07:00 | EVT-21 Carnival opens | Expand |
-| 07:05 | EVT-22 Sandwich prepared | Expand |
-| 07:10 | EVT-23 Regulator sparks | Reuse Academy chapter |
-| 07:15 | EVT-03 Laboratory accident | Reuse Academy chapter |
-| 07:30 | EVT-24 Toy delivery error | Expand |
-| 07:45 | EVT-25 Familiar exhibition | Expand |
-| 08:00 | EVT-04 Festival competitions begin | Expand |
-| 08:10 | EVT-26 Lottery opens | Expand |
-| 08:20 | EVT-29 First failed ambush | Expand |
-| 08:30 | EVT-30 Antiquities auction | Expand |
-| 08:40 | EVT-31 Records desk opens | Expand |
-| 08:50 | EVT-32 Guard inspection notice | Expand |
+| 09:00 | EVT-05 Hero ceremony and treasury opening | Expand |
+| 09:10 | EVT-33 Commemorative statue unveiled | Expand |
+| 09:20 | EVT-34 Audit appointments | Expand |
+| 09:25 | EVT-35 Second failed ambush | Expand |
+| 09:45 | EVT-36 Diplomatic appointment | Expand |
+| 09:50 | EVT-37 Seal delivery | Expand |
+| 10:00 | EVT-06 Diplomatic attack and first celestial anomalies | Expand |
+| 10:10 | EVT-38 Portrait changes | Expand |
+| 10:15 | EVT-39 Clock demonstration | Expand |
+| 10:20 | EVT-40 Trouser curse ends | Expand |
+| 10:30 | EVT-27 Firework sabotage | Expand |
+| 10:30 | EVT-41 Missing left shoe | Expand |
+| 10:45 | EVT-42 Grand Archmage meeting | Expand |
+| 11:00 | EVT-07 Fireworks | Expand |
+| 11:00 | EVT-28 Kevin's escape | Expand |
+| 11:10 | EVT-43 Cheese absorbs magic | Expand |
+| 11:20 | EVT-44 Shrine whispers | Expand |
+| 11:30 | EVT-45 Permit queue | Expand |
+| 11:45 | EVT-46 Lunch preparations | Expand |
 
-Suggested work: first fetch timeline/master.md, timeline event and intervention records, local quest/festival entries, actual clue and item records, schedules and active encounter overrides. Read [inventory](module-expansion-inventory.md) for owner assignments. Use the 14-event worklist, not a new quest chain. Make multiple sub-batches if needed, but mark the phase complete only after coverage and sync verification. Later phases own the full Larry encounter, optional quests etc.; include enough local details at the morning event to run it without deciphering IDs, without prematurely claiming whole overlapping encounter/quest chapters complete. Ensure 5 reused entries are indexed appropriately.
+Check actual ceremony/titles, ambassador rescue and orders, timing and independent consequences, safety notice, cancellation versus actual Kevin calm, escape travel, actual actor presence, and permits. Preserve the same chapter structure as [morning timeline](morning-timeline.md), [Academy](academy-demonstration.md) and [opening](opening-and-resets.md). Use the 19-event worklist; do not invent a new chain. Read and synchronize the existing private late-morning journal and relevant existing cross-references. No new session or player-visible spoilers.
 
 ## Design guardrails (owner preferences)
 
@@ -92,6 +93,6 @@ Use shorter focused videos after stable written chapters, usually 2–5 minutes 
 
 ## Copy/paste resume request
 
-> Continue development of The Last Day of Tomorrow / Eastwick using the latest main branch of breynolds-dev/the-last-day-of-tomorrow. Read campaign/handoff.md, campaign/module-expansion-roadmap.md, campaign/module-writing-standard.md, campaign/module-expansion-inventory.md and AGENTS.md. Resume at MOD-02 (14 remaining morning events; reuse breakfast and four Academy event entries). Follow the completed Academy and opening chapters as examples. Expand into self-contained original DM-ready scenes, preserve active level-5/4–6-PC KISS rules, verify and merge the work, synchronize existing private Eastwick Archivist journals without spoilers or duplication, update the roadmap and report completion or blockers. Continue with the next phase when I say carry on. The approved Academy video pilot is registered and should not be recreated.
+> Continue development of The Last Day of Tomorrow / Eastwick using the latest main branch of breynolds-dev/the-last-day-of-tomorrow. Read campaign/handoff.md, campaign/module-expansion-roadmap.md, campaign/module-writing-standard.md, campaign/module-expansion-inventory.md and AGENTS.md. Resume at MOD-03 (19 events, 09:00–11:59). Reuse the completed morning, Academy and opening chapters as examples. Expand into self-contained original DM-ready scenes, preserve active level-5/4–6-PC KISS rules, verify and merge the work, synchronize existing private Eastwick Archivist journals without spoilers or duplication, update the roadmap and report completion or blockers. Continue with the next phase when I say carry on. The approved Academy video pilot is registered and should not be recreated.
 
 **End of checkpoint.** Update this handoff when advancing to a new conversation, not as a separate gameplay document.
