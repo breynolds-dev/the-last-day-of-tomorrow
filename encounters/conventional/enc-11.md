@@ -1,5 +1,7 @@
 # ENC-11 — The Extremely Literal Fire Drill
 
+**Module chapter:** [The Academy Demonstration: A Very Literal Fire Drill](../../campaign/academy-demonstration.md) is the expanded scene with current level-5 cards, exact tactical schematic, player choices, and aftermath. Historical values below do not override that chapter or the active quick tabletop card.
+
 > For active play, start with the [quick tabletop card](tabletop.md#enc-11--the-extremely-literal-fire-drill). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
 LOC-AC-02 · EVT-03 · 07:15
