@@ -107,13 +107,56 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 ## Mysteries
 | Entry | Owner |
 |---|---|
-
+| FL-01 — Missing Sock Brotherhood | MOD-07 |
+| FL-02 — King Is a Mimic | MOD-07 |
+| FL-03 — End Is Nigh | MOD-07 |
+| FL-04 — Cheese Conspiracy | MOD-07 |
+| FL-05 — Invisible Assassin | MOD-07 |
+| FL-06 — Haunted Outhouse | MOD-07 |
+| FL-07 — Twelve Dead Wizards | MOD-07 |
+| FL-08 — Missing Left Shoes | MOD-07 |
+| FL-09 — Golden Chicken Cult | MOD-07 |
+| FL-10 — Impossible Lottery | MOD-07 |
+| FL-11 — Dragon's Secret | MOD-07 |
+| FL-12 — Cursed Portrait | MOD-07 |
+| FL-13 — Mayor's Evil Twin | MOD-07 |
+| FL-14 — Mysterious Sandwich | MOD-07 |
+| FL-15 — Broken Clockmaker | MOD-07 |
+| FL-16 — Suspicious Merchant | MOD-07 |
+| FL-17 — Library Murder | MOD-07 |
+| FL-18 — World's Worst Assassin | MOD-07 |
+| FL-19 — Empty Temple | MOD-07 |
+| FL-20 — Festival Fireworks | MOD-07 |
 
 ## Standalone quests and attractions
 | Entry | Owner |
 |---|---|
-
-
+| SQ-01 — The Uncooperative Door | MOD-08 |
+| SQ-02 — The World's Worst Sword Instructor | MOD-08 |
+| SQ-03 — Divine Help Desk | MOD-08 |
+| SQ-04 — The Bell That Wouldn't Ring | MOD-08 |
+| SQ-05 — Unauthorized Short Rest | MOD-08 |
+| SQ-06 — Grappling Championships | MOD-08 |
+| SQ-07 — The Extremely Thorough Librarian | MOD-08 |
+| SQ-08 — The Missing Five Feet | MOD-08 |
+| SQ-09 — The Heroic Chicken | MOD-08 |
+| SQ-10 — An Epic Misunderstanding | MOD-08 |
+| SQ-11 — Observatory of Unchosen Lives | MOD-08 |
+| FEST-01 — Grand Melee Tournament | MOD-08 |
+| FEST-02 — Archery Competition | MOD-08 |
+| FEST-03 — Champion's Relay | MOD-08 |
+| FEST-04 — Strength Championships | MOD-08 |
+| FEST-05 — Grappling Championships | MOD-08 |
+| FEST-06 — Royal Cooking Competition | MOD-08 |
+| FEST-07 — Competitive Cheese Exhibition | MOD-08 |
+| FEST-08 — Impossible Lottery and Fortune Booth | MOD-08 |
+| FEST-09 — Familiar Exhibition | MOD-08 |
+| FEST-10 — Exotic Pet Show | MOD-08 |
+| FEST-11 — Academy Magical Demonstrations | Pilot — Academy demonstration (draft ready) |
+| FEST-12 — Antiquities Auction | MOD-08 |
+| FEST-13 — Carnival Games | MOD-08 |
+| FEST-14 — Celestial Puzzle Box | MOD-08 |
+| FEST-15 — Royal Ceremony and Feast | MOD-08 |
 
 ## Gazetteer / actors
 All following records assigned to MOD-09 unless a shared chapter already handles a scene. The scene author supplies the local usable actor facts first; the gazetteer pass reconciles full biographies, location chapters, and cross-links.
@@ -345,7 +388,42 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 Critical and optional fact IDs: K01, K02, K03, K04, K05, K06, K07, K08, K09, K10, K11, K12, K13, K14, K15, K16, K17, K18, K19, K20, K21, K22, K23, K24, K25, K26, K27, K28, O01, O02, O03, O04, O05, O06, O07, O08, O09, O10, O11, O12, O13, O14, O15, O16, O17, O18, O19, O20, O21, O22, O23, O24, O25, O26, O27, O28, O29, O30, O31, O32, O33, O34, O35, O36, O37, O38, O39, O40, O41, O42, O43, O44, O45, O46, O47, O48, O49, O50, O51, O52, O53, O54, O55, O56. Preserve all independent sources and scopes; use human-readable meaning in scene prose.
 
 ## Items — MOD-10
-
+- ART-01 — Coin of Catastrophic Misfortune
+- ART-02 — Crown of Temporary Competence
+- ART-03 — Elixir of Arcane Bankruptcy
+- ART-04 — Sword of Absolutely Not
+- ART-05 — Duck of Unreasonable Authority
+- ART-06 — Chair of Unwarranted Importance
+- ART-07 — Shears of Destiny
+- ART-08 — Bell of Final Judgment
+- ART-09 — Quill of Divine Revision
+- ART-10 — Sandwich of Absolute Invulnerability
+- ART-11 — Emergency Phoenix
+- ART-12 — Broom of Unwanted Guests
+- ART-13 — Bag of Infinite Cabbages
+- ART-14 — Official Clipboard
+- ART-15 — Sock of Returning
+- ART-16 — Brick of Perfect Accuracy
+- ART-17 — Gloves of the Worldbreaker
+- ART-18 — Shield of Return to Sender
+- ART-19 — Boots of Aggressive Convenience
+- ART-20 — Unreasonable Hammer
+- ART-21 — Receipt of Refunds
+- ART-22 — Hourglass of Procrastination
+- ART-23 — Ring of Foregone Conclusions
+- ART-24 — Potion of Excessive Multiplicity
+- ART-25 — Stick of Absolute Stability
+- ART-26 — Key to Almost Everything
+- ART-27 — Emergency Exit Sign
+- ART-28 — Hat of Being Someone Else's Problem
+- ART-29 — Spoon of Insatiable Hunger
+- ART-30 — Manual of Questionable Engineering
+- ART-31 — Other Left Sock
+- ITEM-32 — Immovable Rod
+- ITEM-33 — Staff of the Magi
+- ITEM-34 — Decanter of Endless Water
+- ITEM-35 — Portable Hole
+- ITEM-36 — Gem of Seeing
 
 ## Other scope
 - MOD-01: introduction, session 0, first session / first reset, background and initial DM quick-start.
@@ -355,4 +433,4 @@ Critical and optional fact IDs: K01, K02, K03, K04, K05, K06, K07, K08, K09, K10
 - MOD-13: six suggested sessions, two optional extensions, all companion references/player-safe handouts and final integration. Test as a module and distinguish static review from live human playtest.
 
 ## Status
-Pilot chapter written and static review underway. No later module phase is complete merely because it has an assigned scope. Active baseline retained; no runtime change or Actions.
+Pilot chapter written; GitHub and Archivist synchronization verified as part of MOD-00 review. Owner review and human playtest remain outstanding. No later module phase is complete merely because it has an assigned scope. Active baseline retained; no runtime change or Actions.
