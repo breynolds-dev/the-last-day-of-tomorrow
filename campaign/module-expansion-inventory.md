@@ -16,6 +16,8 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 
 **MOD-03 completed coverage:** [Eastwick toward noon](late-morning-timeline.md), all nineteen events expanded. PR #109 merged; existing private late-morning journal and 26 related navigation links synchronized and verified.
 
+**MOD-04 written coverage:** [Afternoon](afternoon-timeline.md) (17) and [Citadel/deadline](citadel-timeline.md) (12), PR #111; private Archivist sync pending.
+
 ## Events — owning phase or pilot chapter
 
 | Time | Event | Location | Owner |
@@ -58,35 +60,35 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 | 11:20 | EVT-44 — Shrine whispers | Empty shrine | MOD-03 — complete |
 | 11:30 | EVT-45 — Permit queue | Archive vestibule | MOD-03 — complete |
 | 11:45 | EVT-46 — Lunch preparations | Royal kitchen | MOD-03 — complete |
-| 12:00 | EVT-08 — Celestial advance and independent shadows | Royal festival stage | MOD-04 |
-| 12:00 | EVT-47 — Lunch handover | Palace gate | MOD-04 |
-| 12:00 | EVT-48 — Lunch | Cooking and cheese tents | MOD-04 |
-| 12:45 | EVT-49 — Guard returns | Palace gate | MOD-04 |
-| 12:45 | EVT-50 — Death paperwork | Temple of Mortis | MOD-04 |
-| 13:00 | EVT-09 — Statues weep gold | Temple square | MOD-04 |
-| 13:15 | EVT-51 — Portrait shows empty city | Prophetic gallery | MOD-04 |
-| 13:30 | EVT-52 — Probability apparatus test | Probability laboratory | MOD-04 |
-| 14:00 | EVT-10 — Divine seal fractures | Divine embassy | MOD-04 |
-| 14:15 | EVT-53 — Charter becomes disputed | Hall of Divine Law | MOD-04 |
-| 14:30 | EVT-54 — Archive research period | Public research hall | MOD-04 |
-| 15:00 | EVT-11 — Weakened gods manifest | Temple square | MOD-04 |
-| 15:10 | EVT-55 — Fortuna's complaint | Temple of Fortuna | MOD-04 |
-| 15:15 | EVT-56 — Mortis manifests | Temple of Mortis | MOD-04 |
-| 15:20 | EVT-57 — Twilight warning | Twilight observatory | MOD-04 |
-| 15:30 | EVT-58 — Knowledge returns briefly | Empty shrine | MOD-04 |
-| 15:45 | EVT-59 — Service bridge survey | Service stacks | MOD-04 |
-| 16:00 | EVT-12 — Citadel gateway opens | Divine embassy | MOD-04 |
-| 16:15 | EVT-60 — Celestial barriers activate | Hall of minor inconveniences | MOD-04 |
-| 16:30 | EVT-61 — Anchors flare | Anchor gallery | MOD-04 |
-| 16:45 | EVT-62 — Speech rehearsal | Throne and ritual chamber | MOD-04 |
-| 17:00 | EVT-13 — Final ascension stage | Throne and ritual chamber | MOD-04 |
-| 17:15 | EVT-63 — Energy conduit overload | Energy distribution chamber | MOD-04 |
-| 17:30 | EVT-64 — Sun hesitates | Twilight observatory | MOD-04 |
-| 17:50 | EVT-65 — Last portrait | Prophetic gallery | MOD-04 |
-| 17:59 | EVT-14 — Reality unravels | Energy distribution chamber | MOD-04 |
-| 18:00 | EVT-15 — Default deadline | Energy distribution chamber | MOD-04 |
-| 18:29 | EVT-66 — Extended collapse cue | Energy distribution chamber | MOD-04 |
-| 18:30 | EVT-67 — Extended deadline | Energy distribution chamber | MOD-04 |
+| 12:00 | EVT-08 — Celestial advance and independent shadows | Royal festival stage | MOD-04 — written, sync pending |
+| 12:00 | EVT-47 — Lunch handover | Palace gate | MOD-04 — written, sync pending |
+| 12:00 | EVT-48 — Lunch | Cooking and cheese tents | MOD-04 — written, sync pending |
+| 12:45 | EVT-49 — Guard returns | Palace gate | MOD-04 — written, sync pending |
+| 12:45 | EVT-50 — Death paperwork | Temple of Mortis | MOD-04 — written, sync pending |
+| 13:00 | EVT-09 — Statues weep gold | Temple square | MOD-04 — written, sync pending |
+| 13:15 | EVT-51 — Portrait shows empty city | Prophetic gallery | MOD-04 — written, sync pending |
+| 13:30 | EVT-52 — Probability apparatus test | Probability laboratory | MOD-04 — written, sync pending |
+| 14:00 | EVT-10 — Divine seal fractures | Divine embassy | MOD-04 — written, sync pending |
+| 14:15 | EVT-53 — Charter becomes disputed | Hall of Divine Law | MOD-04 — written, sync pending |
+| 14:30 | EVT-54 — Archive research period | Public research hall | MOD-04 — written, sync pending |
+| 15:00 | EVT-11 — Weakened gods manifest | Temple square | MOD-04 — written, sync pending |
+| 15:10 | EVT-55 — Fortuna's complaint | Temple of Fortuna | MOD-04 — written, sync pending |
+| 15:15 | EVT-56 — Mortis manifests | Temple of Mortis | MOD-04 — written, sync pending |
+| 15:20 | EVT-57 — Twilight warning | Twilight observatory | MOD-04 — written, sync pending |
+| 15:30 | EVT-58 — Knowledge returns briefly | Empty shrine | MOD-04 — written, sync pending |
+| 15:45 | EVT-59 — Service bridge survey | Service stacks | MOD-04 — written, sync pending |
+| 16:00 | EVT-12 — Citadel gateway opens | Divine embassy | MOD-04 — written, sync pending |
+| 16:15 | EVT-60 — Celestial barriers activate | Hall of minor inconveniences | MOD-04 — written, sync pending |
+| 16:30 | EVT-61 — Anchors flare | Anchor gallery | MOD-04 — written, sync pending |
+| 16:45 | EVT-62 — Speech rehearsal | Throne and ritual chamber | MOD-04 — written, sync pending |
+| 17:00 | EVT-13 — Final ascension stage | Throne and ritual chamber | MOD-04 — written, sync pending |
+| 17:15 | EVT-63 — Energy conduit overload | Energy distribution chamber | MOD-04 — written, sync pending |
+| 17:30 | EVT-64 — Sun hesitates | Twilight observatory | MOD-04 — written, sync pending |
+| 17:50 | EVT-65 — Last portrait | Prophetic gallery | MOD-04 — written, sync pending |
+| 17:59 | EVT-14 — Reality unravels | Energy distribution chamber | MOD-04 — written, sync pending |
+| 18:00 | EVT-15 — Default deadline | Energy distribution chamber | MOD-04 — written, sync pending |
+| 18:29 | EVT-66 — Extended collapse cue | Energy distribution chamber | MOD-04 — written, sync pending |
+| 18:30 | EVT-67 — Extended deadline | Energy distribution chamber | MOD-04 — written, sync pending |
 
 ## Encounters
 | Entry | Owner |
