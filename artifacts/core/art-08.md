@@ -1,4 +1,6 @@
 # ART-08 — Bell of Final Judgment
+
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 *Wondrous item; Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 A tiny brass desk bell with the inscription 'FINAL NOTICE — NO APPEALS.'

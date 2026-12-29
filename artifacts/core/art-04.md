@@ -1,4 +1,6 @@
 # ART-04 — Sword of Absolutely Not
+
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 *Weapon (longsword, +3); Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 The blade has no maker's mark, only the words 'Absolutely Not.'

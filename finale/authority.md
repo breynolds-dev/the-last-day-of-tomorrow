@@ -1,4 +1,6 @@
 # Negotiation and lawful shutdown — tabletop
+
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 Neither path is required. This is campaign-specific authority, not a general D&D rule.
 
 ## Persuading Malachar (ENC-08 F4)

@@ -1,5 +1,7 @@
 # The Celestial Citadel and the deadline (16:00–18:30)
 
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
+
 **DM only — spoilers.** Act III. Twelve timed entries, including two extension-only cues. This is the timed-event chapter, not a replacement for the [active KISS finale](../finale/tabletop.md). Keep actual actor presence, source connection, safe stored power and safeguard release separate. No DEU, numerical threshold, hidden destruction clock, obligatory boss kill, extra waves or mandatory puzzle chain. The older simulation fields in the event database are historical. Four to six attending level-5 heroes. Run the actual route, not a scripted tour.
 
 **At the next cue, check actual changes rather than replaying the schedule.**

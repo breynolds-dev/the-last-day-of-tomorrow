@@ -1,4 +1,6 @@
 # The Last Day of Tomorrow — DM campaign guide
+
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 For six registered level 5 heroes (4–6 attending), six sessions suggested, expandable to eight. Use the KISS tabletop rules; older numerical simulation and optimization material is historical. No mandatory session/loop count, required puzzle order or required boss kill.
 
 For a ready-to-run opening, use [First session](first-session.md) and the full [opening, inn and resets chapter](opening-and-resets.md). For feedback during or after play, use [human tabletop playtesting](../playtests/tabletop.md).

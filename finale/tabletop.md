@@ -1,4 +1,6 @@
 # The finale — at the table (KISS)
+
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 **Active campaign rules. DM only.** This replaces the numerical energy system, including DEU, rates, cell/pylon capacities, and engineering simulations. Use the ordinary campaign clock and D&D 2024 rules; no software or special arithmetic required.
 
 ## What the heroes must do
