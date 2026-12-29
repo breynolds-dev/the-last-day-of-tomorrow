@@ -442,3 +442,6 @@ Critical and optional fact IDs: K01, K02, K03, K04, K05, K06, K07, K08, K09, K10
 
 ## Status
 Pilot chapter written; GitHub and Archivist synchronization verified as part of MOD-00 review. Owner review and human playtest remain outstanding. No later module phase is complete merely because it has an assigned scope. Active baseline retained; no runtime change or Actions.
+
+## Simulated-session remediation
+**Simulated-session owner feedback (2026-12-28):** confirmed contextual rules lookup problem, plus handling split players, tracking elapsed time/scheduled events, and connecting events to downstream consequences. This is a simulated usability exercise, not human playtest evidence or campaign history. First pass: integrate 2024 competition and tackle/grapple adjudication into existing festival records, SQ-06, morning chapter and Larry's short card; mirror existing Academy elemental cards into ENC-11. Next pass: improve split-group spotlight and shared-clock examples, at-event reminders and concrete ripple guidance in existing chapters, without any mandatory ledger/new subsystem. Repeat the same hypothetical session scenarios after fixes; do not record invented outcomes. P04–P09 paused; PR #117 remains parked.
