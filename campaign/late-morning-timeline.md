@@ -10,6 +10,13 @@
 - Core evidence is automatic upon meaningful interaction within its window and access; optional relevant DC15 check can reduce handling five minutes (minimum one) or add detail, never gate facts. Known solutions still consume actual time, cost and permission. Ordinary possessions, conditions, relationships, documents and world state return at dawn; only knowledge and explicit persistence under [Sparks](../progression/temporal-sparks.md), Gifts and purchased upgrades remain. First distinct qualifying achievement only; all six registered heroes benefit equally. No compulsory reset, level, reward or boss kill.
 - Conditional encounters: select the 4/5/6 variant before establishment, no midfight additions or rescaling. Stock SRD references mean pinned 2024 SRD 5.2.1 as described in [SRD lookup](../srd/README.md), with local active overrides only. The following schematics specify existing playable geometry; final illustrated maps are later work.
 
+**Coming from the morning? Revisit only what changed when the matching event is due:**
+- 09:00/09:10/09:20: actual personal title choices, registry and genuine audit documents; no inferred consent, tax exemption or treasury access from the contest prize. Statue correction does not change authenticated mandate.
+- 09:25: check Larry/Nils's actual whereabouts, duty, remaining sparks and actual labelled poisoned cups. 08:20 prevention or a sign incident alone is not a second ambush outcome. No new evidence of an unfired shot; use surviving real traces or independent clues.
+- 09:45–10:00: actual Pell, any issued named immunity and authenticated order; Nils is not the assailant and cannot cancel the independent embassy danger. Saving Pell does not issue immunity automatically; if dead, separate Hall clerk route and surviving public documents remain.
+- 10:30 and 11:00: actual toy holder, cue, valid fireworks cancellation and Kevin's actual calm/location. Resolve fireworks first, then panic only if its guard passes; a delivered toy alone is not calm. Later follow actual travel, not scheduled teleport. Cheese, shrine and archive opportunities continue independently.
+- 11:45: actual guard duty/inspection and actual sandwich custody; at noon guard handover, Nana's lunch and Executioner activation are independent. See the local scene procedures below; no extra rolls or notes if none changed.
+
 | Time | Event | Where |
 |---|---|---|
 | 09:00 | EVT-05 Hero ceremony and treasury opening | Royal festival stage |
