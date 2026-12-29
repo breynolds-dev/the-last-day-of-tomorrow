@@ -22,6 +22,8 @@ Suppress Malachar Life restoration and Form non-divine damage/instant-execution 
 No retroactive death reversal; no permanent severance; does not suppress Death Ward or ordinary spell effects. Range measured from bell to creature/death point, not all anchor housings. If death point/body disappears, retain last death coordinate for emanation. Actual ordinary resurrection cancels pending. No charge refresh.
 
 ## Acquisition (DM only)
+
+[Full Archivist chapter](../../campaign/archivist-encounter.md): genuine visitor/restricted access, actual item-specific acquisition, timing and consequences.
 LOC-AR-03: restricted authorization and signed loan ENC-07 C1/C2 (5 min per item loan, in addition to entry authorization); actual retrieval 1 min at display; separate from Quill. Illegal access physically possible with consequences. Show inscription before activation.
 
 Clues: CL-30, CL-76. Encounter references: ENC-06, ENC-08.

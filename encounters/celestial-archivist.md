@@ -2,6 +2,8 @@
 
 > **Default tabletop play:** use the [short encounter sheet](tabletop/celestial-archivist.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 NPC-archivist; LOC-AR-02/03. Playable design, unplaytested. Base srd:2024:monsters:sphinx-of-valor AC17 HP199 CR17 XP18000 (20000 lair), pinned upstream; Sphinx of Lore is thematic inspiration only, not a second stacked block. Official base checked against SRD 5.2.1 p.328.
+**Full current tabletop chapter:** [Your Request Has Been Denied in Advance](../campaign/archivist-encounter.md). Use the active level-5 profile, not historical Sphinx stats or security bonuses below.
+
 ## Objective and tone
 Gain public research and optional restricted collection access (Bell, Quill), without obligatory combat. "WELCOME TO THE ARCHIVES. YOUR REQUEST HAS BEEN DENIED IN ADVANCE TO IMPROVE PROCESSING TIMES." The Archivist is genuinely protective of knowledge; clerk 47 is exhausted. They honor valid credentials and punish actual theft, not curiosity.
 ## Combat

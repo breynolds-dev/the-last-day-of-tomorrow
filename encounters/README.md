@@ -12,7 +12,7 @@ Choose an explicit 4-, 5- or 6-PC attendance variant. For the ten ordinary scene
 |ENC-04|[Aurelius](tabletop/aurelius.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
 |ENC-05|[Mortimer](tabletop/mortimer.md) · [full chapter](../campaign/mortimer-encounter.md)|Archmage|chess, security contract, disable six resurrection systems|
 |ENC-06|[Executioner](tabletop/celestial-executioner.md) · [full chapter](../campaign/executioner-encounter.md)|Solar|change orders, resign title, diplomatic immunity, containment|
-|ENC-07|[Archivist](tabletop/celestial-archivist.md)|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
+|ENC-07|[Archivist](tabletop/celestial-archivist.md) · [full chapter](../campaign/archivist-encounter.md)|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
 |ENC-08|[Malachar](tabletop/malachar.md)|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
 All custom CRs unvalidated. The listed SRD foundations below identify historical inspiration, not the active level-5 combat profiles. Ordinary encounters: animated laundry armor, cheese oozes, fire elementals, mimics, amateur necromancer, failed summoning. Verify XP against SRD before publication.
 
