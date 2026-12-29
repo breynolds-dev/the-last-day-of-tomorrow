@@ -1,6 +1,6 @@
 # The Academy Demonstration: A Very Literal Fire Drill
 
-**DM only — original module pilot.** Eastwick, D&D 2024; six registered level-5 heroes, four to six attending. This is the detailed scene for Academy pamphlets (EVT-20), Academy demonstration (EVT-02), regulator sparks (EVT-23), laboratory accident (EVT-03), Academy Magical Demonstrations (FEST-11), and The Extremely Literal Fire Drill (ENC-11). Professor Mortimer's separate office challenge (ENC-05) remains optional. All of these describe one physical demonstration and one potential accident.
+**DM only — original module pilot.** Eastwick, D&D 2024; six registered level-5 heroes, four to six attending. This is the detailed scene for Academy pamphlets (EVT-20), Academy demonstration (EVT-02), regulator sparks (EVT-23), laboratory accident (EVT-03), Academy Magical Demonstrations (FEST-11), and The Extremely Literal Fire Drill (ENC-11). Professor Mortimer's separate office challenge (ENC-05) remains optional. See [the full Mortimer encounter chapter](mortimer-encounter.md) for his active profile, restoration and genuine research options. All of these describe one physical demonstration and one potential accident.
 
 ## Run it at a glance
 

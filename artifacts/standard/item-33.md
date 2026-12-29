@@ -31,7 +31,7 @@ Held weapon/spellcasting; Reaction absorption; Magic action retributive strike. 
 Retributive Strike: destroy staff, 30-ft emanation, 50% escape chance, wielder 16× charges Force on failed escape; others DC17 Dexterity, 6× charges Force or half.
 
 ## Everwick placement (homebrew)
-LOC-AC-04: After Mortimer's actual office access per ENC-05, ask for curtain-rod loan for credible research or heroic need (10 min); replace with ordinary curtain rod (1 gp, 5 min). Actual staff at office; no forced chess victory or theft. Mortimer unattuned at morning; starts50 charges. Standard attunement separately.
+LOC-AC-04: After Mortimer's actual office access per ENC-05, ask for curtain-rod loan for credible research or heroic need (10 min); replace with ordinary curtain rod (1 gp, 5 min). Actual staff at office; no forced chess victory or theft. Mortimer unattuned at morning; starts50 charges. Standard attunement separately. See [Mortimer's encounter chapter](../../campaign/mortimer-encounter.md) for office access and the actual loan request.
 
 Window: 06:00–18:00 subject to office access and actual holder; ordinary office appointment after07:30. Clues: CL-64, CL-89. Placement alias: PLACE-33.
 

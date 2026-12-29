@@ -56,7 +56,7 @@ No roll, prize, ambush injury, rescue, or NPC reaction is presumed in this examp
 
 **Before moving toward noon, remember only changed facts:**
 
-- Academy: what actually happened to the regulator, visitors and bottle; Mortimer/Fizzlewick leave after actual resolution, then travel 15 minutes. If delayed, later appointments use actual whereabouts; workshop toy delivery at 07:30 is a separate incident.
+- Academy: what actually happened to the regulator, visitors and bottle; Mortimer/Fizzlewick leave after actual resolution, then travel 15 minutes. If delayed, later appointments use actual whereabouts; workshop toy delivery at 07:30 is a separate incident. See [Mortimer's complete encounter chapter](mortimer-encounter.md) for office permission, challenge and restoration.
 - Toy: actual holder and cue known, not automatic Kevin calm. Revisit actual cancellation/calm at 10:30/11:00; academy prevention is unrelated.
 - Larry: actual duty, location, condition, remaining luck and Nils/sign/cup evidence. Recheck 09:25 and 10:30 tavern evidence if relevant; independent embassy incident at 10:00. Saving Larry once or learning the blessing neither changes duty nor guarantees later safety.
 - Sandwich: actual handoff or still Nana's lunch at noon. Carnival prize, brick, gloves and other unique stock only exist in their actual locations/holders.

@@ -106,6 +106,8 @@ If still threatened, the ruined skyline and dawn suggest the reset; a stable per
 
 ## Probability apparatus (EVT-52)
 
+**Major encounter reference:** [Professor Mortimer — challenge, research and restoration](mortimer-encounter.md). Permission, acquisition and the separate security trigger remain distinct.
+
 **13:30, Academy probability lab; staff conduct controlled test only if apparatus usable.** The lab is not the basement; actual staff access matters. Larry is a voluntary participant, not automatically relocated. Researcher, careful and dry: “We have built a machine that makes normal probability an achievable research outcome.”
 
 > Needles twitch along a brass instrument beside a marked booth. A sign says NOT A CASINO. Below it, somebody has written NOT EVEN A LITTLE ONE.
