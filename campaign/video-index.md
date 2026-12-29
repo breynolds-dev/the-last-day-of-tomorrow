@@ -44,7 +44,7 @@ Reviewed all nine existing transcript titles and chapter scopes; not a fresh aud
 | P00 Academy Demonstration | EVT-02/03 and linked EVT-20/23 | [Academy](academy-demonstration.md) | Approved; reuse |
 | P01 First morning and first reset | EVT-01, first actual reset | [Opening](opening-and-resets.md) | Produced and privately synchronized (6:08); [script/storyboard](videos/p01-first-morning-storyboard.md); technical QA passed; owner playback review pending |
 | P02 Festival competitions, Larry's prize and the failed ambushes | EVT-04/26/29/35 | [Morning](morning-timeline.md), [late morning](late-morning-timeline.md) | Produced and privately synchronized (4:47); [script/storyboard](videos/p02-festival-competitions-storyboard.md); technical QA passed; owner playback pending |
-| P03 Ceremony and audit | EVT-05 with named title/immunity and audit context | [Late morning](late-morning-timeline.md) | Pending |
+| P03 Ceremony and audit | EVT-05/33/34 with title, statue and audit context | [Late morning](late-morning-timeline.md) | Produced and privately synchronized (5:58); [script/storyboard](videos/p03-ceremony-audit-storyboard.md); technical QA passed; owner playback pending |
 | P04 Embassy at ten | EVT-06 and actual Pell/seal intervention | [Late morning](late-morning-timeline.md) | Pending |
 | P05 Fireworks and Kevin | EVT-07, EVT-27/28 | [Late morning](late-morning-timeline.md) | Pending |
 | P06 Noon hunt | EVT-08, EVT-47/48/49 as applicable | [Afternoon](afternoon-timeline.md) | Pending |
@@ -103,4 +103,32 @@ Source: [Morning](morning-timeline.md) blob `f55dd9ded1d013fd8a0867deaf2a342d72c
 | 03:56 | Second ambush |
 | 04:21 | Clues, rewards and later loops |
 
-Next production: P03 — Ceremony and audit. P03–P09 pending. Preserve P00–P02; do not regenerate without identified issue.
+Preserve P00–P02; do not regenerate without identified issue.
+
+
+## P03 — Ceremony and audit
+
+Source: [Late morning](late-morning-timeline.md) blob `c19f20ae15e7bc5f54e9a184afd05573c46b0803`; [Aurelius active card](../encounters/tabletop/aurelius.md) blob `5483cca576f10582b1410cbb58ef5fe9d3483a50`, festival cards and level-5 profiles. EVT-05/33/34, FEST-15, ENC-04, ART-02/21. [Script/storyboard](videos/p03-ceremony-audit-storyboard.md). No mechanics changed.
+
+**Status:** Produced, technical QA passed, private synchronization verified 2026-12-28. Fourteen narration sections using the exact P01 selected catalog narrator; no music. P00 palette and progressively revealed reference cards, original 100×80-ft treasury orientation schematic (not final graphical battlemap). 1600×900 H.264/AAC MP4, 5:58, 14 chapter markers, English optional subtitles, 68-cue SRT. Full decode passed, all final chapter card states inspected plus actual rendered treasury frame, subtitle extraction matched authored narration exactly (normalized whitespace); audio normalized to target -18 LUFS, peak -1.4 dBFS. Actual speech, pronunciation, audible voice continuity and precise caption timing were not independently listened to or ASR verified; owner playback pending. Written source governs; no playtest claimed.
+
+**Private Library files:** Eastwick-P03-Ceremony-and-Audit-Refresher.mp4; Eastwick-P03-Ceremony-and-Audit-Transcript.md; Eastwick-P03-Ceremony-and-Audit-Captions.srt. Three existing private draft journals (Key Events 09:00–11:59, ENC-04 Aurelius Goldscale, FEST-15 Royal Ceremony and Feast) updated and read back with 9 owner-only media links, 3 catalog links, all 386 original editor nodes preserved; folders and status unchanged. Earlier P02 links preserved. No private IDs/media binaries in Git.
+
+| Actual time | Chapter |
+|---|---|
+| 00:00 | Ceremony and audit |
+| 00:23 | Arrival and individual choice |
+| 00:47 | Titles and consequences |
+| 01:13 | Access to the Crown |
+| 01:38 | The statue |
+| 02:03 | Aurelius Goldscale |
+| 02:28 | Correct or exempt |
+| 02:53 | Other legal routes |
+| 03:19 | Crown and receipt |
+| 03:45 | Crown of Temporary Competence |
+| 04:11 | Receipt of Refunds |
+| 04:35 | If the audit is hostile |
+| 05:03 | Audit hazards and resolution |
+| 05:31 | Later arrival and reset |
+
+Next production: P04 — Embassy at ten. P04–P09 pending. Preserve P00–P03; do not regenerate without identified issue.
