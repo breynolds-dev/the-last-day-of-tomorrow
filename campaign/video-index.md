@@ -43,7 +43,7 @@ Reviewed all nine existing transcript titles and chapter scopes; not a fresh aud
 |---|---|---|---|
 | P00 Academy Demonstration | EVT-02/03 and linked EVT-20/23 | [Academy](academy-demonstration.md) | Approved; reuse |
 | P01 First morning and first reset | EVT-01, first actual reset | [Opening](opening-and-resets.md) | Produced and privately synchronized (6:08); [script/storyboard](videos/p01-first-morning-storyboard.md); technical QA passed; owner playback review pending |
-| P02 Festival competitions, Larry's prize and the failed ambushes | EVT-04 and linked sign/poison attempts | [Morning](morning-timeline.md), [late morning](late-morning-timeline.md) | Pending |
+| P02 Festival competitions, Larry's prize and the failed ambushes | EVT-04/26/29/35 | [Morning](morning-timeline.md), [late morning](late-morning-timeline.md) | Produced and privately synchronized (4:47); [script/storyboard](videos/p02-festival-competitions-storyboard.md); technical QA passed; owner playback pending |
 | P03 Ceremony and audit | EVT-05 with named title/immunity and audit context | [Late morning](late-morning-timeline.md) | Pending |
 | P04 Embassy at ten | EVT-06 and actual Pell/seal intervention | [Late morning](late-morning-timeline.md) | Pending |
 | P05 Fireworks and Kevin | EVT-07, EVT-27/28 | [Late morning](late-morning-timeline.md) | Pending |
@@ -77,4 +77,30 @@ Source: [Opening and resets](opening-and-resets.md), opening chapter blob `74197
 | 05:09 | Learned routes and tomorrow |
 | 05:41 | Reference and quick checklist |
 
-Next production: P02 — Festival competitions, Larry's prize and the failed ambushes. Preserve P00 and P01 media; do not regenerate without a specific identified issue. P02–P09 remain pending.
+Preserve P00 and P01 media; do not regenerate without a specific identified issue.
+
+
+## P02 — Festival competitions, Larry's prize and the failed ambushes
+
+Source: [Morning](morning-timeline.md) blob `f55dd9ded1d013fd8a0867deaf2a342d72cef779`, [Late morning](late-morning-timeline.md) blob `c19f20ae15e7bc5f54e9a184afd05573c46b0803`; [Festival cards](../festival/tabletop.md), [Lucky Larry](../encounters/tabletop/lucky-larry.md); EVT-04/26/29/35; no change to mechanics. [Script/storyboard](videos/p02-festival-competitions-storyboard.md).
+
+**Status:** Produced, technical QA passed, private synchronization verified 2026-12-28. Twelve separate narration sections using the exact selected P01 catalog narrator; no music. P00 color palette, progressive pause-friendly cards, original 60×50-ft pavilion orientation schematic (not final graphical battlemap). 1600×900 H.264/AAC MP4, 4:47, 12 chapter markers, English optional subtitles, 52-cue SRT. Full decode passed, all chapter card states visually reviewed, pavilion label overlap corrected and final rendered frame rechecked, subtitle extraction matched authored narration exactly (normalized whitespace); audio normalized to target -18 LUFS (measured peak -1.1 dBFS prior to map-only correction). Actual speech words, pronunciation, identity/continuity and precise caption timing not independently listened to or ASR verified; owner playback pending. Written sources govern; no playtest claimed.
+
+**Private Library files:** Eastwick-P02-Festival-Competitions-Refresher.mp4; Eastwick-P02-Festival-Competitions-Transcript.md; Eastwick-P02-Festival-Competitions-Captions.srt. Three existing private draft journals (Key Events 06:00–08:59, Key Events 09:00–11:59, ENC-02 Lucky Larry) updated and read back with 9 owner-only media links, 3 catalog links and all 711 original editor nodes preserved; status and folders unchanged. No private IDs or media binaries in Git.
+
+| Actual time | Chapter |
+|---|---|
+| 00:00 | Festival morning |
+| 00:22 | Arrival |
+| 00:44 | Archery |
+| 01:07 | Champion's Relay |
+| 01:30 | Lawful prize |
+| 01:53 | Separate melee grounds |
+| 02:18 | Strength and fortune |
+| 02:43 | Larry's luck |
+| 03:07 | First ambush |
+| 03:31 | Pavilion safety |
+| 03:56 | Second ambush |
+| 04:21 | Clues, rewards and later loops |
+
+Next production: P03 — Ceremony and audit. P03–P09 pending. Preserve P00–P02; do not regenerate without identified issue.
