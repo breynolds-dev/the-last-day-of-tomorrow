@@ -2,7 +2,11 @@
 
 **DM only — spoilers.** Repository: [breynolds-dev/the-last-day-of-tomorrow](https://github.com/breynolds-dev/the-last-day-of-tomorrow). Active branch: `main`. This is a resume checkpoint for the next chat/agent, not a new gameplay rule. The [active production roadmap](module-expansion-roadmap.md) supersedes older development plans for the tabletop module. Always reread the current main branch before editing; this snapshot may become stale.
 
-## Where to resume
+## Review checkpoint — simplify before producing more videos
+
+**This is a review-branch-only checkpoint (sim-pilot-three-encounters).** By owner direction, pause additional MOD-15 P04–P09 while the three-scene reversible pilot is evaluated. Main remains at baseline `ce633a822548c2ba85d2108940e24a1191f7906b`; do not treat this branch as approved canon or sync it into Archivist. The pilot is [Eastwick at the table](simplification-pilot/README.md), with professional original chapters for Lucky Larry, Aurelius and Sir Reginald, preserving character depth, read-alouds, alternate solutions, level-five combat, original schedules and actual rewards. Consolidated live scene handling does not create new permissions, elapsed-time rules or subsystems. Owner review and a human usability playtest remain outstanding; no canonical gameplay or video changes made. If accepted, promote selected chapters and update related references/private journals via explicit follow-up; otherwise close this draft PR and continue from unchanged main. If still too procedural, propose specific rule simplifications rather than another tracker or system.
+
+## Previous main checkpoint (do not resume video work until pilot reviewed)
 
 **MOD-04 is complete. MOD-15 P03 has been produced and privately synchronized; resume P04 — Embassy at ten.** Latest written timeline is authoritative; do not redo completed MOD-00–04 or MOD-14. [PR #111](https://github.com/breynolds-dev/the-last-day-of-tomorrow/pull/111) merged at `090c0ef8560baef9011b1122d9b8ff4ec1a801cb`. All 29 12:00–18:30 events retained (17 + 12), ID/time index verified, 26 distinct relative chapter link targets resolved, six PR files read back byte-for-byte. Editorial corrections restored exact artifact names, scope and clock tie priority; no active rules changed. Both existing private Eastwick Key Events journals expanded; original editor nodes, folder and draft status preserved; 37 related existing private journal links read back. No public entity or actual session changes. Human playtest and final graphical maps remain outstanding.
 
