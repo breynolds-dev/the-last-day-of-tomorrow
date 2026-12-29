@@ -1,6 +1,8 @@
 # ENC-03 — Kevin, Devourer of Worlds
 LOC-SA-02 · NPC-kevin
 
+**Complete encounter chapter:** [Kevin, Devourer of Worlds — A very good boy](../../campaign/kevin-encounter.md). Includes the live level-5 profile, rescue routes, contextual rules, tactical layout, dialogue and conditional aftermath.
+
 **Hook:** The enormous animal presses his snout against the rail. Margaret calls, “Kevin! Sit!” The ground trembles.
 **Want:** Comfort, food and safety. Margaret cares deeply for him; he is a cosmic animal, not a villain or deity.
 

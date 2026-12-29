@@ -137,6 +137,8 @@ If present at07:05 she finishes the unique sandwich; it stays in her custody unl
 **Resolution:** “Nana passes over the wrapped lunch. 'I hope you have a very good reason for that appetite.'” If no handoff completed by12:00 she eats it under EVT-48, only if actually unclaimed and she is present. At exactly noon completed acquisition precedes eating. Late visitors can read recipe even after lunch if available; no replacement. Rival menus remain and independent 11:10 cellar test is separate. Reset returns sandwich and utensils; remembered price or challenge still requires actual time and custody. Same FEST-06/FL-14 scene, not extra prize.
 
 ## 07:30 — Toy delivered to the wrong workshop (EVT-24)
+
+**Encounter chapter:** [Kevin — toy, cue and rescue](kevin-encounter.md). The shared toy and permission procedure remains below.
 **Mechanical workshop, Academy Hill.** Oil, sawdust, workbench and public counter; mechanic with protective goggles wants the parcel out of their way, not a magical experiment. “It squeaks. The invoice did not mention that.” Archmage Fizzlewick can arrive here from lab at07:30 only after actual resolution/travel.
 
 > A small parcel sits among brackets and gears. As the mechanic puts down a tool, the package squeaks indignantly. The delivery label is addressed to Kevin.
