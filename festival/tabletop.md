@@ -2,6 +2,8 @@
 
 Optional attractions, not a mandatory checklist. Actual hosts, location, schedule, safety and stock govern; no actor teleportation. Use the normal scene clock, listed prices and checks. Prize already claimed? Practice for fun, no identical replacement. Mark actual winners/paid rewards only if relevant and reset them in the morning. Cross-listed quest/encounter/item activities are one shared event; no double registration, cost or prize. No bookkeeping ledger required. [Quests](../quests/tabletop.md) · [Artifact acquisition](../artifacts/tabletop-acquisition.md) · [Player festival program](../player-handouts/festival-program.md).
 
+**Several players enter different activities:** group by actual venue; ask each player’s intention and announce known duration. Run independent activities concurrently on one shared clock, not the sum of each entrant’s time. At the grounds the same actual judge/opponent/unique prize cannot serve incompatible actions at once: use actual available hosts, completed registration and real stock; no invented queue delay or extra referee. While another player participates, a free PC can talk, wait, travel or choose another activity. At 08:10 the lottery opens and at 08:20 the conditional pavilion incident occurs whether or not other bouts are finished. Keep the six-second rounds exact if a timing boundary matters. [Worked example and next-event cues](../campaign/morning-timeline.md#worked-example--six-heroes-at-the-festival).
+
 ## [FEST-01 — Grand Melee Tournament](fest-01.md)
 LOC-MK-04 · 08:00–17:30 · NPC-archer
 

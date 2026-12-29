@@ -2,6 +2,14 @@
 
 **DM only — spoilers.** Act II: the hunt and the gods. Seventeen independent scheduled entries; run only where the heroes go. Use the [active tabletop rules](../rules/time-loop.md), [travel](../world/travel.md), [late-morning chapter](late-morning-timeline.md) and [Citadel chapter](citadel-timeline.md). Four to six attending level-5 heroes; no required fight, title, item or clue chain. Times below are baseline, not teleports. Completed actions at a timestamp precede ordinary scheduled events; at the actual deadline, reset takes precedence unless victory or the extension was completed earlier. Honest permissions, living actors and actual locations matter. A successful intervention changes its own consequences, not unrelated events. All dialogue is optional, original read-aloud; use only the lines that fit the current state.
 
+**From earlier scenes, check only the relevant actual change at its next cue:**
+- 12:00 (three independent entries): Executioner obeys actual authenticated mandate, named title holders and exclusions; if departing, actual 35-minute baseline walk to stage, not instant arrival. Reginald only leaves after actual handoff; prior inspection may supersede lunch. Nana eats the sandwich only if it is still her actual available lunch. Neither stopping an earlier ambush nor calming Kevin cancels these unrelated events.
+- 12:45: check actual guard return/handoff; do not summon a delayed Reginald. Mortis's paperwork is independent.
+- 13:30: actual probability apparatus usability, staff and voluntary Larry participation; the morning lab result does not teleport him or guarantee this separate test. No forbidden retroactive preparation.
+- 14:00–14:30: actual authenticated orders, access and permissions; seal fracture does not automatically erase a legible order. No mandatory archive permit or book to progress if alternative evidence available.
+- 15:10: actual Larry blessing, consent or proven breach; no revocation solely for winning a lottery or avoiding the morning attack. 15:45 survey: route knowledge is not an open bridge; 16:00 gateway time still governs.
+- For finale preparation, keep only actual injuries, allies/positions, item custody, authority, source/outlet status and useful discoveries. God's weakened manifestation and the ritual depend on actual source, not on how many optional morning scenes were solved.
+
 | Time | Event | Place |
 |---|---|---|
 | 12:00 | EVT-08 Celestial advance and independent shadows | Embassy → stage |

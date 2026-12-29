@@ -84,6 +84,8 @@ If the heroes prevent any incident, do not force it elsewhere. Local festival mi
 - **Preventive heroes:** Academy safety diagram and cutoff; maybe save or retrieve elixir, not guaranteed staff permit. Later toy delivery and embassy attack are independent. Reward first actual prevention, once, not merely a warning.
 - **Split party:** two groups leaving inn hub 06:10: Academy gate via market in 35 min (06:45) and Old Town in 20 min (06:30). At 06:30 resolve Old Town group then its next task; do not add 20 min to the Academy group's travel. Actual communication required for discoveries before regrouping.
 
+For a practical example of six simultaneous festival choices, read [the worked morning festival example](morning-timeline.md#worked-example--six-heroes-at-the-festival); [the one-clock procedure](running-the-campaign.md#when-the-party-splits) shows when to cut, how to handle a scheduled event and what consequence to remember. No per-player clocks, required queue worksheet, or preselected outcomes.
+
 ## First reset or session handoff
 
 If a genuine reset occurs, use the [opening/reset chapter](opening-and-resets.md): repeat motifs, Tock explains the safeguard and the first-reset Spark/shop introduction, restore actual baseline, retain knowledge/Gifts/Sparks/permanent upgrades. No reset merely to finish the session. If a player dies, Echo rather than reset unless all active PCs die. If first-loop victory actually happens, use the three finale objectives and finality warning; no forced failure.
