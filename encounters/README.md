@@ -10,7 +10,7 @@ Choose an explicit 4-, 5- or 6-PC attendance variant. For the ten ordinary scene
 |ENC-02|[Lucky Larry](tabletop/lucky-larry.md)|Commoner|coin, perfect trap, prize contest, voluntary departure, revoke blessing|
 |ENC-03|[Kevin](tabletop/kevin.md) · [full chapter](../campaign/kevin-encounter.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
 |ENC-04|[Aurelius](tabletop/aurelius.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
-|ENC-05|[Mortimer](tabletop/mortimer.md)|Archmage|chess, security contract, disable six resurrection systems|
+|ENC-05|[Mortimer](tabletop/mortimer.md) · [full chapter](../campaign/mortimer-encounter.md)|Archmage|chess, security contract, disable six resurrection systems|
 |ENC-06|[Executioner](tabletop/celestial-executioner.md)|Solar|change orders, resign title, diplomatic immunity, containment|
 |ENC-07|[Archivist](tabletop/celestial-archivist.md)|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
 |ENC-08|[Malachar](tabletop/malachar.md)|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|

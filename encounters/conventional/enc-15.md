@@ -7,7 +7,7 @@ LOC-AC-05 · EVT-52 · 13:30
 The security system identifies the laboratory as an unauthorized laboratory.
 
 ## Trigger
-Probability test sends a false intrusion signal to basement constructs if actual apparatus is active; they defend marked doorway. Does not activate or disable Mortimer restoration devices.
+Probability test sends a false intrusion signal to basement constructs if actual apparatus is active; they defend marked doorway. Does not activate or disable Mortimer restoration devices. See [Mortimer's full encounter chapter](../../campaign/mortimer-encounter.md) for independent M1 access and cutoffs.
 
 ## Roster and budget
 | Variant | Creatures (pinned SRD references) | XP | Four level11 PCs |

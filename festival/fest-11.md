@@ -8,7 +8,7 @@ LOC-AC-02 · 07:00–07:15 · NPC-fizzlewick (if present; otherwise actual host/
 Existing EVT-02/23/03 regulator demonstration; no added explosion, elixir or mandatory show.
 
 ## Participation and cost
-Observe CL-34 during its actual window, 5 min. Prevent accident using ENC-05 cutoff permission5 min plus actual switch action; known cutoff and access matter. Elixir retrieval uses ART-03/ENC-05 separately. After accident, actual workshop copies CL-35/89; 13:30 probability test at AC-03 is separate authorized event, use ENC-02 L6 if desired.
+Observe CL-34 during its actual window, 5 min. Prevent accident using ENC-05 cutoff permission5 min plus actual switch action; known cutoff and access matter. Elixir retrieval uses ART-03/ENC-05 separately. After accident, actual workshop copies CL-35/89; 13:30 probability test at AC-03 is separate authorized event, use ENC-02 L6 if desired. See [Mortimer's full chapter](../campaign/mortimer-encounter.md) for the office challenge, restoration and research permission.
 
 ## Reward
 Actual safety knowledge, possible saved Elixir and staff cooperation; no automatic item possession.

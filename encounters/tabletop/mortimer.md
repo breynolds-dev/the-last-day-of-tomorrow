@@ -1,6 +1,8 @@
 # ENC-05 — Professor Mortimer, Wizard Who Cannot Die
 LOC-AC-04 · NPC-mortimer
 
+**Complete encounter chapter:** [Professor Mortimer — A very reproducible result](../../campaign/mortimer-encounter.md). Includes challenge and research routes, exact restoration timing, device access, active level-5 stat/spell cards, office map spec and aftermath.
+
 **Hook:** “I have died twelve times this week. Once was a paperwork error. Would you care for chess?”
 **Want:** Genuine scholarly achievement and a reproducible result. His contract requires a challenge, not murder.
 
