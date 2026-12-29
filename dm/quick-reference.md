@@ -16,6 +16,10 @@ DM only. Print or keep open; no software or energy ledger needed.
 
 **Key times:** 07:15 lab accident; 09:00 ceremony; 10:00 embassy attack; 11:00 fireworks; noon Executioner activation and guard lunch; 16:00 gateway; 17:00 ascension intensifies; 17:15 conditional overload; 18:00 reset. Apply actual changes the heroes made. Hourglass extension changes the deadline only.
 
+**Split party / clock:** Get each group's next task and actual location; state known time costs. Cut on a decision, advance the **one** shared clock to earliest completion or due event; finish completed effects → due events → new actions (TL-02 deadline exception). Concurrent tasks overlap, and a free group can act again while another continues. Keep only a pending task note if needed; combat/spell time stays exact. Reunite/communicate by actual means. [Worked festival example](../campaign/morning-timeline.md#worked-example--six-heroes-at-the-festival).
+
+**Due event:** Apply the actual guard, actor/location/item state; if unwitnessed, describe real aftermath later. Do not roll or narrate every irrelevant event. Note just **change → next affected time/opportunity → independent event still happens**. No change, no extra note. [Running the adventure](../campaign/running-the-campaign.md#when-the-party-splits).
+
 **Finale:** Stop ritual → make stored power safe → release Tock's safeguard with party consent. Normally one 15-minute scene handles power once source isolated and outlet selected. Don't require killing Malachar or a unique item.
 
 **Progression:** First reliable route, understanding divine depletion, understanding victory condition: each earns every PC one new [Temporal Gift](../progression/temporal-gifts.md). No mastery ranks. [Temporal Sparks](../progression/temporal-sparks.md) reward first achievements; record balances and purchased upgrades.
