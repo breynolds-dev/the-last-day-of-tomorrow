@@ -32,6 +32,9 @@
 
 ## The celestial hunt (EVT-08)
 
+[Full Executioner adventure chapter](executioner-encounter.md): names, actual pursuit, lawful alternatives, local restoration and contextual 2024 combat.
+
+
 **12:00; Divine Embassy, 35 minutes on foot to royal stage (12:35 baseline).** Celestial Executioner (ENC-06); independent shadows appear whether or not it advances. The ceremony title is an individual voluntary appointment, not a collective party status. The original mandate covers actual accepted titles, excluding named immunity or completed resignation; actual amended scope governs instead. If the Executioner is dead/unavailable it cannot depart; if restored later, start actual travel then. Its aim is execution of its charter, not murder for pleasure. Reference [active profile](../encounters/tabletop/celestial-executioner.md) and [legal authority](../finale/authority.md).
 
 *At noon, if visible:*

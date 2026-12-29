@@ -51,6 +51,8 @@ If players stall, state what is observable and the next known decision. Offer tw
 
 **Major encounter chapter:** [Professor Mortimer, Wizard Who Cannot Die — A very reproducible result](mortimer-encounter.md) (ENC-05): challenge, research permission, six contingencies and combat or peaceful resolution.
 
+**Major encounter chapter:** [Celestial Executioner — Notice of Termination](executioner-encounter.md) (ENC-06): named titles, lawful corrections, pursuit, local restoration and contextual combat.
+
 **Afternoon and Citadel scene chapters:** [The hunt and the gods (12:00–15:59)](afternoon-timeline.md) and [The Celestial Citadel and deadline (16:00–18:30)](citadel-timeline.md) cover the remaining 29 events, including both extension-only cues.
 
 **DM refresher videos:** see the [companion catalog](video-index.md), beginning with the approved Academy pilot; use written scenes as source.

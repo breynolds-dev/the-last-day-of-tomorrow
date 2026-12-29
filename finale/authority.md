@@ -11,5 +11,7 @@ The original distribution charter allows Justicar to suspend the operator's dele
 
 The genuine order grants named operators authority to isolate the source and revoke Malachar's command of the distribution network's bound constructs. Present it to him when he can listen, or apply it to the accessible Rule plate with a Utilize action. He may still resist unlawfully; the order does not control his mind, kill him, command unrelated gods, or alter the Executioner's separate mandate. Legal authorization does not itself stop the machinery; complete actual shutdown.
 
+The Executioner's separate mandate and restoration charter are covered in [Notice of Termination](../campaign/executioner-encounter.md); do not conflate them with suspension of Malachar's authority.
+
 ## Afterward
 Surrender, custody and punishment are separate choices. Use [the ending scenes](endings/README.md) only after safe release, based on the actual contribution. No extra certificate, signature ledger or required deity audience.
