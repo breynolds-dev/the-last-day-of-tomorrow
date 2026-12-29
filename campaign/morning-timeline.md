@@ -31,6 +31,37 @@
 | 08:40 | EVT-31 Records desk opens | Royal records office |
 | 08:50 | EVT-32 Guard inspection notice | Palace gate |
 
+## Worked example — six heroes at the festival
+
+DM rehearsal only, not campaign history, a fixed itinerary, a new timing system, or a claim of a successful playtest. The example assumes all six attending level-5 heroes have already reached their stated sites by 08:00, the relevant real hosts/stock are available, and no earlier change interrupts the activities. Allow actual travel, permissions, queues, choices, rolls and safety in play. It deliberately uses the six activity types from the simulated usability test without assigning that test's rolls or outcomes to real PCs.
+
+> Steward: “Archery here until nine. The melee, wrestling and strength trials are at the grounds. The carnival has been open since seven, and the lottery opens at ten past eight. If you all win, please form a single queue for the paperwork.”
+
+At 08:00, ask each player for a choice. In this example A is at the grand prize pavilion (archery), B/C/D at the archery and melee grounds (grappling, brick throw, grand melee), E at the carnival, F at fortune and lottery row. B/C/D use the same available judge in sequence in this example; no invented extra judge or duplicate opponent. If actual different authorized staff really can run independent activities, parallel play is fine. If the judge is busy with the familiar exhibition, use actual availability or choose another activity; don't move the judge or delay other festival events by decree. No player is obliged to wait while someone wrestles.
+
+| Shared time | DM spotlight and actual next decision |
+|---|---|
+| 08:00 | A pays 1 sp and registers (5 min); B pays 1 sp and registers (5 min); E begins 1 sp/5-min carnival game; F can wait for the 08:10 opening or choose another task. C/D may watch, ask questions or act independently; they choose to wait for the judge in this example. |
+| 08:05 | Resolve E's carnival result (three DC12 Dexterity checks for the duck; two successes, only actual unclaimed prize; ordinary game one relevant DC12 check). E can act again now. A makes three archery attacks against AC15; B's legal grapple/shove bout begins in initiative. Cut between short actions/rounds. Neither contest adds five minutes to the other. |
+| 08:05:18 | If both run their full 18 seconds, A's archery ends (2+ hits = ribbon and 2 gp once as usual); A may stay near Larry or walk to the melee grounds (15 min, arriving 08:20:18). B begins the five-minute settlement if the bout lasts all three rounds; legitimate win only, 5 gp once. |
+| 08:10 | Lottery opens independently, even though B's paperwork still has 18 seconds left. F pays 1 sp, takes 5 min, rolls a d6 (6 = 5 sp; otherwise no winnings). At table say “just after ten past eight” when B finishes; do not shift the lottery. |
+| 08:10:18–08:15:18 | If the judge is now free, C attempts the five-minute brick throw (DC15 Strength/Athletics, actual unclaimed Brick on success). F’s draw finishes at 08:15, before C finishes. Both have their own meaningful next choice, not a new clock. |
+| 08:15:18 | D starts 5-min/1 sp Grand Melee registration if the actual judge is available; the three exchanges are still ahead. Other groups can declare travel or an action. |
+| 08:20 | Resolve the pavilion ambush if its actual guards pass. A who stayed might intervene; A who left is still travelling and cannot be teleported back. Other groups do not automatically witness it. D has not yet completed registration. If A or other actual heroes intervene, resolve the real effects and carry them forward. |
+| 08:20:18 onward | If uninterrupted, travelling A arrives, D completes registration and begins three exchanges against actual AC; if all three occur, finish 08:20:36, then five-minute settlement to 08:25:36. A subsequent event occurs at its real time even if a scene is ongoing. Announce approximate times except when the seconds change which action precedes an event. |
+
+No roll, prize, ambush injury, rescue, or NPC reaction is presumed in this example. Earlier finishes (e.g. a ring-out on round one), changed plans, interruptions and actual communication alter the example naturally. Use [the local competition cards](../festival/tabletop.md) for live rules. A long real-world combat or rules question does not push 08:20 forward. When players meet, share only actual learned information and move items only by real handoff.
+
+**Earlier timing boundary, same rule:** at 07:10 sparks warn of the 07:15 test. With actual access, permission and the known cutoff already in hand, starting the one-minute exploration operation at 07:14 completes at 07:15 before the ordinary event. Starting the five-minute permission request at 07:10 completes at 07:15 but leaves the separate switch too late. The carnival's 07:00 opening, sandwich's 07:05 preparation and other ordinary scenes still occur. Saving the crowd or bottle alone is not stopping the regulator. No forced fight if the cutoff succeeds. Use [the full Academy chapter](academy-demonstration.md) for actual intervention and combat options.
+
+**Before moving toward noon, remember only changed facts:**
+
+- Academy: what actually happened to the regulator, visitors and bottle; Mortimer/Fizzlewick leave after actual resolution, then travel 15 minutes. If delayed, later appointments use actual whereabouts; workshop toy delivery at 07:30 is a separate incident.
+- Toy: actual holder and cue known, not automatic Kevin calm. Revisit actual cancellation/calm at 10:30/11:00; academy prevention is unrelated.
+- Larry: actual duty, location, condition, remaining luck and Nils/sign/cup evidence. Recheck 09:25 and 10:30 tavern evidence if relevant; independent embassy incident at 10:00. Saving Larry once or learning the blessing neither changes duty nor guarantees later safety.
+- Sandwich: actual handoff or still Nana's lunch at noon. Carnival prize, brick, gloves and other unique stock only exist in their actual locations/holders.
+- Documents/guard: public information is not signed authorization; actual inspection or diversion changes duty coverage, not the 09:00 title offer or 09:20 audit appointment by itself.
+
 ## 06:00 — Breakfast burns (EVT-01)
 Use [Opening, recurring motifs and resets](opening-and-resets.md) for the full guest-room awakening, Brenda's breakfast, coin under the table, actual access and repeat dawn. Breakfast is not a compulsory stop: departing immediately may miss conversation but buys travel time. Do not grant the coin without actual acquisition. The other morning events continue.
 
