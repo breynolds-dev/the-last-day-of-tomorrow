@@ -22,6 +22,8 @@ Grants deity tag, AC20 (base AC, no additive armor stacking; shield and ordinary
 One recipient per loop. No slot/feature refill or condition removal. Record preactivation max/current HP; when duration ends or permanent victory completes, restore underlying max HP (including actual Crown state), current HP capped at underlying max, no additional healing. If already dead, expiration does not revive. Crown during Chair can refresh ordinary class resources but does not replace Chair max HP or reset Chair HP90; use underlying level9 sheet, AC20 remains. No reactivation, transfer or copy. Chair cannot be moved by ordinary lifting; bolted to floor, physically removable with actual tools/time but activation only at original installed location, a telegraphed artifact constraint.
 
 ## Acquisition (DM only)
+
+[Full Archivist chapter](../../campaign/archivist-encounter.md): genuine visitor/restricted access, actual item-specific acquisition, timing and consequences.
 LOC-AR-04: visitor permit via ENC-07, travel to waiting room, ask clerk for authorized seating (5 min, routine); read title placard (1 min), sit and activate. No restricted collection requirement. Wait for desired timing, hour begins at activation, not permit.
 
 Clues: CL-30. Encounter references: ENC-08.

@@ -53,6 +53,8 @@ If players stall, state what is observable and the next known decision. Offer tw
 
 **Major encounter chapter:** [Celestial Executioner — Notice of Termination](executioner-encounter.md) (ENC-06): named titles, lawful corrections, pursuit, local restoration and contextual combat.
 
+**Major encounter chapter:** [Celestial Archivist — Your Request Has Been Denied in Advance](archivist-encounter.md) (ENC-07): research, actual credentials, loans, library jurisdiction and contextual combat.
+
 **Afternoon and Citadel scene chapters:** [The hunt and the gods (12:00–15:59)](afternoon-timeline.md) and [The Celestial Citadel and deadline (16:00–18:30)](citadel-timeline.md) cover the remaining 29 events, including both extension-only cues.
 
 **DM refresher videos:** see the [companion catalog](video-index.md), beginning with the approved Academy pilot; use written scenes as source.

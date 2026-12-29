@@ -211,6 +211,8 @@ If actual voice or illuminated inscription accessible from11:20, CL-21 (10 min) 
 **Resolution:** “The voice steadies briefly. ‘The flow must stop. What has already been taken must go somewhere safe.’” Silence, covering stone, or requesting more power does not stop actual source. Later13:00 gold tears if still draining,15:00 manifestations actual circumstances,15:30 Knowledge later response. Late arrival can listen if voice or evidence still accessible; no automatic return of physical goddess. No ordinary item or payment; significant distinct revelation or milestone under Sparks/Gifts only if actual understanding qualifies. Reset restores shrine and state; remembered knowledge persists. [Empty Temple mystery](../quests/false-leads/fl-19.md), [finale](../finale/tabletop.md).
 
 ## 11:30 — Now serving yesterday (EVT-45)
+
+[Full Archivist adventure chapter](archivist-encounter.md): visitor and staff access, the overdue book, genuine loans, research and combat.
 **Celestial Archives vestibule.** Actual visitor entrance through embassy portal with permit or landing via known outhouse shortcut; not implied by knowing route. Clerk 47, formal precise celestial clerk behind desk, wants manageable queue, correct records; not hostile. The Archivist protects knowledge and warns before escalation, no forced boss battle for intake.
 > A line curls toward the reception desk. The service board reads NOW SERVING: YESTERDAY. Clerk 47 looks up. “Your reputation precedes you. Your application does not.”
 

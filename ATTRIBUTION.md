@@ -405,3 +405,7 @@ ENC-05, EVT-02/03/52, FEST-11, ENC-15, ART-24 and ITEM-33: original Eastwick edi
 ### MOD-05 — Celestial Executioner chapter (2026-12-29)
 
 ENC-06, EVT-05/08/10/33/36/37/53 and FEST-15: original Eastwick editorial expansion, preserving active level-5 profile, named eligibility, lawful procedure, local restoration, existing item rules and map geometry. Contextual rules paraphrase the pinned SRD 5.2.1 and official 2024 [Playing the Game](https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game), [Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary) and [Death Ward](https://www.dndbeyond.com/spells/2619085-death-ward/); existing CC BY 4.0 attribution applies. No imported proprietary adventure assets, historical Solar stats or new balance certification.
+
+### MOD-05 — Celestial Archivist chapter (2026-12-29)
+
+ENC-07, EVT-45/54/59, FL-06/09/17 and ART-06/08/09: original Eastwick editorial expansion, existing active 4/5/6 level-5 profile, local library jurisdiction, permissions, item rules, geography and independent clues preserved. Contextual rules paraphrase the pinned SRD 5.2.1 and official 2024 [Playing the Game](https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game), [Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary) and [Counterspell](https://www.dndbeyond.com/spells/2619072-counterspell); existing CC BY 4.0 attribution applies. No imported proprietary adventure assets, historical Sphinx attacks or security bonuses, or new balance certification.

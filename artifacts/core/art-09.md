@@ -22,6 +22,8 @@ Rewrites one specific authenticated provision within existing document jurisdict
 Cannot rewrite foundational laws DL-01–06/TL-02, add arbitrary godhood, dictate creature HP, create infinite energy, declare victory, override physical possibility, erase stored energy or amend all documents at once. Cannot sever Form via Quill (use Bell/Shears/physical controls). Power revocation not source shutdown unless actual source isolated. Read scope before expenditure; invalid amendment refused without charge.
 
 ## Acquisition (DM only)
+
+[Full Archivist chapter](../../campaign/archivist-encounter.md): genuine visitor/restricted access, actual item-specific acquisition, timing and consequences.
 LOC-AR-03: restricted access and separate signed loan ENC-07, 5 min request, 1 min actual retrieval. Document must be genuine and physically reached. Clerk explains limits (5 min, optional known).
 
 Clues: CL-30, CL-76, CL-17, CL-84. Encounter references: ENC-06, ENC-08.

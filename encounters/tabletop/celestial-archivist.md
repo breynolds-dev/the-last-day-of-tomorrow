@@ -4,6 +4,8 @@ LOC-AR-02 / LOC-AR-03 · NPC-archivist
 **Hook:** “YOUR REQUEST HAS BEEN DENIED IN ADVANCE TO IMPROVE PROCESSING TIMES.” Clerk 47 can actually process it.
 **Want:** Protect knowledge for future readers. Valid credentials are respected; curiosity is not a crime.
 
+**Full adventure chapter:** [Your Request Has Been Denied in Advance](../../campaign/archivist-encounter.md) — accessible research, employment, loans, tactical layout and contextual combat.
+
 ## Choices
 - **Visitor:** TE-07 public identity/purpose permit (15 min), SC-07 portal (5 min). Public research CL-25; request supervised restricted visit with real purpose and charter (10 min request, 5 min issue). Item loan needs separate signature (5 min) and holder.
 - **Employment exam:** apply 5 min, exam 10 min, badge 5 min. Ask: where do returns go? (return desk); what authorizes restricted access? (signed assignment); what happens to loans? (record holder/due time). Posted answers; retry 5 min, no roll if correct.

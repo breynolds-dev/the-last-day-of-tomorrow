@@ -145,6 +145,8 @@ Show actual evidence CL-23 or historical plus current records; 15-minute lawful 
 
 ## Research in the Archive (EVT-54)
 
+[Full Archivist adventure chapter](archivist-encounter.md) includes the research alternatives, shared clock, loan terms, staff jurisdiction and active profile.
+
 **14:30, public research hall; earlier research available throughout day with real access.** Celestial Archivist (ENC-07), concerned with valid use of books rather than preventing discovery. Research hall has tables, records and a separate restricted collection, not a compulsory fight.
 
 > A stack of forms moves across the counter under its own power. The archivist points at an empty chair. “Research is permitted. Running with the research is an entirely separate application.”
