@@ -8,7 +8,7 @@ Choose an explicit 4-, 5- or 6-PC attendance variant. For the ten ordinary scene
 |---|---|---|---|
 |ENC-01|[Sir Reginald](tabletop/sir-reginald.md)|Original martial transmuter|authorization, 472-B, lunch, transfer, independent gauntlet inspections, family contest, recruitment|
 |ENC-02|[Lucky Larry](tabletop/lucky-larry.md)|Commoner|coin, perfect trap, prize contest, voluntary departure, revoke blessing|
-|ENC-03|[Kevin](tabletop/kevin.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
+|ENC-03|[Kevin](tabletop/kevin.md) · [full chapter](../campaign/kevin-encounter.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
 |ENC-04|[Aurelius](tabletop/aurelius.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
 |ENC-05|[Mortimer](tabletop/mortimer.md)|Archmage|chess, security contract, disable six resurrection systems|
 |ENC-06|[Executioner](tabletop/celestial-executioner.md)|Solar|change orders, resign title, diplomatic immunity, containment|

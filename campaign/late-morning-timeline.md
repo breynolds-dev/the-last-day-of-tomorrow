@@ -178,6 +178,8 @@ If valid cancellation completed by11:00, “The technician lowers the signal. Th
 **Choices:** complete valid cancellation first; if display proceeds, protect actual people, remove threats, use existing toy/cue where Kevin actually is. A shelter plan doesn't disable fireworks, and a verbal objection doesn't calm him. Use CL-44, care board and independently known risks. Later, actual evidence of whether display happened; don't force identical eyewitness account if canceled. Reset restores display and plans. Same major catastrophe as EVT-27/28, no triple Sparks award.
 
 ## 11:00 — Kevin, very good boy (EVT-28)
+
+**Encounter chapter:** [Kevin, Devourer of Worlds — A very good boy](kevin-encounter.md). Use the complete active profile, contextual combat rules, care routes, tactical layout and outcomes there; immediate event guidance follows.
 **Kevin's enclosure and actual escape route, Menagerie Ward.** Kevin is a huge cosmic animal (Monstrosity, not deity), wants familiar company, food and quiet. Margaret loves him and wants people safe, not an extermination. She may be at fireworks field, entrance or actual enclosure; no forced return. 
 > From the viewing rail you can see Kevin's enormous head rise. His attention fixes on the sound beyond the enclosure. A caretaker calls for visitors to keep the path clear.
 

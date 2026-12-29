@@ -5,6 +5,8 @@ LOC-SA-05 · 08:00–10:15 · NPC-handler (if present; otherwise actual host/sig
 
 Public pet ring placard; feed clerk is at SA-03, not automatically present. Read public notice without actor; actual staff interaction only at actual position.
 
+**Encounter chapter:** [Kevin — A very good boy](../campaign/kevin-encounter.md) for the full supervised demonstration, cue, prevention and rescue procedure.
+
 ## Participation and cost
 Inspect CL-32 at pet ring10 min. Optional show at public viewing rail SA-02 with Margaret if actually present: ENC-03 K-C supervised demonstration10 min, same action not additional cost. No entering enclosure without permission. Return toy/cancel fireworks via existing ENC-03 routes.
 
