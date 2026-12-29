@@ -8,6 +8,8 @@ Ordinary draw and existing ART-23 prediction contest distinct; fortune teller st
 ## Participation and cost
 Ordinary draw: pay1 sp, 5 min; roll one d6 openly, 6 wins 5 sp once per loop per entrant, otherwise no prize. No forced Larry participation. For ring use existing ART-23 demonstration5 min, DC20 Wisdom (Insight) prediction contest10 min/1 gp or purchase50 gp/5 min. Fortune reading optional5 min/1 sp is entertainment, no guaranteed prophecy. Gem loan follows ITEM-36.
 
+**Draw and prediction are separate:** The draw uses a single d6, not a D20 Test; result 6 wins 5 sp, 1–5 pays nothing. No ability modifier, PB or Ring of Foregone Conclusions manipulation of a d6. The Ring prediction contest is d20 + Wisdom modifier + PB if proficient in Insight (Expertise if applicable), against DC 20; total ≥20 succeeds, natural 1/20 are not automatic failure/success. Pay and use the separate times and acquisition options above; actual stock governs.
+
 ## Reward
 Actual mundane winnings or one unique Ring through existing terms; Gem separately. Ledger CL-07 independent.
 
@@ -24,7 +26,7 @@ Items: ART-23, ITEM-36. Events: EVT-26. Encounters: ENC-02. Quests: FL-10. Stand
 ## Timing and replay
 Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.
 
-Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.
+Restore actual morning props, inventory and payments; note actual winner, paid reward and item custody only when relevant. No separate contest ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.
 
 ## Provenance
 Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation. See [attribution](../ATTRIBUTION.md).

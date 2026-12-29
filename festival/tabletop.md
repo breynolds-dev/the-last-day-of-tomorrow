@@ -9,6 +9,8 @@ LOC-MK-04 · 08:00–17:30 · NPC-archer
 
 Register 5 min/1 sp; three six-second exchanges, one melee attack each against actual AC using practice weapons. Use pinned Gladiator for opponent, no damage/hit-triggered powers. Most legal hits wins; tie draw; settle 5 min. 5 gp once per loop for legitimate win, free practice.
 
+**2024 scorekeeping:** Roll initiative (d20 + initiative modifier). Each of the three exchanges allows one melee attack per participant; roll d20 + applicable ability modifier (normally Strength, or Dexterity for an eligible finesse weapon) + PB if proficient, plus actual allowed modifiers, against the other competitor’s AC. A natural 1 misses and a natural 20 hits; a total meeting AC hits otherwise. One legal hit is one point, never damage, critical damage, hit-triggered power or extra attack. **Gladiator:** AC 16 with listed equipment, initiative +5, melee practice attack +7 (Strength +4, PB +3), reach 5 ft. No hit-triggered powers in the score-only exhibition (including the Gladiator’s Parry); do not add a reaction-based AC bonus. No Multiattack or damaging Shield Bash; the prescribed single attack per exchange governs. Compare points after three exchanges, draw on tie; legitimate winner 5 gp once per loop.
+
 **Clues:** CL-61 (linked record supplies their separate windows and handling times).
 
 ## [FEST-02 — Archery Competition](fest-02.md)
@@ -17,6 +19,8 @@ LOC-MK-02 · 08:00–09:00 · NPC-larry
 > Larry holds the bow backwards. 'I have been told this is technically against the rules.'
 
 Register 5 min/1 sp. Shoot three arrows at AC15 targets 60 ft away (18 sec); 2+ hits wins ribbon and 2 gp once per entrant per loop. Larry’s demonstration optional 5 min only if present; use ENC-02 quick tables for actual eligible events.
+
+**2024 attack reference:** Each of the three shots is d20 + Dexterity modifier + PB if proficient with the bow + applicable modifiers, against AC 15. A natural 1 misses, a natural 20 hits, otherwise total ≥15 hits. Normal weapon range applies (long range imposes disadvantage; beyond maximum cannot hit); resolve actual advantage/disadvantage by rolling two d20s and taking the higher/lower, respectively. Score one hit per arrow, not damage or critical points; 2 or 3 hits earns ribbon and 2 gp once per entrant per loop.
 
 **Clues:** CL-07, CL-36 (linked record supplies their separate windows and handling times).
 
@@ -36,6 +40,8 @@ LOC-MK-04 · 08:00–17:30 · NPC-archer
 
 Brick throw: 5 min/DC15 Athletics or buy 15 gp/5 min. Stone lift: 10 min/1 gp/DC20 Athletics or buy 100 gp/5 min or approved equal trade. Declare enhancements; legitimate win grants actual unclaimed ART-16 or ART-17 respectively; attunement separate.
 
+**2024 check reference:** Roll d20 + Strength modifier + PB if proficient in Athletics (double PB only if actual Expertise applies), plus applicable declared enhancements. Total ≥15 succeeds at brick throw; total ≥20 succeeds at stone lift. Natural 1/20 are not automatic failure/success on ability checks. Check each contest independently; a legitimate success grants the actual unique unclaimed prize only (Brick of Perfect Accuracy or Gloves of the Worldbreaker respectively), not extra gold; declared enhancement and actual stock rules govern.
+
 **Clues:** CL-61 (linked record supplies their separate windows and handling times).
 
 ## [FEST-05 — Grappling Championships](fest-05.md)
@@ -44,6 +50,12 @@ LOC-MK-04 · 08:00–17:30 · NPC-archer
 > The judge draws a line in the sand. 'The line is not a suggestion.'
 
 Same SQ-06: 5 min/1 sp register, choose willing PC or standard Gladiator; 20-ft ring. Three six-second rounds normal 2024 Unarmed Strike Grapple/Shove (target Str/Dex save vs 8+Strength mod+PB; class exceptions apply). Win by ring-out or retain grapple at end round three; both draw. Settle 5 min; 5 gp once for legitimate win.
+
+**2024 quick rules (Grapple/Shove):** Have each competitor roll initiative (d20 + initiative modifier), then take turns for up to three rounds. Within 5 ft, use an Unarmed Strike in place of a legal attack: choose Grapple (free hand) or Shove; either requires a target no more than one size larger. The defender chooses a Strength or Dexterity **saving throw** against DC 8 + attacker’s Strength modifier + proficiency bonus (PB); apply actual class exceptions, such as Monk Martial Arts. On failure, Grapple gives Grappled; Shove pushes 5 ft away or knocks Prone, attacker’s choice. No opposed Athletics, attack roll, automatic damage, or free second effect. Normal Extra Attack applies where the actual rules allow it; the three rounds are not three total attempts.
+
+**Grappled:** Speed 0; attacks against creatures other than the grappler have disadvantage. Moving a held creature costs 1 extra foot per foot unless it is Tiny or at least two sizes smaller. Escape as an action: Strength (Athletics) or Dexterity (Acrobatics) check vs the original escape DC. Release freely; the hold ends if the grappler is Incapacitated or the creatures separate beyond reach. **Prone:** crawl or spend half Speed to stand (cannot stand with Speed 0); attacks have disadvantage; incoming attacks have advantage from within 5 ft, disadvantage from farther away. A bear hug is a grapple; a leg sweep is a shove to Prone. A “pin” alone grants no Restrained condition; a throw uses legal shove or drag movement, not invented extra distance or damage.
+
+**Practice opponent — 2024 Gladiator:** Medium or Small (establish actual size), AC 16 with listed equipment, initiative +5, speed 30 ft, Strength +4, PB +3, Grapple/Shove and escape DC 15; Strength save +7, Dexterity save +5, Athletics +10, Acrobatics +2. Select the actual legal free hand; no weapon attacks or monster Multiattack in this grappling contest. Use the PC sheet for a willing PC opponent. At the end of round 3, retain a legal grapple inside the ring or achieve a legal ring-out to win; if both qualify draw, if neither qualifies there is no winner or prize. A prone opponent alone is not pinned for the win.
 
 **Clues:** CL-61 (linked record supplies their separate windows and handling times).
 
@@ -71,6 +83,8 @@ LOC-MK-06 · 08:10–17:30 · NPC-bookmaker
 > Pip declares the lottery fair and the universe deeply suspicious.
 
 Lottery: 1 sp/5 min, d6 result 6 wins 5 sp once per entrant per loop. Ring ART-23: demonstration 5 min, prediction DC20 Insight/10 min/1 gp or buy 50 gp/5 min. Fortune entertainment 5 min/1 sp; Gem loan separate.
+
+**Draw and prediction are separate:** The draw uses a single d6, not a D20 Test; result 6 wins 5 sp, 1–5 pays nothing. No ability modifier, PB or Ring of Foregone Conclusions manipulation of a d6. The Ring prediction contest is d20 + Wisdom modifier + PB if proficient in Insight (Expertise if applicable), against DC 20; total ≥20 succeeds, natural 1/20 are not automatic failure/success. Pay and use the separate times and acquisition options above; actual stock governs.
 
 **Clues:** CL-07, CL-09, CL-65 (linked record supplies their separate windows and handling times).
 
@@ -116,6 +130,8 @@ LOC-MK-03 · 07:00–17:30 · NPC-carnival
 > The owner squeezes a duck. Everyone in the booth briefly feels underqualified.
 
 Duck ring toss: 1 sp/5 min, three DC12 Dexterity checks, two successes win actual unclaimed Duck. Buy 10 gp/5 min or equal prize trade 5 min. Other games 1 sp/5 min, one relevant DC12 check for mundane ribbon. Mimic safety/actual access governs.
+
+**2024 check reference:** Ring toss uses three separate d20 + Dexterity modifier checks against DC 12; add proficiency only if an actual relevant proficiency applies, not by default. Total ≥12 is one success; at least two successes wins the one available Duck of Unreasonable Authority. For any other game use one relevant ability check at DC 12, applying proficiency only if appropriate; success awards a mundane ribbon. Natural 1/20 are not automatic failures/successes on checks. No new prize on loss or if unique stock is claimed.
 
 **Clues:** CL-57 (linked record supplies their separate windows and handling times).
 

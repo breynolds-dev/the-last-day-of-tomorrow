@@ -386,3 +386,6 @@ Original campaign homebrew: ENC-01, ENC-03–08, ENC-16/17 local profiles, ENC-0
 
 ## Eastwick level-5 extension
 Original owner-directed homebrew: Temporal Sparks, Tock's Secondhand Seconds, attendance/desynchronization, whole-sheet Soul Swap and SQ-11 three-stage observatory. New 4/5/6 roster and HP selections use existing pinned SRD references or marked local homebrew, without new external assets or official CR claims. No live playtest claim.
+
+## Simulated-session contextual rules (2026-12-28)
+FEST-01/02/04/05/08/13, SQ-06, EVT-04/21/26/29 and ENC-02: factual, paraphrased rules in context using the pinned SRD 5.2.1 (existing Grapple/Shove audit pp. 182, 190; pinned monster index confirms Gladiator AC 16 and HP 112) and official 2024 Basic Rules, [Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary), [Playing the Game](https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game), [Creature Stat Blocks](https://www.dndbeyond.com/sources/dnd/br-2024/creature-stat-blocks). Existing CC BY 4.0 attribution applies; competition limits and payouts remain campaign homebrew. No full sourcebook text, new stat block, new prize or change to encounter balance. Static review only; not a human playtest.
