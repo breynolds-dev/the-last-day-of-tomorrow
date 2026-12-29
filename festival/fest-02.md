@@ -8,6 +8,8 @@ Public archery lane adjacent to prize pavilion, distinct from actual guard post.
 ## Participation and cost
 Register with steward (5 min, 1 sp). Shoot three mundane arrows at AC15 stationary targets 60 ft away, standard ranged weapon attacks, normal proficiency/range. Three shots take 18 seconds; 2+ hits qualifies for the ribbon and one 2 gp award per participant per loop; repeat practice earns no further payout. Observe Larry's separate demonstration if present (5 min); any fortunate result requires actual causal branch per ENC-02. No automatic natural20 or invented hazards.
 
+**2024 attack reference:** Each of the three shots is d20 + Dexterity modifier + PB if proficient with the bow + applicable modifiers, against AC 15. A natural 1 misses, a natural 20 hits, otherwise total ≥15 hits. Normal weapon range applies (long range imposes disadvantage; beyond maximum cannot hit); resolve actual advantage/disadvantage by rolling two d20s and taking the higher/lower, respectively. Score one hit per arrow, not damage or critical points; 2 or 3 hits earns ribbon and 2 gp once per entrant per loop.
+
 ## Reward
 Mundane ribbon, 2 gp once for qualifying participant; observation may reveal actual luck insight, not automatic K04.
 
@@ -23,7 +25,7 @@ Items: none. Events: EVT-04. Encounters: ENC-02. Quests: none. Standard referenc
 ## Timing and replay
 Window is ordinary activity start/operation window, subject to actual actor, access, safety and explicit deadline; complete before hard cutoff. Existing exact item/encounter/quest costs supersede duplicate activity descriptions. Travel and waiting separate; combat rounds six seconds. Stop at collapse per TL-02.
 
-Restore actual morning props, inventory and payments; record per-loop attempts, eligibility, results, stock/holder and shared reward ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.
+Restore actual morning props, inventory and payments; note actual winner, paid reward and item custody only when relevant. No separate contest ledger. Knowledge persists, random wins and current permissions do not. No repeatable XP or extra permanent advancement.
 
 ## Provenance
 Campaign-specific festival activity, general festival/competition tropes; standard rules/references as listed. No identified direct published puzzle adaptation. See [attribution](../ATTRIBUTION.md).
