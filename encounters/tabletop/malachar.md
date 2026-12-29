@@ -1,4 +1,6 @@
 # ENC-08 — Malachar, Minor God of Ambition
+
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 LOC-CI-03 / 04 / 05 · NPC-malachar
 
 **Hook:** Beneath dozens of statues of himself: “I am not stealing divinity. I am consolidating underperforming departments.” A scream cuts off mid-note.

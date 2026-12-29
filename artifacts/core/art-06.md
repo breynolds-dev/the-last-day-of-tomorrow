@@ -1,4 +1,6 @@
 # ART-06 — Chair of Unwarranted Importance
+
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 *Wondrous item (Large chair, fixed installation); Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 A disproportionately ornate office chair with a plaque: 'Acting Deputy Interim Supreme Authority.'

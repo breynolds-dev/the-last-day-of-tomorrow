@@ -1,5 +1,7 @@
 # ENC-08 — Malachar, Minor God of Ambition
 
+**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
+
 > **Default tabletop play:** use the [short encounter sheet](tabletop/malachar.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 
 > **At the table:** [KISS finale](../finale/tabletop.md) governs shutdown/disposition and supersedes all numerical energy, outlet and engineering requirements here. Use only the relevant defenses and stat block; optional preparation is not a checklist.
