@@ -8,6 +8,8 @@ Actual ART-26 puzzle-box stall; despite name, mundane demonstration puzzle, not 
 ## Participation and cost
 Three visible sliders show sun, key, door. Inscription: 'First light reveals the key; the key opens the door.' Demonstrate sequence sun→key→door, then pull handle. Existing ART-26 acquisition: 10 min total; DC15 Investigation if unfamiliar and seeking hint, known or logically solved sequence automatic. Purchase25 gp/5 min alternative. No extra charge for reading inscription.
 
+**2024 hint check:** If the character seeks a hint and the solution is unfamiliar, roll d20 + Intelligence modifier + PB if proficient in Investigation (Expertise if applicable), DC 15. Success supplies the hint, not an extra prize or automatic lock opening; a failed hint check never blocks a correctly reasoned sequence or the purchase option.
+
 ## Reward
 One actual Key to Almost Everything if still unclaimed; ordinary box stays with stall.
 

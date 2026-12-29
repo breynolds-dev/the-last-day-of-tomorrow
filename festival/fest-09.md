@@ -8,6 +8,8 @@ Actual EVT-25 certificate display; SQ-09 ribbon course optional shared activity,
 ## Participation and cost
 Watch certificate display using CL-18 handling10 min. Optional own familiar demonstration5 min: perform one legal safe trick within actual familiar abilities; DC15 relevant Animal Handling only if uncertain and creature willing. SQ-09 uses its existing 15-min sequence and actual chicken presence, no double cost for same ribbon course.
 
+**2024 handling check:** Only for a genuinely uncertain willing creature/trick, roll d20 + Wisdom modifier + PB if proficient in Animal Handling (Expertise if applicable), DC 15. Failure means no ribbon for that attempt; established safe cues/food or an already reliable lawful trick need no roll. No compelled distress, extra power or additional cost.
+
 ## Reward
 Mundane ribbon for safe performance, existing certificate knowledge and invitation lead; no automatic divine status.
 
