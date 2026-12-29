@@ -8,6 +8,10 @@
 
 **Next development pass:** collect and prioritize feedback from the owner's separate simulated live-session test against the current authoritative main rules. One identified issue: include concise applicable 2024 rules directly in the relevant private Archivist event/encounter entries for quicker DM reference (e.g. Grapple/Shove and the grappling contest's actual procedure); do not add a subsystem, new tracking app, or duplicate an entire rules source. Additional findings are not yet enumerated in this checkpoint; ask the owner or consult the test conversation when authorized. A simulated session is not a human playtest or actual campaign history. Record actual changes and verify source/Archivist consistency when implementing fixes.
 
+**Simulated-session owner feedback (2026-12-28):** confirmed contextual rules lookup problem, plus handling split players, tracking elapsed time/scheduled events, and connecting events to downstream consequences. This is a simulated usability exercise, not human playtest evidence or campaign history. First pass: integrate 2024 competition and tackle/grapple adjudication into existing festival records, SQ-06, morning chapter and Larry's short card; mirror existing Academy elemental cards into ENC-11. Next pass: improve split-group spotlight and shared-clock examples, at-event reminders and concrete ripple guidance in existing chapters, without any mandatory ledger/new subsystem. Repeat the same hypothetical session scenarios after fixes; do not record invented outcomes. P04–P09 paused; PR #117 remains parked.
+
+**Rules pass status:** source changes proposed for the owner's authorized remediation; verify main/PR and private journal readback before treating synchronization as complete.
+
 **Video pause:** retain P00–P03 untouched; P04–P09 remain the next video queue, but defer further video production until the simulated-session fixes and simplification decision are prioritized. No GitHub Actions.
 
 ## Prior completed production checkpoint
