@@ -33,6 +33,8 @@ LOC-MK-02 · 08:00–17:30 · NPC-larry
 
 Same ENC-02 L2 relay: sandwich 1 sp or existing food, explain 5 min, register 5 min, observe 5 min; actual 30-ft cup course, genuine win allows voluntary nomination. If loss, duty deputy (5 min + steward approval); one cup and lawful service voucher, no treasury permission.
 
+**2024 relay resolution (only if the race is uncertain):** Within the existing five-minute relay observation, each actual entrant who can legally carry the cup out and back makes one Strength (Athletics) check: d20 + Strength modifier + PB if proficient (Expertise if applicable). Larry uses −1; his luck is not an automatic race bonus. Apply genuine advantage/disadvantage or an established legal advantage in the course, and do not roll for an outcome already settled by actual circumstances. Highest eligible total wins; a tie for first yields no winner or nomination on that run. Natural 1/20 are not automatic failure/success. Any existing eligible Larry luck effect uses the same six-spark budget and actual effect, not a free reroll or victory. On Larry's loss or tie use the existing five-minute duty-deputy request if the prize is safe and the steward actually agrees. No extra time for these rolls, new prizes or automatic treasury access.
+
 **Clues:** CL-36, CL-97 (linked record supplies their separate windows and handling times).
 
 ## [FEST-04 — Strength Championships](fest-04.md)
@@ -68,6 +70,8 @@ LOC-MK-05 · 07:05–12:00 · NPC-cook
 
 ART-10 cooking challenge: 10 min/DC15 relevant tool/ability or purchase 2 gp/5 min. Finish acquisition by noon before unclaimed sandwich is eaten; no replacement. Ordinary food tasting optional 5 min; spoon/water separate.
 
+**2024 cooking check:** For an uncertain cook-off, choose the appropriate ability for the described method (e.g. Wisdom for judging seasoning, Dexterity for precise preparation); roll d20 + that ability modifier + PB if proficient with the relevant tool or skill. If both a relevant skill and tool proficiency apply, roll with advantage and add PB only once (actual Expertise applies normally). Total ≥15 succeeds; natural 1/20 are not automatic. No second roll, extra time or prize.
+
 **Clues:** CL-58, CL-90 (linked record supplies their separate windows and handling times).
 
 ## [FEST-07 — Competitive Cheese Exhibition](fest-07.md)
@@ -96,6 +100,8 @@ LOC-MK-04 · 07:45–08:15 · NPC-archer
 > The judge reads a certificate while a chicken looks down on every wizard in attendance.
 
 Certificate CL-18 (10 min); optional familiar safe trick 5 min, DC15 relevant Animal Handling only if uncertain. Shared SQ-09 ribbon course if actual chicken present; mundane ribbon, invitation lead, no divine title.
+
+**2024 handling check:** Only for a genuinely uncertain willing creature/trick, roll d20 + Wisdom modifier + PB if proficient in Animal Handling (Expertise if applicable), DC 15. Failure means no ribbon for that attempt; established safe cues/food or an already reliable lawful trick need no roll. No compelled distress, extra power or additional cost.
 
 **Clues:** CL-18, CL-63 (linked record supplies their separate windows and handling times).
 
@@ -143,6 +149,8 @@ LOC-MK-07 · 08:30–10:30 · NPC-merchant
 > A little brass box reads 'OPEN WITHOUT REQUESTING ADMINISTRATIVE PRIVILEGES.'
 
 Puzzle: sliders sun, key, door. Inscription: 'First light reveals the key; the key opens the door.' Sun → key → door, then handle. 10 min total, DC15 Investigation only for hint if unfamiliar; logical/known sequence automatic. Buy key 25 gp/5 min instead; one actual ART-26.
+
+**2024 hint check:** If the character seeks a hint and the solution is unfamiliar, roll d20 + Intelligence modifier + PB if proficient in Investigation (Expertise if applicable), DC 15. Success supplies the hint, not an extra prize or automatic lock opening; a failed hint check never blocks a correctly reasoned sequence or the purchase option.
 
 **Clues:** CL-75 (linked record supplies their separate windows and handling times).
 

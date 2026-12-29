@@ -8,6 +8,8 @@ Existing ART-10 acquisition challenge, not a new sandwich or royal kitchen acces
 ## Participation and cost
 Use ART-10: choose relevant cooking tool/ability, DC15, 10 min challenge; if successful and actual sandwich unclaimed, award it. Purchase 2 gp/5 min alternative. Optional mundane food tasting5 min, no extra required roll. Complete by12:00; actual completed acquisition precedes EVT-48 at equal time under TL-03. Starting at noon cannot save the item. Ordinary Larry sandwich costs1 sp.
 
+**2024 cooking check:** For an uncertain cook-off, choose the appropriate ability for the described method (e.g. Wisdom for judging seasoning, Dexterity for precise preparation); roll d20 + that ability modifier + PB if proficient with the relevant tool or skill. If both a relevant skill and tool proficiency apply, roll with advantage and add PB only once (actual Expertise applies normally). Total ≥15 succeeds; natural 1/20 are not automatic. No second roll, extra time or prize.
+
 ## Reward
 One actual ART-10. Spoon and Decanter separate acquisition terms; no duplicate prize.
 
