@@ -11,6 +11,8 @@
 [Jump to the DM event guide](#dm-event-guide) for scene cues, consequences, player options and changed outcomes for all 67 events.
 
 Canonical event data: [events.json](events.json), [interventions.json](interventions.json). Baseline times EVT-01–15 preserved. All events run once at their timestamp if their guard passes; flags start false except seal-intact. TL-03 handles tie ordering; at 11:00 resolve fireworks EVT-07 before escape EVT-28. At deadline TL-02 overrides new actions. Stop processing after victory or reset. 18:29/18:30 events only with extension. Events do not automatically force NPC movement; check actual state. Personal scenes require NPC alive/present; environmental portions still occur. For contested events, resolve player interference first if completed before timestamp. Narrative outcomes are DM instructions, not an executable simulation.
+**Live use, not bookkeeping:** move down the time index only as the shared world clock reaches events. Resolve any completed effects first, then due events with actual guard/actor/item conditions, then new actions (TL-02 exception at collapse). Crossed offscreen cues may be summarized when unaltered; never narrate them to absent heroes. Use the corresponding chapter's carry-forward cues when something changed, not all possible dependency flags. [One-clock procedure](../campaign/running-the-campaign.md#when-the-party-splits) and [worked festival example](../campaign/morning-timeline.md#worked-example--six-heroes-at-the-festival).
+
 | Time | ID | Location | Event | Baseline outcome |
 |---|---|---|---|---|
 | 06:00 | EVT-01 | LOC-IN-01 | Breakfast burns; rooster, bell, first-loop greeting | Breakfast and coin access; PCs start in guest rooms. |
