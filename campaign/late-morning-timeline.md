@@ -97,6 +97,9 @@ Default Pell available, duplicate dossier deposited at09:45, public access from1
 **Resolution:** “Pell stamps the named papers and passes them over. ‘Please retain the originals. It will save a considerable amount of argument.’” If refused or late, use Hall clerk; no guaranteed replacement signatures. The seal arrives09:50 independently. After actual attack, dossier survives default unless independently moved/destroyed. Reset restores papers, Pell and schedule; known names/need not actual immunity. No extra prize.
 
 ## 09:50 — The seal and the words beneath it (EVT-37)
+
+[Full Executioner adventure chapter](executioner-encounter.md) collects all title, immunity, amendment and noon pursuit procedures in one place.
+
 **Embassy seal delivery.** Attendant/courier checks authenticated order and stores it in locked cabinet. One live mandate, not a pile of interchangeable copies; Executioner dormant until12:00. Public order abstract is separate from physical original.
 > A courier presents a document with an embossed seal. The attendant compares the impression against a register, then closes the cabinet and puts the public abstract on the counter.
 

@@ -14,6 +14,8 @@ Mundane commemorative medal for attending hero regardless of title acceptance, n
 ## Failure or changed timeline
 Declining or later lawful resignation removes eligibility per ENC-06; no punishment for absence. No automatic feast teleport, free Short Rest, or compulsory honor.
 
+See [the Executioner chapter](../campaign/executioner-encounter.md) for subsequent individual title eligibility, resignation and lawful alternatives; this is not a compulsory encounter.
+
 ## Existing references
 - CL-39: LOC-MK-08, 09:10–18:00, 10 min; Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.
 - CL-82: LOC-MK-08, 09:00–18:00, 10 min; Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior.

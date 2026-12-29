@@ -2,6 +2,8 @@
 
 > **Default tabletop play:** use the [short encounter sheet](tabletop/celestial-executioner.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 NPC-executioner; LOC-TE-07, LOC-MK-08 and actual pursuit route. Playable design, unplaytested. Base srd:2024:monsters:solar (pinned upstream AC21 HP297 CR21 XP33000); custom authority and restoration below. Official base checked against SRD 5.2.1 pp.326–327. Celestial creature, not a deity.
+**Full current tabletop chapter:** [Notice of Termination](../campaign/executioner-encounter.md). Use the active level-5 profile, not historical Solar combat or gear bonuses below.
+
 ## Objective and presentation
 Survive or prevent pursuit, change orders or remove eligibility. At noon all shadows turn toward the embassy. A luminous figure unfolds six wings, reads a scroll, and announces: "PROTECTORS OF EVERWICK. YOUR SERVICE IS APPRECIATED. YOUR EXECUTION HAS BEEN APPROVED." The first appearance should be frightening, not a punchline. Later loops expose its absurdly precise jurisdiction.
 ## Combat

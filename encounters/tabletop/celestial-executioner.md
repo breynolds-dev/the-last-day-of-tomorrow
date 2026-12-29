@@ -4,6 +4,8 @@ LOC-TE-07 / LOC-MK-08 · NPC-executioner
 **Hook:** At noon: “PROTECTORS OF EASTWICK. YOUR SERVICE IS APPRECIATED. YOUR EXECUTION HAS BEEN APPROVED.”
 **Want:** Execute only authenticated orders with precise jurisdiction. It is terrifyingly polite and genuinely welcomes correction. It is a celestial, not a deity.
 
+**Full adventure chapter:** [Notice of Termination](../../campaign/executioner-encounter.md) — contextual 2024 rules, evidence, legal remedies, active combat and consequences.
+
 ## Choices
 - **Decline or resign:** title is optional; after 09:00 sign resignation at MK-08 or CR-04 (5 min), carry proof. Only named hero becomes ineligible.
 - **Immunity:** Pell at embassy 09:45–10:00 (5 min valid request) or TE-04 public charter clerk (10 min request, 5 min issue); named scope, no protection from self-defense.
