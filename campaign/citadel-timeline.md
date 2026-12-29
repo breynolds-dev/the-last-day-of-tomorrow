@@ -2,6 +2,12 @@
 
 **DM only — spoilers.** Act III. Twelve timed entries, including two extension-only cues. This is the timed-event chapter, not a replacement for the [active KISS finale](../finale/tabletop.md). Keep actual actor presence, source connection, safe stored power and safeguard release separate. No DEU, numerical threshold, hidden destruction clock, obligatory boss kill, extra waves or mandatory puzzle chain. The older simulation fields in the event database are historical. Four to six attending level-5 heroes. Run the actual route, not a scripted tour.
 
+**At the next cue, check actual changes rather than replaying the schedule.**
+- 16:00 gateway: known bridge access is not early opening; actual travel/access still needed. Do not assume Kevin is recruited merely from rescue; willingness, calm, actual compatibility and connection matter.
+- 16:15/16:30: actual route and anchor/defense state; do not respawn or force a confrontation already avoided. Malachar's actual absence/death changes his personal scenes, not necessarily the independent source.
+- 17:00: source still connected? Intensification only if so. 17:15: source still connected **and** bays still open? Existing selected release only if both conditions hold. If prevented, do not invent a wave. Stopping the source does not make existing stored energy safe.
+- 18:00 (or 18:30 if actual valid extension): honor exact TL-02 deadline, not approximate presentation time. If all three objectives already complete, the day moves forward; if not, actual reset triggers govern. No automatic victory for defeating Malachar, no forced final reset. Do not shift earlier scheduled events on extension.
+
 | Time | Event | Place |
 |---|---|---|
 | 16:00 | EVT-12 Gateway opens | Divine embassy |
