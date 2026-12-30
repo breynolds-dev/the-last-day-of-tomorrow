@@ -1,5 +1,7 @@
 # ART-04 — Sword of Absolutely Not
 
+**Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](../../campaign/reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
+
 **Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 *Weapon (longsword, +3); Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 

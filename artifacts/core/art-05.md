@@ -1,4 +1,6 @@
 # ART-05 — Duck of Unreasonable Authority
+
+**Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](../../campaign/reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
 *Wondrous item; Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 An ordinary yellow rubber duck. Its squeak sounds suspiciously like a royal proclamation.

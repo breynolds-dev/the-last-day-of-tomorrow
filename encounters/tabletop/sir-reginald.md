@@ -1,4 +1,6 @@
 # ENC-01 — Sir Reginald Valebourne, the Royal Titan
+
+**Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](../../campaign/reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
 LOC-CR-02 · NPC-reginald
 
 **Hook:** A towering officer punches a stone into an ornate bust. “Seven generations of guardians stand behind this handshake! And now, your authorization, if you please.”

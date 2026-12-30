@@ -1,5 +1,7 @@
 # The Last Day of Tomorrow — DM campaign guide
 
+**Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
+
 **Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 For six registered level 5 heroes (4–6 attending), six sessions suggested, expandable to eight. Use the KISS tabletop rules; older numerical simulation and optimization material is historical. No mandatory session/loop count, required puzzle order or required boss kill.
 
