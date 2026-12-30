@@ -214,3 +214,5 @@ If reset applies before victory, dawn restores original Malachar body, anchor co
 ## Further reading
 
 [Active short encounter sheet](../encounters/tabletop/malachar.md) · [Active level-5 profile](../encounters/level-5-major.md#enc-08--malachar) · [Citadel timed chapter](citadel-timeline.md) · [Earlier independent investigation](afternoon-timeline.md) · [Travel](../world/travel.md) · [KISS finale](../finale/tabletop.md) · [Lawful shutdown](../finale/authority.md) · [Opening and resets](opening-and-resets.md). The current active rules govern all historical numerical references.
+
+**Independent local security:** [The Citadel's Last Defense — Emergency Maintenance](citadel-defense-encounter.md) owns ENC-17 at 16:15. Local passage and security switch do not modify Rule or complete the three finale objectives.
