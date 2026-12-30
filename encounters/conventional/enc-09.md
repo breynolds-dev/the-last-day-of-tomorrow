@@ -1,5 +1,7 @@
 # ENC-09 — The Animated Laundry
 
+[Owning adventure chapter](../../campaign/animated-laundry-encounter.md) includes active level-5 roster and field values, running instructions, contextual rules and consequences. Historical figures below remain superseded by the active quick card.
+
 > For active play, start with the [quick tabletop card](tabletop.md#enc-09--the-animated-laundry). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
 LOC-TR-02 · EVT-19 · 06:30
