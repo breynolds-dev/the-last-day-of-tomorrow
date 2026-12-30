@@ -2,6 +2,8 @@
 
 > For active play, start with the [quick tabletop card](tabletop.md#enc-12--furniture-with-trust-issues). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
+**Owning adventure chapter (DM only):** [Furniture With Trust Issues — Please Do Not Sit](../../campaign/furniture-encounter.md). Active attendance roster, reduced fixture effects, individual feeding, contextual rules, tactical layout and prize access.
+
 LOC-MK-03 · EVT-21 · 07:00
 
 A carnival bench objects to being sat upon. So does a second bench.
