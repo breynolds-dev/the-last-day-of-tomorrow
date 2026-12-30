@@ -121,3 +121,5 @@ The following existing single items are optional; no exclusive required artifact
 - [Late morning](late-morning-timeline.md), [afternoon](afternoon-timeline.md), [royal ceremony](../festival/fest-15.md), [travel](../world/travel.md), [clue scenes](../knowledge/scenes.json).
 - [Artifact cards](../artifacts/tabletop-cards.md), [acquisition](../artifacts/tabletop-acquisition.md), [authority](../finale/authority.md), [finale](../finale/tabletop.md), [Sparks](../progression/temporal-sparks.md), [time loop](../rules/time-loop.md).
 - [Attribution](../ATTRIBUTION.md), official 2024 [Death Ward](https://www.dndbeyond.com/spells/2619085-death-ward/), [Playing the Game](https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game), [Rules Glossary](https://www.dndbeyond.com/sources/dnd/br-2024/rules-glossary).
+
+**Separate optional encounter:** [Unauthorized Celestial Visitors — Return to Sender](celestial-visitors-encounter.md) covers the 10:00 parcel disturbance, separate from protecting Pell and changing the actual authenticated Executioner mandate.

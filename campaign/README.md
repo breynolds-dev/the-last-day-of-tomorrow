@@ -97,3 +97,5 @@ Use [the tabletop finale](../finale/tabletop.md), [authority](../finale/authorit
 **MOD-06 detailed ordinary encounter:** [Furniture With Trust Issues — Please Do Not Sit](furniture-encounter.md) (ENC-12, 07:00, carnival; safe performance, active mimic roster and independent Duck prize).
 
 **MOD-06 detailed ordinary encounter:** [The Uncooperative Dead — A Matter of Contract](uncooperative-dead-encounter.md) (ENC-13, 10:45, retired wizards' cellar; consensual closure, active roster and independent chicken credentials).
+
+**MOD-06 detailed ordinary encounter:** [Unauthorized Celestial Visitors — Return to Sender](celestial-visitors-encounter.md) (ENC-14, 10:00, divine embassy; independent parcel prevention and Pell rescue, voluntary annex and active level-5 roster).
