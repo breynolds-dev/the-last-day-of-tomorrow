@@ -39,7 +39,7 @@ LOC-AC-02 · EVT-03 · 07:15 · [Full record](enc-11.md)
 - **DM voice:** “The evacuation procedure was a complete success. I would have preferred not to demonstrate it experimentally.”
 
 ## ENC-12 — Furniture With Trust Issues
-LOC-MK-03 · EVT-21 · 07:00 · [Full record](enc-12.md)
+LOC-MK-03 · EVT-21 · 07:00 · [Full record](enc-12.md) · [Owning adventure chapter](../../campaign/furniture-encounter.md)
 
 - **Trigger:** Props are actual mimics; attacks begin only if handled or hungry mimics actually approach. Vendor wants safe performances.
 - **Roster:** 4 PCs: 3 × Mimic · 5 PCs: 4 × Mimic · 6 PCs: 5 × Mimic.
