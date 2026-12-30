@@ -3,7 +3,7 @@ LOC-MK-03 · 07:00–17:30 · NPC-carnival (if present; otherwise actual host/si
 
 > The owner squeezes a duck. Everyone in the booth briefly feels underqualified.
 
-Existing Duck ring toss, shared unique prize; optional mundane games only.
+Existing Duck ring toss, shared unique prize; optional mundane games only. **Detailed encounter (DM only):** [Furniture With Trust Issues — Please Do Not Sit](../campaign/furniture-encounter.md).
 
 ## Participation and cost
 ART-05 ring toss: 1 sp, 5 min, three DC12 Dexterity checks, two successes wins actual unclaimed Duck. Purchase10 gp/5 min or equivalent prize trade5 min. Other ordinary games (beanbag toss, guessing jar) cost1 sp/5 min, one DC12 relevant check; success gives mundane ribbon, no additional magic.
