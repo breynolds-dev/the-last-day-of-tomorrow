@@ -24,6 +24,7 @@ Target understands intent regardless of shared language and voluntarily performs
 Cannot compel impossible task, invent credentials, override foundational laws, create permanent authority, force a deity, transfer artifact benefit or create extra action. An actual action must still occur; target's incapacitation may prevent completion. Command scope assessed before activation; invalid target or clearly impossible command does not consume charge, accepted activation consumes even if later interrupted. Ordinary self-defense consequences apply after completion.
 
 ## Acquisition (DM only)
+[Owning carnival encounter chapter](../../campaign/furniture-encounter.md) covers actual safety, the prize board, purchase, trade and ring toss.
 LOC-MK-03: from07:00 choose carnival ring-toss (5 min, three DC12 Dex checks, two successes win; 1 sp attempt), purchase outright 10 gp (5 min), or trade equivalent prize with owner's consent (5 min). No mandatory check; actual item one instance, no duplicate after claimed. If known purchase path deterministic.
 
 Clues: CL-57. Encounter references: ENC-01, ENC-03, ENC-04, ENC-05, ENC-06, ENC-07.

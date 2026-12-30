@@ -122,6 +122,7 @@ If no agreement it remains the actual doorstop; late customers can inspect if pr
 Use [The Academy Demonstration: A Very Literal Fire Drill](academy-demonstration.md) as the single detailed owner. Gate pamphlets at 06:40 explain regulation fault, lab and test; 07:00 demonstration starts; 07:10 sparks warn five minutes remain; 07:15 actual accident only if cutoff not completed. Regulator observation CL-34 is separate from actual elixir acquisition (permission/access and five minutes). Evacuation protects people, not bottle; only unclaimed bottle physically at bench is destroyed by blast. The full chapter supplies exact accident damage, stat profiles, tactical maps and alternate outcomes. Carnival opens independently at 07:00. Mortimer and Fizzlewick travel to office/workshop after actual lab resolution (baseline 07:30). The approved [video catalog](video-index.md) has the already produced P00 refresher; do not regenerate.
 
 ## 07:00 — Carnival opens (EVT-21)
+**Owning encounter chapter:** [Furniture With Trust Issues — Please Do Not Sit](furniture-encounter.md).
 **Children's carnival.** Canvas stalls, ring toss, brightly painted props. Owner with a numbered inventory wants safe performances and receipts. “They're excellent props. The difficulty is persuading them that the audience is not part of the catering.”
 
 > A yellow duck sits on a prize shelf beneath a sign offering three throws for a silver piece. Freshly painted benches flank the lane; one seems to shift slightly as the owner straightens the sign.
