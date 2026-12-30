@@ -1,5 +1,7 @@
 # ENC-10 — Attack of the Killer Cheese
 
+[Owning adventure chapter](../../campaign/killer-cheese-encounter.md) includes active level-5 rosters and field values, contextual 2024 rules, containment, and consequences. Historical encounter figures below remain superseded by the active quick card.
+
 > For active play, start with the [quick tabletop card](tabletop.md#enc-10--attack-of-the-killer-cheese). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
 LOC-TR-05 · EVT-43 · 11:10
