@@ -103,6 +103,8 @@ At opening the baker fixes the door with the rod. CL-55 is five minutes of looki
 If no agreement it remains the actual doorstop; late customers can inspect if present. Eggs for Bernard's optional customer are a separate 2 sp purchase. No other morning event depends on this loan. Reset returns rod and restores door/supplies; remembered procedure skips discovery, not negotiation/payment. No payment for borrowing.
 
 ## 06:30 — Laundry dispatch (EVT-19)
+
+[Owning ENC-09 chapter — The Animated Laundry](animated-laundry-encounter.md): full actor, dispatch, field, armor, route, loan and running details.
 **Brotherhood laundry, Trades and Riverside.** Public counter beside steam and parcel racks; workshop access requires actual permission. Sister Rinse, tidy apron and clipped speech, runs an illicit delivery cooperative rather than a cult. Foreman wants correct destinations and worker safety; “We have never missed a delivery deadline. We have, on occasion, delivered to a different building.” They can show logs, not magically authorize treasury access.
 
 > Steam hangs above rows of folded fabric. A triangular seal is stamped on each parcel. A dispatch mechanism clicks twice, and the address tag marked PALACE moves toward a bundle that plainly belongs elsewhere.
