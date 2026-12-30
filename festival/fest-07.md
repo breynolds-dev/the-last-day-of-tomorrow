@@ -1,4 +1,6 @@
 # FEST-07 — Competitive Cheese Exhibition
+
+[Owning ENC-10 cellar chapter](../campaign/killer-cheese-encounter.md) covers actual separate absorption testing and optional ooze containment. The exhibition remains independent.
 LOC-MK-05 · 07:00–17:30 · NPC-cook (if present; otherwise actual host/sign as described)
 
 > Two menus describe the rival cheese as 'technically a building material.'
