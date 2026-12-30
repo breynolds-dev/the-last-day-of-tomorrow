@@ -47,6 +47,8 @@ Ask staff, follow public portal (5 min), or actual known Archive route (10 min);
 
 ## The last defense (EVT-60)
 
+[Full Citadel's Last Defense adventure chapter](citadel-defense-encounter.md) covers actual access timing, genuine maintenance, response relay, active roster, the existing tactical hall and independent finale objectives.
+
 **16:15, Hall of Minor Inconveniences; ENC-17.** Only actual security activates if not disabled. Separate from Malachar's Rule anchor. Sentinel's goal is to enforce local visitation regulations; genuine maintenance authorization allows passage. If early, inspect sign/alcove (5 min) and accessible switch before activation.
 
 > A low chime sounds. The stone figure in the corridor unfolds its arms. “Visiting hours are concluded. Emergency maintenance is permitted. Please refrain from describing it as a visit.”
