@@ -89,7 +89,7 @@ LOC-TE-01 · EVT-11 · 15:00 · [Full record](enc-16.md) · [Detailed chapter](.
 - **DM voice:** “I have no objection to saving the city. I merely object to doing it under the wrong departmental heading.”
 
 ## ENC-17 — The Citadel's Last Defense
-LOC-CI-02 · EVT-60 · 16:15 · [Full record](enc-17.md)
+LOC-CI-02 · EVT-60 · 16:15 · [Full record](enc-17.md) · [Detailed chapter](../../campaign/citadel-defense-encounter.md)
 
 - **Trigger:** Local security activates unless actually disabled; earlier passage still subject to open gateway/access.
 - **Roster:** 4 PCs: 1 × Citadel Sentinel; 2 × Animated Armor · 5 PCs: 1 × Citadel Sentinel; 3 × Animated Armor · 6 PCs: 1 × Citadel Sentinel; 4 × Animated Armor.
