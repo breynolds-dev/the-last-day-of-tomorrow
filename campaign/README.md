@@ -103,3 +103,5 @@ Use [the tabletop finale](../finale/tabletop.md), [authority](../finale/authorit
 **MOD-06 detailed ordinary encounter:** [Academy Security Malfunction — Unauthorized Probability](academy-security-encounter.md) (ENC-15, 13:30, Academy basement; actual false signal, safety controls, active armor/golem and independent research).
 
 **MOD-06 detailed ordinary encounter:** [Divine Civil Disagreement — Agreement in Duplicate](divine-disagreement-encounter.md) (ENC-16, 15:00, Temple square; actual evacuation, peaceful duty agreement and local escort wards).
+
+**MOD-06 detailed ordinary encounter:** [The Citadel's Last Defense — Emergency Maintenance](citadel-defense-encounter.md) (ENC-17, 16:15, Hall of Minor Inconveniences; local authorization, switch, detour, active roster and independent finale).
