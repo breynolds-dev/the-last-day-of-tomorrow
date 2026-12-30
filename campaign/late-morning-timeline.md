@@ -65,6 +65,8 @@ Unopposed unveiling at09:10; alter description if the cloth was removed or statu
 **Later:** signed proclamation helps Aurelius reconcile the debt and Executioner eligibility. Fixing the statue, vandalizing it or refusing a medal cannot amend an authenticated mandate. At09:20 live auditor appointments and09:25 ambush independent. Late visitor can read surviving public copies until18:00, as actually accessible; king may have left. Reset restores statue, proclamation, registry; knowledge persists, no magical or extra medal reward. Shared FEST-15, no second payout.
 
 ## 09:20 — The audit of a lifetime (EVT-34)
+
+[Full encounter chapter — The Audit of a Lifetime](aurelius-encounter.md): evidence windows, actual correction and appointment, separate item release, contextual rules, tactics, terrain and consequences.
 **Royal treasury, Crown Quarter.** Authorized appointment, actual auditor alive/present. Aurelius Goldscale is a proud and conscientious ancient gold dragon who safeguards public property, speaks with exact precision, and would rather correct a ledger than fight heroes. A lawful clerk is not an enemy. He knows the assessment, balance and fee records; does not automatically believe claims about Malachar.
 
 > Tall shelves and stone columns frame an imposing golden dragon behind a modestly sized audit desk. He straightens a ledger with one claw. “Congratulations on saving the kingdom. According to our records, you owe two million seven hundred thousand gold pieces, plus a modest processing fee.”

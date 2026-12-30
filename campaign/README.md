@@ -1,5 +1,7 @@
 # The Last Day of Tomorrow — DM campaign guide
 
+**Detailed encounter chapter (DM only):** [Aurelius Goldscale — The Audit of a Lifetime](aurelius-encounter.md) covers actual evidence and permissions, independent legal resolutions, active level-5 profile, artifact custody, shared-clock examples and downstream consequences. The existing short card and tabletop rules govern.
+
 **Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
 
 **Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.

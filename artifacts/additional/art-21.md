@@ -22,6 +22,8 @@ Reverse an actual exchange by returning all received goods or unspent payment to
 Cannot rewind time, undo consumption/damage/services already performed, restore charge/HP/spell slots, reverse death, manufacture money, reverse divine/legal authorization, or duplicate an artifact. Unique items may be returned only physically, as-is with charges unchanged. No receipt recursion: a reversed transaction cannot be reversed again. Invalid or incomplete transaction no charge.
 
 ## Acquisition (DM only)
+
+See [The Audit of a Lifetime](../../campaign/aurelius-encounter.md) for lawful reconciliation and separate receipt request.
 LOC-CR-03: After lawful audit release, request obsolete refund receipt from Aurelius (5 min; no check if account reconciled). Separate from Crown acquisition.
 
 Placement alias: PLACE-21. Clues: CL-60. Encounters: ENC-04.

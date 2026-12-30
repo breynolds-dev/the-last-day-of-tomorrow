@@ -141,6 +141,8 @@ Inspect order, obtain genuine amendment with authority as in noon scene, present
 
 ## Disputed charter (EVT-53)
 
+Aurelius's signed inquiry, if actually acquired, is corroboration only: see [The Audit of a Lifetime](aurelius-encounter.md).
+
 **14:15, Hall of Divine Law.** Justicar's role is legitimate jurisdiction. Clerk has records from 06:00: CL-17 current charter and CL-28 historical authority, 15 minutes each. Justicar, measured: “Authority is a statement of jurisdiction, not a synonym for power.”
 
 > Two copies of the same charter lie side by side. A clerk follows the signatures with a finger. One name appears where a different name ought to be.
