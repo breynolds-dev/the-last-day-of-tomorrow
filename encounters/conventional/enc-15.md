@@ -1,6 +1,6 @@
 # ENC-15 — Academy Security Malfunction
 
-> For active play, start with the [quick tabletop card](tabletop.md#enc-15--academy-security-malfunction). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+> For active play, start with the [quick tabletop card](tabletop.md#enc-15--academy-security-malfunction). See the [owning adventure chapter](../../campaign/academy-security-encounter.md) for active profiles, tactics, scene procedures and alternatives. This historical record retains scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
 LOC-AC-05 · EVT-52 · 13:30
 
