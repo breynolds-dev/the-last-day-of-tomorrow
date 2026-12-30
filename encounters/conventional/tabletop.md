@@ -79,7 +79,7 @@ LOC-AC-05 · EVT-52 · 13:30 · [Full record](enc-15.md) · [Detailed chapter](.
 - **DM voice:** “It has correctly identified an unauthorized laboratory. Unfortunately, the laboratory in question is ours.”
 
 ## ENC-16 — Divine Civil Disagreement
-LOC-TE-01 · EVT-11 · 15:00 · [Full record](enc-16.md)
+LOC-TE-01 · EVT-11 · 15:00 · [Full record](enc-16.md) · [Detailed chapter](../../campaign/divine-disagreement-encounter.md)
 
 - **Trigger:** Escorts disagree over duties; only hostile engagement activates wards. Their shared motive is protecting people.
 - **Roster:** 4 PCs: 2 × Divine Escort (40 HP each) · 5 PCs: 2 × Divine Escort (50 HP each) · 6 PCs: 2 × Divine Escort (60 HP each).

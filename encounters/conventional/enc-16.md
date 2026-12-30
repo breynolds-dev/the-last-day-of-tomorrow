@@ -1,6 +1,6 @@
 # ENC-16 — Divine Civil Disagreement
 
-> For active play, start with the [quick tabletop card](tabletop.md#enc-16--divine-civil-disagreement). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+> For active play, start with the [quick tabletop card](tabletop.md#enc-16--divine-civil-disagreement). See the [owning adventure chapter](../../campaign/divine-disagreement-encounter.md) for active custom profiles, scene procedures, peaceful alternatives and tactics. This historical record retains original scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
 LOC-TE-01 · EVT-11 · 15:00
 

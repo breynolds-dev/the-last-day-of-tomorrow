@@ -172,6 +172,8 @@ Late or denied: actual staffed access, public evidence and later labeled control
 
 > Voices rise from the shrine steps. Once-brilliant emblems flicker like candles in a draft. Two celestial attendants begin arguing over the direction in which frightened citizens should be led.
 
+[Full Divine Civil Disagreement adventure chapter](divine-disagreement-encounter.md) covers actual safe lanes, joint briefing, independent shrine access, active escort profiles and tactical guidance.
+
 Only actual escort dispute (ENC-16) plus hostility triggers combat. Delegates want safe civilians but dispute jurisdiction. Survey real lanes west/east/south five minutes each used, propose plan five minutes; actual written division of duty five minutes each. No roll for genuinely safe plan; disputed authority DC15 Influence optional. Gods independently accessible; no gate by killing escorts. Plaza90×60, steps north, exits west/east/south, statues (20,30)/(70,30), escorts (45,35). Two Divine Escorts for all counts; each HP40/50/60 for 4/5/6, AC15 Speed30 Fly40 Str/Dex/Con14 Int12 Wis/Cha14. Sword +5 1d8+3 slashing+1d4 radiant, or bolt +5 range60 2d6 radiant. Lamp (20,30) 5 temporary HP at start of turn, standard (70,30) +1 AC, chime (45,50) +1d4 radiant first damaging attack per turn; actual hostility/local field, two Utilize within5 ft or 2 min per cutoff, AC18 HP30 immune poison/psychic. Withdraw if needed; cease hostile wards on ending hostility or departure. See [active ordinary cards](../encounters/conventional/tabletop.md) and [local escort details](../encounters/conventional/enc-16.md).
 
 *Agreement:* > The attendants study the route and nod. “I will clear the lane. You keep the shrine open. We are in agreement.”  
