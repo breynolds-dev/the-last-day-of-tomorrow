@@ -1,5 +1,7 @@
 # ENC-01 — Sir Reginald Valebourne, the Royal Titan
 
+**Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](../campaign/reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
+
 > **Default tabletop play:** use the [short encounter sheet](tabletop/sir-reginald.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 NPC-reginald; LOC-CR-02. Original campaign homebrew; provisional statistics and routes, not table-tested or assigned CR. Supersedes prior greatsword, enchanted plate, harness and three-relay mechanics. Stable encounter and NPC IDs retained.
 
