@@ -95,3 +95,5 @@ Use [the tabletop finale](../finale/tabletop.md), [authority](../finale/authorit
 **MOD-06 detailed ordinary encounter:** [Attack of the Killer Cheese — A Matter of Taste](killer-cheese-encounter.md) (ENC-10, 11:10, cellar; containment and independent finite absorption evidence).
 
 **MOD-06 detailed ordinary encounter:** [Furniture With Trust Issues — Please Do Not Sit](furniture-encounter.md) (ENC-12, 07:00, carnival; safe performance, active mimic roster and independent Duck prize).
+
+**MOD-06 detailed ordinary encounter:** [The Uncooperative Dead — A Matter of Contract](uncooperative-dead-encounter.md) (ENC-13, 10:45, retired wizards' cellar; consensual closure, active roster and independent chicken credentials).

@@ -2,6 +2,8 @@
 
 > For active play, start with the [quick tabletop card](tabletop.md#enc-13--the-uncooperative-dead). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
+**Owning adventure chapter (DM only):** [The Uncooperative Dead — A Matter of Contract](../../campaign/uncooperative-dead-encounter.md). Active roster, reduced fixture effects, consensual closure, separate credentials and contextual 2024 rules.
+
 LOC-OL-05 · EVT-42 · 10:45
 
 An amateur necromancer's historical reenactment has forgotten to stop being historical.

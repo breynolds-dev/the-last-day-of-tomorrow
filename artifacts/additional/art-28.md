@@ -22,6 +22,7 @@ For ordinary non-deity observers that can see both, wearer becomes a low-priorit
 Does not redirect attacks or damage, alter actual identity, erase authenticated targeting, defeat truesight, create legal authority, or force observers to ignore obvious violence/theft. Ends for an observer that directly sees wearer commit relevant act or has actual evidence identifying wearer as target. If distraction leaves view no benefit against that observer; timer continues.
 
 ## Acquisition (DM only)
+[Owning cellar encounter chapter](../../campaign/uncooperative-dead-encounter.md) covers the independent invitation, paperwork and optional performance.
 LOC-OL-05: Retired wizard cellar from10:30, ordinary invitation per CL-63; help collect ceremonial chicken paperwork (10 min), request loan5 min, or pay 10 gp deposit (5 min).
 
 Placement alias: PLACE-28. Clues: CL-63. Encounters: ENC-01, ENC-02, ENC-06, ENC-07.

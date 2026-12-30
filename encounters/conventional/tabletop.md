@@ -49,7 +49,7 @@ LOC-MK-03 · EVT-21 · 07:00 · [Full record](enc-12.md) · [Owning adventure ch
 - **DM voice:** “They're excellent props. The difficulty is persuading them that the audience is not part of the catering.”
 
 ## ENC-13 — The Uncooperative Dead
-LOC-OL-05 · EVT-42 · 10:45 · [Full record](enc-13.md)
+LOC-OL-05 · EVT-42 · 10:45 · [Full record](enc-13.md) · [Owning adventure chapter](../../campaign/uncooperative-dead-encounter.md)
 
 - **Trigger:** Actual ceremony releases contestants; only fight on hostility. The amateur necromancer wants a convincing performance; performers want promised conclusion and recognition.
 - **Roster:** 4 PCs: 1 × Priest; 2 × Wight · 5 PCs: 1 × Priest; 2 × Wight; 2 × Skeleton · 6 PCs: 1 × Priest; 3 × Wight.

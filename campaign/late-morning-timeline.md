@@ -170,6 +170,7 @@ At10:30 if both actually present, collector offers information for harmless coll
 **Resolved:** “The fey accepts the offering with the air of a collector acquiring a masterpiece, then gives you the promised direction.” If no actual exchange, information not automatically granted; late visit if actor available, no second sock. No divine conspiracy; coin remains actual inn/holder. Reset restores shoes, loans and fey, knowledge remains. [Missing Left Shoes](../quests/false-leads/fl-08.md).
 
 ## 10:45 — A very legitimate Grand Archmage (EVT-42)
+**Owning encounter chapter:** [The Uncooperative Dead — A Matter of Contract](uncooperative-dead-encounter.md).
 **Retired wizards' cellar, Old Town.** Ordinary invitation from10:30, no contest required. Sir Cluckington arrives baseline10:30 after stage; actual route governs. Disgraced wizard, formal robes and wounded pride, acknowledges chicken won duel; chicken wears tiny wizard hat and expects professional courtesy. A visiting amateur necromancer separately stages a historical performance. No cult, no link to Mortimer's resurrection network.
 > Several wizards sit around a table stacked with contracts. A golden chicken occupies the most impressive chair. A robed speaker points to a signature line with the solemnity of someone conceding a very expensive argument.
 
