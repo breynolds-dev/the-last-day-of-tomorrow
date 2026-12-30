@@ -91,3 +91,5 @@ Record discoveries and [reliable routines](../progression/mastery.md). Each PC c
 Use [the tabletop finale](../finale/tabletop.md), [authority](../finale/authority.md) and [narrative endings](../finale/endings/README.md). No energy accounting or engineering minigame. The party can win by a credible route of their own choosing.
 
 **MOD-06 detailed ordinary encounter:** [The Animated Laundry — A Delivery in Progress](animated-laundry-encounter.md) (ENC-09, 06:30, Brotherhood laundry; active armor, prevention, shutdown, routes and loans).
+
+**MOD-06 detailed ordinary encounter:** [Attack of the Killer Cheese — A Matter of Taste](killer-cheese-encounter.md) (ENC-10, 11:10, cellar; containment and independent finite absorption evidence).
