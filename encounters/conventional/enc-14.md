@@ -1,6 +1,6 @@
 # ENC-14 — Unauthorized Celestial Visitors
 
-> For active play, start with the [quick tabletop card](tabletop.md#enc-14--unauthorized-celestial-visitors). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+> For active play, start with the [quick tabletop card](tabletop.md#enc-14--unauthorized-celestial-visitors). See the [owning adventure chapter](../../campaign/celestial-visitors-encounter.md) for the active level-5 roster, contextual profiles, exact scene procedures and alternatives. Use this historical record for original scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
 LOC-TE-07 · EVT-06 · 10:00
 
