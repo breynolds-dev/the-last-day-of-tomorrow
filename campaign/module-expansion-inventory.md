@@ -27,12 +27,12 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 | 06:15 | EVT-17 — Daily prophecy | Old Town crossroads | MOD-02 — complete |
 | 06:20 | EVT-18 — Bakery opens | Dawn Bakery | MOD-02 — complete |
 | 06:30 | EVT-19 — Laundry dispatch | Brotherhood laundry | MOD-02 — complete |
-| 06:40 | EVT-20 — Academy pamphlets | Academy gate | Pilot — Academy demonstration (draft ready) |
-| 07:00 | EVT-02 — Academy demonstration | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
+| 06:40 | EVT-20 — Academy pamphlets | Academy gate | Pilot — [existing approved Academy demonstration](academy-demonstration.md); existing private chapter verified; human playtest pending |
+| 07:00 | EVT-02 — Academy demonstration | Experimental refreshments lab | Pilot — [existing approved Academy demonstration](academy-demonstration.md); existing private chapter verified; human playtest pending |
 | 07:00 | EVT-21 — Carnival opens | Children's carnival | MOD-02 — complete |
 | 07:05 | EVT-22 — Sandwich prepared | Cooking and cheese tents | MOD-02 — complete |
-| 07:10 | EVT-23 — Regulator sparks | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
-| 07:15 | EVT-03 — Laboratory accident | Experimental refreshments lab | Pilot — Academy demonstration (draft ready) |
+| 07:10 | EVT-23 — Regulator sparks | Experimental refreshments lab | Pilot — [existing approved Academy demonstration](academy-demonstration.md); existing private chapter verified; human playtest pending |
+| 07:15 | EVT-03 — Laboratory accident | Experimental refreshments lab | Pilot — [existing approved Academy demonstration](academy-demonstration.md); existing private chapter verified; human playtest pending |
 | 07:30 | EVT-24 — Toy delivery error | Mechanical workshop | MOD-02 — complete |
 | 07:45 | EVT-25 — Familiar exhibition | Archery and melee grounds | MOD-02 — complete |
 | 08:00 | EVT-04 — Festival competitions begin | Grand prize pavilion | MOD-02 — complete |
@@ -103,7 +103,7 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 | ENC-08 — Malachar, Minor God of Ambition | MOD-05 — [complete written chapter](malachar-encounter.md), PR #133, private journal verified; graphical maps/human playtest pending |
 | ENC-09 — The Animated Laundry | MOD-06 — [complete chapter](animated-laundry-encounter.md), PR #142, six private drafts verified; illustrated map/human playtest pending |
 | ENC-10 — Attack of the Killer Cheese | MOD-06 — [complete chapter](killer-cheese-encounter.md), PR #144, five private drafts verified; illustrated map/human playtest pending |
-| ENC-11 — The Extremely Literal Fire Drill | Pilot — Academy demonstration (draft ready) |
+| ENC-11 — The Extremely Literal Fire Drill | MOD-06 — complete by [existing approved Academy pilot](academy-demonstration.md) reuse, existing private FEST-11 chapter and ENC-11 cards verified; human playtest pending |
 | ENC-12 — Furniture With Trust Issues | MOD-06 |
 | ENC-13 — The Uncooperative Dead | MOD-06 |
 | ENC-14 — Unauthorized Celestial Visitors | MOD-06 |
@@ -160,7 +160,7 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 | FEST-08 — Impossible Lottery and Fortune Booth | MOD-08 |
 | FEST-09 — Familiar Exhibition | MOD-08 |
 | FEST-10 — Exotic Pet Show | MOD-08 |
-| FEST-11 — Academy Magical Demonstrations | Pilot — Academy demonstration (draft ready) |
+| FEST-11 — Academy Magical Demonstrations | Pilot — [existing approved Academy demonstration](academy-demonstration.md); existing private chapter verified; human playtest pending |
 | FEST-12 — Antiquities Auction | MOD-08 |
 | FEST-13 — Carnival Games | MOD-08 |
 | FEST-14 — Celestial Puzzle Box | MOD-08 |
@@ -471,3 +471,5 @@ Pilot chapter written; GitHub and Archivist synchronization verified as part of 
 **MOD-06 in progress — ENC-09 The Animated Laundry complete (1/10, 2026-12-29):** [Full adventure chapter](animated-laundry-encounter.md) (approximately 2,953 words), [PR #142](https://github.com/breynolds-dev/the-last-day-of-tomorrow/pull/142) merged at `7df1431f67e8becca30b6854dd938168518189d8`. Active 4/5/6 Animated Armor, 2024 baseline audit, reduced existing fixture effects, prevention, lane clearance, dispatch correction, two-action stop, 60×40-ft room and yard specification, CL-15/77, actual Sock and Portable Hole loans, shared-clock examples and downstream consequences. All 14 relative file targets resolved; ten changed files read back byte-for-byte on branch and main, timed headings unchanged. With owner approval, all six existing private draft journals updated/read back (ENC-09, morning Key Events, DM Campaign Guide, FL-01, ART-15, ITEM-35); 473 original top-level editor nodes retained, 63 additions including 57 full chapter blocks verified after normalized key order. Searchable text segments, revision-pinned links, folder/campaign/privacy/draft status verified. No public entries, new sessions, runtime or active mechanics, illustrated maps or human playtest. Next ENC-10 Attack of the Killer Cheese; preserve PR #117 and P04–P09 pause.
 
 **MOD-06 in progress — ENC-10 Attack of the Killer Cheese complete (2/10, 2026-12-29):** [Full adventure chapter](killer-cheese-encounter.md) (approximately 3,155 words), [PR #144](https://github.com/breynolds-dev/the-last-day-of-tomorrow/pull/144) merged at `120382bd272417c06dd1a3751c490f16c9a09c2a`. Actual 11:10 trigger, separate clue sample and spoiled batch, active 4/5/6 roster, three official 2024 creature summaries, corrosion/Split/conditions, reduced existing field effects, prevention/recall/food trail/chamber, 50×40-ft cellar/40×40-ft chamber, CL-70/27 and independent sources, shared-clock examples and reset. All 14 relative chapter file targets resolved, 11 changed files read back byte-for-byte on branch and main, timed headings unchanged, attendance HP/XP and travel arithmetic checked. With owner approval, all five existing private drafts updated/read back (ENC-10, late-morning Key Events, DM Campaign Guide, FL-04, FEST-07); 455 original top-level editor nodes retained, 62 additions including 57 full chapter blocks verified, searchable text segments, revision-pinned links and campaign/folder/privacy/draft status verified. No public entries, new sessions, runtime, new mechanics, illustrated map or human playtest. Next ENC-11 existing Academy pilot review, no duplicate chapter or video. PR #117 and P04–P09 remain parked.
+
+**MOD-06 in progress — ENC-11 The Extremely Literal Fire Drill complete by existing approved pilot reuse (3/10, 2026-12-29):** [Academy Demonstration: A Very Literal Fire Drill](academy-demonstration.md) already owns EVT-20/02/23/03, FEST-11, ENC-11 and adjacent ART-03 and ENC-05 access. MOD-00 owner-accepted pilot, MOD-14 P00 owner-approved video, contextual cards mirrored under PR #119; no duplicate chapter, video or Archivist writes. Reviewed the current owning chapter against the active conventional card: actual 07:15 trigger, cutoff and separate elixir acquisition; 4/5/6 Fire Elemental/Magmin rosters; existing +1 AC/5 temporary HP/+1d4 Fire local enhancements; contextual 2024 creature cards, water/containment, no forced combat, clues, read-aloud, outcomes, reset and later appointments. All 14 relative chapter file targets resolve, including existing DM/player grid maps. Fresh readback: private FEST-11 has all 27 chapter headings in order, full encounter material and P00 links; private ENC-11 has active combat cards and owning chapter link, morning Key Events and ENC-05 retain Academy navigation; ART-03 remains private. No byte-for-byte claim for older mirror text or current video source, no new synchronization required for ENC-11 reuse. No human playtest claim; P00 unchanged. Next ENC-12 Furniture With Trust Issues, preserving parked PR #117 and P04–P09 video pause.
