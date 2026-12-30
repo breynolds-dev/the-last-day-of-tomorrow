@@ -1,4 +1,6 @@
 # FEST-08 — Impossible Lottery and Fortune Booth
+
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](../campaign/larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
 LOC-MK-06 · 08:10–17:30 · NPC-bookmaker (if present; otherwise actual host/sign as described)
 
 > Pip declares the lottery fair and the universe deeply suspicious.

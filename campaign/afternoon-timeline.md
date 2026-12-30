@@ -1,5 +1,7 @@
 # Eastwick in the afternoon (12:00–15:59)
 
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
+
 **Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
 
 **DM only — spoilers.** Act II: the hunt and the gods. Seventeen independent scheduled entries; run only where the heroes go. Use the [active tabletop rules](../rules/time-loop.md), [travel](../world/travel.md), [late-morning chapter](late-morning-timeline.md) and [Citadel chapter](citadel-timeline.md). Four to six attending level-5 heroes; no required fight, title, item or clue chain. Times below are baseline, not teleports. Completed actions at a timestamp precede ordinary scheduled events; at the actual deadline, reset takes precedence unless victory or the extension was completed earlier. Honest permissions, living actors and actual locations matter. A successful intervention changes its own consequences, not unrelated events. All dialogue is optional, original read-aloud; use only the lines that fit the current state.

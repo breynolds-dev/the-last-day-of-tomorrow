@@ -1,5 +1,7 @@
 # Eastwick in the morning — 06:00–08:59
 
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
+
 **Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
 
 **DM only — spoilers.** Level 5, four to six attending heroes. This chapter owns the fourteen new morning event scenes; the opening and Academy chapters own the other five. The clock is an opportunity schedule, not a prescribed itinerary. Read aloud only the appropriate quoted passages; everything else is DM guidance.

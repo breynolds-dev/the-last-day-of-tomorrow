@@ -1,4 +1,6 @@
 # FEST-03 — Champion's Relay
+
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](../campaign/larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
 LOC-MK-02 · 08:00–17:30 · NPC-larry (if present; otherwise actual host/sign as described)
 
 > Larry asks whether a relay can be completed in exchange for a sandwich.

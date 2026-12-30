@@ -1,5 +1,7 @@
 # ENC-02 — Lucky Larry, the Fortunate Fool
 
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](../campaign/larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
+
 > **Default tabletop play:** use the [short encounter sheet](tabletop/lucky-larry.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 Status: playable design, unbalanced/unplaytested homebrew. NPC-larry; LOC-MK-02. SRD inspiration Commoner (imported index AC10 HP4 CR0 XP10). Larry's custom statistics below; no validated CR/XP while blessed.
 ## Objective and tone

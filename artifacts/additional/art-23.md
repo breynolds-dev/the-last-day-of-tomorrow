@@ -1,4 +1,6 @@
 # ART-23 — Ring of Foregone Conclusions
+
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](../../campaign/larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
 *Wondrous item (ring); Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 Five tiny numerals rotate between 1 and 20.
