@@ -59,7 +59,7 @@ LOC-OL-05 · EVT-42 · 10:45 · [Full record](enc-13.md) · [Owning adventure ch
 - **DM voice:** “I had specified historical accuracy. In retrospect, I should also have specified a closing time.”
 
 ## ENC-14 — Unauthorized Celestial Visitors
-LOC-TE-07 · EVT-06 · 10:00 · [Full record](enc-14.md)
+LOC-TE-07 · EVT-06 · 10:00 · [Full record](enc-14.md) · [Detailed chapter](../../campaign/celestial-visitors-encounter.md)
 
 - **Trigger:** Actual parcel ruptures; independent of Pell attack. Intercept with clerk approval and receiving cage (5 min each) before rupture.
 - **Roster:** 4 PCs: 1 × Vrock; 2 × Dretch · 5 PCs: 1 × Vrock; 4 × Dretch · 6 PCs: 1 × Vrock; 1 × Bearded Devil.
