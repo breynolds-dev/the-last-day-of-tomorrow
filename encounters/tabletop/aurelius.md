@@ -1,6 +1,8 @@
 # ENC-04 — Auditor General Aurelius Goldscale
 LOC-CR-03 · NPC-aurelius
 
+For read-aloud, actual permission and document handling, prepared/unprepared tactics, contextual rules and consequences, see [the full encounter chapter](../../campaign/aurelius-encounter.md).
+
 **Hook:** “According to our records, you owe 2,700,000 gold pieces, plus a modest processing fee.”
 **Want:** Honest accounts and protection against corruption. He is lawful, not evil; correct paperwork works.
 

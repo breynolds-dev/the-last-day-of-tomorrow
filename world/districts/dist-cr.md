@@ -11,4 +11,6 @@ Royal ceremony, regulations and treasury. Hub: LOC-CR-01. See [travel](../travel
 | LOC-CR-06 | Ambassador's reception | invitation or public outer lobby | Diplomatic documents and threatened witness |
 
 ## Running the district
+
+For detailed treasury access, records and actual audit choices, see [The Audit of a Lifetime](../../campaign/aurelius-encounter.md).
 Use the listed hub and travel graph; respect access restrictions. Ordinary citizens and public clues do not require completing a quest. Interventions change later schedules, not earlier events. Detailed scene DCs, combat maps, dialogue and rewards remain later-phase work.

@@ -1,5 +1,7 @@
 # ENC-04 — Auditor General Aurelius Goldscale
 
+**Active detailed adventure:** [The Audit of a Lifetime](../campaign/aurelius-encounter.md) expands the current short card; no historical level-11 or supplemental treasury effects apply by default.
+
 > **Default tabletop play:** use the [short encounter sheet](tabletop/aurelius.md). The full detail below supplies referenced core statistics, established locations, clues, permission rules and timing; historical optimization, optional gear modifiers and numeric simulations are not default tabletop mechanics. The short sheet governs conflicts.
 NPC-aurelius, LOC-CR-03; playable design, unplaytested. Base srd:2024:monsters:ancient-gold-dragon; imported pinned record AC22 HP546 CR24 XP62000 (75000 in lair), not custom CR; official base checked against SRD 5.2.1 p.292.
 ## Objective and tone

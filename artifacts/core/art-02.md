@@ -22,6 +22,8 @@ Activate approved level9 version of same PC. Before play prepare sheet preservin
 One recipient ever per loop, removal/transfer does not end or repeat transformation, attunement slot stays reserved, no copy inherits benefits. New permanent levels apply next reset; no temporary level converted to permanent. At permanent victory transformation expires after safe completion of current action (provisional new ruling): return to permanent sheet, current HP capped at permanent max, retain spent ordinary resources by subtracting actual uses from baseline pools to minimum0; no healing, new long rest or free recharge. If still concentrating on legal ongoing spell, ordinary duration continues.
 
 ## Acquisition (DM only)
+
+See [The Audit of a Lifetime](../../campaign/aurelius-encounter.md) for lawful clearance, inspection and separate physical release.
 LOC-CR-03: lawful audit resolution ENC-04 A1/A2/A3 or actual equivalent, inspect defective shelf (5 min), request release (5 min, no check with signed clearance); theft possible, not automatic lawful clearance. Activation costs action separately.
 
 Clues: CL-60. Encounter references: ENC-04, ENC-08.

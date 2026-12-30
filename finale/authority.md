@@ -1,5 +1,7 @@
 # Negotiation and lawful shutdown — tabletop
 
+Aurelius's optional signed inquiry is acquired through actual evidence and presentation in [The Audit of a Lifetime](../campaign/aurelius-encounter.md), not a grant of divine jurisdiction.
+
 **Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 Neither path is required. This is campaign-specific authority, not a general D&D rule.
 

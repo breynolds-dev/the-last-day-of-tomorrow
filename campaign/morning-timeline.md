@@ -221,6 +221,8 @@ Default catalog opens and mislabelled descriptions invite questions. Read mercha
 **Resolution:** “The merchant hands over the purchased relic and marks its line in the catalog.” If puzzle fails, offer hint/purchase not extra copy; after10:30 ask about actual unsold items retained at stall, no stock magically restored. Mundane bids optional5 min. Coin remains where actually held; receipt proves source, not possession. Records and guard notice independent. Reset restores stock and ordinary payments; known sequence still takes actual action/time. No Sparks for buying or re-solving known box; actual first meaningful evidence may qualify.
 
 ## 08:40 — Public records desk opens (EVT-31)
+
+For the full tax appeal and separate authorization, see [The Audit of a Lifetime](aurelius-encounter.md). Historic service-diagram equipment does not confer combat modifiers under the active level-5 profile.
 **Royal records office, public counter.** Tamsin Ledger, precise notes and tired patience, wants authentic requests and balanced records. “I can correct a ledger. I cannot correct the person who wrote it.” A queue and wall notices face public entrance; vault access not granted by entry.
 
 > A clerk sets two stamped folios on the counter: REGULATION 472-B and HEROIC REWARD CONTRACT. A third stack is labelled CORRECTIONS, a fourth CORRECTIONS TO CORRECTIONS.
