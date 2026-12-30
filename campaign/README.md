@@ -1,5 +1,7 @@
 # The Last Day of Tomorrow — DM campaign guide
 
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
+
 **Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
 
 **Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.

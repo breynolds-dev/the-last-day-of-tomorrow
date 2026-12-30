@@ -1,4 +1,6 @@
 # ENC-02 — Lucky Larry, the Fortunate Fool
+
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](../../campaign/larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
 LOC-MK-02 · NPC-larry
 
 **Hook:** A guard wearing his helmet backwards misses a handshake and catches a falling coin. “Please don't steal that trophy; I have a very important sandwich riding on this job.”

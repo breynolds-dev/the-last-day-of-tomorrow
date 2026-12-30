@@ -1,4 +1,6 @@
 # FEST-02 — Archery Competition
+
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](../campaign/larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
 LOC-MK-02 · 08:00–09:00 · NPC-larry (if present; otherwise actual host/sign as described)
 
 > Larry holds the bow backwards. 'I have been told this is technically against the rules.'

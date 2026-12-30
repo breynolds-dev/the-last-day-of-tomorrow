@@ -1,4 +1,6 @@
 # ART-01 — Coin of Catastrophic Misfortune
+
+**Detailed encounter chapter (DM only):** [Lucky Larry — A Very Important Sandwich](../../campaign/larry-encounter.md) includes genuine prize routes, actual incidents, bounded luck, all six unchanged quick-roll tables, optional suppression and shared-clock consequences. The existing short card and active tabletop rules govern.
 *Wondrous item; Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 A tarnished coin. The inscription reads, 'It could be worse.'
