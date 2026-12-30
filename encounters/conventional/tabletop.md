@@ -69,7 +69,7 @@ LOC-TE-07 · EVT-06 · 10:00 · [Full record](enc-14.md) · [Detailed chapter](.
 - **DM voice:** Clerk treats the danger as a delivery error, but prioritizes safety.
 
 ## ENC-15 — Academy Security Malfunction
-LOC-AC-05 · EVT-52 · 13:30 · [Full record](enc-15.md)
+LOC-AC-05 · EVT-52 · 13:30 · [Full record](enc-15.md) · [Detailed chapter](../../campaign/academy-security-encounter.md)
 
 - **Trigger:** Only if the actual probability test produces false alarm. Security constructs are assigned to this basement.
 - **Roster:** 4 PCs: 1 × Flesh Golem; 2 × Animated Armor · 5 PCs: 1 × Flesh Golem; 3 × Animated Armor · 6 PCs: 1 × Flesh Golem; 4 × Animated Armor.

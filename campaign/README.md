@@ -99,3 +99,5 @@ Use [the tabletop finale](../finale/tabletop.md), [authority](../finale/authorit
 **MOD-06 detailed ordinary encounter:** [The Uncooperative Dead — A Matter of Contract](uncooperative-dead-encounter.md) (ENC-13, 10:45, retired wizards' cellar; consensual closure, active roster and independent chicken credentials).
 
 **MOD-06 detailed ordinary encounter:** [Unauthorized Celestial Visitors — Return to Sender](celestial-visitors-encounter.md) (ENC-14, 10:00, divine embassy; independent parcel prevention and Pell rescue, voluntary annex and active level-5 roster).
+
+**MOD-06 detailed ordinary encounter:** [Academy Security Malfunction — Unauthorized Probability](academy-security-encounter.md) (ENC-15, 13:30, Academy basement; actual false signal, safety controls, active armor/golem and independent research).
