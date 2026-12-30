@@ -121,6 +121,8 @@ If still threatened, the ruined skyline and dawn suggest the reset; a stable per
 
 Read CL-11 poster (10 min); obtain Larry's specific gate permit (10 min) and actual willing participation (15 min). One calibrated booth test per loop suppresses both luck traits for at most one minute in the booth, not citywide. Invite him or cancel the test with staff. Potion of Excessive Multiplicity ART-24: staff request 10 minutes of safe research during test, or Mortimer's actual release (10 min + 5 retrieval). Bonus Action drink: two copies within10 ft for one minute, half permanent max HP (min1), underlying permanent AC/scores/proficiency/movement, act immediately after user, move and one mundane Attack (one weapon attack), Dash, Disengage, Dodge, Help or mundane Utilize. No spells, features/items/bonus actions/reactions/unique item custody. Vanish at 0 HP, expiry or user's death. Antimagic suppresses surviving copies, dropping carried objects; safe return within duration. Once/loop; ordinary reset. See [artifact acquisition](../artifacts/tabletop-acquisition.md).
 
+[Full Academy Security Malfunction adventure chapter](academy-security-encounter.md) covers prevention, active roster, maintenance, independent M1 and potion access, practical rules and shared-clock consequences.
+
 **If false signal actually reaches basement (ENC-15):**
 
 > The apparatus chimes. From below, metal boots answer in unison. A red notice lights: UNAUTHORIZED PROBABILITY DETECTED.  
