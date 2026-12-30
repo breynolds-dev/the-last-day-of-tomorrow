@@ -9,7 +9,7 @@ DM only. Ten optional encounters, not a required combat itinerary. Use these car
 - For all finale rules use [the tabletop finale](../../finale/tabletop.md), including the qualitative 17:15 release condition. Older numerical mechanics are historical only. Unprepared difficulty remains a design intent, not demonstrated balance.
 
 ## ENC-09 — The Animated Laundry
-LOC-TR-02 · EVT-19 · 06:30 · [Full record](enc-09.md)
+LOC-TR-02 · EVT-19 · 06:30 · [Full record](enc-09.md) · [Owning adventure chapter](../../campaign/animated-laundry-encounter.md)
 
 - **Trigger:** A mislabeled dispatch rune animates the stored armor; it attacks obstacles in its delivery lane. Cover the rune before dispatch to prevent it.
 - **Roster:** 4 PCs: 4 × Animated Armor · 5 PCs: 5 × Animated Armor · 6 PCs: 6 × Animated Armor.
