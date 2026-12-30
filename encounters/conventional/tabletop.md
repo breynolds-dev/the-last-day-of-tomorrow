@@ -19,7 +19,7 @@ LOC-TR-02 · EVT-19 · 06:30 · [Full record](enc-09.md) · [Owning adventure ch
 - **DM voice:** “We have never missed a delivery deadline. We have, on occasion, delivered to a different building.”
 
 ## ENC-10 — Attack of the Killer Cheese
-LOC-TR-05 · EVT-43 · 11:10 · [Full record](enc-10.md)
+LOC-TR-05 · EVT-43 · 11:10 · [Full record](enc-10.md) · [Owning adventure chapter](../../campaign/killer-cheese-encounter.md)
 
 - **Trigger:** The rival cheesemakers’ absorption test produces a separate spoiled batch of oozes. Stop the test or remove the spoiled batch beforehand.
 - **Roster:** 4 PCs: 1 × Black Pudding; 1 × Gray Ooze · 5 PCs: 1 × Black Pudding; 1 × Ochre Jelly · 6 PCs: 1 × Black Pudding; 2 × Ochre Jelly.

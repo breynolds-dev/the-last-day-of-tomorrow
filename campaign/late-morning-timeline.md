@@ -201,6 +201,8 @@ Only resolve panic if actual fireworks happened, Kevin alive, exposed/present an
 **Resolution:** “Kevin's attention returns to the familiar toy. He slows, then stops. Margaret says, very softly, ‘That's a good boy.’” If only crowd safe, continue actual route; partial calming not automatic recruitment; if death, grief and lost ally, not automatic victory. Maker receipt still survives if collected. Cheese test11:10, shrine11:20, archive queue11:30 independent. Actual catastrophe prevention/major objective first time may earn2 Sparks, highest category for same accomplishment. Reset restores animal, toy, damage, NPC routes, resources; learned cue remains, actual handling repeated. [Kevin active card](../encounters/tabletop/kevin.md), [full enclosure](../encounters/kevin.md).
 
 ## 11:10 — A cheese of considerable maturity (EVT-43)
+
+[Owning ENC-10 chapter — Attack of the Killer Cheese](killer-cheese-encounter.md): full actor, clue, prevention, Split/corrosion, containment and running details.
 **Cheesemaker cellar, Trades and Riverside.** Rival cheesemakers want commercial success; one proudly describes a magical absorption test, other wants quality control, neither runs a cult. Actual legitimate sample separate from spoiled batch. CL-70 competing menus10 min at cooking tents offers invitation, ordinary commercial rivalry.
 > Beside two vats a small test light flickers against a piece of cheese. It vanishes. The cheesemaker looks at the cheese, then the space where the light had been. “I did say it was a mature cheese.”
 
