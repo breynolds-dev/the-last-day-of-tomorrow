@@ -1,6 +1,7 @@
-# Tock's Secondhand Seconds
+<a id="tocks-secondhand-seconds"></a>
+# Lathander's Secondhand Seconds
 
-DM: a small impossible shop at the threshold of morning, accessible through Tock after the first reset. No new physical location, travel, merchant schedule or encounter. “Money can't buy time. Fortunately, time can buy a few things.” Offer the player-safe [catalog](../player-handouts/temporal-sparks.md). Purchases use [Temporal Sparks](temporal-sparks.md), personal balances.
+DM: a small impossible shop at the threshold of morning, accessible through Lathander after the first reset. No new physical location, travel, merchant schedule or encounter. “Money can't buy time. Fortunately, time can buy a few things.” Offer the player-safe [catalog](../player-handouts/temporal-sparks.md). Purchases use [Temporal Sparks](temporal-sparks.md), personal balances.
 
 | Purchase | Cost | Effect |
 |---|---:|---|

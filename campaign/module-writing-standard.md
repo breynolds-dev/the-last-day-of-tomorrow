@@ -19,7 +19,7 @@ These are general organizational lessons. No commercial module prose, names, plo
 
 **Front matter:** player-safe pitch, recommended characters and attendance, overview of play, contents, DM quick-start, tone and safety guidance, map/key conventions, rules precedence and what must be printed or opened. Explain the difference between player-safe read-aloud and private notes.
 
-**DM's campaign briefing:** the truth about Malachar and Tock, why the festival happens, key NPC motives/relationships, what the world does on its ordinary day, why the day loops, and three finale requirements. Include a compact causal diagram with multiple entry paths; no required sequence of investigations or predetermined number of loops.
+**DM's campaign briefing:** the truth about Bane and Lathander, why the festival happens, key NPC motives/relationships, what the world does on its ordinary day, why the day loops, and three finale requirements. Include a compact causal diagram with multiple entry paths; no required sequence of investigations or predetermined number of loops.
 
 **Act I: The Festival of Divine Appreciation:** playable introduction, guest rooms, breakfast, events before noon, city orientation and early investigations. Scene chapters follow the existing day timeline. Each scene is accessible independently when its actual window permits.
 

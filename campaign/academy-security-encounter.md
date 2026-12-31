@@ -36,7 +36,7 @@ Read when heroes arrive at the probability lab before an actual test:
 | CL-11, Probability poster | Gate, 06:40–18:00, 10 minutes. Finite outcomes, within-boundary jumps and designated suppression of blessings (K04/K06/K07/O54). Not a research permit. |
 | CL-40, Challenge policy | Gate, 06:00–18:00, 15 minutes. Genuine challenge and external restoration categories (K20); maintenance appendix identifies false-alarm inhibit and work screens. Older amulet references describe historical equipment, not active Animated Armor control. |
 | CL-41, Restoration invoices | Workshop public counter, 06:00–18:00, 15 minutes. Six independent restoration systems (K20/O51), safe diagnostic sockets and separate security controls. |
-| CL-42, Death contract copy | Temple of Mortis, 06:00–18:00, 10 minutes; independent registered contingencies (K20/O21). Not restricted to basement victory. |
+| CL-42, Death contract copy | Temple of Kelemvor, 06:00–18:00, 10 minutes; independent registered contingencies (K20/O21). Not restricted to basement victory. |
 | CL-64, Lab inventory notice | Gate, 06:00–18:00, 10 minutes. Duplication potion and curtain-rod leads, not actual custody. |
 
 Accessible core evidence needs no successful roll. Optional relevant DC15 checks can shorten eligible clue handling by five minutes (minimum one) or add detail under existing rules. Knowledge of a lever is not permission to operate it. Actual diagnostic work on Mortimer's devices remains separate from safety work in the basement.
@@ -150,7 +150,7 @@ If stopped safely:
 Only describe constructs that actually stop. If the golem remains dangerous, cordon or evacuate and continue actual threat handling; never announce all clear because the panel is quiet. If test was prevented, describe ordinary intact apparatus and staff returning to safe work. Partial intervention may save staff while leaving the basement inaccessible. Late arrivals learn actual test outcome and status from surviving staff; no retrospective rescue or item award.
 
 - Public CL-40/41/42 and unaffected research remain accessible during their independent windows, even if the basement has closed. M1 access, actual cutoff, Mortimer's death/return and unique potion custody remain separate facts.
-- The 14:00 embassy seal fracture, 14:15 charter dispute, 14:30 archive research, weakened divine manifestations and 16:00 gateway depend on actual independent causes. Ending the local alarm does not shut down Malachar or remove stored power.
+- The 14:00 embassy seal fracture, 14:15 charter dispute, 14:30 archive research, weakened divine manifestations and 16:00 gateway depend on actual independent causes. Ending the local alarm does not shut down Bane or remove stored power.
 - Reward honest staff thanks and actual safer access when earned; no automatic research permit, gold, artifact or compulsory XP. Existing distinct achievement rules apply only for genuine qualifying deeds, not repeated armor fights.
 
 ## Shared clock — example only

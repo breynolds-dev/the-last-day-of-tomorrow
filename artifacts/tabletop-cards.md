@@ -51,21 +51,21 @@ Silver dressmaking scissors that occasionally snip shadows instead of thread.
 
 **Use:** Magic action while holding; identify visible/accessible link to cut. **Attunement:** None. **Uses:** 1 per loop. **Duration:** Until reset.
 
-Cut one identified, accessible supernatural link within 5 feet permanently for this loop: Reginald’s individual gauntlet/oath, a Malachar anchor, Executioner restoration charter, Mortimer physical device, or established curse link. Not a universal dispel, legal contract removal or loop escape. Invalid scope does not spend use; cut persists in antimagic.
+Cut one identified, accessible supernatural link within 5 feet permanently for this loop: Reginald’s individual gauntlet/oath, a Bane anchor, Executioner restoration charter, Mortimer physical device, or established curse link. Not a universal dispel, legal contract removal or loop escape. Invalid scope does not spend use; cut persists in antimagic.
 
 ## [ART-08 — Bell of Final Judgment](core/art-08.md)
 A tiny brass desk bell with the inscription 'FINAL NOTICE — NO APPEALS.'
 
 **Use:** Magic action ring while holding. **Attunement:** None. **Uses:** 1 per loop. **Duration:** 1 minute.
 
-Suppress Malachar’s Life and Form protections and Executioner’s restoration in a 30-foot emanation following bell. Does not affect Power/Rule or ordinary defenses. Death during suppression may lead to return when the death point leaves range or duration ends, unless link severed. Active effect survives antimagic.
+Suppress Bane’s Life and Form protections and Executioner’s restoration in a 30-foot emanation following bell. Does not affect Power/Rule or ordinary defenses. Death during suppression may lead to return when the death point leaves range or duration ends, unless link severed. Active effect survives antimagic.
 
 ## [ART-09 — Quill of Divine Revision](core/art-09.md)
 A quill with an endless supply of red ink and a habit of crossing out pompous titles.
 
 **Use:** Magic action write one amendment of at most25 words on actual divine document. **Attunement:** None. **Uses:** 1 per loop. **Duration:** Until reset.
 
-Write one amendment (25 words or fewer) on actual authenticated divine order or charter: Executioner mandate/return, Malachar Rule/Life/Power at relevant housing. Valid changes are authentic and persist. Cannot rewrite Form, foundational laws or invent unrelated authority; invalid scope does not spend use.
+Write one amendment (25 words or fewer) on actual authenticated divine order or charter: Executioner mandate/return, Bane Rule/Life/Power at relevant housing. Valid changes are authentic and persist. Cannot rewrite Form, foundational laws or invent unrelated authority; invalid scope does not spend use.
 
 ## [ART-10 — Sandwich of Absolute Invulnerability](core/art-10.md)
 A surprisingly ordinary sandwich. The toothpick reads 'Best before the end of the universe.'

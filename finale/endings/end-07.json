@@ -1,12 +1,12 @@
 {
   "id": "END-07",
-  "name": "How to Kill a God",
-  "trigger": "Malachar actually dead at release and no pending special restoration remains",
+  "name": "Defeat the Avatar",
+  "trigger": "Bane’s actual local avatar defeated at release and no pending special restoration remains",
   "outlet": "any",
   "procedure": "Bypass/suppress/sever Form, defeat body by legal damage or Sword hit; resolve Life anchor before any pending restoration. Source shut independently, transfer and release. Conventional combat or artifacts both valid; no mandatory Bell/Sword combination.",
   "scene": "The throne stands empty. Nothing in the machinery cares. The heroes finish the final operation themselves, and only then does the unbearable pressure in the air lift.",
-  "dialogue": "Tock, through interlock: 'You defeated a god. Then you did the difficult part.'",
-  "consequence": "No automatic destruction of soul or ordinary future resurrection immunity. If Life remains connected or pending return, use combat-contribution tag, not permanent defeat ending. Actual casualties remain. Killing did not empty the vessel.",
+  "dialogue": "Lathander, through interlock: 'You defeated a god’s avatar. Then you did the difficult part.'",
+  "consequence": "The local avatar is defeated, not the greater god. No automatic destruction of soul or ordinary future resurrection immunity. If Life remains connected or pending return, use combat-contribution tag, not permanent defeat ending. Actual casualties remain. Killing did not empty the vessel.",
   "epilogue": "The city debates what to do with the statues. The sculptors suggest a very substantial discount on replacement heads.",
   "clues": [
     "CL-24",

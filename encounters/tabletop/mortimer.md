@@ -21,7 +21,7 @@ Use [the level 5 Mortimer profile](../level-5-major.md#enc-05--mortimer). Restor
 | M2 Repository | AC-04 office; disconnect |
 | M3 Beacon | AC-06 roof; shutter and unplug |
 | M4 Machine | AC-07 workshop; flywheel |
-| M5 Contract | TE-03; Mortis lawful cancellation |
+| M5 Contract | TE-03; Kelemvor lawful cancellation |
 | M6 Body | OL-06 residence; valve |
 
 For scholarly banter and reactions, see [reactive dialogue](../mortimer.md#reactive-dialogue-and-performance).

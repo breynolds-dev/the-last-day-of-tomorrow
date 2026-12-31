@@ -226,14 +226,14 @@
   {
     "id": "LOC-TE-02",
     "district": "DIST-TE",
-    "name": "Temple of Fortuna",
+    "name": "Temple of Tymora",
     "access": "public",
     "hook": "Blessing records, misfortune clues"
   },
   {
     "id": "LOC-TE-03",
     "district": "DIST-TE",
-    "name": "Temple of Mortis",
+    "name": "Temple of Kelemvor",
     "access": "public",
     "hook": "Death contract and Emergency Phoenix"
   },
@@ -256,7 +256,7 @@
     "district": "DIST-TE",
     "name": "Twilight observatory",
     "access": "public",
-    "hook": "Vesper, sunset warning; optional Observatory of Unchosen Lives (SQ-11), within the same site"
+    "hook": "Selûne, sunset warning; optional Observatory of Unchosen Lives (SQ-11), within the same site"
   },
   {
     "id": "LOC-TE-07",
@@ -417,7 +417,7 @@
     "district": "DIST-CI",
     "name": "Throne and ritual chamber",
     "access": "contested",
-    "hook": "Malachar, Hourglass"
+    "hook": "Bane, Hourglass"
   },
   {
     "id": "LOC-CI-05",

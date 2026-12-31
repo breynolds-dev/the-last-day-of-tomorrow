@@ -1,9 +1,9 @@
 # NPC schedule registry
-Canonical schedules: [schedules.json](schedules.json). 35 significant NPCs and 22 minor NPCs. Times are baseline arrivals; movement and events are conditional on survival and current location. NPCs can depart early enough for scheduled arrivals; when a conflict occurs, actual world state wins. Tock, shrine voices and dormant Celestial Executioner have special availability; listed location is not proof of physical presence. NPCs without moves remain at initial location unless a scheduled event or player action changes it. See [schedule notes](schedule-notes.md).
+Canonical schedules: [schedules.json](schedules.json). 35 significant NPCs and 22 minor NPCs. Times are baseline arrivals; movement and events are conditional on survival and current location. NPCs can depart early enough for scheduled arrivals; when a conflict occurs, actual world state wins. Lathander, shrine voices and dormant Celestial Executioner have special availability; listed location is not proof of physical presence. NPCs without moves remain at initial location unless a scheduled event or player action changes it. See [schedule notes](schedule-notes.md).
 | ID | Name | Role | Initial location |
 |---|---|---|---|
 | NPC-brenda | Brenda | innkeeper | LOC-IN-01 |
-| NPC-tock | Tock | time-bound deity | LOC-IN-01 |
+| NPC-tock | Lathander | local avatar of the god of renewal | LOC-IN-01 |
 | NPC-cluckington | Sir Cluckington | chicken, Grand Archmage | LOC-IN-03 |
 | NPC-bernard | Bernard | false prophet | LOC-OL-01 |
 | NPC-gerald | Gerald | retired adventurer | LOC-OL-02 |
@@ -15,12 +15,12 @@ Canonical schedules: [schedules.json](schedules.json). 35 significant NPCs and 2
 | NPC-kevin | Kevin | cosmic pet | LOC-SA-02 |
 | NPC-executioner | Celestial Executioner | divine construct | LOC-TE-07 |
 | NPC-archivist | Celestial Archivist | librarian | LOC-AR-02 |
-| NPC-malachar | Malachar | minor God of Ambition | LOC-CI-04 |
-| NPC-fortuna | Fortuna | luck goddess | LOC-MK-06 |
-| NPC-mortis | Mortis | death god | LOC-TE-03 |
-| NPC-justicar | Justicar | law god | LOC-TE-04 |
-| NPC-aletheia | Aletheia | knowledge goddess | LOC-TE-05 |
-| NPC-vesper | Vesper | twilight deity | LOC-TE-06 |
+| NPC-malachar | Bane | local avatar of the god of tyranny | LOC-CI-04 |
+| NPC-fortuna | Tymora | luck goddess | LOC-MK-06 |
+| NPC-mortis | Kelemvor | god of the dead | LOC-TE-03 |
+| NPC-justicar | Tyr | god of justice | LOC-TE-04 |
+| NPC-aletheia | Oghma | knowledge god | LOC-TE-05 |
+| NPC-vesper | Selûne | moon goddess | LOC-TE-06 |
 | NPC-clerk47 | Divine Clerk 47 | celestial clerk | LOC-AR-01 |
 | NPC-king | King Osric | king | LOC-CR-01 |
 | NPC-ambassador | Ambassador Pell | celestial diplomat | LOC-CR-06 |
@@ -52,7 +52,7 @@ Canonical schedules: [schedules.json](schedules.json). 35 significant NPCs and 2
 | NPC-mechanic | Mechanic | minor recurring NPC | LOC-AC-07 |
 | NPC-handler | Feed clerk | minor recurring NPC | LOC-SA-03 |
 | NPC-fireworks | Fireworks technician | minor recurring NPC | LOC-SA-04 |
-| NPC-priest | Fortuna priest | minor recurring NPC | LOC-TE-02 |
+| NPC-priest | Tymora priest | minor recurring NPC | LOC-TE-02 |
 | NPC-lawyer | Temple lawyer | minor recurring NPC | LOC-TE-04 |
 | NPC-embassy | Embassy attendant | minor recurring NPC | LOC-TE-07 |
 | NPC-cobbler | Cobbler | minor recurring NPC | LOC-TR-04 |

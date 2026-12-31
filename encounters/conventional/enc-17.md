@@ -7,7 +7,7 @@ LOC-CI-02 · EVT-60 · 16:15
 A vast sentinel declares that the apocalypse is outside normal visiting hours.
 
 ## Trigger
-Actual corridor security activates16:15 if not manually disabled. This is mundane magical security, not Malachar Rule anchor; no hidden additional barrier. Before activation passage free subject to ordinary Citadel access.
+Actual corridor security activates16:15 if not manually disabled. This is mundane magical security, not Bane Rule anchor; no hidden additional barrier. Before activation passage free subject to ordinary Citadel access.
 
 ## Roster and budget
 | Variant | Creatures (pinned SRD references) | XP | Four level11 PCs |

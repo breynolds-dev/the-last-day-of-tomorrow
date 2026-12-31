@@ -25,7 +25,7 @@ Reveals K02, O03. Public-facing sign, copy, counter, perimeter or witnessed scen
 ## CL-08: Gerald's luck memoir
 Location LOC-OL-02; 06:00–18:00; 10 min.
 
-Written memoir describes Larry accidentally rescuing Fortuna and losing employer property. Gerald's accompanying written memoir notes that the blessing covers Larry's immediate purpose, not the employer's prize, and identifies the fireplace sword and improbable-travel boots as separate leads.
+Written memoir describes Larry accidentally rescuing Tymora and losing employer property. Gerald's accompanying written memoir notes that the blessing covers Larry's immediate purpose, not the employer's prize, and identifies the fireplace sword and improbable-travel boots as separate leads.
 
 Reveals K03, K18, O18, O36. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-gerald.
 

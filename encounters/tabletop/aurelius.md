@@ -10,7 +10,7 @@ For read-aloud, actual permission and document handling, prepared/unprepared tac
 - **Correct assessment:** CL-37/38/39 establish wrong beneficiary. Compare contract and ledger after 08:40 (10 min); Tamsin issues correction (10 min). Arrange treasury appointment (5 min), then present after 09:20 (10 min).
 - **Exemption:** certified award-class exemption (10 min request, 5 min issue, 10 min presentation) ends assessment. Attendance permission alone is not release.
 - **Audit the auditor:** prove his omitted fee income (CL-37/38/60; public return, 15 min); offer lawful private correction. He accepts valid evidence instead of demanding an impossible payment.
-- **Audit Malachar:** actual evidence of undeclared divine income (CL-23 or equivalent; 10 min to present, 10 min request) earns a signed inquiry for Justicar, not automatic divine authority or debt forgiveness.
+- **Audit Bane:** actual evidence of undeclared divine income (CL-23 or equivalent; 10 min to present, 10 min request) earns a signed inquiry for Tyr, not automatic divine authority or debt forgiveness.
 - **Preparation:** use valid exemption, actual Fire protection and cover or leave the treasury; leverage normal spells or creative access. Valid paperwork never needs a persuasion roll.
 
 ## If combat starts

@@ -8,6 +8,8 @@
 
 **File names:** Eastwick-P00-Academy-Refresher.mp4; Eastwick-P00-Academy-Transcript.md; Eastwick-P00-Academy-Captions.srt. Source chapter and maps have not been altered by registering the video.
 
+**Deity conversion note (2026-12-30):** P00–P03 were produced before the [approved Faerûn pantheon conversion](faerun-pantheon.md). Their old deity names or portrayals may be stale; written chapters govern. Preserve original media, transcripts and approvals as production evidence, and review/re-edit only affected sections when the owner reprioritizes videos. P04–P09 remain paused.
+
 ## P00 chapter markers
 | Timestamp | Topic |
 |---|---|
@@ -32,7 +34,7 @@
 3. Storyboard 10–12 compact sections as needed: restrained animation, chapter/title cards, canonical maps and existing authorized portraits; pause-friendly tables/quick cards. Companion transcript carries exact source references. No soundtrack required; consistent narration. Exact chapter overrides spoken summary.
 4. Render private MP4 with timestamps, captions and transcript; inspect legibility, decode duration/audio/video, listen and compare where possible, note limitations. Owner reviews, then mark approved. If chapter changes, mark stale until reviewed against new content.
 5. Register filename, source version, episode duration, chapter markers, coverage IDs, owner-reviewed status and limitations here, cross-reference private journal and playback. Never expose private media IDs or hidden maps to public player records. Avoid large Git binary.
- 
+
 MOD-04 written timeline is complete (PR #111, both private journals verified). MOD-15 is now in production; P00 remains current and unchanged. Earlier broad prep videos E01–E09 and their transcripts exist in private Library; scope audit recorded below. No new rendered media claimed until technical and privacy checks pass.
 
 ## MOD-15 scope audit and production queue

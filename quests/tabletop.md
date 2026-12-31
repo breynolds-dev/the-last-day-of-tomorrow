@@ -7,7 +7,7 @@ DM spoilers. Pick a hook when the party visits its actual location. No mandatory
 Each lead below gives actual evidence, not an automatic award of all listed facts. Full linked scenes preserve alternate approaches, failure details and clue scope.
 
 ### [FL-01 — Missing Sock Brotherhood](false-leads/fl-01.md)
-A damp sock appears in a sealed laundry basket. A customer whispers that the Brotherhood has begun its sacrifices. Location: LOC-TR-02. Relevant NPC: NPC-launderer. 
+A damp sock appears in a sealed laundry basket. A customer whispers that the Brotherhood has begun its sacrifices. Location: LOC-TR-02. Relevant NPC: NPC-launderer.
 
 > Sister Rinse: 'We do not worship socks. We invoice them.'
 
@@ -19,7 +19,7 @@ A damp sock appears in a sealed laundry basket. A customer whispers that the Bro
 **Resolve:** Ask for dispatch demonstration; sort one parcel (5 min) for cooperation. If laundry goes hostile, use ENC-09 only if actually triggered. **Payoff:** The guild's route map and normal loan options for ART-15 and ITEM-35; learn route, not permanent possession.
 
 ### [FL-02 — King Is a Mimic](false-leads/fl-02.md)
-A courtier swears the king's mouth snapped shut on a silver spoon. Surely the monarch has been replaced. Location: LOC-CR-01. Relevant NPC: NPC-dentist. 
+A courtier swears the king's mouth snapped shut on a silver spoon. Surely the monarch has been replaced. Location: LOC-CR-01. Relevant NPC: NPC-dentist.
 
 > Dentist: 'His Majesty has a bite problem. Not a succession problem.'
 
@@ -31,7 +31,7 @@ A courtier swears the king's mouth snapped shut on a silver spoon. Surely the mo
 **Resolve:** Deliver service card to attendant (5 min); inspect reward notice after 09:10. The king is not a mimic. **Payoff:** Benign introduction and actual reward-contract evidence, not a signed treasury pass.
 
 ### [FL-03 — End Is Nigh](false-leads/fl-03.md)
-Bernard has predicted the end of the world in twenty-seven different ways. Today's pamphlet includes an alarming amount of cheese. Location: LOC-OL-07. Relevant NPC: NPC-bernard. 
+Bernard has predicted the end of the world in twenty-seven different ways. Today's pamphlet includes an alarming amount of cheese. Location: LOC-OL-07. Relevant NPC: NPC-bernard.
 
 > Bernard: 'I have never been wrong about the world ending eventually.'
 
@@ -43,7 +43,7 @@ Bernard has predicted the end of the world in twenty-seven different ways. Today
 **Resolve:** Compare dates and manuscripts; genuine priest's warning matters, Bernard's does not. **Payoff:** K09/K11/K12/K26 as actually revealed by CL-22/85; no guaranteed safe outlet.
 
 ### [FL-04 — Cheese Conspiracy](false-leads/fl-04.md)
-Two cheesemakers accuse each other of practicing forbidden dairy magic. One displays a cheese wheel with a suspicious bite taken out of it. Location: LOC-MK-05. Relevant NPC: NPC-cheese. 
+Two cheesemakers accuse each other of practicing forbidden dairy magic. One displays a cheese wheel with a suspicious bite taken out of it. Location: LOC-MK-05. Relevant NPC: NPC-cheese.
 
 > Cheesemaker: 'It's not a cult. It's a competitive market with extremely aggressive samples.'
 
@@ -55,7 +55,7 @@ Two cheesemakers accuse each other of practicing forbidden dairy magic. One disp
 **Resolve:** Compare rival menus and observe real cellar test after 11:10; spoiled ooze is a separate encounter. **Payoff:** Finite absorption principle and a cooperative research contact, not a guaranteed safe outlet.
 
 ### [FL-05 — Invisible Assassin](false-leads/fl-05.md)
-An apparently empty tray moves across the embassy lobby. Someone shouts that an assassin is hiding in plain sight. Location: LOC-TE-07. Relevant NPC: NPC-embassy. 
+An apparently empty tray moves across the embassy lobby. Someone shouts that an assassin is hiding in plain sight. Location: LOC-TE-07. Relevant NPC: NPC-embassy.
 
 > Attendant: 'That is our tea service. We have been trying to locate the person carrying it.'
 
@@ -67,7 +67,7 @@ An apparently empty tray moves across the embassy lobby. Someone shouts that an 
 **Resolve:** Ask invisible servant to identify themselves and put down tray (5 min); help with actual source of invisibility if possible. Read dossier after 10:00. **Payoff:** Visitor instructions and evidence of the real divine siphon; no automatic immunity or saving Pell.
 
 ### [FL-06 — Haunted Outhouse](false-leads/fl-06.md)
-A voice from a public convenience complains that someone has flushed a library book into the wrong dimension. Location: LOC-TR-06. Relevant NPC: local witness or sign; no required actor. 
+A voice from a public convenience complains that someone has flushed a library book into the wrong dimension. Location: LOC-TR-06. Relevant NPC: local witness or sign; no required actor.
 
 > A muffled archive assistant: 'Please stop returning things through the plumbing.'
 
@@ -80,7 +80,7 @@ A voice from a public convenience complains that someone has flushed a library b
 **Resolve:** Test tied object, read sign, use actual shortcut to AR-05; inspect map. Staff areas require permission. **Payoff:** O05/O06/O08 and physical shortcut access; separate visitor permit/loan remains necessary.
 
 ### [FL-07 — Twelve Dead Wizards](false-leads/fl-07.md)
-The mechanic has received twelve death-related repair invoices bearing the exact same signature. Location: LOC-AC-07. Relevant NPC: NPC-mechanic. 
+The mechanic has received twelve death-related repair invoices bearing the exact same signature. Location: LOC-AC-07. Relevant NPC: NPC-mechanic.
 
 > Mechanic: 'The professor insists he is not a repeat customer. Technically, he is a repeat professor.'
 
@@ -93,7 +93,7 @@ The mechanic has received twelve death-related repair invoices bearing the exact
 **Resolve:** Compare policy, invoices and death contract; offer chess or another genuine challenge under ENC-05. **Payoff:** Restoration knowledge, spare body lead, and the option of genuine challenge; no free staff or elixir.
 
 ### [FL-08 — Missing Left Shoes](false-leads/fl-08.md)
-A cobbler's customers have all lost exactly their left shoes. The right shoes are arranged in a neat and insulting pile. Location: LOC-TR-04. Relevant NPC: NPC-fey. 
+A cobbler's customers have all lost exactly their left shoes. The right shoes are arranged in a neat and insulting pile. Location: LOC-TR-04. Relevant NPC: NPC-fey.
 
 > Fey: 'Right shoes? What kind of monster do you take me for?'
 
@@ -105,7 +105,7 @@ A cobbler's customers have all lost exactly their left shoes. The right shoes ar
 **Resolve:** Request stray shoe (5 min), offer to fey; follow actual ART-31 exchange if desired, not a second favor. **Payoff:** Coin lead plus actual possibility of ART-31 exchange; no free Coin.
 
 ### [FL-09 — Golden Chicken Cult](false-leads/fl-09.md)
-A group of robed wizards kneels before a chicken wearing a tiny wizard's hat. Location: LOC-MK-04. Relevant NPC: NPC-wizard. 
+A group of robed wizards kneels before a chicken wearing a tiny wizard's hat. Location: LOC-MK-04. Relevant NPC: NPC-wizard.
 
 > Disgraced wizard: 'He beat us fairly. That is the humiliating part.'
 
@@ -117,7 +117,7 @@ A group of robed wizards kneels before a chicken wearing a tiny wizard's hat. Lo
 **Resolve:** Inspect certificate, congratulate chicken and seek cellar invitation; genuine certificate supports ENC-07. **Payoff:** Divine appointment principle, passage and hat lead; no automatic deity tag.
 
 ### [FL-10 — Impossible Lottery](false-leads/fl-10.md)
-Every ticket Larry touches seems to win, including one that was accidentally used as a napkin. Location: LOC-MK-06. Relevant NPC: NPC-bookmaker. 
+Every ticket Larry touches seems to win, including one that was accidentally used as a napkin. Location: LOC-MK-06. Relevant NPC: NPC-bookmaker.
 
 > Pip Odds: 'I have checked the tickets. I am now considering checking the laws of nature.'
 
@@ -129,7 +129,7 @@ Every ticket Larry touches seems to win, including one that was accidentally use
 **Resolve:** Compare signed ledger and blessing docket; observe an actual draw/Larry if present. No need to attack him. **Payoff:** K03/K04/O23 and normal ART-23 purchase or contest option.
 
 ### [FL-11 — Dragon's Secret](false-leads/fl-11.md)
-The heroes receive an enormous bill while a clerk quietly attempts to hide a second ledger under a third ledger. Location: LOC-CR-04. Relevant NPC: NPC-clerk. 
+The heroes receive an enormous bill while a clerk quietly attempts to hide a second ledger under a third ledger. Location: LOC-CR-04. Relevant NPC: NPC-clerk.
 
 > Tamsin: 'The dragon is very thorough. Especially about other people's taxes.'
 
@@ -142,7 +142,7 @@ The heroes receive an enormous bill while a clerk quietly attempts to hide a sec
 **Resolve:** Compare public accounts and seek correction or exemption under ENC-04. **Payoff:** Lawful accounting leverage and Crown/refund receipt leads, not automatic release.
 
 ### [FL-12 — Cursed Portrait](false-leads/fl-12.md)
-A painting depicts the heroes standing triumphantly over a dead god. In the next panel the city no longer exists. Location: LOC-OL-04. Relevant NPC: NPC-painter. 
+A painting depicts the heroes standing triumphantly over a dead god. In the next panel the city no longer exists. Location: LOC-OL-04. Relevant NPC: NPC-painter.
 
 > Ivo: 'I paint possibilities, not promises. Please stop asking for lottery numbers.'
 
@@ -154,7 +154,7 @@ A painting depicts the heroes standing triumphantly over a dead god. In the next
 **Resolve:** Compare conditional operator-death plates after 10:10; return for dawn layer after 13:15. **Payoff:** K12/K26/O55 from actual plates, K01/K27 from later layers; no certainty of any proposed tactic.
 
 ### [FL-13 — Mayor's Evil Twin](false-leads/fl-13.md)
-A citizen reports seeing the mayor attend two painfully boring meetings at once. Location: LOC-CR-04. Relevant NPC: NPC-clerk. 
+A citizen reports seeing the mayor attend two painfully boring meetings at once. Location: LOC-CR-04. Relevant NPC: NPC-clerk.
 
 > Tamsin: 'The duplicate volunteered. Honestly, that is the suspicious part.'
 
@@ -166,7 +166,7 @@ A citizen reports seeing the mayor attend two painfully boring meetings at once.
 **Resolve:** Read council minutes and compare public charter; discuss actual signing authority. **Payoff:** O46/K14 and conceptual authority distinction; no duplicate's signature automatically authentic.
 
 ### [FL-14 — Mysterious Sandwich](false-leads/fl-14.md)
-A cook guards one sandwich more carefully than the royal treasury guards its gold. Location: LOC-MK-05. Relevant NPC: NPC-cook. 
+A cook guards one sandwich more carefully than the royal treasury guards its gold. Location: LOC-MK-05. Relevant NPC: NPC-cook.
 
 > Nana: 'It is perfectly safe to eat. That is literally the point.'
 
@@ -178,7 +178,7 @@ A cook guards one sandwich more carefully than the royal treasury guards its gol
 **Resolve:** Inspect recipe and utensils; acquire ART-10 before noon using its actual terms. Spoon and Decanter separate. **Payoff:** O15/O32 and actual item only if acquired; no extra magical sandwich.
 
 ### [FL-15 — Broken Clockmaker](false-leads/fl-15.md)
-Three clocks disagree about the hour, yet all agree that something terrible happens at sunset. Location: LOC-OL-03. Relevant NPC: NPC-clockmaker. 
+Three clocks disagree about the hour, yet all agree that something terrible happens at sunset. Location: LOC-OL-03. Relevant NPC: NPC-clockmaker.
 
 > Orla: 'The clocks aren't broken. The universe is being very unprofessional.'
 
@@ -190,7 +190,7 @@ Three clocks disagree about the hour, yet all agree that something terrible happ
 **Resolve:** Read notes, compare instruments after 10:15; seek ART-22 through normal terms. **Payoff:** K15/K27/O22; extension item only through real loan/purchase.
 
 ### [FL-16 — Suspicious Merchant](false-leads/fl-16.md)
-An antiques dealer sells objects that look like they were stolen from a god's junk drawer. Location: LOC-MK-07. Relevant NPC: NPC-merchant. 
+An antiques dealer sells objects that look like they were stolen from a god's junk drawer. Location: LOC-MK-07. Relevant NPC: NPC-merchant.
 
 > Merrin: 'Discarded, not stolen. I have a receipt from a deity with terrible handwriting.'
 
@@ -202,7 +202,7 @@ An antiques dealer sells objects that look like they were stolen from a god's ju
 **Resolve:** Inspect catalog and disposal ledger after 08:30; actual auction terms apply. **Payoff:** Coin location and shield/key leads; no free purchases.
 
 ### [FL-17 — Library Murder](false-leads/fl-17.md)
-A sign announces a murder in the archives. Below it, someone has written 'NO ACTUAL MURDERING, PLEASE.' Location: LOC-AR-01. Relevant NPC: NPC-clerk47. 
+A sign announces a murder in the archives. Below it, someone has written 'NO ACTUAL MURDERING, PLEASE.' Location: LOC-AR-01. Relevant NPC: NPC-clerk47.
 
 > Clerk 47: 'The victim is late for his own reenactment. Again.'
 
@@ -214,7 +214,7 @@ A sign announces a murder in the archives. Below it, someone has written 'NO ACT
 **Resolve:** Read city-side sign, return overdue book from AR-05 under ENC-07; staged mystery poster optional. **Payoff:** O47/O52 and actual visitor access if returned; restricted loan separate.
 
 ### [FL-18 — World's Worst Assassin](false-leads/fl-18.md)
-An assassin misses Larry and somehow injures a sign. Larry apologizes for standing in the wrong place. Location: LOC-MK-02. Relevant NPC: NPC-assassin. 
+An assassin misses Larry and somehow injures a sign. Larry apologizes for standing in the wrong place. Location: LOC-MK-02. Relevant NPC: NPC-assassin.
 
 > Nils: 'I was promised a diplomat. This man is aggressively not diplomatic.'
 
@@ -227,19 +227,19 @@ An assassin misses Larry and somehow injures a sign. Larry apologizes for standi
 **Resolve:** Observe actual ambush traces, inspect target sketch or speak to Nils if present; read prize rules for nonviolent route. **Payoff:** K04/K18/O44 only as supported by actual evidence; no need to fight Larry.
 
 ### [FL-19 — Empty Temple](false-leads/fl-19.md)
-An empty shrine answers a prayer in a voice that sounds as though it is coming from inside stone. Location: LOC-TE-05. Relevant NPC: NPC-aletheia. 
+An empty shrine answers a prayer in a voice that sounds as though it is coming from inside stone. Location: LOC-TE-05. Relevant NPC: NPC-aletheia.
 
-> Aletheia: 'I remember being a god. I am starting to forget the rest.'
+> Oghma: 'I remember being a god. I am starting to forget the rest.'
 
 **Truth:** Trapped deity being drained. The trapped deity identifies the siphon; visible gold tears later corroborate direction if drain remains active.
 
-- CL-21 — LOC-TE-05: 11:20–18:00; 10 min handling. Aletheia identifies siphon, original distribution design and ritual shutdown and safe disposition (then release safeguard).
+- CL-21 — LOC-TE-05: 11:20–18:00; 10 min handling. Oghma identifies siphon, original distribution design and ritual shutdown and safe disposition (then release safeguard).
 - CL-81 — LOC-TE-01: 13:00–18:00; 10 min handling. Gold tears flow toward Ambition seal.
 
 **Resolve:** Listen after 11:20, ask about source versus stored power; inspect gold tears after 13:00 if still draining. **Payoff:** K09/K11/K13/K26 as actually revealed; no automatic source isolation.
 
 ### [FL-20 — Festival Fireworks](false-leads/fl-20.md)
-A caretaker is caught trying to interfere with the fireworks display. The technician calls it sabotage; she calls it basic pet care. Location: LOC-SA-04. Relevant NPC: NPC-margaret. 
+A caretaker is caught trying to interfere with the fireworks display. The technician calls it sabotage; she calls it basic pet care. Location: LOC-SA-04. Relevant NPC: NPC-margaret.
 
 > Margaret: 'Would you set off fireworks next to a mountain that has teeth?'
 

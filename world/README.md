@@ -35,4 +35,4 @@ Travel is abstracted in minutes, not a measured street map. Local hub-to-locatio
 - [Trades and Riverside](districts/dist-tr.md) — Laundry guild, tailor and energy research
 - [Old Town](districts/dist-ol.md) — Clockmaker, gallery, retired heroes and false prophets
 - [Celestial Archives](districts/dist-ar.md) — Extradimensional bureaucracy, within the loop
-- [Celestial Citadel](districts/dist-ci.md) — Malachar and the ritual, within the loop
+- [Celestial Citadel](districts/dist-ci.md) — Bane and the ritual, within the loop

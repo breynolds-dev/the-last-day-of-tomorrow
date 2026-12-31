@@ -6,26 +6,26 @@
 
 **Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
 
-**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
+**Detailed encounter chapter (DM only):** [Bane — The God Who Would Have Everything](malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 For six registered level 5 heroes (4–6 attending), six sessions suggested, expandable to eight. Use the KISS tabletop rules; older numerical simulation and optimization material is historical. No mandatory session/loop count, required puzzle order or required boss kill.
 
 For a ready-to-run opening, use [First session](first-session.md) and the full [opening, inn and resets chapter](opening-and-resets.md). For feedback during or after play, use [human tabletop playtesting](../playtests/tabletop.md).
 
 ## DM briefing — what is really happening
 
-**Do not read this section to players.** Eastwick's annual Festival of Divine Appreciation is both a city celebration and public recognition of the six heroes' previous deeds. The actual nature of those deeds is supplied by their players. The festival is a real occasion, not a lure orchestrated by Malachar; individual mishaps can be unrelated to the divine threat.
+**Do not read this section to players.** Eastwick uses established Faerûnian deities through limited local avatars and shrine voices; see [deity conversion and limits](faerun-pantheon.md). The time-loop safeguard is original campaign magic, not a standard divine ability. Eastwick's annual Festival of Divine Appreciation is both a city celebration and public recognition of the six heroes' previous deeds. The actual nature of those deeds is supplied by their players. The festival is a real occasion, not a lure orchestrated by Bane; individual mishaps can be unrelated to the divine threat.
 
-Malachar, minor God of Ambition, wants to concentrate the pantheon's power in the Hourglass of Eternity. The network was built to redistribute divine energy; he has repurposed it for ascension and wrongly believes reality can withstand the accumulation. His mistake is dangerous, not a reason to make every petty thief or broken machine his accomplice. The gradual divine depletion and later collapse arise from the connected ritual. The Academy's faulty regulator, Larry's fortune, Kevin's care problems, and municipal absurdities have their own local causes. Saving the city does not require solving all of them.
+Bane’s local avatar wants to consolidate the participating gods’ power in the Hourglass of Eternity and establish absolute control over the network. Originally built for redistribution, the network is now being misused; he wrongly believes Eastwick can withstand the accumulation. His mistake is dangerous, not a reason to make every petty thief or broken machine his accomplice. The gradual divine depletion and later collapse arise from the connected ritual. The Academy's faulty regulator, Larry's fortune, Kevin's care problems, and municipal absurdities have their own local causes. Saving the city does not require solving all of them.
 
-Tock, God of Second Chances, in an emergency activates the safeguard and chooses the heroes because their names are on a festival banner. His administrative sarcasm covers genuine concern; he wants someone capable of finding and applying a safe solution before the reality fails. He is not omniscient and does not tell the players the ending at breakfast. Ordinary dawn restoration lets the heroes remember and learn. He introduces the safeguard after the first actual reset; never force it if they solve the day without one.
+Lathander, the Morninglord and god of renewal, acts through a local avatar. In an emergency he activates the safeguard and chooses the heroes because their names are on a festival banner. His administrative sarcasm covers genuine concern; he wants someone capable of finding and applying a safe solution before the reality fails. He is not omniscient and does not tell the players the ending at breakfast. Ordinary dawn restoration lets the heroes remember and learn. He introduces the safeguard after the first actual reset; never force it if they solve the day without one.
 
 ### Causal overview (not a route)
 
 - **Festival invitation → ordinary relationships and evidence.** Players can enjoy contests, make friends, decline honors, investigate or leave. The morning mishaps visibly demonstrate that actual interventions change the day.
 - **Connected ritual → depletion → manifestations → impending collapse.** Repeated observation, public records, testimony and original network evidence independently expose the cause. The embassy incident, divine paperwork, depleted gods and Archive can clarify authority and the network; not all must be solved.
 - **16:00 gateway → accessible Citadel.** Physical access, labeled source and outlets become available through actual routes. No particular NPC, key item, class, boss kill or required high-level spell.
-- **Stop ritual → make stored power safe → release safeguard.** Source control (or willing Malachar) stops accumulation; choose safe return, contain, willing Kevin or grounding, or a credible real alternative. A functional chosen outlet normally works in a 15-minute scene after source off; release with party agreement at the accessible control. Killing Malachar alone is no solution; restoration may still occur. No numerical energy ledger.
-- **Unresolved deadline / total active PC death / unanimous voluntary reset / actual reality destruction → dawn.** Preserve knowledge and established exceptions; no forced final reset. At release Tock warns: “When you pull this, tomorrow is real. So is everything you have done today.” Actual casualties and gear remain; ordinary post-victory resurrection possible.
+- **Stop ritual → make stored power safe → release safeguard.** Source control (or willing Bane) stops accumulation; choose safe return, contain, willing Kevin or grounding, or a credible real alternative. A functional chosen outlet normally works in a 15-minute scene after source off; release with party agreement at the accessible control. Killing Bane alone is no solution; restoration may still occur. No numerical energy ledger.
+- **Unresolved deadline / total active PC death / unanimous voluntary reset / actual reality destruction → dawn.** Preserve knowledge and established exceptions; no forced final reset. At release Lathander warns: “When you pull this, tomorrow is real. So is everything you have done today.” Actual casualties and gear remain; ordinary post-victory resurrection possible.
 
 ### Cast in one page
 
@@ -33,15 +33,15 @@ These are DM orientation cues, not automatic clues or universal motives to revea
 | Actor | Role and useful portrayal |
 |---|---|
 | Brenda, innkeeper | Hospitable, practical, dry, cares about business and guests. Festival program and odd table coin, not divine omniscience. |
-| Tock | Sarcastic about bureaucracy but sincerely protective. Bound safeguard; explains actual reset, not all secrets. |
+| Lathander | Sarcastic about bureaucracy but sincerely protective. Bound safeguard; explains actual reset, not all secrets. |
 | King Osric & Sir Reginald Valebourne | Public honors and municipal duty; Reginald is athletic, imposing, formal and absurdly proud of inherited techniques. Honor, lawful access or other real preparation can matter, not mandatory combat. |
 | Lucky Larry | Unnaturally fortunate prize guardian. Bounded luck manifestations, blessing has actual suppressible weaknesses. Not all lottery evidence is conspiracy. |
-| Archmage Fizzlewick & Professor Mortimer | Earnest demonstrator; curious scholar and continuing research. Faulty regulator is preventable; Mortimer's network return is not unlimited teleportation and he is not Malachar's agent. |
+| Archmage Fizzlewick & Professor Mortimer | Earnest demonstrator; curious scholar and continuing research. Faulty regulator is preventable; Mortimer's network return is not unlimited teleportation and he is not Bane's agent. |
 | Margaret & Kevin | Caretaker and cosmic pet; treat Kevin as an actual creature with needs, not a mandatory monster to slay. Fireworks risk and missing toy are real distinct causes. |
 | Aurelius Goldscale | Royal auditor; procedural precision. Evidence, actual lawful access and alternatives can avoid combat. |
 | Ambassador Pell, Divine Clerk 47, Celestial Executioner and Archivist | Diplomatic crisis, lawful scope and celestial bureaucracy. Actual death, records, commands, permissions, appointments and restrictions matter. No automatic hostile mandate or forced fight. |
-| Fortuna, Mortis, Justicar, Aletheia, Vesper | Gods with specific authority, conditions and actual appearances; divine weakening is real if drain persists. They are potential witnesses/allies, not compulsory keys or instant solutions. |
-| Malachar | Ambitious, gravely mistaken, potentially persuadable with evidence and feasible safe disposition. Four actual defenses; killing him is neither required nor sufficient. |
+| Tymora, Kelemvor, Tyr, Oghma, Selûne | Local avatars and shrine voices with specific authority, conditions and actual appearances; divine weakening is real if drain persists. They are potential witnesses/allies, not compulsory keys or instant solutions. |
+| Bane | Ambitious, gravely mistaken, potentially persuadable with evidence and feasible safe disposition. Four actual defenses; killing him is neither required nor sufficient. |
 
 For actor portrayal during play, ask: what does this person want *right now*, what can they actually observe, what could they offer, and what changes if their circumstance has already changed? Never telegraph a secret as known to an ordinary citizen. Let someone who has actually gained evidence be a credible witness; no omniscient rumor generator.
 

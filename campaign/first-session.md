@@ -15,7 +15,7 @@ Set aside about 30–45 minutes as needed, not world time. Tell players they are
 - Character-driven light comedy with real stakes, escalating existential danger, possible death, repeated scenes and animal danger. Discuss boundaries; allow pause, fade-to-black, skip repeated distressing material, breaks and opt-outs. No player has to experience an uncomfortable scene to progress.
 - Ask whether players want the time-loop premise openly stated or discovered naturally; regardless, keep cause, antagonist, solutions and secret rewards private. Obtain individual consent to a potential temporary whole-sheet exchange and no-penalty opt-out. Do not reveal puzzle answers. If consent changes, respect it.
 - Shared in-world time, not a real-world timer; warn of known timing costs before action. Repetition can be summarized after reliable demonstration. Standard D&D skill/spell/rest/combat rules; no required successful roll to learn core evidence.
-- Absences: with 4–6 attending, absent bodies are suspended under Tock's safeguard, unavailable to act or provide gear/resources, no involuntary death. Milestones and Sparks still apply to all six; personal contest prizes require actual participation. Returning heroes rejoin in safe actual circumstances with actual current resources. If fewer than four agree on side scene or postpone. No enemy rescaling midfight; choose variant for new encounters by actual attendance, not a temporary split group.
+- Absences: with 4–6 attending, absent bodies are suspended under Lathander's safeguard, unavailable to act or provide gear/resources, no involuntary death. Milestones and Sparks still apply to all six; personal contest prizes require actual participation. Returning heroes rejoin in safe actual circumstances with actual current resources. If fewer than four agree on side scene or postpone. No enemy rescaling midfight; choose variant for new encounters by actual attendance, not a temporary split group.
 - Explain the extra mechanics if the players want spoiler discussion; otherwise introduce Sparks and shop after first actual reset, Echo at first death, Gifts at actual milestones, and optional anomaly only if triggered. No mandatory shop or swap.
 
 ## Before players arrive (about 15 minutes DM prep)
@@ -31,7 +31,7 @@ Set aside about 30–45 minutes as needed, not world time. Tell players they are
 
 > A rooster announces the morning with the confidence of a creature that has never paid rent. Somewhere below, a bell rings, and the smell of toast becomes the smell of something considerably less edible. Beyond the window festival banners proclaim the city's gratitude to its gods — and, in letters almost as large, to you. A voice from downstairs calls, “Breakfast! Don't worry about the smell!”
 
-Ask each hero, “What do you want from a day off? Who do you want to talk to first?” Give the party a specific location and time, not a menu of hidden rewards. Common room ten minutes away. Breakfast burns at 06:00 in the ordinary baseline; Brenda can be questioned after arrival. If they go straight out, respect it. Under the table is a marked coin (CL-45, 5 min to examine; Brenda's consent, 1 cp replacement and separate 5 min acquisition). Do not disclose the power merely because they notice the shim. See the owning [inn chapter](opening-and-resets.md) for dialogue, item card, actual outcomes and first reset. CL-01 is a ten-minute Tock conversation only after first actual reset, not free foreknowledge at breakfast.
+Ask each hero, “What do you want from a day off? Who do you want to talk to first?” Give the party a specific location and time, not a menu of hidden rewards. Common room ten minutes away. Breakfast burns at 06:00 in the ordinary baseline; Brenda can be questioned after arrival. If they go straight out, respect it. Under the table is a marked coin (CL-45, 5 min to examine; Brenda's consent, 1 cp replacement and separate 5 min acquisition). Do not disclose the power merely because they notice the shim. See the owning [inn chapter](opening-and-resets.md) for dialogue, item card, actual outcomes and first reset. CL-01 is a ten-minute Lathander conversation only after first actual reset, not free foreknowledge at breakfast.
 
 ## Orient them to Eastwick
 
@@ -75,7 +75,7 @@ Do not narrate events the party cannot witness. Use the event guide for actual r
 | 12:00–15:59 | Executioner and independent shadows noon; deputy lunch coverage; gold tears 13:00 if drain active; probability test 13:30, seal fracture 14:00, divine manifestations 15:00. |
 | 16:00–18:00 | Gateway 16:00, ascension intensifies 17:00 if source on, conditional overload 17:15, final unraveling 17:59 if unresolved, default deadline 18:00. Hourglass extension changes final cue/deadline only to 18:29/18:30. |
 
-If the heroes prevent any incident, do not force it elsewhere. Local festival mishaps are not all caused by Malachar. If players learn the truth early, allow them to act on it; no required number of loops or first-session catastrophe.
+If the heroes prevent any incident, do not force it elsewhere. Local festival mishaps are not all caused by Bane. If players learn the truth early, allow them to act on it; no required number of loops or first-session catastrophe.
 
 ### Example approaches
 
@@ -88,7 +88,7 @@ For a practical example of six simultaneous festival choices, read [the worked m
 
 ## First reset or session handoff
 
-If a genuine reset occurs, use the [opening/reset chapter](opening-and-resets.md): repeat motifs, Tock explains the safeguard and the first-reset Spark/shop introduction, restore actual baseline, retain knowledge/Gifts/Sparks/permanent upgrades. No reset merely to finish the session. If a player dies, Echo rather than reset unless all active PCs die. If first-loop victory actually happens, use the three finale objectives and finality warning; no forced failure.
+If a genuine reset occurs, use the [opening/reset chapter](opening-and-resets.md): repeat motifs, Lathander explains the safeguard and the first-reset Spark/shop introduction, restore actual baseline, retain knowledge/Gifts/Sparks/permanent upgrades. No reset merely to finish the session. If a player dies, Echo rather than reset unless all active PCs die. If first-loop victory actually happens, use the three finale objectives and finality warning; no forced failure.
 
 For three-hour table time, suggested 10 minutes setup, 15 introductions/plan, 130 play, 10 break, 15 debrief. Cut between groups at meaningful decisions. End at the next real choice, not a prescribed timestamp. Write: active names; loop/world clock/location; what actually changed; discoveries and reliable routines; unique item custody and normal remaining resources; Sparks/gifts only if relevant; next action. Ask “What do you want to try next? What did you enjoy? Was anything unclear or uncomfortable?” Do not record planned scenes as actual sessions. [Human playtest notes](../playtests/tabletop.md) optional.
 

@@ -7,12 +7,12 @@
 - At 17:00 the connected source intensifies; warn about the open containment bays. At 17:15 release happens only if the source is still connected AND actual bays remain open. Evaluate completed interventions first. No numerical threshold, automatic damage or second wave.
 - An already-selected finite elemental roster occupies the bays. Close each actual bay gate (one Utilize within 5 ft) before release, or isolate the source (one Utilize at accessible labeled control). Closed bays retain their actual occupants. No forced encounter.
 - Released elementals are distressed, not interested in destroying the world. Communicate, offer quiet containment, protect operators, bypass, evacuate or fight as circumstances warrant.
-- Local weather regulators affect only the released creatures within this chamber. Cutoffs are independent of source, stored power, Malachar's anchors and safeguard. Defeating or returning the roster is not required for victory.
+- Local weather regulators affect only the released creatures within this chamber. Cutoffs are independent of source, stored power, Bane's anchors and safeguard. Defeating or returning the roster is not required for victory.
 - The ordinary deadline is 18:00; valid extension to 18:30 changes no earlier event. No cinematic pause. Three actual finale objectives, not three weather fixtures.
 
 ## Arrival and warning
 
-The public embassy gateway and known Archive bridge open at 16:00, taking five and ten minutes respectively to the Citadel landing. The landing is the hub; ten minutes from it to another Citadel site, fifteen between nonhub sites. A genuinely used service detour adds ten minutes. Follow actual hall security and access; [the Citadel defense chapter](citadel-defense-encounter.md) describes maintenance alternatives. Reaching the energy chamber does not require defeating Malachar or the Sentinel. See [travel](../world/travel.md).
+The public embassy gateway and known Archive bridge open at 16:00, taking five and ten minutes respectively to the Citadel landing. The landing is the hub; ten minutes from it to another Citadel site, fifteen between nonhub sites. A genuinely used service detour adds ten minutes. Follow actual hall security and access; [the Citadel defense chapter](citadel-defense-encounter.md) describes maintenance alternatives. Reaching the energy chamber does not require defeating Bane or the Sentinel. See [travel](../world/travel.md).
 
 Read on approaching the chamber before release; vary lamps and gates to fit their state:
 
@@ -32,9 +32,9 @@ The labels show the physical gates, auxiliary cutoffs and source breaker. Tell p
 
 **Water Elemental (six attendance).** A twisting mass of water with an indistinct face. It understands Primordial (Aquan). Its movement and pressure express distress; it seeks a quiet stable space and is capable of hurting anyone obstructing it. “Let the current settle,” if intelligible. It does not consume divine power simply because it is water.
 
-**Tock.** Only at the established accessible console/lever when appropriate, explains the permanent release after the first two objectives are actually satisfied. His serious warning is not an emergency power valve, teleport, new ally during combat or permission to bypass party assent.
+**Lathander.** Only at the established accessible console/lever when appropriate, explains the permanent release after the first two objectives are actually satisfied. His serious warning is not an emergency power valve, teleport, new ally during combat or permission to bypass party assent.
 
-**Malachar.** Only if actually present and able to interfere. His source, personal defenses and actual cooperation remain separate. Use [Malachar's chapter](malachar-encounter.md) for his profile, proof and authority; never relocate him to create a compulsory battle.
+**Bane.** Only if actually present and able to interfere. His source, personal defenses and actual cooperation remain separate. Use [Bane's chapter](malachar-encounter.md) for his profile, proof and authority; never relocate him to create a compulsory battle.
 
 ## Evidence and operating information
 
@@ -155,9 +155,9 @@ The creatures are dangerous because actual movement, field effects and saves can
 
 ## The three objectives and the real clock
 
-1. Stop accumulation: use a labeled reachable source control, one Utilize (about a minute in exploration), or actual willing Malachar. Off means no new draw, NOT safe storage. Stopping the source after release does not remove actual elementals.
+1. Stop accumulation: use a labeled reachable source control, one Utilize (about a minute in exploration), or actual willing Bane. Off means no new draw, NOT safe storage. Stopping the source after release does not remove actual elementals.
 2. Safe disposition: after isolation, select an intact accessible route (recipient channels, sealed storage, grounding or willing calm Kevin connected at landing after harmless compatibility demonstration and actual handler arrangement). Usually a 15-minute scene including choice and operation. In combat one Utilize starts it, then defend real work. Interrupted progress pauses rather than restarts; acknowledge any actual partial safe result. Never invent a compulsory second outlet or extra machinery action. A credible faster solution can work.
-3. Actual release: confirm source off and stored power safe, at console or west-bay lever hear Tock's warning, obtain agreement and one Utilize. No new timer, forced death, free healing, reset cleanup or mandatory elemental defeat.
+3. Actual release: confirm source off and stored power safe, at console or west-bay lever hear Lathander's warning, obtain agreement and one Utilize. No new timer, forced death, free healing, reset cleanup or mandatory elemental defeat.
 
 If the warning lamp shows the source off but storage unsafe:
 
@@ -167,7 +167,7 @@ Once genuinely safe:
 
 > The storage indicator settles to a steady light. Whatever remains of the escaped weather does not change the reading.
 
-Before commitment, Tock warns: “When you pull this, tomorrow is real. So is everything you have done today.” Pause for actual agreement and the release action. Only when permanent release actually occurs, read:
+Before commitment, Lathander warns: “When you pull this, tomorrow is real. So is everything you have done today.” Pause for actual agreement and the release action. Only when permanent release actually occurs, read:
 
 > The next second arrives, and then another.
 
@@ -175,7 +175,7 @@ Use the warning before commitment, not as narration of a choice the party hasn't
 
 ### Worked shared-clock examples (hypothetical, not recorded play)
 
-Six attending, two groups approach. At 16:50 the throne team starts a feasible ten-minute discussion with Malachar, while the energy team travels from the landing ten minutes. Both finish at 17:00; the source intensifies only if still connected at that cue. If Malachar agrees to stop the source but hasn't done so, don't treat discussion as isolation. Energy team at the console can isolate it in one minute, completing 17:01, then start ordinary safe disposition immediately and finish 17:16 if uninterrupted. At 17:15 no release because source is actually off. A group at the throne does not automatically learn this; actual communication or a direct fifteen-minute trip is required. Do not sum concurrent times.
+Six attending, two groups approach. At 16:50 the throne team starts a feasible ten-minute discussion with Bane, while the energy team travels from the landing ten minutes. Both finish at 17:00; the source intensifies only if still connected at that cue. If Bane agrees to stop the source but hasn't done so, don't treat discussion as isolation. Energy team at the console can isolate it in one minute, completing 17:01, then start ordinary safe disposition immediately and finish 17:16 if uninterrupted. At 17:15 no release because source is actually off. A group at the throne does not automatically learn this; actual communication or a direct fifteen-minute trip is required. Do not sum concurrent times.
 
 Alternatively at 17:14 the team has already reached two gates and closes them with real actions; only unclosed occupied bays release at 17:15 if source remains connected. A new action begun at 17:15 is too late to prevent that release. Actual completed actions at the cue count first. The late team cannot retroactively close a gate merely because they know the layout. If it isolates source afterward, the current threat is still real but no further wave occurs.
 

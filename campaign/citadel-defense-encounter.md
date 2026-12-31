@@ -41,7 +41,7 @@ Only describe present, working equipment and surviving creatures. If the hall is
 
 These independent clues support route knowledge and eventual safe shutdown; they do not open gateway early, grant local authorization, switch off security remotely or substitute for source isolation. Optional applicable DC15 clue handling can shorten the existing listed examination by five minutes (minimum one) or add detail. It is not mandatory and grants no separate access. See [Temple clue records](../knowledge/scenes/dist-te.md), [Archive clue records](../knowledge/scenes/dist-ar.md) and [travel](../world/travel.md).
 
-A lawful Justicar order supported by actual evidence can authorize named source operators and suspend Malachar's distribution delegation, not automatically command unrelated hall security. A local maintenance authorization is narrower. Read [negotiation and lawful shutdown](../finale/authority.md) for the authority that actually applies. Do not make either document compulsory when the physical switch or detour is available.
+A lawful Tyr order supported by actual evidence can authorize named source operators and suspend Bane's distribution delegation, not automatically command unrelated hall security. A local maintenance authorization is narrower. Read [negotiation and lawful shutdown](../finale/authority.md) for the authority that actually applies. Do not make either document compulsory when the physical switch or detour is available.
 
 ## Peaceful passage and preparation
 
@@ -127,7 +127,7 @@ If players attack the response relay first, show the extra firing cease while or
 A successfully disabled or authorized hall permits actual progress. A party may bypass it without changing the condition of the guards. If partial, keep real damage and surviving opponents, current switch and field state, actual exits and authorization. A late arrival sees actual hall condition, not a reset-at-timestamp respawn.
 
 - The 16:30 anchors flare only if still connected. No hall cutoff disables Life, Form, Power or Rule. A genuine lawful suspension or physical anchor interaction remains separate.
-- Malachar's 16:45 rehearsal and 17:00 ritual depend on his actual presence and source connection. Source off doesn't automatically make stored power safe. Follow [Malachar's chapter](malachar-encounter.md) and [active finale](../finale/tabletop.md).
+- Bane's 16:45 rehearsal and 17:00 ritual depend on his actual presence and source connection. Source off doesn't automatically make stored power safe. Follow [Bane's chapter](malachar-encounter.md) and [active finale](../finale/tabletop.md).
 - The 17:15 release needs actual active source and open bays; no additional wave because this hall was skipped. No automatic item, treasure, title, energy safety or final victory from clearing the room. Distinct real achievement may qualify under ordinary Sparks rules, not repeated combat farming.
 - Deadline is 18:00 or actual valid extended 18:30; the reset takes precedence at that exact deadline unless ending already achieved. No earlier event shifts. Do not trade actual time for an assumed free detour or force an encounter if the path is already safe.
 

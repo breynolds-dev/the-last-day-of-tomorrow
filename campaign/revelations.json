@@ -91,7 +91,7 @@
   },
   {
     "id": "R05",
-    "title": "Malachar and the original network",
+    "title": "Bane and the original network",
     "facts": [
       "K09",
       "K10",
@@ -105,7 +105,7 @@
       "CL-28",
       "CL-92"
     ],
-    "delivery": "Name Malachar when evidence acquired; establish his ambition and mistaken premise without implying all unrelated disasters are his work.",
+    "delivery": "Name Bane when evidence acquired; establish his ambition and mistaken premise without implying all unrelated disasters are his work.",
     "prompt": "What was the device designed to do?",
     "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
   },
@@ -144,7 +144,7 @@
       "CL-03",
       "CL-28"
     ],
-    "delivery": "Before actual release give Tock warning; list actual casualties, unresolved obligations and spent resources, never require perfect outcome.",
+    "delivery": "Before actual release give Lathander warning; list actual casualties, unresolved obligations and spent resources, never require perfect outcome.",
     "prompt": "Is this the timeline you want to keep?",
     "rule": "Candidates support the revelation theme; award only exact reveals on actual scene. No prerequisite ordering."
   }

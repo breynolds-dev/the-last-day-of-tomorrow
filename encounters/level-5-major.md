@@ -45,10 +45,11 @@ AC 16; HP 95 / 110 / 125; Speed 40, Fly 40; Str 18 Dex 14 Con 15 Int 17 Wis 16 C
 - Roar (Recharge 5–6): telegraph 15-ft cone; next turn DC 14 Wis, 3d6 Psychic half on success, on fail Frightened until end of next target turn. Replaces three escalating roars and paralysis.
 - Counterspell (level 3) 1/loop, Int DC 14, normal reaction. Overdue Parchment 1/loop as an action: one visible target within 30 ft DC 14 Dex or Restrained until end of its next turn (action DC 14 Athletics/Acrobatics frees). No legendary actions. Library jurisdiction, staff warnings and ordinary access unchanged.
 
-## ENC-08 — Malachar
+<a id="enc-08--malachar"></a>
+## ENC-08 — Bane
 AC 18; HP 125 / 145 / 160; Speed 30, Fly 40; Str 16 Dex 14 Con 17 Int 16 Wis 14 Cha 18; Con +6, Wis +5, Cha +7 saves.
 - Multiattack twice: Scepter +7 melee 5 ft, 1d8+4 Force; or divine bolt +7 ranged 90 ft, 1d8+4 Radiant (choose separately).
 - Catastrophe (Recharge 5–6): telegraph a 15-ft radius within 60 ft; next turn DC 15 Dex, 5d6 Force half. Not a spell; ordinary cover and movement apply.
 - Supernatural Voice (1/loop): one visible creature within 60 ft hearing him DC 15 Wis or Frightened until end of its next turn. No forced suicide or stun.
-- Once per round after another creature's turn Malachar may fly up to 15 ft without opportunity attacks or make one Scepter strike; never both. Incapacitated creatures cannot use this option.
+- Once per round after another creature's turn Bane may fly up to 15 ft without opportunity attacks or make one Scepter strike; never both. Incapacitated creatures cannot use this option.
 - Life restores full profile HP at start of next scheduled turn after death. Form retains ordinary non-divine damage immunity and execution protection. Power restores 15 HP at start of own turn while active. Rule only commands actually bound constructs. Accessible controls each take one Utilize action; no alternate phase after success. Do not require combat to reach a source control, use an outlet, or release the safeguard. If existing artifacts legitimately bypass defenses, honor them.

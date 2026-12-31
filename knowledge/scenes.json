@@ -7,8 +7,8 @@
       "end": "18:00"
     },
     "minutes": 10,
-    "sourceKey": "Tock's account",
-    "evidence": "Ask why breakfast repeats. After first reset Tock explains dawn restoration, boundary and final-state permanence.",
+    "sourceKey": "Lathander's account",
+    "evidence": "Ask why breakfast repeats. After first reset Lathander explains dawn restoration, boundary and final-state permanence.",
     "reveals": [
       "K01",
       "K15",
@@ -204,7 +204,7 @@
     },
     "minutes": 10,
     "sourceKey": "Lottery ledger",
-    "evidence": "Larry's signatures, blessing anniversary and real collateral accidents. The signed lottery notice identifies Fortuna as grantor, records a failed attempt becoming fortunate through an existing collateral cause, and lists the outcome-altering ring as a separate prize candidate. Public safety notice describes actual pavilion hazard inventory and steward-authorized assignments; no automatic luck counters or new causes. Fortuna's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.",
+    "evidence": "Larry's signatures, blessing anniversary and real collateral accidents. The signed lottery notice identifies Tymora as grantor, records a failed attempt becoming fortunate through an existing collateral cause, and lists the outcome-altering ring as a separate prize candidate. Public safety notice describes actual pavilion hazard inventory and steward-authorized assignments; no automatic luck counters or new causes. Tymora's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.",
     "reveals": [
       "K03",
       "K04",
@@ -238,7 +238,7 @@
     },
     "minutes": 10,
     "sourceKey": "Gerald's luck memoir",
-    "evidence": "Written memoir describes Larry accidentally rescuing Fortuna and losing employer property. Gerald's accompanying written memoir notes that the blessing covers Larry's immediate purpose, not the employer's prize, and identifies the fireplace sword and improbable-travel boots as separate leads.",
+    "evidence": "Written memoir describes Larry accidentally rescuing Tymora and losing employer property. Gerald's accompanying written memoir notes that the blessing covers Larry's immediate purpose, not the employer's prize, and identifies the fireplace sword and improbable-travel boots as separate leads.",
     "reveals": [
       "K03",
       "K18",
@@ -270,8 +270,8 @@
       "end": "18:00"
     },
     "minutes": 15,
-    "sourceKey": "Fortuna docket",
-    "evidence": "Public blessing docket names Larry, finite causal outcomes, immediate intent, suppression and revocation. Fortuna's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.",
+    "sourceKey": "Tymora docket",
+    "evidence": "Public blessing docket names Larry, finite causal outcomes, immediate intent, suppression and revocation. Tymora's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.",
     "reveals": [
       "K03",
       "K04",
@@ -538,7 +538,7 @@
     },
     "minutes": 15,
     "sourceKey": "Divine charter",
-    "evidence": "Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling. Public safety commentary explains scoped lethal-method review, contradictory identity evidence and Bow/Gaze notice cadence; no automatic exemption.",
+    "evidence": "Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Tyr to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling. Public safety commentary explains scoped lethal-method review, contradictory identity evidence and Bow/Gaze notice cadence; no automatic exemption.",
     "reveals": [
       "K07",
       "K08",
@@ -673,7 +673,7 @@
     },
     "minutes": 10,
     "sourceKey": "Shrine voice or illuminated inscription",
-    "evidence": "Aletheia identifies siphon, original distribution design and dual victory conditions. Aletheia identifies Malachar as the siphon operator, notes finite compatible sink capacity, and explains that the safeguard must actually be disengaged after shutdown and safe disposal. Temple emergency escort notice identifies sanctuary lamp, procession standard and arbitration chime; actual evacuation and division of duties remain separate. Plaza safety notice identifies joint delegate briefing, procession markers and voluntary neutral refuge.",
+    "evidence": "Oghma identifies siphon, original distribution design and dual victory conditions. Oghma identifies Bane as the siphon operator, notes finite compatible sink capacity, and explains that the safeguard must actually be disengaged after shutdown and safe disposal. Temple emergency escort notice identifies sanctuary lamp, procession standard and arbitration chime; actual evacuation and division of duties remain separate. Plaza safety notice identifies joint delegate briefing, procession markers and voluntary neutral refuge.",
     "reveals": [
       "K09",
       "K11",
@@ -775,7 +775,7 @@
       "end": "18:00"
     },
     "minutes": 10,
-    "sourceKey": "Vesper warning",
+    "sourceKey": "Selûne warning",
     "evidence": "Deity names anchors, stored energy and permanence after safeguard disengages. The explanation explicitly distinguishes operator death from stored energy removal and names source isolation, safe disposition, and safeguard release as separate requirements.",
     "reveals": [
       "K10",
@@ -914,7 +914,7 @@
     },
     "minutes": 15,
     "sourceKey": "Historic distribution register",
-    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose. Emergency escort appendix identifies plaza ward cutoffs and evacuation procedure. Separate engineering appendix labels the energy chamber auxiliary pressure, circulation and turbulence controls, which do not control the divine energy ledger. Escort appendix identifies actual safe-route briefing and separate responsibilities.",
+    "evidence": "Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Tyr to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose. Emergency escort appendix identifies plaza ward cutoffs and evacuation procedure. Separate engineering appendix labels the energy chamber auxiliary pressure, circulation and turbulence controls, which do not control the divine energy ledger. Escort appendix identifies actual safe-route briefing and separate responsibilities.",
     "reveals": [
       "K10",
       "K11",
@@ -1172,7 +1172,7 @@
     },
     "minutes": 10,
     "sourceKey": "Contest rules",
-    "evidence": "Winner receives prize; steward may reassign Larry; blessing is personal. Steward notice describes actual prize custody during safety inspection, lawful deputy handoff and optional practice relay; rehearsal is not a prize contest. Fortuna's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.",
+    "evidence": "Winner receives prize; steward may reassign Larry; blessing is personal. Steward notice describes actual prize custody during safety inspection, lawful deputy handoff and optional practice relay; rehearsal is not a prize contest. Tymora's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.",
     "reveals": [
       "K18"
     ],
@@ -2269,7 +2269,7 @@
       "end": "18:00"
     },
     "minutes": 10,
-    "sourceKey": "Mortis offer",
+    "sourceKey": "Kelemvor offer",
     "evidence": "Ask deity about Phoenix negotiation; precise mechanics Phase 4.",
     "reveals": [
       "O21"
@@ -2878,7 +2878,7 @@
     },
     "minutes": 10,
     "sourceKey": "Tailor's blessing repair order",
-    "evidence": "Larry's old cloak repair order cites Fortuna blessing and collateral protection of wearer, not his employer's prize.",
+    "evidence": "Larry's old cloak repair order cites Tymora blessing and collateral protection of wearer, not his employer's prize.",
     "reveals": [
       "K03",
       "K18"
@@ -3022,7 +3022,7 @@
     },
     "minutes": 10,
     "sourceKey": "Former pilgrim donation record",
-    "evidence": "Witness account documents Larry rescuing Fortuna and her blessing.",
+    "evidence": "Witness account documents Larry rescuing Tymora and her blessing.",
     "reveals": [
       "K03"
     ],

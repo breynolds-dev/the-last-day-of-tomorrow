@@ -5,19 +5,20 @@ export function build(read){
  const rows=[];
  const add=(kind,id,name,path,extra={})=>rows.push({kind,id,name,path,...extra});
  const scenes=read('knowledge/scenes.json'), placements=read('artifacts/placements.json');
+ const deityAliases={'NPC-tock':'Tock','NPC-malachar':'Malachar','NPC-fortuna':'Fortuna','NPC-mortis':'Mortis','NPC-justicar':'Justicar','NPC-aletheia':'Aletheia','NPC-vesper':'Vesper'};
  for(const [kind,path,name,location] of [
  ['district','world/districts.json','name','hub'],['location','world/locations.json','name','id'],
  ['npc','npcs/schedules.json','name','initial'],['event','timeline/events.json','description','location'],
  ['intervention','timeline/interventions.json','name','location'],['fact','knowledge/facts.json','statement',null],
  ['clue','knowledge/scenes.json','sourceKey','location']]){
- for(const r of read(path))add(kind,r.id,r[name],path,{...(location?{location:r[location]}:{}),...(r.time?{time:r.time}:{}),...(r.window?{window:r.window}:{}),...(kind==='npc'?{role:r.role,moves:r.moves}:{}),...(kind==='fact'?{scenes:scenes.filter(s=>s.reveals.includes(r.id)).map(s=>s.id)}:{}),...(kind==='clue'?{facts:r.reveals,minutes:r.minutes,requiresFlags:r.requiresFlags}:{}),...(kind==='location'?{access:r.access,district:r.district}:{})});
+ for(const r of read(path))add(kind,r.id,r[name],path,{...(location?{location:r[location]}:{}),...(r.time?{time:r.time}:{}),...(r.window?{window:r.window}:{}),...(kind==='npc'?{role:r.role,moves:r.moves,...(deityAliases[r.id]?{aliases:[deityAliases[r.id]]}:{})}:{}),...(kind==='fact'?{scenes:scenes.filter(s=>s.reveals.includes(r.id)).map(s=>s.id)}:{}),...(kind==='clue'?{facts:r.reveals,minutes:r.minutes,requiresFlags:r.requiresFlags}:{}),...(kind==='location'?{access:r.access,district:r.district}:{})});
  }
  for(const dir of ['core','additional','standard'])for(const r of read('artifacts/'+dir+'/index.json')){
  const p=placements.find(p=>p.id===r.id||p.id===r.placementId||p.artifactId===r.id||p.itemId===r.id);
  if(!p)throw Error('Missing placement '+r.id);
  add('item',r.id,r.name,'artifacts/'+dir+'/'+r.file,{location:p.location,window:p.window,attunement:r.attunement,aliases:[...new Set([p.id,r.placementId,'PLACE-'+r.id.split('-').pop()].filter(a=>a&&a!==r.id))]});
  }
- const major=[['Sir Reginald','sir-reginald','LOC-CR-02'],['Lucky Larry','lucky-larry','LOC-MK-02'],['Kevin','kevin','LOC-SA-02'],['Aurelius','aurelius','LOC-CR-03'],['Mortimer','mortimer','LOC-AC-04'],['Celestial Executioner','celestial-executioner','LOC-TE-07'],['Celestial Archivist','celestial-archivist','LOC-AR-02'],['Malachar','malachar','LOC-CI-04']];
+ const major=[['Sir Reginald','sir-reginald','LOC-CR-02'],['Lucky Larry','lucky-larry','LOC-MK-02'],['Kevin','kevin','LOC-SA-02'],['Aurelius','aurelius','LOC-CR-03'],['Mortimer','mortimer','LOC-AC-04'],['Celestial Executioner','celestial-executioner','LOC-TE-07'],['Celestial Archivist','celestial-archivist','LOC-AR-02'],['Bane (local avatar)','malachar','LOC-CI-04']];
  major.forEach(([name,file,location],i)=>add('encounter','ENC-'+String(i+1).padStart(2,'0'),name,'encounters/'+file+'.md',{location}));
  for(const [kind,dir] of [['encounter','encounters/conventional'],['quest','quests/false-leads'],['quest','quests/standalone'],['festival','festival'],['ending','finale/endings'],['route','finale/routes'],['session','campaign/sessions']])for(const r of read(dir+'/index.json'))add(kind,r.id,r.name||r.title,dir+'/'+r.file,{location:r.location||r.hookLocation,window:r.window||r.hookWindow,time:r.time,variants:r.variants?.map(v=>({id:v.id,xp:v.xp}))});
  return JSON.parse(JSON.stringify(rows));

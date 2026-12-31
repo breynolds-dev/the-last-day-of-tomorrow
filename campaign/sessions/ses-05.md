@@ -14,7 +14,7 @@ Use actual Citadel access, optional ENC-17 security, ENC-08 anchor telegraphs an
 When the party first understands the actual victory condition, each PC chooses a Temporal Gift (once per campaign). If actual release succeeds, run ending now; otherwise record exact missing condition and possible next run.
 
 ## Debrief
-Has the ritual stopped? Is the stored power safe? Can Tock’s safeguard be released? What remains in the way?
+Has the ritual stopped? Is the stored power safe? Can Lathander’s safeguard be released? What remains in the way?
 
 ## Retrieve only as needed
 Facts: K10, K12, K13, K16, K25, K26, K28. Events: EVT-12, EVT-60, EVT-61, EVT-62, EVT-13, EVT-63. Encounters: ENC-08, ENC-17, ENC-18.

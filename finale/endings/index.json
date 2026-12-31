@@ -42,15 +42,15 @@
   {
     "id": "END-06",
     "name": "A Lesson in Humility",
-    "trigger": "Malachar voluntarily complied with shutdown before release",
+    "trigger": "Bane voluntarily complied with shutdown before release",
     "outlet": "any",
     "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
     "file": "end-06.json"
   },
   {
     "id": "END-07",
-    "name": "How to Kill a God",
-    "trigger": "Malachar actually dead at release and no pending special restoration remains",
+    "name": "Defeat the Avatar",
+    "trigger": "Bane’s actual local avatar defeated at release and no pending special restoration remains",
     "outlet": "any",
     "status": "narrative design; conditional selection tested; tabletop and full route feasibility pending",
     "file": "end-07.json"

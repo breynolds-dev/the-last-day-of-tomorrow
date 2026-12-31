@@ -1,6 +1,6 @@
 # Opening, recurring motifs and resets — A Wonderful Day to Die
 
-**DM only.** This is the owning detailed opening scene for the guest rooms and Rusty Hourglass Inn, breakfast (EVT-01), Brenda, and Tock's first explanation. Six registered level-5 heroes; four to six attending. Use [first-session preparation](first-session.md) for character creation and choosing first destinations. Morning catastrophe is not required. Unless otherwise identified, descriptions and dialogue below are original optional staging, not new setting mechanics or scheduled actors.
+**DM only.** This is the owning detailed opening scene for the guest rooms and Rusty Hourglass Inn, breakfast (EVT-01), Brenda, and Lathander's first explanation. Six registered level-5 heroes; four to six attending. Use [first-session preparation](first-session.md) for character creation and choosing first destinations. Morning catastrophe is not required. Unless otherwise identified, descriptions and dialogue below are original optional staging, not new setting mechanics or scheduled actors.
 
 ## At the table
 
@@ -9,7 +9,7 @@
 | 06:00, guest rooms (LOC-IN-02) | Heroes wake. Scorched breakfast in the common room (EVT-01); ask each hero what they want from today. |
 | Inn common room (LOC-IN-01) | Ten minutes from guest rooms; public seating, Brenda if present, visitor program, wobbling table and the unusual coin. |
 | 06:00–18:00 | Inn open in the baseline; actual state and people govern. Discover coin: 5 min; acquire with consent and replacement: separate 5 min, 1 cp. |
-| First actual reset, at dawn | Restore morning state; repeat motifs; Tock introduces the loop and Sparks. CL-01: 10-minute meaningful conversation in the inn. |
+| First actual reset, at dawn | Restore morning state; repeat motifs; Lathander introduces the loop and Sparks. CL-01: 10-minute meaningful conversation in the inn. |
 | Later dawns | Preserve discoveries, Gifts, Sparks and approved persistent upgrades; restore ordinary world/resources. Roll Soul Swap only if machine active. |
 
 **Why this scene matters:** give the heroes a home and ordinary people worth saving; offer tangible information without making breakfast a required quest. There is no mandatory first encounter, scripted death, or automatic item award. No tactical map is necessary for this noncombat room. Should a player initiate violence, use ordinary 2024 movement, initiative, furniture cover where actually available, and NPC reactions; do not add a combat roster.
@@ -38,7 +38,7 @@ If Brenda is absent, remove her from the box; describe what is actually there. I
 
 ### Cast and responses
 
-**Brenda (NPC-brenda) — innkeeper.** Ordinary working proprietor; suggested appearance: sleeves rolled, apron, practical boots, hair tied back, small scrap of paper with breakfast and room tasks. Voice brisk, hospitable, dry. She wants guests fed, the table stable, the seats available and her business unbroken. She knows the program and the inn's odd household objects; she is not secretly in Malachar's plot and cannot explain the divine emergency. Do not invent new stat blocks, guards, shop stock, or a free disguise. She begins at the inn; ordinary state remains until affected.
+**Brenda (NPC-brenda) — innkeeper.** Ordinary working proprietor; suggested appearance: sleeves rolled, apron, practical boots, hair tied back, small scrap of paper with breakfast and room tasks. Voice brisk, hospitable, dry. She wants guests fed, the table stable, the seats available and her business unbroken. She knows the program and the inn's odd household objects; she is not secretly in Bane's plot and cannot explain the divine emergency. Do not invent new stat blocks, guards, shop stock, or a free disguise. She begins at the inn; ordinary state remains until affected.
 
 | Question or behavior | Suggested response (if present) |
 |---|---|
@@ -52,7 +52,7 @@ If Brenda is absent, remove her from the box; describe what is actually there. I
 
 **Ordinary guests** are local people or festival visitors; use brief role descriptions only (a tired traveler, a family reading the program, a guest trying to steady a mug). No new timed NPC or clue source. They can discuss what they have actually seen. If players help them, use ordinary reactions. No automatic coin, favor, clue or Sparks for a pleasant conversation.
 
-**Tock (NPC-tock)** is the God of Second Chances, bound to the emergency safeguard. His listed inn location is not evidence that he is physically standing at the counter on the first morning. Before an actual reset do not offer his complete explanation as a free clue. He communicates when the established reset/safeguard permits it. His goal is to keep reality intact and help the heroes find a real solution, not engineer punishment. He chose them because their names were on the banner during an emergency, not as prophesied chosen ones.
+**Lathander (NPC-tock)** is the Morninglord, god of renewal; his local avatar is bound to the existing emergency safeguard. His listed inn location is not evidence that he is physically standing at the counter on the first morning. Before an actual reset do not offer his complete explanation as a free clue. He communicates when the established reset/safeguard permits it. His goal is to keep reality intact and help the heroes find a real solution, not engineer punishment. He chose them because their names were on the banner during an emergency, not as prophesied chosen ones.
 
 ### Run the common room
 
@@ -74,7 +74,7 @@ Only say the coin is free if actually removed. Neither completion requires spend
 
 ### Item quick card — Coin of Catastrophic Misfortune (ART-01)
 
-One physical artifact, no attunement. Tarnished coin; inscription “It could be worse.” While holding, Magic action once per loop; no save or concentration. One minute, 30-ft emanation centered on coin. Suppresses Lucky Larry's **Fortuna's Favorite and Failing Upward** and only other explicitly designated divine luck. Reentry before expiry suppresses again; leaving restores unsuppressed protections. Does not change already resolved damage or hazards, ordinary Lucky, Portent, Heroic Inspiration, Advantage, Legendary Resistance, or unrelated divine defenses. Activation requires legal Magic action; already active divine suppression persists in antimagic. Normal movement/throw/carry rules. Transfer/rest does not recharge. Reset restores single coin under table, unused charge, morning snapshot. No automatic gold, XP, new item, or reward for repeated discovery. For the relevant encounter use [Lucky Larry](../encounters/tabletop/lucky-larry.md), not an old level-11 profile.
+One physical artifact, no attunement. Tarnished coin; inscription “It could be worse.” While holding, Magic action once per loop; no save or concentration. One minute, 30-ft emanation centered on coin. Suppresses Lucky Larry's **Tymora's Favorite and Failing Upward** and only other explicitly designated divine luck. Reentry before expiry suppresses again; leaving restores unsuppressed protections. Does not change already resolved damage or hazards, ordinary Lucky, Portent, Heroic Inspiration, Advantage, Legendary Resistance, or unrelated divine defenses. Activation requires legal Magic action; already active divine suppression persists in antimagic. Normal movement/throw/carry rules. Transfer/rest does not recharge. Reset restores single coin under table, unused charge, morning snapshot. No automatic gold, XP, new item, or reward for repeated discovery. For the relevant encounter use [Lucky Larry](../encounters/tabletop/lucky-larry.md), not an old level-11 profile.
 
 ### Outcome and ripple
 
@@ -100,7 +100,7 @@ Use only what is witnessed or learned from actual witnesses and records. These b
 | 11:00 | Fireworks and possible Kevin panic only under actual triggers; cancellation and calming are separate. |
 | 12:00 | Independent shadows if visible: “Your shadow finishes turning a fraction after you do.” No automatic damage or condition. Executioner pursuit only with actual mandate. |
 | 13:00 | Golden tears at Temple Square if drain active. No effect if source already isolated. |
-| 15:00 | Weakened gods at their actual scheduled locations and state; Aletheia may lose the thread of a sentence. |
+| 15:00 | Weakened gods at their actual scheduled locations and state; Oghma may lose the thread of a sentence. |
 | 16:00–17:15 | Gateway opens at 16:00, source-connected ascension intensifies 17:00, conditional overload 17:15. Do not force a battle. |
 | 17:30 and 17:59 | If visible, sun hesitates, then unraveling cue before unresolved default deadline. Extension delays final collapse cue to 18:29. |
 
@@ -112,7 +112,7 @@ If the party has resolved the danger, describe the actual stillness or signs of 
 
 ## 4. First actual reset — never script it
 
-Reset only at: ordinary 18:00 deadline (18:30 with a valid once-per-loop Hourglass of Procrastination extension); actual death of all active time-bound PCs; unanimous voluntary choice of participating players using their marks (no exploration action, during combat at end of current turn); or actual destruction of bounded reality. Resolve simultaneous lethal effects before checking total death. A single death, losing a fight, a bad roll, Malachar dying, or reaching a session break do not reset. If already victorious, no new loop.
+Reset only at: ordinary 18:00 deadline (18:30 with a valid once-per-loop Hourglass of Procrastination extension); actual death of all active time-bound PCs; unanimous voluntary choice of participating players using their marks (no exploration action, during combat at end of current turn); or actual destruction of bounded reality. Resolve simultaneous lethal effects before checking total death. A single death, losing a fight, a bad roll, Bane dying, or reaching a session break do not reset. If already victorious, no new loop.
 
 **Read aloud — at restored 06:00**
 
@@ -120,11 +120,12 @@ Reset only at: ordinary 18:00 deadline (18:30 with a valid once-per-loop Hourgla
 
 If a player already knows the premise, shorten rather than pretend surprise; ask what their hero remembers. Do not decide their feelings. If prior loss was distressing, use a short neutral transition rather than graphic replay.
 
-### Tock speaks
+<a id="tock-speaks"></a>
+### Lathander speaks
 
-> “Congratulations. Yesterday has been canceled. Well, technically today. I'm Tock. God of Second Chances. I borrowed your names from that enormous banner because the alternative was paperwork and universal annihilation. You remember. Most people don't. You can change what happens. You cannot keep everything you take.”
+> “Congratulations. Yesterday has been canceled. Well, technically today. I am Lathander, the Morninglord. You might say we are trying a new beginning. I borrowed your names from that enormous banner because the alternative was paperwork and universal annihilation. You remember. Most people don't. You can change what happens. You cannot keep everything you take.”
 
-This is the initial bound communication permitted by the first reset, not a physical teleport or an omniscient answer to all questions. The deeper conversation, **Tock's Account (CL-01)**, is at the common room 06:00–18:00 after first reset, ten minutes of meaningful questioning to establish dawn restoration, temporal boundary and final-state permanence (K01, K15, K27). Give core facts without a successful check; optional DC 15 handling rule as elsewhere. Make the immediately relevant reset rules clear without demanding a roll. Exact meaningful clue conversation still has its normal location and time. Tock does not automatically reveal the villain, routes, other clues or puzzle solution.
+This is the initial bound communication permitted by the first reset, not a physical teleport or an omniscient answer to all questions. The deeper conversation, **Lathander's Account (CL-01)**, is at the common room 06:00–18:00 after first reset, ten minutes of meaningful questioning to establish dawn restoration, temporal boundary and final-state permanence (K01, K15, K27). Give core facts without a successful check; optional DC 15 handling rule as elsewhere. Make the immediately relevant reset rules clear without demanding a roll. Exact meaningful clue conversation still has its normal location and time. Lathander does not automatically reveal the villain, routes, other clues or puzzle solution.
 
 **Sample exchange — if asked**:
 - “Why us?” — “I was looking for someone qualified. Your names were the largest thing I could read.” Emergency safeguard, no prophecy.
@@ -144,7 +145,7 @@ This is the initial bound communication permitted by the first reset, not a phys
 1. Finish actual triggering effect; note cause and approximate world time.
 2. Restore 06:00 world, ordinary items, cash, HP, slots, conditions, NPCs and recorded character baselines. Normal saved attunements restored. A reset is not a Long Rest; no completion features.
 3. Keep player memories, discoveries, notes, reliable routines, earned Gifts, Sparks and approved permanent shop/level upgrades. Gift uses refresh. Ordinary purchases, potions, loaned items, temporary spell effects and consumed gear do not accumulate; use the specific exceptions already stated.
-4. All six registered heroes receive qualifying Sparks regardless of attendance; before first introduction credit already earned achievements now. Tock's shop is at dawn before leaving the inn, no travel/world time. No spending while absent, dead or swapped; purchases are optional. No death/reset reward.
+4. All six registered heroes receive qualifying Sparks regardless of attendance; before first introduction credit already earned achievements now. Lathander's shop is at dawn before leaving the inn, no travel/world time. No spending while absent, dead or swapped; purchases are optional. No death/reset reward.
 5. Restore original identities first. If the optional Observatory machine was activated and not permanently shut down, roll one d4 at dawn: 1 original bodies, 2–4 Soul Swap among eligible consenting present living players, no reroll. If inactive/disabled, no roll. No first-reset automatic swap.
 6. Rejoin absent heroes at safe actual moments; record actual attendance. Do not rescale established encounters mid-loop or add absent PCs as anchors. Ask what the heroes do differently.
 
@@ -162,7 +163,7 @@ At first reliable route, understanding divine depletion, and understanding actua
 
 Use a brief motif: “The rooster again.” “The same bell.” “Brenda reaches for the toast.” Do not repeat all read-aloud each time. On changed mornings acknowledge only actual actions. If party chooses to rest or explore instead of solving mystery, let them. When the players are stalled, ask what question they want answered and provide two actual accessible independent leads from the [revelation guide](revelations.md), not a new arbitrary clue.
 
-At final victory, the party must have actually stopped ritual, made stored power safe and unanimously agreed to release Tock's safeguard using actual control. No free last reset; actual casualties, conditions, gear and obligations remain. Only if they subsequently reach tomorrow and the inn survives:
+At final victory, the party must have actually stopped ritual, made stored power safe and unanimously agreed to release Lathander's safeguard using actual control. No free last reset; actual casualties, conditions, gear and obligations remain. Only if they subsequently reach tomorrow and the inn survives:
 
 > The rooster calls. The bell rings a beat you have never heard before. Below, the toast smells exactly as toast ought to smell.
 

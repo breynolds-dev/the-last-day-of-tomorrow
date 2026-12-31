@@ -87,7 +87,7 @@
     }
   ],
   "hook": "A vast sentinel declares that the apocalypse is outside normal visiting hours.",
-  "trigger": "Actual corridor security activates16:15 if not manually disabled. This is mundane magical security, not Malachar Rule anchor; no hidden additional barrier. Before activation passage free subject to ordinary Citadel access.",
+  "trigger": "Actual corridor security activates16:15 if not manually disabled. This is mundane magical security, not Bane Rule anchor; no hidden additional barrier. Before activation passage free subject to ordinary Citadel access.",
   "map": "80×40 ft hall; entrances west/east; control alcove (40,35); sentinel (40,20); pillars (25,10),(55,30); armor variant flanks. Actual corridor detour via marked service alcove adds10 min.",
   "alternate": "Read public sign and turn maintenance switch (two Utilize actions at alcove); known procedure no check. Alternate detour costs10 min and bypasses combat if open. Genuine maintenance authorization grants safe passage.",
   "reward": "No mandatory fight before anchors; combat defeat does not stop source or remove energy.",

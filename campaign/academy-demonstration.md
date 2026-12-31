@@ -14,7 +14,7 @@
 
 **What the party can gain:** public evidence of a repeatable weakness; actual prevention, rescue or containment; staff cooperation; a single powerful potion if legitimately obtained or physically acquired; a useful opening to request Mortimer's later research permission. No admission prize, duplicate potion, automatic permit, or mandatory fight.
 
-**The truth:** the regulator is faulty and the apparatus was badly planned. Fizzlewick sincerely believes the demonstration can be safe. Mortimer is a scholar, not Malachar's agent. This localized accident is independent of the divine catastrophe. Even a perfect rescue here does not stop the festival's other events or the evening reset.
+**The truth:** the regulator is faulty and the apparatus was badly planned. Fizzlewick sincerely believes the demonstration can be safe. Mortimer is a scholar, not Bane's agent. This localized accident is independent of the divine catastrophe. Even a perfect rescue here does not stop the festival's other events or the evening reset.
 
 ## Getting there
 
@@ -30,7 +30,7 @@ The Academy Student at the gate is a minor recurring actor, not a new scheduled 
 
 - **Appearance and voice:** young adult in practical Academy clothes, carrying an armful of curling paper. Speaks quickly, eager to get the program distribution right.
 - **Wants:** direct visitors, finish the assigned task, avoid being blamed for a printing error.
-- **Knows:** where public demonstrations take place, the printed test time, and that staff-only benches require permission. Does not know the elixir's full effect or Malachar's plan.
+- **Knows:** where public demonstrations take place, the printed test time, and that staff-only benches require permission. Does not know the elixir's full effect or Bane's plan.
 - **If asked about the note:** "I was told the smaller print was for people who read smaller print. Apparently the test starts at seven."
 
 The public Safety Pamphlet (CL-33; 06:40–18:00) takes 10 minutes to study. The diagram identifies the 07:15 overload and service cutoff, plus coolant bypass, pressure jacket and heat amplifier; rehearsal notes show the two heat beacons, buckets, and vessel occupancy limits. Confirm the critical fact: the regulator will cause the 07:15 explosion and the service cutoff prevents it (K17); also confirm the public demonstration schedule (O54). No check required. A relevant DC 15 Study/Search/Influence check can save 5 minutes (minimum one minute) or add useful descriptive detail. On failure the fact still becomes clear after ordinary handling time. Handing someone a pamphlet is not by itself proof that they read it.
@@ -221,12 +221,12 @@ The creatures may seek heat or escape rather than attack a particular hero. Tele
 
 If Fizzlewick is safe and present: "The evacuation procedure was a complete success. I would have preferred not to demonstrate it experimentally." Let characters react. Note any remaining burning objects, damaged equipment, missing creatures, or injuries instead of declaring the room pristine. If the bottle was destroyed, the bench bears an empty scorched place where it stood.
 
-**Withdrawal or partial containment:** 
+**Withdrawal or partial containment:**
 > From where you stand, you can still hear the crackle of heat in the demonstration hall. Voices call to each other near the exits. The immediate distance gives you room to decide what to do next.
 
 Use only audible/visible details. If no one remains, omit voices. Staff may ask for further help; the heroes can leave, return or seek another source of evidence. No automatic resolution.
 
-**Arriving after a resolved accident:** 
+**Arriving after a resolved accident:**
 > The sharp smell of scorched metal hangs around the entrance. The program board has been turned sideways, and the hall bears the signs of an emergency rather than a scheduled demonstration.
 
 Adjust to actual repairs, containment and witnesses. A surviving staff member may explain the regulator failure or direct visitors to the mechanic's duplicate diagram. If no accident happened, use the quiet safe conclusion instead. No forced witnesses.
@@ -245,7 +245,7 @@ Player-safe card once identified: one bubbling purple flask labeled "Unlimited m
 DM custody: unclaimed bottle at bench is destroyed by explosion, unless actual acquisition completed first. Safe shutdown preserves it if not taken. Retrieve with permission or actual access in five minutes. No automatic gift, price or replacement at a different vendor. If held/used, record actual owner and use. Next ordinary reset restores the original single dose at the bench; not another permanent copy.
 
 ### What else can be earned?
-- Preventing the accident genuinely for the first time qualifies as a major catastrophe prevented: **2 Temporal Sparks per registered PC**, including absent PCs, credited by Tock after the first reset if earned before introduction. Use EVT-03 as the first-achievement source. Do not award that again on later loops.
+- Preventing the accident genuinely for the first time qualifies as a major catastrophe prevented: **2 Temporal Sparks per registered PC**, including absent PCs, credited by Lathander after the first reset if earned before introduction. Use EVT-03 as the first-achievement source. Do not award that again on later loops.
 - A meaningful distinct secret/weakness actually proved can qualify for 1 Spark under existing rules; use the highest applicable category if discovery and prevention are the same accomplishment. Distinct substantive rescues/creative solutions may qualify under the existing reward rules, no automatic extra Spark for every action. Resolving this conventional encounter alone is not automatically a major encounter reward. No guaranteed XP, gold or inventory beyond the actual potion; preserve standard campaign advancement.
 - Staff cooperation is a reasonable response after a genuine rescue/safe intervention. No automatically signed research access. Asking Mortimer later with credible safety evidence or useful research purpose takes 10 minutes; a genuine useful purpose is granted without a check, disputed request optional Influence DC 15. Alternative staff research permit at Academy Gate: 10 minutes for probability lab access, not Mortimer's office. A later challenge is separate, not required here.
 

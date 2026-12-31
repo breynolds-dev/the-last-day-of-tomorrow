@@ -5,12 +5,12 @@ narrative design; conditional selection tested; tabletop and full route feasibil
 The heroes returned stolen power to its original owners. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
-Use actual RETURN setup and original recipient channels; no required audience. Source can be shut down at either control. Complete release. No required Malachar disposition.
+Use actual RETURN setup and original recipient channels; no required audience. Source can be shut down at either control. Complete release. No required Bane disposition.
 
 ## Scene
 The empty shrine answers in a voice no longer fading. Across the city the gold on the statues runs backward into the stone. For the first time today, the bells ring without hesitation.
 
-> Aletheia (if alive or actually speaking through shrine): 'I remember my name. I remember yours. Thank you.'
+> Oghma (if alive or actually speaking through shrine): 'I remember my name. I remember yours. Thank you.'
 
 Use named speaker only if actual state permits; otherwise narrate observed effects or use later report. No fabricated NPC arrival or resurrection.
 

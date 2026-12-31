@@ -2,15 +2,15 @@
 narrative design; conditional selection tested; tabletop and full route feasibility pending
 
 ## Eligibility (after valid release only)
-Malachar voluntarily complied with shutdown before release. Outlet: any. Other applicable modules can be combined. See [selection](README.md).
+Bane voluntarily complied with shutdown before release. Outlet: any. Other applicable modules can be combined. See [selection](README.md).
 
 ## Actual procedure
 Use ENC-08 F4 negotiation with actual corroborated failure evidence and credible safe alternative; about ten minutes outside combat or meaningful ordinary exchanges on turns if no active attack, as clarified in authority.md. Actual compliant action isolates inlet or relinquishes controls while heroes isolate. Any safe outlet, actual release.
 
 ## Scene
-Malachar looks at the empty vessel. For the first time he has nothing prepared to say. He folds the pages of his speech and puts them down.
+Bane looks at the empty vessel. For the first time he has nothing prepared to say. He folds the pages of his speech and puts them down.
 
-> Malachar (if alive and cooperative): 'I wanted them to remember my name. I had not considered what would be left to remember it.'
+> Bane (if alive and cooperative): 'I wanted absolute control. There would be nothing left to control.'
 
 Use named speaker only if actual state permits; otherwise narrate observed effects or use later report. No fabricated NPC arrival or resurrection.
 

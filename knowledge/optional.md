@@ -21,7 +21,7 @@
 | O18 | Gerald's fireplace sword is dangerous | ART-04 |
 | O19 | Archive waiting room holds divine chair | ART-06 |
 | O20 | Restricted archive holds bell and legal quill | ART-08/09 |
-| O21 | Mortis may negotiate Phoenix | ART-11 |
+| O21 | Kelemvor may negotiate Phoenix | ART-11 |
 | O22 | Clockmaker has deadline extension hourglass | ART-22 (placement PLACE-22) |
 | O23 | Lottery has outcome-altering ring | ART-23 (placement PLACE-23) |
 | O24 | Strength contest features powerful gloves | ART-17 (placement PLACE-17) |

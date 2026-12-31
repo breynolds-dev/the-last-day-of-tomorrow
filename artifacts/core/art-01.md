@@ -18,7 +18,7 @@ A tarnished coin. The inscription reads, 'It could be worse.'
 | Antimagic | Activation requires legal Magic action; already active divine suppression persists in antimagic. |
 
 ## Effect
-Suppresses both Fortuna's Favorite and Failing Upward (ENC-02), and only other explicitly designated divine luck effects. Follow actual coin location; reentry before expiry suppresses again. Existing damage, spent hazards and outcomes remain.
+Suppresses both Tymora's Favorite and Failing Upward (ENC-02), and only other explicitly designated divine luck effects. Follow actual coin location; reentry before expiry suppresses again. Existing damage, spent hazards and outcomes remain.
 
 ## Limits
 Does not suppress ordinary Lucky feat, Portent, Heroic Inspiration, Advantage, Legendary Resistance or other divine protections. No retroactive alteration. Carrying or throwing coin uses normal action/movement; no free movement.

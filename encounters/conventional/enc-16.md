@@ -7,7 +7,7 @@ LOC-TE-01 · EVT-11 · 15:00
 Two celestial delegates disagree about whose department owns the apocalypse. Their glowing weapons are less funny than their argument.
 
 ## Trigger
-Weakened gods manifest; independent deva escorts quarrel over evacuation authority, not bound by Malachar's Rule unless actual order exists. Default one deva blocks route, additional variant escorts declared at dawn. They fight only on actual hostility.
+Weakened gods manifest; independent deva escorts quarrel over evacuation authority, not bound by Bane's Rule unless actual order exists. Default one deva blocks route, additional variant escorts declared at dawn. They fight only on actual hostility.
 
 ## Roster and budget
 | Variant | Creatures (pinned SRD references) | XP | Four level11 PCs |
@@ -41,7 +41,7 @@ Provisional local homebrew: temple's emergency escort charter activates three no
 - L16-P4 Survey actual safe west/east/south evacuation lanes (5 min each used lane, verify obstructions/crowd); show escorts plan and offer civilian escort task under existing alternative. No mandatory check for genuinely safe plan.
 - L16-P5 Seek mutually acknowledged written division of duties from actual delegates (5 min discussion each; record assent); one escorts civilians and the other protects shrine access, or equivalent safe division. No invented hierarchy or mandatory deity audience. If actual disagreement remains, present alternate route or withdraw.
 
-Fixtures AC18 HP30 immune Poison/Psychic; two Utilize actions within5 ft or 2 minutes outside combat per cutoff; physical destruction disables. Temple staff may authorize safety servicing (5 min credible request); no authority over unrelated gods. Labels, CL-21/28 public descriptions identify ward functions. Benefits cease when hostility ends or creature leaves plaza; suppression removes current ward temporary HP, no immediate refill. Reset restores fixtures and actual escorts; no automatic reinforcement. Ward state has no effect on finale energy or Malachar Rule.
+Fixtures AC18 HP30 immune Poison/Psychic; two Utilize actions within5 ft or 2 minutes outside combat per cutoff; physical destruction disables. Temple staff may authorize safety servicing (5 min credible request); no authority over unrelated gods. Labels, CL-21/28 public descriptions identify ward functions. Benefits cease when hostility ends or creature leaves plaza; suppression removes current ward temporary HP, no immediate refill. Reset restores fixtures and actual escorts; no automatic reinforcement. Ward state has no effect on finale energy or Bane Rule.
 
 Candidate portfolios: Lamp and standard isolation plus ordinary combat; chime cutoff plus protective magic and actual positioning; documented evacuation and negotiated division without fighting. No unique artifact required; hostile combinations unvalidated.
 

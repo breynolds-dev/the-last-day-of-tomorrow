@@ -10,7 +10,7 @@ Use any successful shutdown and safe solution; narrate contributions and consequ
 ## Scene
 The bells ring. A second passes. Then another. Nothing breaks, no light rewinds, and nobody wakes up in the inn. Tomorrow has finally begun to be possible.
 
-> Tock: 'I had almost forgotten what happens next.'
+> Lathander: 'I had almost forgotten what happens next.'
 
 Use named speaker only if actual state permits; otherwise narrate observed effects or use later report. No fabricated NPC arrival or resurrection.
 

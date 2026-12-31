@@ -17,18 +17,18 @@ Read when the heroes approach during an actual dispute; omit flickering emblems 
 
 > Once-brilliant emblems flicker above the temple steps. Two celestial attendants stand between the statues, exchanging increasingly formal objections. Behind them, frightened citizens hesitate at a fork in the procession. One attendant points west. The other points east. Both appear dismayed that bureaucracy has failed to produce a third direction.
 
-**The two divine escorts.** Original scene-local representatives; these labels are not new NPC identities. The first emphasizes getting civilians clear of danger, the second keeping a safe shrine approach and avoiding conflicting orders. Either can accept a different duty. Both are physically present only if actual circumstances permit. One has a formal, measured voice: “We agree on the emergency. The heading remains disputed.” The other is equally concerned but impatient: “Enough discussion. Assist them.” Use these distinctions for roleplay, not mechanical bonuses. Their authority is local and tied to genuine orders. They are Medium Celestials, not designated deities; no invented immunity, divine mandate or ability to command Malachar's Rule link. Communicate through an actually shared language or other genuine method.
+**The two divine escorts.** Original scene-local representatives; these labels are not new NPC identities. The first emphasizes getting civilians clear of danger, the second keeping a safe shrine approach and avoiding conflicting orders. Either can accept a different duty. Both are physically present only if actual circumstances permit. One has a formal, measured voice: “We agree on the emergency. The heading remains disputed.” The other is equally concerned but impatient: “Enough discussion. Assist them.” Use these distinctions for roleplay, not mechanical bonuses. Their authority is local and tied to genuine orders. They are Medium Celestials, not designated deities; no invented immunity, divine mandate or ability to command Bane's Rule link. Communicate through an actually shared language or other genuine method.
 
 **Temple staff and frightened citizens.** Attendants can explain visible exits, current obstructions and emergency notices. They may authorize practical servicing of the temple ward fixtures, but cannot speak for all gods or automatically compel escorts. Citizens want safety and clear information; show actual individuals moving through the plaza rather than inventing casualty numbers or a hidden panic system.
 
-**The gods.** Fortuna, Mortis, Justicar, Aletheia and Vesper are weakened witnesses with independent schedules, agendas and real answers. No roster of five divine combatants. Fortuna deals with actual blessing terms; Mortis with genuine death contingencies; Justicar with jurisdiction; Aletheia with siphon knowledge; Vesper with the distinction between stopping a source and safely handling what it has stored. See [afternoon timeline](afternoon-timeline.md) for their actual windows, location and alternate voice/guise. Do not place every god in the plaza simply because 15:00 has arrived.
+**The gods.** Tymora, Kelemvor, Tyr, Oghma and Selûne are weakened witnesses with independent schedules, agendas and real answers. No roster of five divine combatants. Tymora deals with actual blessing terms; Kelemvor with genuine death contingencies; Tyr with jurisdiction; Oghma with siphon knowledge; Selûne with the distinction between stopping a source and safely handling what it has stored. See [afternoon timeline](afternoon-timeline.md) for their actual windows, location and alternate voice/guise. Do not place every god in the plaza simply because 15:00 has arrived.
 
 ## Evidence and opportunities
 
 | Evidence | Actual availability and handling |
 |---|---|
-| CL-21, Shrine voice/illuminated inscription | Empty shrine, 11:20–18:00, 10 minutes; identifies Malachar, siphon, original distribution and safeguard release (K09/K11/K13/K26); safety notice shows joint briefing, lane markers and refuge. |
-| CL-24, Vesper warning | Twilight observatory, 15:20–18:00, 10 minutes, actual actor; operator death does not remove stored power, source isolation, safe handling and safeguard release remain distinct (K10/K12/K26/K27). |
+| CL-21, Shrine voice/illuminated inscription | Empty shrine, 11:20–18:00, 10 minutes; identifies Bane, siphon, original distribution and safeguard release (K09/K11/K13/K26); safety notice shows joint briefing, lane markers and refuge. |
+| CL-24, Selûne warning | Twilight observatory, 15:20–18:00, 10 minutes, actual actor; operator death does not remove stored power, source isolation, safe handling and safeguard release remain distinct (K10/K12/K26/K27). |
 | CL-28, Historic distribution register | Hall of Divine Law, 06:00–18:00, 15 minutes; anchors, compatible outlets, original distribution purpose and jurisdiction; escort appendix describes route briefing and separate responsibilities (K10/K11/K13/K16/K26/K27). |
 
 Core evidence is not gated by any combat check or agreement between delegates. An optional relevant DC15 check can shorten eligible clue handling by five minutes (minimum one) or add detail; it cannot grant authority or a new clue window. Read existing historical diagrams using the [active three-objective finale](../finale/tabletop.md), not the retired numerical energy ledger. Real compatible outlets and actual control are required, never mandatory artifact or god audience.
@@ -65,7 +65,7 @@ If someone attacks or the confrontation becomes genuinely hostile, give the play
 
 > The lamp beside the statue brightens. The procession standard stiffens as if lifted by an invisible breeze, and a chime rings above the shrine steps. One attendant turns toward the immediate threat, the argument momentarily forgotten.
 
-Use it only for connected existing ward fixtures. Do not describe all three if some were disconnected. Roll normal initiative for actual conflicting actions, no automatic surprise. Delegates defend their immediate position and people; they don't pursue heroes across Eastwick or become Malachar's reinforcements. Where actual cooperation becomes possible, let them withdraw, surrender or accept a safe plan. No predetermined attack target.
+Use it only for connected existing ward fixtures. Do not describe all three if some were disconnected. Roll normal initiative for actual conflicting actions, no automatic surprise. Delegates defend their immediate position and people; they don't pursue heroes across Eastwick or become Bane's reinforcements. Where actual cooperation becomes possible, let them withdraw, surrender or accept a safe plan. No predetermined attack target.
 
 ## Tactical plaza
 
@@ -109,7 +109,7 @@ Only the declared two original escorts while actually hostile in the plaza recei
 | Procession standard | +1 AC | Furl and disconnect |
 | Arbitration chime | +1d4 Radiant on first damaging attack per turn | Damp and ground |
 
-Each AC18 HP30, immune Poison/Psychic. Two Utilize actions within 5 ft or two minutes outside combat for each cutoff; actual destruction disables it. Suppression removes ward benefits including remaining field temporary HP as applicable; hostility ending or departure removes local benefits. No immediate temporary HP refill on reentry. Ordinary temporary HP does not stack. These are local magical wards, not authority, divine immunity, Malachar's energy, or the Rule anchor. No old +5 AC, 65 temporary HP or 3d8 bonus. No divine immunity added to the profile.
+Each AC18 HP30, immune Poison/Psychic. Two Utilize actions within 5 ft or two minutes outside combat for each cutoff; actual destruction disables it. Suppression removes ward benefits including remaining field temporary HP as applicable; hostility ending or departure removes local benefits. No immediate temporary HP refill on reentry. Ordinary temporary HP does not stack. These are local magical wards, not authority, divine immunity, Bane's energy, or the Rule anchor. No old +5 AC, 65 temporary HP or 3d8 bonus. No divine immunity added to the profile.
 
 ## Active combat reference
 
@@ -136,8 +136,8 @@ The escorts' actual motives matter. If the civilians can be made safe, the chara
 
 If successful, distinguish negotiated roles from completed evacuation. A written plan isn't proof that everyone escaped; actual movement matters. If heroes have only cleared a lane while the attendants continue disputing, narrate the visible gain without announcing complete victory. If the party retreats, actual witnesses and other access still remain; no unavoidable casualties invented. Late arrivals observe genuine conditions or hear actual accounts from staff. If the situation never occurred, describe ordinary shrine access and the real state of the divine drain.
 
-- Public CL-21 and CL-28 remain accessible independently, CL-24 follows actual Vesper availability at 15:20. No required combat or defeat for K09/K13.
-- 15:10 Fortuna and 15:15 Mortis retain actual appointments; 15:20 Vesper and 15:30 Aletheia follow their own windows. Escort agreement does not revoke Larry's blessing, award Emergency Phoenix, open the gateway or suspend authority.
+- Public CL-21 and CL-28 remain accessible independently, CL-24 follows actual Selûne availability at 15:20. No required combat or defeat for K09/K13.
+- 15:10 Tymora and 15:15 Kelemvor retain actual appointments; 15:20 Selûne and 15:30 Oghma follow their own windows. Escort agreement does not revoke Larry's blessing, award Emergency Phoenix, open the gateway or suspend authority.
 - 15:45 bridge survey and 16:00 gateway remain subject to actual access and timing. Even a successful city evacuation does not make stored divine power safe.
 - No dedicated treasure, item, automatic title, XP award or divine status. Genuine distinct rescue or achievement may qualify under existing Sparks rules; not each evacuated person or repeated fight.
 
@@ -145,7 +145,7 @@ If successful, distinguish negotiated roles from completed evacuation. A written
 
 At 14:50, one team already in plaza surveys the west lane until 14:55, then has a 5-minute joint discussion with actually available delegates. If completed at 15:00, the new safe state precedes the scheduled event; the guards do not fight merely because the entry exists. Another team at the Hall can read CL-28 from 14:45–15:00 without summing time. If the delegates are not yet present, the team can prepare the lane but cannot record agreement until they actually arrive.
 
-At 15:00, a group surveys two lanes sequentially until 15:10 and proposes a joint plan until 15:15. Two actual teams surveying separately can complete both at 15:05 if communication and access hold. A group leaving Temple square for Vesper at 15:15 arrives at 15:25, then reads CL-24 until 15:35. It cannot also meet Mortis at 15:15. No automatic transfer of knowledge or NPC relocation. Six attending, two at plaza: retain the two 60-HP escorts if encounter established, but permit retreat.
+At 15:00, a group surveys two lanes sequentially until 15:10 and proposes a joint plan until 15:15. Two actual teams surveying separately can complete both at 15:05 if communication and access hold. A group leaving Temple square for Selûne at 15:15 arrives at 15:25, then reads CL-24 until 15:35. It cannot also meet Kelemvor at 15:15. No automatic transfer of knowledge or NPC relocation. Six attending, two at plaza: retain the two 60-HP escorts if encounter established, but permit retreat.
 
 Dawn restores ordinary crowd, wards, selected roster, documents, physical damage, permissions and baseline schedule. Knowledge and reliable plan survive; repeat the proven safety routine at actual elapsed time and with real consent. Do not require rerunning a resolved conflict, kill or award.
 

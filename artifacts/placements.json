@@ -84,7 +84,7 @@
     "name": "Emergency Phoenix",
     "location": "LOC-TE-03",
     "window": "shrine negotiation; easiest after 15:15",
-    "method": "read public death contract CL-42, request emergency aid from Mortis shrine voice (15 min, genuine party safety purpose; no check); after15:15 manifested Mortis grants in10 min. Sign acknowledgment of single-use purpose, handoff5 min. One feather; no payment required. Mortis can issue before manifestation; not gated behind actual death.",
+    "method": "read public death contract CL-42, request emergency aid from Kelemvor shrine voice (15 min, genuine party safety purpose; no check); after15:15 manifested Kelemvor grants in10 min. Sign acknowledgment of single-use purpose, handoff5 min. One feather; no payment required. Kelemvor can issue before manifestation; not gated behind actual death.",
     "status": "defined homebrew; tabletop balance pending"
   },
   {

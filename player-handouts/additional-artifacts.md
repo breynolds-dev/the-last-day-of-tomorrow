@@ -60,7 +60,7 @@ Weapon (brick; improvised weapon); None. Magic action throw at visible target. 6
 
 Throw automatically hits a legal visible target along a physically clear path, dealing 6d8 Bludgeoning damage. No attack roll, no critical hit, no saving throw. Brick travels normally through space, lands at target or nearest adjacent space; recoverable but magical throw expended. Standard resistance/immunity applies.
 
-Total cover or actual obstruction prevents legal targeting; no homing through walls. Does not bypass Larry's actual causal protection, Malachar Form damage immunity, or effects requiring attack roll. Does not automatically activate sword or mastery. If trajectory interrupted by a previously existing effect, resolve actual obstruction; charge spent on valid throw.
+Total cover or actual obstruction prevents legal targeting; no homing through walls. Does not bypass Larry's actual causal protection, the designated avatar’s Form damage immunity, or effects requiring attack roll. Does not automatically activate sword or mastery. If trajectory interrupted by a previously existing effect, resolve actual obstruction; charge spent on valid throw.
 
 Ordinary magic item suppression; activation unavailable in antimagic, ongoing magical benefit suppressed without pausing duration. Completed physical consequences remain.
 

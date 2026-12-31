@@ -54,7 +54,7 @@
       "access": "Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior."
     }
   ],
-  "action": "Retrieve an ordinary stray left shoe from the cobbler with consent (5 min). Offer it to the fey; it directs them to Fortuna's receipt. If seeking the Other Left Sock use ART-31's actual exchange rules instead of charging twice for the same favor.",
+  "action": "Retrieve an ordinary stray left shoe from the cobbler with consent (5 min). Offer it to the fey; it directs them to Tymora's receipt. If seeking the Other Left Sock use ART-31's actual exchange rules instead of charging twice for the same favor.",
   "failure": "The fey refuses threats and may hide; public relic receipt remains independent. No compelled artifact transfer.",
   "reward": "Coin lead plus actual possibility of ART-31 exchange; no free Coin.",
   "replay": "Repeat the physical exchange only if seeking the item again; knowledge persists.",

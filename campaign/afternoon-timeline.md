@@ -8,7 +8,7 @@
 
 **From earlier scenes, check only the relevant actual change at its next cue:**
 - 12:00 (three independent entries): Executioner obeys actual authenticated mandate, named title holders and exclusions; if departing, actual 35-minute baseline walk to stage, not instant arrival. Reginald only leaves after actual handoff; prior inspection may supersede lunch. Nana eats the sandwich only if it is still her actual available lunch. Neither stopping an earlier ambush nor calming Kevin cancels these unrelated events.
-- 12:45: check actual guard return/handoff; do not summon a delayed Reginald. Mortis's paperwork is independent.
+- 12:45: check actual guard return/handoff; do not summon a delayed Reginald. Kelemvor's paperwork is independent.
 - 13:30: actual probability apparatus usability, staff and voluntary Larry participation; the morning lab result does not teleport him or guarantee this separate test. No forbidden retroactive preparation.
 - 14:00–14:30: actual authenticated orders, access and permissions; seal fracture does not automatically erase a legible order. No mandatory archive permit or book to progress if alternative evidence available.
 - 15:10: actual Larry blessing, consent or proven breach; no revocation solely for winning a lottery or avoiding the morning attack. 15:45 survey: route knowledge is not an open bridge; 16:00 gateway time still governs.
@@ -20,7 +20,7 @@
 | 12:00 | EVT-47 Lunch handover | Palace gate |
 | 12:00 | EVT-48 Lunch | Cooking and cheese tents |
 | 12:45 | EVT-49 Guard returns | Palace gate |
-| 12:45 | EVT-50 Death paperwork | Temple of Mortis |
+| 12:45 | EVT-50 Death paperwork | Temple of Kelemvor |
 | 13:00 | EVT-09 Statues weep gold | Temple square |
 | 13:15 | EVT-51 Empty city portrait | Prophetic gallery |
 | 13:30 | EVT-52 Probability apparatus test | Academy laboratory |
@@ -28,8 +28,8 @@
 | 14:15 | EVT-53 Charter dispute | Hall of Divine Law |
 | 14:30 | EVT-54 Archive research | Public research hall |
 | 15:00 | EVT-11 Weakened gods manifest | Temple square and shrines |
-| 15:10 | EVT-55 Fortuna's complaint | Temple of Fortuna |
-| 15:15 | EVT-56 Mortis manifests | Temple of Mortis |
+| 15:10 | EVT-55 Tymora's complaint | Temple of Tymora |
+| 15:15 | EVT-56 Kelemvor manifests | Temple of Kelemvor |
 | 15:20 | EVT-57 Twilight warning | Twilight observatory |
 | 15:30 | EVT-58 Knowledge returns briefly | Empty shrine |
 | 15:45 | EVT-59 Service bridge survey | Service stacks |
@@ -49,7 +49,7 @@
 
 > The figure stops at the foot of the dais and unfolds a document. “Named appointees, present evidence of exemption, resignation, or a lawful change of mandate. You have my attention.”
 
-**Cast and choices.** The Executioner is formal, literal and willing to inspect genuine documents. A named target gets one round of warning to offer proof or surrender before hostile action; stop immediately upon verification. Non-targets are not hunted; it may defend itself. The party can decline titles in the morning, resign at stage/records (5 minutes), secure named immunity from surviving Pell (5 minutes) or Hall clerk (10 minutes + 5 minutes issuance), or obtain actual amendment through Justicar (15-minute hearing, 10 minutes at embassy, available from 09:50, even with fractured seal). A valid Quill amendment must alter the actual order within its scope. Show evidence, escort targets away, negotiate, or use actual cover and disengage. No automatic hit or compulsory pursuit of an untitled party.
+**Cast and choices.** The Executioner is formal, literal and willing to inspect genuine documents. A named target gets one round of warning to offer proof or surrender before hostile action; stop immediately upon verification. Non-targets are not hunted; it may defend itself. The party can decline titles in the morning, resign at stage/records (5 minutes), secure named immunity from surviving Pell (5 minutes) or Hall clerk (10 minutes + 5 minutes issuance), or obtain actual amendment through Tyr (15-minute hearing, 10 minutes at embassy, available from 09:50, even with fractured seal). A valid Quill amendment must alter the actual order within its scope. Show evidence, escort targets away, negotiate, or use actual cover and disengage. No automatic hit or compulsory pursuit of an untitled party.
 
 **Tactical space.** Stage 80×60 ft, dais x20–60/y40–55; exits south/east/west. Embassy reception 60×40 ft: south doors x20–40, cabinet room north, clerk (45,25), restoration alcove (10,30), pillars (15,15) and (45,15). Coordinates from southwest, 5-ft squares. Active Executioner AC17; HP100/115/130 for 4/5/6; Speed30/Fly50; Str18 Dex14 Con16 Int12 Wis16 Cha14, Con +6 Wis +6 saves. Two radiant swords +7 melee reach5, 1d8+4 slashing +1d4 radiant each, or Sentence Bow +7 ranged120/480, 2d8+4 radiant; hit DC14 Con or no HP regain until end of next turn. Telegraph judgment; no automatic death. Restoration at actual alcove after death outside it restores full profile HP, not spent uses; death inside, revoked charter or destroyed alcove prevents it. Ordinary escape and valid documents work; do not turn proof into a second combat objective.
 
@@ -84,16 +84,16 @@ Request entry through the real current guard, speak with Flint after his actual 
 
 ## Death's paperwork (EVT-50)
 
-**12:45, Temple of Mortis; shrine voice if available.** Death's administrative nature, not an instruction to die. Mortis, dry and patient, distinguishes an actual death from an unusual restoration mechanism.
+**12:45, Temple of Kelemvor; shrine voice if available.** Death's administrative nature, not an instruction to die. Kelemvor, dry and patient, distinguishes an actual death from an unusual restoration mechanism.
 
 > The shrine's quill scratches across an empty form without a hand to guide it. A voice says, “Deceased, restored, or merely inconvenienced? Please select only one.”
 
-The death contract (CL-42, ten minutes, available from 06:00) identifies that restoration can be governed by specific agreements; six independent Professor Mortimer devices are not disabled by suppressing one. CL-52 separates sword, Death Ward and restoration. Ask what actual death means or where the emergency feather is kept; after reading the public death contract, make a 15-minute request to Mortis' shrine voice, then acknowledged 5-minute handoff with a genuine party-safety purpose (no check). No death, payment or sacrifice prerequisite. At 15:15 Mortis may personally receive the request in ten minutes. See [Mortimer](../encounters/tabletop/mortimer.md), [Death and resurrection](../rules/death-and-resurrection.md).
+The death contract (CL-42, ten minutes, available from 06:00) identifies that restoration can be governed by specific agreements; six independent Professor Mortimer devices are not disabled by suppressing one. CL-52 separates sword, Death Ward and restoration. Ask what actual death means or where the emergency feather is kept; after reading the public death contract, make a 15-minute request to Kelemvor's shrine voice, then acknowledged 5-minute handoff with a genuine party-safety purpose (no check). No death, payment or sacrifice prerequisite. At 15:15 Kelemvor may personally receive the request in ten minutes. See [Mortimer](../encounters/tabletop/mortimer.md), [Death and resurrection](../rules/death-and-resurrection.md).
 
 *If help granted:*
 
 > A small receipt slips from the shrine. “Emergency assistance. Please do not use it as an experimental method.”  
-No mandatory combat or new reward beyond the existing unique Emergency Phoenix (ART-11) described at 15:15. If Mortis unavailable seek records/shrine later, not guaranteed replacement. Dawn restores physical feather; knowledge persists. Later: manifestation independent of having read the contract; real deaths follow Echo/total death rules, not paperwork. Repeat: compress explanation and retain request/handoff time.
+No mandatory combat or new reward beyond the existing unique Emergency Phoenix (ART-11) described at 15:15. If Kelemvor unavailable seek records/shrine later, not guaranteed replacement. Dawn restores physical feather; knowledge persists. Later: manifestation independent of having read the contract; real deaths follow Echo/total death rules, not paperwork. Repeat: compress explanation and retain request/handoff time.
 
 ## Gold tears (EVT-09)
 
@@ -145,7 +145,7 @@ Inspect order, obtain genuine amendment with authority as in noon scene, present
 
 Aurelius's signed inquiry, if actually acquired, is corroboration only: see [The Audit of a Lifetime](aurelius-encounter.md).
 
-**14:15, Hall of Divine Law.** Justicar's role is legitimate jurisdiction. Clerk has records from 06:00: CL-17 current charter and CL-28 historical authority, 15 minutes each. Justicar, measured: “Authority is a statement of jurisdiction, not a synonym for power.”
+**14:15, Hall of Divine Law.** Tyr's role is legitimate jurisdiction. Clerk has records from 06:00: CL-17 current charter and CL-28 historical authority, 15 minutes each. Tyr, measured: “Authority is a statement of jurisdiction, not a synonym for power.”
 
 > Two copies of the same charter lie side by side. A clerk follows the signatures with a finger. One name appears where a different name ought to be.
 
@@ -168,7 +168,7 @@ Late or denied: actual staffed access, public evidence and later labeled control
 
 ## Gods in the square (EVT-11)
 
-**15:00, Temple square; actual gods manifest at their own scheduled shrines if source connected.** Fortuna, Mortis, Justicar, Aletheia and Vesper are weakened witnesses, not a fight roster. If source disconnected, they remain accessible through shrine or guise; do not teleport them to square. Each seeks a different lawful, safe response.
+**15:00, Temple square; local divine avatars manifest at their own scheduled shrines if source connected.** Tymora, Kelemvor, Tyr, Oghma and Selûne are weakened witnesses, not a fight roster. If source disconnected, they remain accessible through shrine or guise; do not teleport them to square. Each seeks a different lawful, safe response.
 
 > Voices rise from the shrine steps. Once-brilliant emblems flicker like candles in a draft. Two celestial attendants begin arguing over the direction in which frightened citizens should be led.
 
@@ -179,33 +179,36 @@ Only actual escort dispute (ENC-16) plus hostility triggers combat. Delegates wa
 *Agreement:* > The attendants study the route and nod. “I will clear the lane. You keep the shrine open. We are in agreement.”  
 If absent or late, actual staff and shrine voices can give relevant evidence; no invented casualty. No item automatically granted or authority over Rule. Later shrine windows follow active actual locations; no dependency on escort outcome. Reset restores occupants/wards and conditions. Repeat, summarize actual plan and agreement.
 
-## Fortuna's objection (EVT-55)
+<a id="fortunas-objection-evt-55"></a>
+## Tymora's objection (EVT-55)
 
-**15:10, Temple of Fortuna.** Fortuna cares about the independent blessing contract, not whether Larry wins the lottery. Actual blessing revocation requires consent or proven breach and valid authority. Larry's willingness and participation matter. Fortuna, theatrical and indignant: “A blessing is a contract, not a refund policy.”
+**15:10, Temple of Tymora.** Tymora cares about the independent blessing contract, not whether Larry wins the lottery. Actual blessing revocation requires consent or proven breach and valid authority. Larry's willingness and participation matter. Tymora, theatrical and indignant: “A blessing is a contract, not a refund policy.”
 
 > A coin turns on its edge atop the altar. The goddess taps the inscription beside it. “Nowhere does it say I owe everyone a good afternoon.”
 
-Investigate CL-09 (15 min), CL-96 (10), CL-47 (10) for the blessing's scope and valid evidence; ask Larry, bring actual proof, use applicable legal/consent route from [Larry's encounter](../encounters/tabletop/lucky-larry.md). No automatic revocation after unlucky roll or forced duty diversion. Coin of Catastrophic Misfortune (ART-01) follows its actual holder/acquisition: Magic action while holding it suppresses designated divine luck in a 30-ft emanation for one minute, once per loop; active suppression survives antimagic. Larry's separate six mechanical sparks are per loop, at most one per round; ordinary antimagic/dispel does not revoke the blessing. Use actual item card, not generic ability to remove blessing. If actual revocation succeeds, show Fortuna acknowledging the change; otherwise Larry's independent luck remains. No duplicate coin or payment simply for asking. If no visible manifestation, seek shrine/guise. Later: not a finale prerequisite; reset ordinary contract and coin state, keep evidence knowledge.
+Investigate CL-09 (15 min), CL-96 (10), CL-47 (10) for the blessing's scope and valid evidence; ask Larry, bring actual proof, use applicable legal/consent route from [Larry's encounter](../encounters/tabletop/lucky-larry.md). No automatic revocation after unlucky roll or forced duty diversion. Coin of Catastrophic Misfortune (ART-01) follows its actual holder/acquisition: Magic action while holding it suppresses designated divine luck in a 30-ft emanation for one minute, once per loop; active suppression survives antimagic. Larry's separate six mechanical sparks are per loop, at most one per round; ordinary antimagic/dispel does not revoke the blessing. Use actual item card, not generic ability to remove blessing. If actual revocation succeeds, show Tymora acknowledging the change; otherwise Larry's independent luck remains. No duplicate coin or payment simply for asking. If no visible manifestation, seek shrine/guise. Later: not a finale prerequisite; reset ordinary contract and coin state, keep evidence knowledge.
 
-## Mortis in person (EVT-56)
+<a id="mortis-in-person-evt-56"></a>
+## Kelemvor in person (EVT-56)
 
-**15:15, Temple of Mortis.** Manifestation if actual conditions fit, otherwise shrine voice. Mortis will consider an emergency Emergency Phoenix (ART-11) request (10 min manifested, 15 voice, acknowledged 5-minute handoff). No payment or required death.
+**15:15, Temple of Kelemvor.** Manifestation if actual conditions fit, otherwise shrine voice. Kelemvor will consider an emergency Emergency Phoenix (ART-11) request (10 min manifested, 15 voice, acknowledged 5-minute handoff). No payment or required death.
 
 > The figure behind the desk is pale as an unmarked page. A small red feather lies in a protective case. “Emergencies are precisely why this department has a contingency.”
 
 Emergency Phoenix (ART-11), unique boxed feather: living user opens the reliquary with a Magic action, eligible time-bound PCs within30 ft regain full HP, including willing dead whose remains or Echo anchor in range; return at remains or safely near anchor, ends fatal injury/Echo, not unrelated conditions, exhaustion or resources. No NPC restoration, no retroactive rescue from total active death reset. Actual death (not 0 HP) creates Echo under existing rules; living anchor within30 ft, no actions, Help or item use, one Temporal Assistance Advantage per loop before D20 test within30 ft; ordinary revival requires actual remains. See [death rules](../rules/death-and-resurrection.md), [artifact cards](../artifacts/tabletop-cards.md). If granted, receipt and actual feather custody; if already acquired, no second one. Late request subject to actual available time. Dawn physical restoration returns feather; learned contract remains. No mandatory death experiment.
 
-## Vesper's warning (EVT-57)
+<a id="vespers-warning-evt-57"></a>
+## Selûne's warning (EVT-57)
 
-**15:20 Twilight observatory.** Vesper, patient, serious, points to the difference between operating machinery and its stored consequences.
+**15:20 Twilight observatory.** Selûne, patient, serious, points to the difference between operating machinery and its stored consequences.
 
-> The light through the observatory aperture is wrong for the hour. Vesper traces a line between a model of the city and a suspended crystal. “Stop the hand that fills a cup, and the cup is still full.”
+> The light through the observatory aperture is wrong for the hour. Selûne traces a line between a model of the city and a suspended crystal. “Stop the hand that fills a cup, and the cup is still full.”
 
 Ten minutes CL-24: operator death does not disconnect source, stored power persists, release of safeguard is permanent only after safe shutdown. CL-48 map ten min, CL-83 safeguard 15, CL-99 failsafe ten. Ask about the clock, controls, or actual consequences; Soul Swap is never a prerequisite. No new item for conversation. If absent seek known records or later labeled consoles. 17:30 cue follows unfinished state, independent of hearing warning. Dawn restores ordinary position; learned advice retained.
 
 ## Knowledge briefly returns (EVT-58)
 
-**15:30, empty shrine.** Aletheia's voice or actual manifestation. She explains what the ritual Hourglass distributes; it is not the Hourglass of Procrastination (ART-22).
+**15:30, empty shrine.** Oghma's voice or actual manifestation. He explains what the ritual Hourglass distributes; it is not the Hourglass of Procrastination (ART-22).
 
 > Letters appear in the empty niche, forming a diagram of four channels. A voice says, “Receiving power is not the same as safely keeping it. Look at the destination, not merely the valve.”
 

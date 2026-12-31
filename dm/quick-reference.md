@@ -20,7 +20,7 @@ DM only. Print or keep open; no software or energy ledger needed.
 
 **Due event:** Apply the actual guard, actor/location/item state; if unwitnessed, describe real aftermath later. Do not roll or narrate every irrelevant event. Note just **change → next affected time/opportunity → independent event still happens**. No change, no extra note. [Running the adventure](../campaign/running-the-campaign.md#when-the-party-splits).
 
-**Finale:** Stop ritual → make stored power safe → release Tock's safeguard with party consent. Normally one 15-minute scene handles power once source isolated and outlet selected. Don't require killing Malachar or a unique item.
+**Finale:** Stop ritual → make stored power safe → release Lathander's safeguard with party consent. Normally one 15-minute scene handles power once source isolated and outlet selected. Don't require killing Bane or a unique item.
 
 **Progression:** First reliable route, understanding divine depletion, understanding victory condition: each earns every PC one new [Temporal Gift](../progression/temporal-gifts.md). No mastery ranks. [Temporal Sparks](../progression/temporal-sparks.md) reward first achievements; record balances and purchased upgrades.
 

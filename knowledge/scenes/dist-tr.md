@@ -53,7 +53,7 @@ Reveals O29, O42, O02. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-91: Tailor's blessing repair order
 Location LOC-TR-03; 06:00–18:00; 10 min.
 
-Larry's old cloak repair order cites Fortuna blessing and collateral protection of wearer, not his employer's prize.
+Larry's old cloak repair order cites Tymora blessing and collateral protection of wearer, not his employer's prize.
 
 Reveals K03, K18. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
 

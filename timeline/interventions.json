@@ -179,7 +179,7 @@
       "EVT-66",
       "EVT-67"
     ],
-    "method": "Source disconnected, stored zero DEU, all dispositions durable/safe; set energy-safe. Clear if restart/breach. Separate actual release control action after Tock warning and consent sets victory only if conditions remain true."
+    "method": "Source disconnected, stored zero DEU, all dispositions durable/safe; set energy-safe. Clear if restart/breach. Separate actual release control action after Lathander warning and consent sets victory only if conditions remain true."
   },
   {
     "id": "I-14",
