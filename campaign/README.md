@@ -105,3 +105,5 @@ Use [the tabletop finale](../finale/tabletop.md), [authority](../finale/authorit
 **MOD-06 detailed ordinary encounter:** [Divine Civil Disagreement — Agreement in Duplicate](divine-disagreement-encounter.md) (ENC-16, 15:00, Temple square; actual evacuation, peaceful duty agreement and local escort wards).
 
 **MOD-06 detailed ordinary encounter:** [The Citadel's Last Defense — Emergency Maintenance](citadel-defense-encounter.md) (ENC-17, 16:15, Hall of Minor Inconveniences; local authorization, switch, detour, active roster and independent finale).
+
+**MOD-06 detailed ordinary encounter:** [Reality Is Coming Apart — Weather Advisory](reality-coming-apart-encounter.md) (ENC-18, 17:15, energy distribution chamber; conditional release, actual gates, active elemental roster and safe operation independent of defeat).
