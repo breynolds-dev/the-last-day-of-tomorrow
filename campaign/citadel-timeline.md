@@ -105,6 +105,8 @@ If already isolated, report actual quiet controls and charged or safe state; if 
 
 ## The conduit overload (EVT-63)
 
+[Full Reality Is Coming Apart adventure chapter](reality-coming-apart-encounter.md) covers actual bay occupancy, independent reduced fixtures, 2024 elemental profiles, noncombat alternatives, contextual rules and deadline examples.
+
 **17:15, Energy distribution chamber; ENC-18.** Trigger only if source still connected AND actual bays open. Do not use historical DEU threshold. Finite declared roster releases through actual open bays; no repeated wave, no automatic damage. Elementals are distressed; they do not seek to end reality.
 
 > A north-bay gate rattles. Wind presses outward through its seams while water taps at another housing. A maintenance plaque advises: IF AIR AND WATER HAVE EXCHANGED DEPARTMENTS, ISOLATE AUXILIARY REGULATORS.

@@ -1,6 +1,6 @@
 # ENC-18 — Reality Is Coming Apart
 
-> For active play, start with the [quick tabletop card](tabletop.md#enc-18--reality-is-coming-apart). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
+> For active play, start with the [quick tabletop card](tabletop.md#enc-18--reality-is-coming-apart) and [owning adventure chapter](../../campaign/reality-coming-apart-encounter.md). Use this full record for exact stat blocks, scene details and access; older mastery, numeric finale triggers and technical portfolio requirements are superseded.
 
 
 > **At the table:** [KISS finale](../../finale/tabletop.md) governs the 17:15 event: source still connected and bays open. Ignore numerical thresholds and use the actual roster and existing prevention options.

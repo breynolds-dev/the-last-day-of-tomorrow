@@ -27,7 +27,7 @@ A broken or unsuitable outlet tells the heroes what is wrong; they may repair it
 ## Pressure and consequences
 - **16:00:** The Citadel gateway opens. Provide access to actual routes and labeled controls. The optional sentinel in the security chamber is not a mandatory fight.
 - **17:00:** If the source is still connected, the final ascension intensifies. Describe escalating alarms and visible instability; no automatic damage or hidden new clock.
-- **17:15:** If the source is still connected and the containment bays remain open, ENC-18 may release its already-selected roster. Warn the party beforehand. Isolating the source or closing the bays prevents that release. Do not spawn a roster after successful prevention.
+- **17:15:** [Reality Is Coming Apart (ENC-18)](../campaign/reality-coming-apart-encounter.md) is optional. If the source is still connected and the containment bays remain open, ENC-18 may release its already-selected roster. Warn the party beforehand. Isolating the source or closing the bays prevents that release. Do not spawn a roster after successful prevention.
 - **18:00:** The normal loop ends if the three objectives are not complete. The Hourglass of Procrastination can extend the deadline to 18:30; other events stay at their usual times. Actual total party death or destruction of reality also resets the day. Warn before attempting to smash a charged vessel; no advance-forcing or hidden collapse threshold.
 
 ## Malachar without a mandatory battle

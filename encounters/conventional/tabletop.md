@@ -99,7 +99,7 @@ LOC-CI-02 · EVT-60 · 16:15 · [Full record](enc-17.md) · [Detailed chapter](.
 - **DM voice:** “Emergency maintenance is permitted. Please refrain from describing it as an emergency visit; those are prohibited after four.”
 
 ## ENC-18 — Reality Is Coming Apart
-LOC-CI-05 · EVT-63 · 17:15 · [Full record](enc-18.md)
+LOC-CI-05 · EVT-63 · 17:15 · [Full record](enc-18.md) · [Owning adventure chapter](../../campaign/reality-coming-apart-encounter.md)
 
 - **Trigger:** Warn beforehand: release may occur only if source is still connected and bays remain open. Follow tabletop finale, not numerical thresholds.
 - **Roster:** 4 PCs: 1 × Air Elemental; 2 × Ice Mephit · 5 PCs: 1 × Air Elemental; 4 × Ice Mephit · 6 PCs: 1 × Air Elemental; 1 × Water Elemental.
