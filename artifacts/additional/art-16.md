@@ -19,7 +19,7 @@ A brick with a little bullseye painted on every face.
 Throw automatically hits a legal visible target along a physically clear path, dealing 6d8 Bludgeoning damage. No attack roll, no critical hit, no saving throw. Brick travels normally through space, lands at target or nearest adjacent space; recoverable but magical throw expended. Standard resistance/immunity applies.
 
 ## Limits
-Total cover or actual obstruction prevents legal targeting; no homing through walls. Does not bypass Larry's actual causal protection, Malachar Form damage immunity, or effects requiring attack roll. Does not automatically activate sword or mastery. If trajectory interrupted by a previously existing effect, resolve actual obstruction; charge spent on valid throw.
+Total cover or actual obstruction prevents legal targeting; no homing through walls. Does not bypass Larry's actual causal protection, Bane Form damage immunity, or effects requiring attack roll. Does not automatically activate sword or mastery. If trajectory interrupted by a previously existing effect, resolve actual obstruction; charge spent on valid throw.
 
 ## Acquisition (DM only)
 LOC-MK-04: Melee grounds from08:00, steward's brick-throw challenge 5 min (DC15 Strength Athletics; success wins), or purchase prize for 15 gp (5 min). No extra brick after claimed.

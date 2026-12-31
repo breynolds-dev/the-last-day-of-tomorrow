@@ -2,7 +2,7 @@
 
 **Detailed encounter chapter (DM only):** [Sir Reginald — A Guardian's Duty](../../campaign/reginald-encounter.md) covers actual access and relief, independent preparation, ceremonial contest, active level-5 profile, and consequences. Existing short card and active tabletop rules govern.
 
-**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
+**Detailed encounter chapter (DM only):** [Bane — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 *Wondrous item; Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 Silver dressmaking scissors that occasionally snip shadows instead of thread.
@@ -20,7 +20,7 @@ Silver dressmaking scissors that occasionally snip shadows instead of thread.
 | Antimagic | Activation requires legal Magic action; completed severance is a changed world state, not an ongoing suppressible spell. |
 
 ## Effect
-Sever one actual discrete supernatural connection with accessible manifestation: one of Reginald's three designated links (Foundation gauntlet, Momentum gauntlet, or royal oath medallion; only selected link ends, see ENC-01); one of Malachar's Life/Form/Power/Rule anchor links at housing; Executioner restoration charter at actual alcove charter plate; one Mortimer physical restoration link at device (not M5 legal contract); or an explicitly established single supernatural curse link such as tailor's demonstration. No need to damage housing. Severance by Shears cannot be repaired by ordinary reconnecting switches during same loop; actual new equivalent binding requires lawful magic/jurisdiction and documented procedure, not automatic regeneration.
+Sever one actual discrete supernatural connection with accessible manifestation: one of Reginald's three designated links (Foundation gauntlet, Momentum gauntlet, or royal oath medallion; only selected link ends, see ENC-01); one of Bane's Life/Form/Power/Rule anchor links at housing; Executioner restoration charter at actual alcove charter plate; one Mortimer physical restoration link at device (not M5 legal contract); or an explicitly established single supernatural curse link such as tailor's demonstration. No need to damage housing. Severance by Shears cannot be repaired by ordinary reconnecting switches during same loop; actual new equivalent binding requires lawful magic/jurisdiction and documented procedure, not automatic regeneration.
 
 ## Limits
 Not a universal Dispel Magic or curse removal for arbitrary unidentified effects; must identify target link and reach actual manifestation. Cannot cut temporal boundary, safeguard, stored energy, creature's whole spellcasting, class features, deity tag, abstract fate or all anchors at once. Cutting Power anchor is not necessarily source isolation; I-12 separate. Valid declared activation spends charge; invalid scope explained before commitment.

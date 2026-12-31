@@ -8,13 +8,13 @@ Let the party choose which final timeline they want to preserve.
 Review what the heroes learned, known reliable routines, available items and their personal priorities. Rebuild morning baseline only on actual reset. No automatic grant of final-run gear.
 
 ## Playable beats
-Use the [three finale objectives](../../finale/tabletop.md), allowing deviations and concurrent groups. Confirm Tock’s warning and consent at safe release. Choose ending scenes based on what actually happened.
+Use the [three finale objectives](../../finale/tabletop.md), allowing deviations and concurrent groups. Confirm Lathander’s warning and consent at safe release. Choose ending scenes based on what actually happened.
 
 ## Finish or redirect
 Successful release ends looping. If not achieved, extend to sessions7–8 or continue if group wants; never grant victory for schedule convenience. Do not force reset if safe timeline can be finished now.
 
 ## Debrief
-Who survived? What happened to Malachar and energy? What does each hero do with tomorrow?
+Who survived? What happened to Bane and energy? What does each hero do with tomorrow?
 
 ## Retrieve only as needed
 Facts: K26, K27. Events: EVT-12, EVT-13, EVT-63, EVT-14, EVT-15. Encounters: ENC-08.

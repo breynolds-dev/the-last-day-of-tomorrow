@@ -16,7 +16,7 @@
   "hook": "An empty shrine answers a prayer in a voice that sounds as though it is coming from inside stone.",
   "hookLocation": "LOC-TE-05",
   "actor": "NPC-aletheia",
-  "dialogue": "Aletheia: 'I remember being a god. I am starting to forget the rest.'",
+  "dialogue": "Oghma: 'I remember being a god. I am starting to forget the rest.'",
   "truthEvidence": "The trapped deity identifies the siphon; visible gold tears later corroborate direction if drain remains active.",
   "beats": [
     {
@@ -27,7 +27,7 @@
         "end": "18:00"
       },
       "minutes": 10,
-      "evidence": "Aletheia identifies siphon, original distribution design and dual victory conditions.",
+      "evidence": "Oghma identifies siphon, original distribution design and dual victory conditions.",
       "grants": [
         "K09",
         "K11",

@@ -9,7 +9,7 @@ LOC-TE-07 / LOC-MK-08 · NPC-executioner
 ## Choices
 - **Decline or resign:** title is optional; after 09:00 sign resignation at MK-08 or CR-04 (5 min), carry proof. Only named hero becomes ineligible.
 - **Immunity:** Pell at embassy 09:45–10:00 (5 min valid request) or TE-04 public charter clerk (10 min request, 5 min issue); named scope, no protection from self-defense.
-- **Amend mandate:** CL-17/19/84/100 support lawful grounds. Justicar hearing (15 min), authenticated amendment at embassy after 09:50 (10 min). Stand-down or legitimate protective escort, no forged seal or arbitrary roll.
+- **Amend mandate:** CL-17/19/84/100 support lawful grounds. Tyr hearing (15 min), authenticated amendment at embassy after 09:50 (10 min). Stand-down or legitimate protective escort, no forged seal or arbitrary roll.
 - **Survive:** actual walls, opaque cover, healing and normal Death Ward; keep distance and offer verified evidence. If pursuing lethal victory, address restoration by revoking charter, destroying alcove or fighting inside it. No equipment review checklist.
 
 ## If combat starts

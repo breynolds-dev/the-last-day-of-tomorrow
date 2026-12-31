@@ -8,7 +8,7 @@ Transition from comic institutional problems to a real divine emergency.
 Use actual known evidence to name open questions; no unsolicited exposition of unknown solutions. If title accepted, actual Executioner pursuit begins noon and stage arrival12:35.
 
 ## Playable beats
-Public manuscript, dossier and charter establish Malachar and original network; shrine voices and gold tears corroborate; archive visitor/loans optional. Show individual title immunity/resignation if desired. At15:00 gods manifest where actually scheduled.
+Public manuscript, dossier and charter establish Bane and original network; shrine voices and gold tears corroborate; archive visitor/loans optional. Show individual title immunity/resignation if desired. At15:00 gods manifest where actually scheduled.
 
 ## Finish or redirect
 When the party first understands divine depletion, each PC chooses a Temporal Gift (once per campaign). Confirm that stopping a god is not the same as stopping machinery if evidence obtained. Early finale attempts welcome.

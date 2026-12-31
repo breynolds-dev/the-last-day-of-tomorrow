@@ -1,5 +1,6 @@
-# Tock's Secondhand Seconds — Temporal Sparks
-Every hero remembers useful discoveries and may earn Temporal Sparks for meaningful first achievements. Your Sparks remain between loops; repeating the same experience or dying earns none. All six heroes earn group rewards even if someone misses a session. Spend at Tock's dawn shop; upgrades are optional and personal. Normal prerequisites and attunement apply; ask the DM before purchasing. Purchases marked permanent become part of your morning equipment or character sheet.
+<a id="tocks-secondhand-seconds--temporal-sparks"></a>
+# Lathander's Secondhand Seconds — Temporal Sparks
+Every hero remembers useful discoveries and may earn Temporal Sparks for meaningful first achievements. Your Sparks remain between loops; repeating the same experience or dying earns none. All six heroes earn group rewards even if someone misses a session. Spend at Lathander's dawn shop; upgrades are optional and personal. Normal prerequisites and attunement apply; ask the DM before purchasing. Purchases marked permanent become part of your morning equipment or character sheet.
 
 | Upgrade | Sparks | Effect |
 |---|---:|---|

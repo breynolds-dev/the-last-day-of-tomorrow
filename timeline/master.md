@@ -29,7 +29,7 @@ Canonical event data: [events.json](events.json), [interventions.json](intervent
 | 07:30 | EVT-24 | LOC-AC-07 | Toy delivery error | Kevin's squeaky toy left here; delivery route known to mechanic. |
 | 07:45 | EVT-25 | LOC-MK-04 | Familiar exhibition | Chicken demonstrates credentials; wizards embarrassed. |
 | 08:00 | EVT-04 | LOC-MK-02 | Festival competitions begin | Prize events and Larry's archery demonstration open. |
-| 08:10 | EVT-26 | LOC-MK-06 | Lottery opens | Records show Larry's repeated wins; Fortuna loses a coin toss. |
+| 08:10 | EVT-26 | LOC-MK-06 | Lottery opens | Records show Larry's repeated wins; Tymora loses a coin toss. |
 | 08:20 | EVT-29 | LOC-MK-02 | First failed ambush | Larry drops sword; existing sign deflects projectile; witnesses can inspect scene. |
 | 08:30 | EVT-30 | LOC-MK-07 | Antiquities auction | Misplaced relic descriptions; auction continues to 10:30. |
 | 08:40 | EVT-31 | LOC-CR-04 | Records desk opens | Public copies of 472-B and hero reward contract; request takes 10 minutes. |
@@ -57,7 +57,7 @@ Canonical event data: [events.json](events.json), [interventions.json](intervent
 | 12:00 | EVT-47 | LOC-CR-02 | Lunch handover | Actual deputy handover before Reginald departs; kitchen12:15, meal until12:30, return12:45; normal authorization still required. |
 | 12:00 | EVT-48 | LOC-MK-05 | Lunch | Nana eats unclaimed sandwich; earlier acquisition prevents loss. |
 | 12:45 | EVT-49 | LOC-CR-02 | Guard returns | Actual return and handover; Flint returns forecourt12:55 if unchanged. |
-| 12:45 | EVT-50 | LOC-TE-03 | Death paperwork | Mortis speaks through shrine; records and contract clue. |
+| 12:45 | EVT-50 | LOC-TE-03 | Death paperwork | Kelemvor speaks through shrine; records and contract clue. |
 | 13:00 | EVT-09 | LOC-TE-01 | Statues weep gold | Divine depletion visible; collect evidence. |
 | 13:15 | EVT-51 | LOC-OL-04 | Portrait shows empty city | Shows projected sunset outcome, updates after actual interventions. |
 | 13:30 | EVT-52 | LOC-AC-03 | Probability apparatus test | Research staff operate controlled luck sink if lab accessible. |
@@ -65,8 +65,8 @@ Canonical event data: [events.json](events.json), [interventions.json](intervent
 | 14:15 | EVT-53 | LOC-TE-04 | Charter becomes disputed | Legal records reveal authority depends on valid appointment. |
 | 14:30 | EVT-54 | LOC-AR-02 | Archive research period | Public research hall holds anchor records; access by permit or authorized staff. |
 | 15:00 | EVT-11 | LOC-TE-01 | Weakened gods manifest | Manifest at their scheduled shrines; accessible witnesses. |
-| 15:10 | EVT-55 | LOC-TE-02 | Fortuna's complaint | Blessing contract remains independent; revocation needs documented authority. |
-| 15:15 | EVT-56 | LOC-TE-03 | Mortis manifests | Emergency Phoenix negotiation and death contract. |
+| 15:10 | EVT-55 | LOC-TE-02 | Tymora's complaint | Blessing contract remains independent; revocation needs documented authority. |
+| 15:15 | EVT-56 | LOC-TE-03 | Kelemvor manifests | Emergency Phoenix negotiation and death contract. |
 | 15:20 | EVT-57 | LOC-TE-06 | Twilight warning | Confirms stored divine energy persists even if operator dies. |
 | 15:30 | EVT-58 | LOC-TE-05 | Knowledge returns briefly | Explains Hourglass distribution function and compatible sinks. |
 | 15:45 | EVT-59 | LOC-AR-05 | Service bridge survey | Route map shows access opens with gateway, not before. |
@@ -74,7 +74,7 @@ Canonical event data: [events.json](events.json), [interventions.json](intervent
 | 16:15 | EVT-60 | LOC-CI-02 | Celestial barriers activate | Horsemen obstacle placeholders; alternate route design in Phase 4. |
 | 16:30 | EVT-61 | LOC-CI-03 | Anchors flare | Observe independent protections; no mandatory battle. |
 | 16:45 | EVT-62 | LOC-CI-04 | Speech rehearsal | He boasts of mathematical calculations; records show design error. |
-| 17:00 | EVT-13 | LOC-CI-04 | Final ascension stage | Malachar attempts completion; stored energy still must be handled. |
+| 17:00 | EVT-13 | LOC-CI-04 | Final ascension stage | Bane attempts completion; stored energy still must be handled. |
 | 17:15 | EVT-63 | LOC-CI-05 | Energy conduit overload | Tabletop: existing ENC-18 roster may release only if source remains connected and containment bays open. See tabletop finale below. |
 | 17:30 | EVT-64 | LOC-TE-06 | Sun hesitates | Ominous sign if victory not achieved. |
 | 17:50 | EVT-65 | LOC-OL-04 | Last portrait | Projected outcome available for final decision. |
@@ -257,11 +257,11 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 ### 08:10 · Lottery opens · EVT-26
 
-**Fortune and lottery row** · The clerk turns the register sideways to fit another entry for Larry. Fortuna loses a coin toss beside it.
+**Fortune and lottery row** · The clerk turns the register sideways to fit another entry for Larry. Tymora loses a coin toss beside it.
 
-**If unopposed** — Records show Larry's repeated wins; Fortuna loses a coin toss.
+**If unopposed** — Records show Larry's repeated wins; Tymora loses a coin toss.
 
-**Player options** — Compare dated results with a witnessed toss or ask Fortuna who issued the blessing.
+**Player options** — Compare dated results with a witnessed toss or ask Tymora who issued the blessing.
 
 **What changes** — The pattern becomes evidence for a later conversation. Stopping the draw leaves the earlier entries and blessing intact.
 
@@ -365,7 +365,7 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 **If unopposed** — Authenticated Executioner orders placed in cabinet; copy visible to authorized viewers.
 
-**Player options** — Seek a Justicar hearing with evidence for a stand-down or protective escort (15 minutes), then apply the authenticated amendment here (10 minutes, from 09:50 onward).
+**Player options** — Seek a Tyr hearing with evidence for a stand-down or protective escort (15 minutes), then apply the authenticated amendment here (10 minutes, from 09:50 onward).
 
 **What changes** — Once applied, read the revised order aloud. A favorable hearing alone leaves the old mandate live. Losing access to the cabinet can delay the edit.
 
@@ -545,11 +545,11 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 ### 12:45 · Death paperwork · EVT-50
 
-**Temple of Mortis** · A voice from the shrine asks for the deceased's particulars. Use a loss from this loop if there is one.
+**Temple of Kelemvor** · A voice from the shrine asks for the deceased's particulars. Use a loss from this loop if there is one.
 
-**If unopposed** — Mortis speaks through shrine; records and contract clue.
+**If unopposed** — Kelemvor speaks through shrine; records and contract clue.
 
-**Player options** — Bring a witness or ask Mortis which contract governs a disputed death. With no deaths, ask about the procedure.
+**Player options** — Bring a witness or ask Kelemvor which contract governs a disputed death. With no deaths, ask about the procedure.
 
 **What changes** — Preventing a death removes that case. The contract remains available to investigate and filing paperwork alone revives nobody.
 
@@ -623,9 +623,10 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 **What changes** — A stopped drain avoids the forced display of weakness. Keep the witnesses reachable. Saving a god this humiliation does not empty the vessel.
 
-### 15:10 · Fortuna's complaint · EVT-55
+<a id="1510--fortunas-complaint--evt-55"></a>
+### 15:10 · Tymora's complaint · EVT-55
 
-**Temple of Fortuna** · Fortuna protests that a blessing outlives a bad afternoon at the lottery. She asks who is empowered to revoke it.
+**Temple of Tymora** · Tymora protests that a blessing outlives a bad afternoon at the lottery. She asks who is empowered to revoke it.
 
 **If unopposed** — Blessing contract remains independent; revocation needs documented authority.
 
@@ -633,9 +634,10 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 **What changes** — Apply a valid revocation to its stated scope. A lost toss or temporary suppression leaves the contract intact.
 
-### 15:15 · Mortis manifests · EVT-56
+<a id="1515--mortis-manifests--evt-56"></a>
+### 15:15 · Kelemvor manifests · EVT-56
 
-**Temple of Mortis** · Mortis now answers in person. Ask the players whose fate they want to discuss and what they will offer.
+**Temple of Kelemvor** · Kelemvor now answers in person. Ask the players whose fate they want to discuss and what they will offer.
 
 **If unopposed** — Emergency Phoenix negotiation and death contract.
 
@@ -651,7 +653,7 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 **Player options** — Have the party name a working outlet and assign someone to check the console. If they miss the warning, show the stored charge at the controls.
 
-**What changes** — A plan avoids a wasted assassination attempt. Only actual safe handling clears the stored danger, even if Malachar falls.
+**What changes** — A plan avoids a wasted assassination attempt. Only actual safe handling clears the stored danger, even if Bane falls.
 
 ### 15:30 · Knowledge returns briefly · EVT-58
 
@@ -709,9 +711,9 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 ### 16:45 · Speech rehearsal · EVT-62
 
-**Throne and ritual chamber** · Malachar practices his triumph twice, changing a number the second time. His records let the party challenge the calculation.
+**Throne and ritual chamber** · Bane practices his triumph twice, changing a number the second time. His records let the party challenge the calculation.
 
-**If unopposed** — Speech rehearsal only if Malachar alive and present; evidence of overload remains independently.
+**If unopposed** — Speech rehearsal only if Bane alive and present; evidence of overload remains independently.
 
 **Player options** — Confront him with the discrepancy and ask him to isolate the source, or use the distraction to reach a control.
 
@@ -723,9 +725,9 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 **If unopposed** — The connected source keeps feeding the vessel, leaving the bays at risk.
 
-**Player options** — Persuade Malachar to switch off, isolate at the throne or use the emergency console. An accessible labeled source control takes one Utilize action, about a minute outside combat. Use the manual fallback if damaged.
+**Player options** — Persuade Bane to switch off, isolate at the throne or use the emergency console. An accessible labeled source control takes one Utilize action, about a minute outside combat. Use the manual fallback if damaged.
 
-**What changes** — The inlet goes dark, regeneration from the feed ends and the 17:15 release is prevented while disconnected. The charge stays visible. Choose an outlet now and reserve time for Tock.
+**What changes** — The inlet goes dark, regeneration from the feed ends and the 17:15 release is prevented while disconnected. The charge stays visible. Choose an outlet now and reserve time for Lathander.
 
 ### 17:15 · Energy conduit overload · EVT-63
 
@@ -763,7 +765,7 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 **If unopposed** — Visible imminent collapse, not automatic damage unless scene defines it.
 
-**Player options** — If ready, hear Tock's warning, obtain party agreement and use the console or west-bay lever. Otherwise activate the unused Hourglass before 18:00 if available.
+**Player options** — If ready, hear Lathander's warning, obtain party agreement and use the console or west-bay lever. Otherwise activate the unused Hourglass before 18:00 if available.
 
 **What changes** — A timely release makes the current world permanent. An extension moves the final warning to 18:29. This cue deals no automatic damage.
 
@@ -783,7 +785,7 @@ DM only · Level 5. Use as a companion to the Master Timeline and Conditional Ev
 
 **If unopposed** — Only with active extension and no victory.
 
-**Player options** — If the inlet is off and power safe, get the party's answer to Tock and have one hero use the release. If blocked, identify what can genuinely finish in one minute.
+**Player options** — If the inlet is off and power safe, get the party's answer to Lathander and have one hero use the release. If blocked, identify what can genuinely finish in one minute.
 
 **What changes** — A completed release cancels the reset. Otherwise the group has one minute to gather useful information. The same Hourglass cannot buy another extension.
 

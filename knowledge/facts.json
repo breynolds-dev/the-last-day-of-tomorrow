@@ -17,7 +17,7 @@
   },
   {
     "id": "K03",
-    "statement": "Fortuna granted Larry divine probability protection; failed rolls can have fortunate consequences.",
+    "statement": "Tymora granted Larry divine probability protection; failed rolls can have fortunate consequences.",
     "use": "Investigate luck",
     "category": "critical",
     "requiresFacts": [],
@@ -65,7 +65,7 @@
   },
   {
     "id": "K09",
-    "statement": "Malachar is draining the pantheon.",
+    "statement": "Bane is draining the pantheon.",
     "use": "Identify cause",
     "category": "critical",
     "requiresFacts": [],
@@ -73,7 +73,7 @@
   },
   {
     "id": "K10",
-    "statement": "Four external anchors sustain Malachar: Life, Form, Power, Rule.",
+    "statement": "Four external anchors sustain Bane: Life, Form, Power, Rule.",
     "use": "Disable protections",
     "category": "critical",
     "requiresFacts": [],
@@ -89,7 +89,7 @@
   },
   {
     "id": "K12",
-    "statement": "Killing Malachar leaves dangerous stored energy.",
+    "statement": "Killing Bane leaves dangerous stored energy.",
     "use": "Avoid false victory",
     "category": "critical",
     "requiresFacts": [],
@@ -385,7 +385,7 @@
   },
   {
     "id": "O21",
-    "statement": "Mortis may negotiate Phoenix",
+    "statement": "Kelemvor may negotiate Phoenix",
     "use": "ART-11",
     "category": "optional",
     "requiresFacts": [],

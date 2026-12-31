@@ -22,7 +22,7 @@ Permanent advancement is optional: level 6 on understanding divine depletion, le
 | Temporal Reservoir | Magic action once/loop recover one spent slot of level 3 or lower |
 | Professional Corpse | One additional Temporal Assistance use per loop |
 | Master of Routine | Once/loop halve elapsed noncombat time of one mastered activity (round up to minute); cannot shorten fixed casting times, rests or appointments |
-| Second Opinion | Once/loop ask Tock for a truthful useful clue about encountered obstacle; no action outside combat |
+| Second Opinion | Once/loop ask Lathander for a truthful useful clue about encountered obstacle; no action outside combat |
 | Temporal Expertise | Choose one proficient skill, gain Expertise; cannot double twice |
 | Unbound | Bonus Action once/loop end Grappled, Restrained, Frightened or Charmed on yourself; does not destroy source |
 | Not This Again | Once/loop Advantage on save against effect previously killed you, before roll |

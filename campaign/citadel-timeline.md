@@ -1,14 +1,14 @@
 # The Celestial Citadel and the deadline (16:00–18:30)
 
-**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
+**Detailed encounter chapter (DM only):** [Bane — The God Who Would Have Everything](malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 
 **DM only — spoilers.** Act III. Twelve timed entries, including two extension-only cues. This is the timed-event chapter, not a replacement for the [active KISS finale](../finale/tabletop.md). Keep actual actor presence, source connection, safe stored power and safeguard release separate. No DEU, numerical threshold, hidden destruction clock, obligatory boss kill, extra waves or mandatory puzzle chain. The older simulation fields in the event database are historical. Four to six attending level-5 heroes. Run the actual route, not a scripted tour.
 
 **At the next cue, check actual changes rather than replaying the schedule.**
 - 16:00 gateway: known bridge access is not early opening; actual travel/access still needed. Do not assume Kevin is recruited merely from rescue; willingness, calm, actual compatibility and connection matter.
-- 16:15/16:30: actual route and anchor/defense state; do not respawn or force a confrontation already avoided. Malachar's actual absence/death changes his personal scenes, not necessarily the independent source.
+- 16:15/16:30: actual route and anchor/defense state; do not respawn or force a confrontation already avoided. Bane's actual absence/death changes his personal scenes, not necessarily the independent source.
 - 17:00: source still connected? Intensification only if so. 17:15: source still connected **and** bays still open? Existing selected release only if both conditions hold. If prevented, do not invent a wave. Stopping the source does not make existing stored energy safe.
-- 18:00 (or 18:30 if actual valid extension): honor exact TL-02 deadline, not approximate presentation time. If all three objectives already complete, the day moves forward; if not, actual reset triggers govern. No automatic victory for defeating Malachar, no forced final reset. Do not shift earlier scheduled events on extension.
+- 18:00 (or 18:30 if actual valid extension): honor exact TL-02 deadline, not approximate presentation time. If all three objectives already complete, the day moves forward; if not, actual reset triggers govern. No automatic victory for defeating Bane, no forced final reset. Do not shift earlier scheduled events on extension.
 
 | Time | Event | Place |
 |---|---|---|
@@ -33,7 +33,7 @@ Gateway and service bridge open at 16:00. Public route from embassy five minutes
 
 1. **Isolate source.** At throne control or emergency console, one Utilize (about one minute in exploration); marked manual fallback if damaged. Operator death does not achieve this. Disconnect stops further collection, not stored power.
 2. **Make stored power safe.** After isolation, actual accessible compatible intact outlet; generally 15-minute scene including operation. In initiative one Utilize to start, then defend actual work; interruptions pause and preserve real partial safe progress. Credible faster or mixed methods allowed; no mandatory second outlet. Return to original gods through recipient channels (no title or special audience), intact sealed storage, willing calm Kevin on connected landing feed after harmless compatibility sample/demo and handler arrangement, or intact grounding array venting harmless warmth. Read actual power-safe indicator; do not guess by kills, number of anchors, or elapsed minutes.
-3. **Release safeguard, voluntarily.** With both previous boxes satisfied, Tock at console or west-bay lever warns that the actual current world will persist. Party agrees; one Utilize releases. No free reset, repair, resurrection or refund afterward. Physical equipment and casualties remain as they really are. Actual destruction, total active death or unanimous voluntary reset still ends the loop before release. At exact deadline the reset precedes new action; only actions finished earlier count.
+3. **Release safeguard, voluntarily.** With both previous boxes satisfied, Lathander at console or west-bay lever warns that the actual current world will persist. Party agrees; one Utilize releases. No free reset, repair, resurrection or refund afterward. Physical equipment and casualties remain as they really are. Actual destruction, total active death or unanimous voluntary reset still ends the loop before release. At exact deadline the reset precedes new action; only actions finished earlier count.
 
 See [ending guidance](../finale/endings/README.md), [death rules](../rules/death-and-resurrection.md), and [opening/reset](opening-and-resets.md). Do not treat three boxes as an inventory puzzle or force an agreed ending.
 
@@ -49,7 +49,7 @@ Ask staff, follow public portal (5 min), or actual known Archive route (10 min);
 
 [Full Citadel's Last Defense adventure chapter](citadel-defense-encounter.md) covers actual access timing, genuine maintenance, response relay, active roster, the existing tactical hall and independent finale objectives.
 
-**16:15, Hall of Minor Inconveniences; ENC-17.** Only actual security activates if not disabled. Separate from Malachar's Rule anchor. Sentinel's goal is to enforce local visitation regulations; genuine maintenance authorization allows passage. If early, inspect sign/alcove (5 min) and accessible switch before activation.
+**16:15, Hall of Minor Inconveniences; ENC-17.** Only actual security activates if not disabled. Separate from Bane's Rule anchor. Sentinel's goal is to enforce local visitation regulations; genuine maintenance authorization allows passage. If early, inspect sign/alcove (5 min) and accessible switch before activation.
 
 > A low chime sounds. The stone figure in the corridor unfolds its arms. “Visiting hours are concluded. Emergency maintenance is permitted. Please refrain from describing it as a visit.”
 
@@ -64,11 +64,11 @@ Active roster one Citadel Sentinel plus 2/3/4 Animated Armor (4/5/6); pinned SRD
 
 ## The four anchors (EVT-61)
 
-**16:30, Anchor gallery.** Connected anchors flare only where still actually connected; disconnected links never reattach by timetable. Malachar's protection depends on real existing links, not a fixed four-item gate.
+**16:30, Anchor gallery.** Connected anchors flare only where still actually connected; disconnected links never reattach by timetable. Bane's protection depends on real existing links, not a fixed four-item gate.
 
 > Four housings stand around the room. Their labels read LIFE, FORM, POWER and RULE. Light pulses along the cables that are still attached, and the control handles stand out against their housings.
 
-Gallery 80×60 ft: south entrance x35–45/y0; north throne x35–45/y60; east energy x80/y25–35. Life (15,15), Form (65,15), Power (15,45), Rule (65,45); pillars (30,20)/(50,40). Life restores Malachar to full profile HP on next scheduled turn after death if connected. Form grants immunity to nondivine damage and protects against execution. Power gives 15 HP at start of his own turn, disabled by source off; Rule controls actually bound constructs only. Existing controls one Utilize to disconnect respective link: open shutter, breaker, remove plate as labeled. No check for obvious known control; actual physical access. Quill can amend Rule/Life/Power scope at housing under actual authority, not Form; Shears cuts one accessible link within5 ft. Bell of Final Judgment (ART-08) rings with a Magic action while held, once per loop; suppresses Life/Form and Executioner restoration in 30-ft radius for one minute; death during suppression may be followed by return when the death point leaves the emanation or suppression expires if link still connected; active effect survives antimagic. Suppression not destruction. See [artifact cards](../artifacts/tabletop-cards.md) and [Malachar active encounter](../encounters/tabletop/malachar.md).
+Gallery 80×60 ft: south entrance x35–45/y0; north throne x35–45/y60; east energy x80/y25–35. Life (15,15), Form (65,15), Power (15,45), Rule (65,45); pillars (30,20)/(50,40). Life restores Bane to full profile HP on next scheduled turn after death if connected. Form grants immunity to nondivine damage and protects against execution. Power gives 15 HP at start of his own turn, disabled by source off; Rule controls actually bound constructs only. Existing controls one Utilize to disconnect respective link: open shutter, breaker, remove plate as labeled. No check for obvious known control; actual physical access. Quill can amend Rule/Life/Power scope at housing under actual authority, not Form; Shears cuts one accessible link within5 ft. Bell of Final Judgment (ART-08) rings with a Magic action while held, once per loop; suppresses Life/Form and Executioner restoration in 30-ft radius for one minute; death during suppression may be followed by return when the death point leaves the emanation or suppression expires if link still connected; active effect survives antimagic. Suppression not destruction. See [artifact cards](../artifacts/tabletop-cards.md) and [Bane active encounter](../encounters/tabletop/malachar.md).
 
 *Changed state:*
 
@@ -77,13 +77,13 @@ A party can bypass every anchor if negotiating/accessing source and safe outlet;
 
 ## Ambition rehearses (EVT-62)
 
-**16:45, Throne and ritual chamber; Malachar (ENC-08), only if alive and present.** Minor god of Ambition seeks recognition and fears irrelevance, not deliberate destruction. Overconfident, grandiose, willing to accept viable proof and dignified alternative. His 47-minute speech is a joke, not enforced attendance.
+**16:45, Throne and ritual chamber; Bane (ENC-08), only if alive and present.** Bane’s local avatar seeks absolute control of the divine network, not the destruction of the city he intends to rule. Overconfident, grandiose, willing to accept viable proof and dignified alternative. His 47-minute speech is a joke, not enforced attendance.
 
 > A figure on the dais gestures grandly toward an empty room. “Citizens, peers, and those who have not yet realized they are peers — no, that needs work.” He turns toward the visitors. “At last! An audience.”
 
-Throne chamber100×80 ft: south x45–55/y0, energy east x100/y35–45; throne (50,65), Malachar (50,55), Hourglass (50,35), plinths and cover. If absent/dead, evidence and existing controls remain, not a conjured speaker. Present two independent records or one plus real console proof, and viable alternative (ten-minute F4 discussion); no roll when he actually agrees. In initiative allow meaningful exchanges on actual turns while no ongoing harm prevents them. Appeal to recognition without catastrophe, show actual city evidence, propose safely returning power and preserving a living audience; he may cooperate in isolation, outlet work and warning if convinced. You may also bypass him via accessible console. No automatic god consent by dice or paperwork.
+Throne chamber100×80 ft: south x45–55/y0, energy east x100/y35–45; throne (50,65), Bane (50,55), Hourglass (50,35), plinths and cover. If absent/dead, evidence and existing controls remain, not a conjured speaker. Present two independent records or one plus real console proof, and viable alternative (ten-minute F4 discussion); no roll when he actually agrees. In initiative allow meaningful exchanges on actual turns while no ongoing harm prevents them. Appeal to recognition without catastrophe, show actual city evidence, propose safely returning power and preserving a living audience; he may cooperate in isolation, outlet work and warning if convinced. You may also bypass him via accessible console. No automatic god consent by dice or paperwork.
 
-If hostile, active profile AC18 HP125/145/160, Speed30/Fly40; Str16 Dex14 Con17 Int16 Wis14 Cha18, Con+6 Wis+5 Cha+7. Two attacks, individually choose scepter +7 melee5 1d8+4 force or bolt +7 range90 1d8+4 radiant; Catastrophe recharge5–6, telegraph 15-ft radius within60, next turn DC15 Dex 5d6 force half; Voice once/loop one visible creature hearing him within60 ft, DC15 Wis frightened until end of that creature's next turn; once/round after another turn fly15 without opportunity attacks OR scepter, not both; unavailable while incapacitated. Actual attached anchors govern protections as above. Telegraph and allow cover/retreat. No historical high-level profile. See [active Malachar sheet](../encounters/tabletop/malachar.md). Combat only when actual hostility; no mandatory killing; defeated operator does not shut apparatus.
+If hostile, active profile AC18 HP125/145/160, Speed30/Fly40; Str16 Dex14 Con17 Int16 Wis14 Cha18, Con+6 Wis+5 Cha+7. Two attacks, individually choose scepter +7 melee5 1d8+4 force or bolt +7 range90 1d8+4 radiant; Catastrophe recharge5–6, telegraph 15-ft radius within60, next turn DC15 Dex 5d6 force half; Voice once/loop one visible creature hearing him within60 ft, DC15 Wis frightened until end of that creature's next turn; once/round after another turn fly15 without opportunity attacks OR scepter, not both; unavailable while incapacitated. Actual attached anchors govern protections as above. Telegraph and allow cover/retreat. No historical high-level profile. See [active Bane sheet](../encounters/tabletop/malachar.md). Combat only when actual hostility; no mandatory killing; defeated operator does not shut apparatus.
 
 *Agreement:*
 
@@ -92,11 +92,11 @@ If hostile, active profile AC18 HP125/145/160, Speed30/Fly40; Str16 Dex14 Con17 
 
 ## Ascension accelerates (EVT-13)
 
-**17:00, throne chamber and actual connected source.** Apparatus intensifies automatically if source is still connected even if Malachar is dead, absent, bound or convinced. Source disconnected means no further collection; charged power remains. No numbers or extra damage.
+**17:00, throne chamber and actual connected source.** Apparatus intensifies automatically if source is still connected even if Bane is dead, absent, bound or convinced. Source disconnected means no further collection; charged power remains. No numbers or extra damage.
 
 > The light inside the Hourglass brightens. A deeper note vibrates through the chamber, and the attached cables hum against their housings. The emergency markings are suddenly very easy to read.
 
-Use throne or emergency console source breaker (one Utilize; about a minute outside combat), manual fallback if damaged. Actual connected Power anchor loses its supply when source cut. Labels show source-off separately from power-safe indicator. Begin actual safe outlet operation after isolation, using three boxes above; operating console not dependent on killing Malachar or severing all anchors. If necessary navigate to actual site at stated travel cost. Tock's warning is at actual release point, not independent teleporting helper.
+Use throne or emergency console source breaker (one Utilize; about a minute outside combat), manual fallback if damaged. Actual connected Power anchor loses its supply when source cut. Labels show source-off separately from power-safe indicator. Begin actual safe outlet operation after isolation, using three boxes above; operating console not dependent on killing Bane or severing all anchors. If necessary navigate to actual site at stated travel cost. Lathander's warning is at actual release point, not independent teleporting helper.
 
 *Isolation:*
 
@@ -123,11 +123,11 @@ Use actual communication, invite willing elementals into quiet bays, ordinary pr
 
 ## The sun hesitates (EVT-64)
 
-**17:30, Twilight observatory.** Vesper if actually present; cue only if victory not achieved. No new penalty or timer.
+**17:30, Twilight observatory.** Selûne if actually present; cue only if victory not achieved. No new penalty or timer.
 
-> The edge of the sun hangs for a moment in the observatory's sighting ring, then resumes its slow descent. Vesper glances at the marked deadline. “It is still your choice. Finish safely.”
+> The edge of the sun hangs for a moment in the observatory's sighting ring, then resumes its slow descent. Selûne glances at the marked deadline. “It is still your choice. Finish safely.”
 
-Ask which boxes are unfinished; Vesper can repeat warning about stored power and real permanence, not solve at a distance. If absent, actual observers see the cue; if away do not narrate it remotely. No item or check. The existing extension artifact changes deadline only; no extra event shifts. 17:50 portrait independently reflects possible outcome. On reset celestial cue returns to baseline.
+Ask which boxes are unfinished; Selûne can repeat warning about stored power and real permanence, not solve at a distance. If absent, actual observers see the cue; if away do not narrate it remotely. No item or check. The existing extension artifact changes deadline only; no extra event shifts. 17:50 portrait independently reflects possible outcome. On reset celestial cue returns to baseline.
 
 ## The last portrait (EVT-65)
 
@@ -139,9 +139,9 @@ Use only actual current projection: threatened city and morning reset versus via
 
 ## One minute to the ordinary deadline (EVT-14)
 
-**17:59, energy chamber, only unfinished and no active extension.** Tock at actual console/lever where available. Reality visibly unravels; no automatic damage, mandatory save, or extra combat round.
+**17:59, energy chamber, only unfinished and no active extension.** Lathander at actual console/lever where available. Reality visibly unravels; no automatic damage, mandatory save, or extra combat round.
 
-> The lines of the chamber blur at their edges. The clock's last minute clicks into place. The source and safety indicators still show their actual state. 
+> The lines of the chamber blur at their edges. The clock's last minute clicks into place. The source and safety indicators still show their actual state.
 
 State the real minute and what can actually complete. Hourglass of Procrastination ART-22 held and turned with Magic action **before 18:00** once/loop; adds 30 minutes, does not move earlier events, halt total active death, actual destruction or unsafe power. See [artifact cards](../artifacts/tabletop-cards.md). If activated now in time, the next deadline warning is the 18:29 cue; do not narrate unavoidable collapse. If all three boxes completed before deadline, end immediately. If no valid extension and unfinished, at 18:00 reset. No item is generated by warning. If away, state observable local effect only if appropriate, otherwise clock. Reset ordinary cue restores.
 
@@ -153,7 +153,7 @@ State the real minute and what can actually complete. Hourglass of Procrastinati
 
 > The final bell rings. The scene breaks into a moment of white light. Then comes the familiar smell of burnt breakfast, and the rooster announces another morning.
 
-Use [opening and resets](opening-and-resets.md): first reset Tock explains ongoing loop and Sparks at proper time; credit actual established achievements, restore dawn snapshot rather than treating reset as a rest. Active PCs restore; absent PCs follow established desynchronization; optional existing Soul Swap only if active machine condition, d4 1 no swap, 2–4 swap after dawn restore under rule. Do not force this anomaly. Total active death or unanimous voluntary reset earlier ends loop before deadline, not waiting for 18:00. If extension was completed, do not reset or repeat any earlier event; continue actual state. If permanent release already successful, skip entirely. No new payout beyond established Sparks progression. Repeat: compact breakfast narration and changed knowledge.
+Use [opening and resets](opening-and-resets.md): first reset Lathander explains ongoing loop and Sparks at proper time; credit actual established achievements, restore dawn snapshot rather than treating reset as a rest. Active PCs restore; absent PCs follow established desynchronization; optional existing Soul Swap only if active machine condition, d4 1 no swap, 2–4 swap after dawn restore under rule. Do not force this anomaly. Total active death or unanimous voluntary reset earlier ends loop before deadline, not waiting for 18:00. If extension was completed, do not reset or repeat any earlier event; continue actual state. If permanent release already successful, skip entirely. No new payout beyond established Sparks progression. Repeat: compact breakfast narration and changed knowledge.
 
 ## One minute to the extended deadline (EVT-66)
 
@@ -161,7 +161,7 @@ Use [opening and resets](opening-and-resets.md): first reset Tock explains ongoi
 
 > The borrowed minutes are nearly gone. Light bends around the clockface, and the last marked minute begins.
 
-No second extension charge, extra timer, or special reprieve. Only earlier completed actions count. If source and safe indicator ready, actual Tock warning and consent precede one Utilize release; if party declines, no release. If incomplete, choose action within actual time or accept reset. If away use local observable cue only. No treasure. No warning if victory or reset already happened.
+No second extension charge, extra timer, or special reprieve. Only earlier completed actions count. If source and safe indicator ready, actual Lathander warning and consent precede one Utilize release; if party declines, no release. If incomplete, choose action within actual time or accept reset. If away use local observable cue only. No treasure. No warning if victory or reset already happened.
 
 ## Extended deadline (EVT-67)
 
@@ -173,8 +173,8 @@ If completed before this timestamp, the actual world remains; no automatic repai
 
 ## The successful end — at any actual time before reset
 
-Use only if source isolated, actual power-safe indicator and unanimous party agreement to release safeguard. At the actual console or west-bay lever, Tock: “The day will continue. It will not put back what was lost. Are you certain?” If they agree and one Utilize completes:
+Use only if source isolated, actual power-safe indicator and unanimous party agreement to release safeguard. At the actual console or west-bay lever, Lathander: “The day will continue. It will not put back what was lost. Are you certain?” If they agree and one Utilize completes:
 
 > The last indicator turns steady. For a moment nothing happens. Then a clock somewhere beyond the chamber advances by one ordinary second. It does not turn back.
 
-If they choose to postpone or refuse, no release; deadline remains. No forced free final reset. Select narrative ending from actual state (Malachar alive/dead/pending return, gods, Kevin, citizens, actual safe outlet and loss); no invented rescue or moral ranking. Use [active finale](../finale/tabletop.md), [ending guidance](../finale/endings/README.md), [Sparks](../progression/temporal-sparks.md). Ask each hero what they now do with the day that follows. This timed chapter does not replace future full standalone encounter, tactical-map and finale production phases.
+If they choose to postpone or refuse, no release; deadline remains. No forced free final reset. Select narrative ending from actual state (Bane alive/dead/pending return, gods, Kevin, citizens, actual safe outlet and loss); no invented rescue or moral ranking. Use [active finale](../finale/tabletop.md), [ending guidance](../finale/endings/README.md), [Sparks](../progression/temporal-sparks.md). Ask each hero what they now do with the day that follows. This timed chapter does not replace future full standalone encounter, tactical-map and finale production phases.

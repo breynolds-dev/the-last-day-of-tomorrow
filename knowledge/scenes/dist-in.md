@@ -1,10 +1,11 @@
 # Hourglass Ward — Investigation scenes
 Core facts automatic upon meaningful interaction; travel separate. Optional relevant check DC 15 reduces handling by five minutes (minimum one) or supplies descriptive detail. No failure gates core facts.
 
-## CL-01: Tock's account
+<a id="cl-01-tocks-account"></a>
+## CL-01: Lathander's account
 Location LOC-IN-01; 06:00–18:00; 10 min.
 
-Ask why breakfast repeats. After first reset Tock explains dawn restoration, boundary and final-state permanence.
+Ask why breakfast repeats. After first reset Lathander explains dawn restoration, boundary and final-state permanence.
 
 Reveals K01, K15, K27. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Special: reset. Events: none. Actors: NPC-tock.
 

@@ -340,7 +340,7 @@
       "none": []
     },
     "onTrue": {
-      "outcome": "Records show Larry's repeated wins; Fortuna loses a coin toss.",
+      "outcome": "Records show Larry's repeated wins; Tymora loses a coin toss.",
       "set": [],
       "clear": []
     },
@@ -1010,7 +1010,7 @@
       "none": []
     },
     "onTrue": {
-      "outcome": "Mortis speaks through shrine; records and contract clue.",
+      "outcome": "Kelemvor speaks through shrine; records and contract clue.",
       "set": [],
       "clear": []
     },
@@ -1194,7 +1194,7 @@
     "actors": [
       "NPC-fortuna"
     ],
-    "description": "Fortuna's complaint",
+    "description": "Tymora's complaint",
     "guard": {
       "all": [],
       "none": []
@@ -1217,7 +1217,7 @@
     "actors": [
       "NPC-mortis"
     ],
-    "description": "Mortis manifests",
+    "description": "Kelemvor manifests",
     "guard": {
       "all": [],
       "none": []
@@ -1384,7 +1384,7 @@
       ]
     },
     "onTrue": {
-      "outcome": "Speech rehearsal only if Malachar alive and present; evidence of overload remains independently.",
+      "outcome": "Speech rehearsal only if Bane alive and present; evidence of overload remains independently.",
       "set": [],
       "clear": []
     },

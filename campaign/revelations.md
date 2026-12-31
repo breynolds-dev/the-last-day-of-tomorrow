@@ -29,10 +29,11 @@ Explain valid scope, accepted titles, visitor versus restricted access. Ordinary
 
 Prompt: Whose authority actually applies here?
 
-## R05 — Malachar and the original network
+<a id="r05--malachar-and-the-original-network"></a>
+## R05 — Bane and the original network
 Facts: K09, K10, K11. Candidate scenes: CL-21, CL-22, CL-23, CL-25, CL-28, CL-92.
 
-Name Malachar when evidence acquired; establish his ambition and mistaken premise without implying all unrelated disasters are his work.
+Name Bane when evidence acquired; establish his ambition and mistaken premise without implying all unrelated disasters are his work.
 
 Prompt: What was the device designed to do?
 
@@ -46,7 +47,7 @@ Prompt: What remains to be done if he dies now?
 ## R07 — Tomorrow is permanent
 Facts: K27. Candidate scenes: CL-02, CL-03, CL-28.
 
-Before actual release give Tock warning; list actual casualties, unresolved obligations and spent resources, never require perfect outcome.
+Before actual release give Lathander warning; list actual casualties, unresolved obligations and spent resources, never require perfect outcome.
 
 Prompt: Is this the timeline you want to keep?
 

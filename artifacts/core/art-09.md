@@ -1,6 +1,6 @@
 # ART-09 — Quill of Divine Revision
 
-**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
+**Detailed encounter chapter (DM only):** [Bane — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 *Wondrous item; Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 A quill with an endless supply of red ink and a habit of crossing out pompous titles.
@@ -18,7 +18,7 @@ A quill with an endless supply of red ink and a habit of crossing out pompous ti
 | Antimagic | Activation requires legal Magic action; completed divine document revision persists through antimagic. |
 
 ## Effect
-Rewrites one specific authenticated provision within existing document jurisdiction. Permitted explicit scopes: Executioner original/amended pursuit order (stand down, protect named eligible persons, investigate actual violation); Executioner restoration charter (revoke return); Malachar Rule mandate (revoke authority), Life charter (revoke restoration), or Power feed authorization (disable anchor healing link) at actual corresponding labelled housing plate. May narrow/remove target class, not invent unrelated authority. Amendment itself authentic by artifact; no separate signature required. Track old/new text, scope, affected entities; I-08 if actual execution order changed. Valid revocation remains until reset, ordinary lever cannot repair it.
+Rewrites one specific authenticated provision within existing document jurisdiction. Permitted explicit scopes: Executioner original/amended pursuit order (stand down, protect named eligible persons, investigate actual violation); Executioner restoration charter (revoke return); Bane Rule mandate (revoke authority), Life charter (revoke restoration), or Power feed authorization (disable anchor healing link) at actual corresponding labelled housing plate. May narrow/remove target class, not invent unrelated authority. Amendment itself authentic by artifact; no separate signature required. Track old/new text, scope, affected entities; I-08 if actual execution order changed. Valid revocation remains until reset, ordinary lever cannot repair it.
 
 ## Limits
 Cannot rewrite foundational laws DL-01–06/TL-02, add arbitrary godhood, dictate creature HP, create infinite energy, declare victory, override physical possibility, erase stored energy or amend all documents at once. Cannot sever Form via Quill (use Bell/Shears/physical controls). Power revocation not source shutdown unless actual source isolated. Read scope before expenditure; invalid amendment refused without charge.

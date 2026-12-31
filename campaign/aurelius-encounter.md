@@ -8,7 +8,7 @@
 - Public records open at 08:40, the stage proclamation appears at 09:10, appointments and the forecourt notice at 09:20. Actual permission to enter, correction of the bill, and acquisition of either artifact are distinct.
 - Aurelius wants honest accounts and safe custody of public property. He accepts valid evidence without a check. Correct the beneficiary, certify an exemption, or investigate his own fee income; there are alternative services and creative routes.
 - If actual violence or deliberate theft starts hostilities, use a single dragon (AC 17; HP 105/120/140 for 4/5/6 attending), two claws, telegraphed breath and two alternating audit effects. No additional dragons, legendary actions, extra lair defenses or reserve HP.
-- Optional discoveries: the Crown of Temporary Competence and Receipt of Refunds, separately released; evidence of undeclared divine income can earn a signed inquiry for Justicar. Neither is required to stop the ritual.
+- Optional discoveries: the Crown of Temporary Competence and Receipt of Refunds, separately released; evidence of undeclared divine income can earn a signed inquiry for Tyr. Neither is required to stop the ritual.
 
 ## The officials and their motives
 
@@ -78,13 +78,14 @@ From the real award-class evidence, request certified exemption (ten minutes), i
 
 ### A3 — Audit the auditor
 
-After seeing the relevant discrepancy, read the public annual return (fifteen minutes after 08:40) and request a signed correction of Aurelius's own return (five minutes). At the treasury, offer private lawful correction (ten minutes). He recognizes the evidence and applies the legal exemption. Do not make this a blackmail puzzle or demand a successful check. Public embarrassment may sour relations; it does not reverse a valid exemption. His error does not establish a plot with Malachar.
+After seeing the relevant discrepancy, read the public annual return (fifteen minutes after 08:40) and request a signed correction of Aurelius's own return (five minutes). At the treasury, offer private lawful correction (ten minutes). He recognizes the evidence and applies the legal exemption. Do not make this a blackmail puzzle or demand a successful check. Public embarrassment may sour relations; it does not reverse a valid exemption. His error does not establish a plot with Bane.
 
 > The dragon reads the second column. Then he reads it again. Slowly, he sets down his brass pointer. “Ah. I appear to have omitted a fee from my own return. An excellent catch. I shall be insufferably grateful.” He draws the ledger toward him. “Now, let us correct yours as well.”
 
-### A4 — Audit Malachar
+<a id="a4--audit-malachar"></a>
+### A4 — Audit Bane
 
-Bring actual evidence of undeclared divine income, such as the Pell dossier or equivalent current evidence; present it (ten minutes) and request lawful inquiry (ten minutes). Aurelius signs an inquiry for Justicar. He does not waive the heroes' assessment merely because they accuse a god. Separate correction or exemption still applies. With actual consent he can advise emergency operators or provide safe-operating advice when genuinely reachable; no free remote actions or numerical energy calculations. See [Negotiation and lawful shutdown](../finale/authority.md). The inquiry is evidence, not binding divine authority or a completed suspension hearing.
+Bring actual evidence of undeclared divine income, such as the Pell dossier or equivalent current evidence; present it (ten minutes) and request lawful inquiry (ten minutes). Aurelius signs an inquiry for Tyr. He does not waive the heroes' assessment merely because they accuse a god. Separate correction or exemption still applies. With actual consent he can advise emergency operators or provide safe-operating advice when genuinely reachable; no free remote actions or numerical energy calculations. See [Negotiation and lawful shutdown](../finale/authority.md). The inquiry is evidence, not binding divine authority or a completed suspension hearing.
 
 ### A5 — Agree a meaningful settlement
 
@@ -163,7 +164,7 @@ Use only when actual clearance occurs. Release only the actual reward in the con
 
 **Receipt of Refunds (ART-21).** Separate five-minute request after lawful release, no check if reconciled. No attunement; one Magic action/charge, original willing counterparty within ten feet, touch goods or evidence, all received goods or unspent payment actually present. Reverse one actual voluntary mundane exchange under consent or documented valid refund terms, restoring physical custody as-is, no profit. No consumed goods, performed services, damage, HP, slots, charges, death, permission, repeated reversal or time rewind. Invalid/incomplete transaction spends no charge. Ordinary antimagic suppression. See [full Receipt](../artifacts/additional/art-21.md).
 
-**Signed inquiry** is separate from reward release, optional corroboration for Justicar's 15-minute hearing. Real proof and scope still matter. No automatic title amendment, source shutdown or control of divine machinery. A genuinely distinct first major objective may earn two Temporal Sparks per registered hero under [active currency rules](../progression/temporal-sparks.md); never pay twice for clearance and the identical mystery, or for repeating the known route. No new XP, fees, upgrades or mastery.
+**Signed inquiry** is separate from reward release, optional corroboration for Tyr's 15-minute hearing. Real proof and scope still matter. No automatic title amendment, source shutdown or control of divine machinery. A genuinely distinct first major objective may earn two Temporal Sparks per registered hero under [active currency rules](../progression/temporal-sparks.md); never pay twice for clearance and the identical mystery, or for repeating the known route. No new XP, fees, upgrades or mastery.
 
 ## Shared-clock examples
 
@@ -177,7 +178,7 @@ Alternatively the forecourt group reads the notice 09:20–09:30 while the stage
 - **Clearance:** actual award is released, optional shelf inspection and receipt available, lawfully settled audit ends. Does not remove anyone's Protector title or amend the Executioner's mandate.
 - **Partial:** valid appointment without correction still gives a chance to appeal; surviving public documents accessible until 18:00. A stolen item does not create a second copy or legal clearance.
 - **Violence/withdrawal:** record actual injuries, state, custody, and guard response. Surviving public records remain and the king may authorize release separately. If Aurelius is dead or relocated, no automatic tribunal appearance or replacement; do not assume the receipt can be requested from an absent auditor.
-- **Inquiry:** at the later hearing it corroborates documented misuse; actual Justicar ruling and named scope are still required. At the Citadel the Rule control requires real authorization and interaction. Neither death nor debt clearance stops the ritual; the three [finale objectives](../finale/tabletop.md) remain independent. Noon Executioner activation follows actual title and mandate, not the assessment.
+- **Inquiry:** at the later hearing it corroborates documented misuse; actual Tyr ruling and named scope are still required. At the Citadel the Rule control requires real authorization and interaction. Neither death nor debt clearance stops the ritual; the three [finale objectives](../finale/tabletop.md) remain independent. Noon Executioner activation follows actual title and mandate, not the assessment.
 - **Late arrival:** “A ledger lies open to an amended—or still disputed—entry. The clerk can tell you what happened to the account, if she is here.” Change details to actual state; do not narrate unseen violence or an invented empty room.
 - **If unresolved:** “The dragon closes the folder. ‘The assessment remains disputed. Bring the correct authority, and we shall resume.’” Only when alive and willing; allow withdrawal and other leads.
 - **Repeat loop:** “Tamsin recognizes the *form*, if not you. ‘Beneficiary correction? Certainly. Let's see the entry.’” Knowledge of a reliable route allows concise resolution; reacquire actual documents and authorization, pay elapsed time and honor changed schedules. Ordinary physical property, debt, custody and charge reset; Crown transformation and reserved attunement end, original items return. Knowledge, existing earned Sparks/Gifts and purchased upgrades persist per baseline. Permanent victory preserves the real final state subject to the Crown's stated expiration.

@@ -1,5 +1,7 @@
 # Module expansion coverage checklist (MOD-00)
 
+**Pantheon migration:** [current names and avatar scope](faerun-pantheon.md). Prior journal synchronization counts below are historical production evidence under the original names; the new names are not yet synchronized. Public compendium then private journal batches require explicit owner approval.
+
 Production inventory only; not a gameplay ledger. This is a point-in-time baseline from the existing repo and 166 visible Archivist journals. No source identities changed. The [writing standard](module-writing-standard.md) and [roadmap](module-expansion-roadmap.md) govern completion. An entry assigned to a phase remains open until authored, checked and synchronized. Shared physical scenes have an owning module chapter; related short entries remain navigation/quick references. The pilot establishes this pattern. Other overlaps must be confirmed by each phase before drafting rather than blindly duplicating linked content.
 
 ## Baseline coverage
@@ -64,7 +66,7 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 | 12:00 | EVT-47 — Lunch handover | Palace gate | MOD-04 — complete |
 | 12:00 | EVT-48 — Lunch | Cooking and cheese tents | MOD-04 — complete |
 | 12:45 | EVT-49 — Guard returns | Palace gate | MOD-04 — complete |
-| 12:45 | EVT-50 — Death paperwork | Temple of Mortis | MOD-04 — complete |
+| 12:45 | EVT-50 — Death paperwork | Temple of Kelemvor | MOD-04 — complete |
 | 13:00 | EVT-09 — Statues weep gold | Temple square | MOD-04 — complete |
 | 13:15 | EVT-51 — Portrait shows empty city | Prophetic gallery | MOD-04 — complete |
 | 13:30 | EVT-52 — Probability apparatus test | Probability laboratory | MOD-04 — complete |
@@ -72,8 +74,8 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 | 14:15 | EVT-53 — Charter becomes disputed | Hall of Divine Law | MOD-04 — complete |
 | 14:30 | EVT-54 — Archive research period | Public research hall | MOD-04 — complete |
 | 15:00 | EVT-11 — Weakened gods manifest | Temple square | MOD-04 — complete |
-| 15:10 | EVT-55 — Fortuna's complaint | Temple of Fortuna | MOD-04 — complete |
-| 15:15 | EVT-56 — Mortis manifests | Temple of Mortis | MOD-04 — complete |
+| 15:10 | EVT-55 — Tymora's complaint | Temple of Tymora | MOD-04 — complete |
+| 15:15 | EVT-56 — Kelemvor manifests | Temple of Kelemvor | MOD-04 — complete |
 | 15:20 | EVT-57 — Twilight warning | Twilight observatory | MOD-04 — complete |
 | 15:30 | EVT-58 — Knowledge returns briefly | Empty shrine | MOD-04 — complete |
 | 15:45 | EVT-59 — Service bridge survey | Service stacks | MOD-04 — complete |
@@ -100,7 +102,7 @@ Production inventory only; not a gameplay ledger. This is a point-in-time baseli
 | ENC-05 — Professor Mortimer, Wizard Who Cannot Die | MOD-05 — [complete written chapter](mortimer-encounter.md), PR #127, private journal verified; graphical map/human playtest pending |
 | ENC-06 — Celestial Executioner | MOD-05 — [complete written chapter](executioner-encounter.md), PR #129, private journal verified; graphical maps/human playtest pending |
 | ENC-07 — Celestial Archivist | MOD-05 — [complete written chapter](archivist-encounter.md), PR #131, private journal verified; graphical maps/human playtest pending |
-| ENC-08 — Malachar, Minor God of Ambition | MOD-05 — [complete written chapter](malachar-encounter.md), PR #133, private journal verified; graphical maps/human playtest pending |
+| ENC-08 — Bane, Avatar of the Lord of Tyranny | MOD-05 — [complete written chapter](malachar-encounter.md), PR #133, private journal verified; graphical maps/human playtest pending |
 | ENC-09 — The Animated Laundry | MOD-06 — [complete chapter](animated-laundry-encounter.md), PR #142, six private drafts verified; illustrated map/human playtest pending |
 | ENC-10 — Attack of the Killer Cheese | MOD-06 — [complete chapter](killer-cheese-encounter.md), PR #144, five private drafts verified; illustrated map/human playtest pending |
 | ENC-11 — The Extremely Literal Fire Drill | MOD-06 — complete by [existing approved Academy pilot](academy-demonstration.md) reuse, existing private FEST-11 chapter and ENC-11 cards verified; human playtest pending |
@@ -202,8 +204,8 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - LOC-SA-04 — Fireworks field (DIST-SA)
 - LOC-SA-05 — Exotic pet ring (DIST-SA)
 - LOC-TE-01 — Temple square (DIST-TE)
-- LOC-TE-02 — Temple of Fortuna (DIST-TE)
-- LOC-TE-03 — Temple of Mortis (DIST-TE)
+- LOC-TE-02 — Temple of Tymora (DIST-TE)
+- LOC-TE-03 — Temple of Kelemvor (DIST-TE)
 - LOC-TE-04 — Hall of Divine Law (DIST-TE)
 - LOC-TE-05 — Empty shrine (DIST-TE)
 - LOC-TE-06 — Twilight observatory (DIST-TE)
@@ -234,7 +236,7 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 
 ### Actors
 - NPC-brenda — Brenda (innkeeper)
-- NPC-tock — Tock (time-bound deity)
+- NPC-tock — Lathander (local avatar of the god of renewal)
 - NPC-cluckington — Sir Cluckington (chicken, Grand Archmage)
 - NPC-bernard — Bernard (false prophet)
 - NPC-gerald — Gerald (retired adventurer)
@@ -246,12 +248,12 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - NPC-kevin — Kevin (cosmic pet)
 - NPC-executioner — Celestial Executioner (divine construct)
 - NPC-archivist — Celestial Archivist (librarian)
-- NPC-malachar — Malachar (minor God of Ambition)
-- NPC-fortuna — Fortuna (luck goddess)
-- NPC-mortis — Mortis (death god)
-- NPC-justicar — Justicar (law god)
-- NPC-aletheia — Aletheia (knowledge goddess)
-- NPC-vesper — Vesper (twilight deity)
+- NPC-malachar — Bane (local avatar of the god of tyranny)
+- NPC-fortuna — Tymora (luck goddess)
+- NPC-mortis — Kelemvor (god of the dead)
+- NPC-justicar — Tyr (god of justice)
+- NPC-aletheia — Oghma (knowledge god)
+- NPC-vesper — Selûne (moon goddess)
 - NPC-clerk47 — Divine Clerk 47 (celestial clerk)
 - NPC-king — King Osric (king)
 - NPC-ambassador — Ambassador Pell (celestial diplomat)
@@ -283,7 +285,7 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - NPC-mechanic — Mechanic (minor recurring NPC)
 - NPC-handler — Feed clerk (minor recurring NPC)
 - NPC-fireworks — Fireworks technician (minor recurring NPC)
-- NPC-priest — Fortuna priest (minor recurring NPC)
+- NPC-priest — Tymora priest (minor recurring NPC)
 - NPC-lawyer — Temple lawyer (minor recurring NPC)
 - NPC-embassy — Embassy attendant (minor recurring NPC)
 - NPC-cobbler — Cobbler (minor recurring NPC)
@@ -292,7 +294,7 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - NPC-librarian — Archive assistant (minor recurring NPC)
 
 ### Clue scenes and facts
-- CL-01 — Tock's account at Rusty Hourglass Inn → K01, K15, K27
+- CL-01 — Lathander's account at Rusty Hourglass Inn → K01, K15, K27
 - CL-02 — Dimensional clock at Clockmaker's shop → K01, K15, O22
 - CL-03 — Portrait cycle layers at Prophetic gallery → K01, K27, O55
 - CL-04 — Regulation handbook at Royal records office → K02, O34, O53
@@ -300,7 +302,7 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - CL-06 — Forecourt notice at Palace forecourt → K02, O53
 - CL-07 — Lottery ledger at Fortune and lottery row → K03, K04, O23
 - CL-08 — Gerald's luck memoir at Gerald's tavern → K03, K18, O18, O36
-- CL-09 — Fortuna docket at Temple of Fortuna → K03, K04, K07, K18
+- CL-09 — Tymora docket at Temple of Tymora → K03, K04, K07, K18
 - CL-10 — Ambush traces at Grand prize pavilion → K04, K18, O44
 - CL-11 — Probability poster at Academy gate → K04, K06, K07, O54
 - CL-12 — Care notice at Sanctuary entrance → K05, K23
@@ -315,7 +317,7 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - CL-21 — Shrine voice or illuminated inscription at Empty shrine → K09, K11, K13, K26
 - CL-22 — Ancient manuscript at Bernard's book stall → K09, K11, K12, O49
 - CL-23 — Pell public dossier at Divine embassy → K09, K10, K11, K13
-- CL-24 — Vesper warning at Twilight observatory → K10, K12, K26, K27
+- CL-24 — Selûne warning at Twilight observatory → K10, K12, K26, K27
 - CL-25 — Archive plans at Public research hall → K10, K11, K12, K13, K26
 - CL-26 — Operator-death portrait plates at Prophetic gallery → K12, K26, O55
 - CL-27 — Cheese test at Cheesemaker cellar → K13, O48
@@ -333,17 +335,17 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - CL-39 — Herald reward proclamation at Royal festival stage → K19, K21
 - CL-40 — Challenge policy at Academy gate → K20
 - CL-41 — Restoration invoices at Mechanical workshop → K20, O51
-- CL-42 — Death contract copy at Temple of Mortis → K20, O21
+- CL-42 — Death contract copy at Temple of Kelemvor → K20, O21
 - CL-43 — Portal return sign at Public convenience → K22, O05, O52
 - CL-44 — Fireworks permit at Fireworks field → K23
 - CL-45 — Wobbling table at Rusty Hourglass Inn → K24, O12
 - CL-46 — Merchant disposal ledger at Antiquities auction → K24, O25, O38
-- CL-47 — Relic receipt at Temple of Fortuna → K24, K07
+- CL-47 — Relic receipt at Temple of Tymora → K24, K07
 - CL-48 — Gateway chart at Twilight observatory → K25
 - CL-49 — Service map at Service stacks → K25, O06, O08, O30
 - CL-50 — Safeguard notes at Clockmaker's shop → K27, K26, O22
 - CL-51 — Gerald sword account at Gerald's tavern → K28, O18
-- CL-52 — Execution exception docket at Temple of Mortis → K28
+- CL-52 — Execution exception docket at Temple of Kelemvor → K28
 - CL-53 — Execution relic precedent at Hall of Divine Law → K28
 - CL-54 — Pump exterior notice at Municipal pump house → O01
 - CL-55 — Bakery doorstop at Dawn Bakery → O11
@@ -362,7 +364,7 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - CL-68 — Council minutes at Royal records office → O46
 - CL-69 — Mystery game poster at Archive vestibule → O47, O52
 - CL-70 — Cheese rivalry flyer at Cooking and cheese tents → O48
-- CL-71 — Mortis offer at Temple of Mortis → O21
+- CL-71 — Kelemvor offer at Temple of Kelemvor → O21
 - CL-72 — Extension shelf at Clockmaker's shop → O22
 - CL-73 — Deputy duty card at Palace forecourt → O53, K02
 - CL-74 — Shipping label at Mechanical workshop → O50, O04
@@ -387,7 +389,7 @@ All following records assigned to MOD-09 unless a shared chapter already handles
 - CL-93 — Municipal safety inspection copy at Royal records office → K17
 - CL-94 — Festival safety circular at Festival crossroads → K23
 - CL-95 — Tailor's relic caution card at Tailor's shop → K28
-- CL-96 — Former pilgrim donation record at Temple of Fortuna → K03
+- CL-96 — Former pilgrim donation record at Temple of Tymora → K03
 - CL-97 — Prize merchant service contract at Antiquities auction → K18
 - CL-98 — Artist anchor preparatory sketch at Prophetic gallery → K10
 - CL-99 — Observatory energy failsafe card at Twilight observatory → K12

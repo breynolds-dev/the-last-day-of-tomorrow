@@ -51,7 +51,7 @@ Auxiliary fixtures AC17 HP25 immune Poison/Psychic; two Utilize actions within5 
 Candidate portfolios: Pressure and circulation cutoff plus ordinary elemental tactics; turbulence cutoff plus protection/control; prevent release or safely operate console without combat. All require route and tactical validation; actual ledger controls victory.
 
 ## Peaceful resolution and tone
-Prevent release via existing guard, or maintain safe working access while willing elementals return or are avoided. The elementals are distressed by the malfunction, not deliberate villains. Existing Tock interlock can give its usual warning at release, not a new NPC or helper. A dry maintenance inscription reads: “If the air and water have exchanged departments, isolate the auxiliary regulators before submitting a fault report.” Keep catastrophe serious; no jokes about actual casualties.
+Prevent release via existing guard, or maintain safe working access while willing elementals return or are avoided. The elementals are distressed by the malfunction, not deliberate villains. Existing Lathander interlock can give its usual warning at release, not a new NPC or helper. A dry maintenance inscription reads: “If the air and water have exchanged departments, isolate the auxiliary regulators before submitting a fault report.” Keep catastrophe serious; no jokes about actual casualties.
 
 ## Phase 8C.4D.4I.2 — additional preparation (provisional)
 - L18-P6 — Operator safety survey: inspect actual auxiliary labels and console diagram (5 min or existing Study cost); name source, outlet and release operators and communication. No new action, outlet or mandatory stage; no duplicate inspection cost.
@@ -69,5 +69,5 @@ At17:15 evaluate source connected AND stored≥900 AND actual open gates, comple
 - Moves screen — KEEP EMERGENCY CONTROLS ACCESSIBLE.
 - Isolates source — INLET STOPPED. STORED BALANCE REMAINS.
 - Requests shortcut — NO SUBSTITUTE FOR SAFE DISPOSITION.
-- Completes release — Tock: Tomorrow is real. So is everything you have done today.
+- Completes release — Lathander: Tomorrow is real. So is everything you have done today.
 Use one brief response; no mechanical effect. For ENC-18 these are existing labels or gauge readouts, not a new speaking entity. Actual safety takes priority.

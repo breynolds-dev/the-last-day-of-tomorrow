@@ -14,7 +14,7 @@ Canonical [interventions](interventions.json) and [events](events.json). Set a f
 | I-10 Invoke inspection | any time Reginald present | reginald-inspection | EVT-47, EVT-49 | Authenticated order; 10-minute deputy handoff if needed, 15-minute travel each way, 30-minute inspection; clear on return. |
 | I-11 Authorize treasury | 06:00–18:00; appointments from 09:20 | treasury-authorized | EVT-34 | Legitimate permission or corrected contract; access and dragon audit distinct. |
 | I-12 Stop accumulation | once accessible, or proven remote mechanism | ritual-stopped | EVT-09, EVT-10, EVT-11, EVT-13 | Use labeled source controls, negotiation or credible other method. Stored power remains. |
-| I-13 Resolve stored energy | once compatible sink or distribution established | energy-safe | EVT-14, EVT-15, EVT-66, EVT-67 | Use the safe outlets or another credible solution. Release Tock’s safeguard after both objectives. |
+| I-13 Resolve stored energy | once compatible sink or distribution established | energy-safe | EVT-14, EVT-15, EVT-66, EVT-67 | Use the safe outlets or another credible solution. Release Lathander’s safeguard after both objectives. |
 | I-14 Extend deadline | before current deadline, wherever artifact held | deadline-extended | EVT-14, EVT-15, EVT-66, EVT-67 | Procrastination Hourglass once per loop, deadline becomes 18:30; location is initial clue only. |
 | I-15 Archive permit | 06:00–18:00 | archive-permit | EVT-45 | Public visitor application; normal research access, not restricted collection. |
 | I-16 Discover laundry map | any time workshop accessible | laundry-map | EVT-19 | Resolve missing sock quest or negotiate access. |

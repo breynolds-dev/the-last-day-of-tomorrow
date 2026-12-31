@@ -10,8 +10,8 @@
   },
   {
     "id": "NPC-tock",
-    "name": "Tock",
-    "role": "time-bound deity",
+    "name": "Lathander",
+    "role": "local avatar of Lathander, god of renewal",
     "initial": "LOC-IN-01",
     "moves": [],
     "knowledge": "Appears to PCs on request after first reset; knows loop, not every solution",
@@ -179,8 +179,8 @@
   },
   {
     "id": "NPC-malachar",
-    "name": "Malachar",
-    "role": "minor God of Ambition",
+    "name": "Bane",
+    "role": "local avatar of Bane, god of tyranny",
     "initial": "LOC-CI-04",
     "moves": [],
     "knowledge": "Ritual already drawing power; inaccessible via normal route until 16:00",
@@ -188,7 +188,7 @@
   },
   {
     "id": "NPC-fortuna",
-    "name": "Fortuna",
+    "name": "Tymora",
     "role": "luck goddess",
     "initial": "LOC-MK-06",
     "moves": [
@@ -206,8 +206,8 @@
   },
   {
     "id": "NPC-mortis",
-    "name": "Mortis",
-    "role": "death god",
+    "name": "Kelemvor",
+    "role": "god of the dead",
     "initial": "LOC-TE-03",
     "moves": [],
     "knowledge": "Voice through shrine before 15:00; physically present afterward",
@@ -215,8 +215,8 @@
   },
   {
     "id": "NPC-justicar",
-    "name": "Justicar",
-    "role": "law god",
+    "name": "Tyr",
+    "role": "god of justice",
     "initial": "LOC-TE-04",
     "moves": [],
     "knowledge": "Voice before manifestation; disputed legal status",
@@ -224,8 +224,8 @@
   },
   {
     "id": "NPC-aletheia",
-    "name": "Aletheia",
-    "role": "knowledge goddess",
+    "name": "Oghma",
+    "role": "knowledge god",
     "initial": "LOC-TE-05",
     "moves": [],
     "knowledge": "Trapped shrine voice, later manifests",
@@ -233,8 +233,8 @@
   },
   {
     "id": "NPC-vesper",
-    "name": "Vesper",
-    "role": "twilight deity",
+    "name": "Selûne",
+    "role": "moon goddess",
     "initial": "LOC-TE-06",
     "moves": [],
     "knowledge": "Sunset warning",
@@ -556,7 +556,7 @@
   },
   {
     "id": "NPC-priest",
-    "name": "Fortuna priest",
+    "name": "Tymora priest",
     "initial": "LOC-TE-02",
     "moves": [],
     "role": "minor recurring NPC",

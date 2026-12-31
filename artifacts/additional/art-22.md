@@ -1,6 +1,6 @@
 # ART-22 — Hourglass of Procrastination
 
-**Detailed encounter chapter (DM only):** [Malachar — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
+**Detailed encounter chapter (DM only):** [Bane — The God Who Would Have Everything](../../campaign/malachar-encounter.md) covers actual routes, preparation, evidence and authority, the four anchors, active 4/5/6-PC profile, optional items, three independent finale objectives and consequences. The active tabletop rules remain authoritative.
 *Wondrous item (hourglass); Artifact (campaign homebrew); playable design; homebrew, balance and tabletop tests pending*
 
 Sand falls upward. The inscription reads 'FIVE MORE MINUTES' despite granting thirty.

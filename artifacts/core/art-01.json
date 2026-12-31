@@ -12,7 +12,7 @@
   "concentration": false,
   "save": "None",
   "antimagic": "Activation requires legal Magic action; already active divine suppression persists in antimagic.",
-  "effect": "Suppresses both Fortuna's Favorite and Failing Upward (ENC-02), and only other explicitly designated divine luck effects. Follow actual coin location; reentry before expiry suppresses again. Existing damage, spent hazards and outcomes remain.",
+  "effect": "Suppresses both Tymora's Favorite and Failing Upward (ENC-02), and only other explicitly designated divine luck effects. Follow actual coin location; reentry before expiry suppresses again. Existing damage, spent hazards and outcomes remain.",
   "limits": "Does not suppress ordinary Lucky feat, Portent, Heroic Inspiration, Advantage, Legendary Resistance or other divine protections. No retroactive alteration. Carrying or throwing coin uses normal action/movement; no free movement.",
   "acquisition": "LOC-IN-01: CL-45 5-min discovery; replace shim with mundane coin (1 cp, 5 min) with Brenda's consent. If known, skip discovery, not acquisition. Actual theft possible, track wobbling table and holder.",
   "clues": [

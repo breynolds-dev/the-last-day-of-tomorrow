@@ -22,7 +22,7 @@ Each eligible living PC regains all HP. Each willing eligible dead PC returns al
 Requires living user; total party death resets before anyone can activate. No extra body or copied feather. If no safe space or willing soul unavailable, target not restored, other eligible targets still affected; tell user before commitment if known. No resurrection across reset, no override of foundational collapse. Crown/Chair underlying current max HP governs healing; does not renew transformation timers.
 
 ## Acquisition (DM only)
-LOC-TE-03: read public death contract CL-42, request emergency aid from Mortis shrine voice (15 min, genuine party safety purpose; no check); after15:15 manifested Mortis grants in10 min. Sign acknowledgment of single-use purpose, handoff5 min. One feather; no payment required. Mortis can issue before manifestation; not gated behind actual death.
+LOC-TE-03: read public death contract CL-42, request emergency aid from Kelemvor shrine voice (15 min, genuine party safety purpose; no check); after15:15 manifested Kelemvor grants in10 min. Sign acknowledgment of single-use purpose, handoff5 min. One feather; no payment required. Kelemvor can issue before manifestation; not gated behind actual death.
 
 Clues: CL-42, CL-71. Encounter references: ENC-03, ENC-05, ENC-06, ENC-08.
 

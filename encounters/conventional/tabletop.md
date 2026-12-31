@@ -94,7 +94,7 @@ LOC-CI-02 · EVT-60 · 16:15 · [Full record](enc-17.md) · [Detailed chapter](.
 - **Trigger:** Local security activates unless actually disabled; earlier passage still subject to open gateway/access.
 - **Roster:** 4 PCs: 1 × Citadel Sentinel; 2 × Animated Armor · 5 PCs: 1 × Citadel Sentinel; 3 × Animated Armor · 6 PCs: 1 × Citadel Sentinel; 4 × Animated Armor.
 - **While unprepared:** Reserve bank: 5 temporary HP at start of turn; armor relay: +1 AC; response relay: at initiative 20 (loses ties), one able Citadel Sentinel makes one Bolt if a valid visible target is in range.
-- **Choices:** Genuine authorization, maintenance switch (two Utilize actions), or actual open service detour (+10 min). No response when off or all sentinels incapacitated. This is local security, not Malachar's Rule anchor.
+- **Choices:** Genuine authorization, maintenance switch (two Utilize actions), or actual open service detour (+10 min). No response when off or all sentinels incapacitated. This is local security, not Bane's Rule anchor.
 - **Clues / aftermath:** CL-48/49; K25/K26; no fight required for finale or automatic ritual effect from victory.
 - **DM voice:** “Emergency maintenance is permitted. Please refrain from describing it as an emergency visit; those are prohibited after four.”
 

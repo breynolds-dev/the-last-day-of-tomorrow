@@ -9,11 +9,11 @@ Choose an explicit 4-, 5- or 6-PC attendance variant. For the ten ordinary scene
 |ENC-01|[Sir Reginald](tabletop/sir-reginald.md) · [full chapter](../campaign/reginald-encounter.md)|Original martial transmuter|authorization, 472-B, lunch, transfer, independent gauntlet inspections, family contest, recruitment|
 |ENC-02|[Lucky Larry](tabletop/lucky-larry.md) · [full chapter](../campaign/larry-encounter.md)|Commoner|coin, perfect trap, prize contest, voluntary departure, revoke blessing|
 |ENC-03|[Kevin](tabletop/kevin.md) · [full chapter](../campaign/kevin-encounter.md)|Tarrasque|toy, prevent fireworks, caretaker, instant kill, recruit|
-|ENC-04|[Aurelius](tabletop/aurelius.md) · [full chapter](../campaign/aurelius-encounter.md)|Ancient Gold Dragon|correct accounting, exemption, audit Malachar|
+|ENC-04|[Aurelius](tabletop/aurelius.md) · [full chapter](../campaign/aurelius-encounter.md)|Ancient Gold Dragon|correct accounting, exemption, audit Bane|
 |ENC-05|[Mortimer](tabletop/mortimer.md) · [full chapter](../campaign/mortimer-encounter.md)|Archmage|chess, security contract, disable six resurrection systems|
 |ENC-06|[Executioner](tabletop/celestial-executioner.md) · [full chapter](../campaign/executioner-encounter.md)|Solar|change orders, resign title, diplomatic immunity, containment|
 |ENC-07|[Archivist](tabletop/celestial-archivist.md) · [full chapter](../campaign/archivist-encounter.md)|Sphinx of Valor/Lore|employment exam, return book, chicken's credentials, haunted outhouse|
-|ENC-08|[Malachar](tabletop/malachar.md)|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
+|ENC-08|[Bane](tabletop/malachar.md)|custom Solar-inspired deity|anchors, negotiation, legal challenge, artifact combo|
 All custom CRs unvalidated. The listed SRD foundations below identify historical inspiration, not the active level-5 combat profiles. Ordinary encounters: animated laundry armor, cheese oozes, fire elementals, mimics, amateur necromancer, failed summoning. Verify XP against SRD before publication.
 
 Phase 4A benchmark batch: ENC-01 and ENC-02 playable design, no verified custom CR; historical first batch. [Template](benchmark-template.md), [acceptance cases](../playtests/phase-4a-benchmarks.md).

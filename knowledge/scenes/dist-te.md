@@ -1,17 +1,18 @@
 # Temple District — Investigation scenes
 Core facts automatic upon meaningful interaction; travel separate. Optional relevant check DC 15 reduces handling by five minutes (minimum one) or supplies descriptive detail. No failure gates core facts.
 
-## CL-09: Fortuna docket
+<a id="cl-09-fortuna-docket"></a>
+## CL-09: Tymora docket
 Location LOC-TE-02; 06:00–18:00; 15 min.
 
-Public blessing docket names Larry, finite causal outcomes, immediate intent, suppression and revocation. Fortuna's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.
+Public blessing docket names Larry, finite causal outcomes, immediate intent, suppression and revocation. Tymora's blessing also manifests brief impossible coincidences, limited to six mechanical sparks per loop and one per round; no persistent rewards or escape from completed isolation.
 
 Reveals K03, K04, K07, K18. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-priest.
 
 ## CL-17: Divine charter
 Location LOC-TE-04; 06:00–18:00; 15 min.
 
-Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling. Public safety commentary explains scoped lethal-method review, contradictory identity evidence and Bow/Gaze notice cadence; no automatic exemption.
+Public charter defines appointment, revocation, authenticated orders and title withdrawal/immunity. Original distribution charter permits Tyr to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The charter commentary distinguishes designated divine-status artifacts from ordinary Celestial creature type, and designated blessing suppression or authorized revocation from ordinary dispelling. Public safety commentary explains scoped lethal-method review, contradictory identity evidence and Bow/Gaze notice cadence; no automatic exemption.
 
 Reveals K07, K08, K14, K21. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-lawyer.
 
@@ -25,7 +26,7 @@ Reveals K08, K21, O07. Public-facing sign, copy, counter, perimeter or witnessed
 ## CL-21: Shrine voice or illuminated inscription
 Location LOC-TE-05; 11:20–18:00; 10 min.
 
-Aletheia identifies siphon, original distribution design and dual victory conditions. Aletheia identifies Malachar as the siphon operator, notes finite compatible sink capacity, and explains that the safeguard must actually be disengaged after shutdown and safe disposal. Plaza safety notice identifies joint delegate briefing, procession markers and voluntary neutral refuge.
+Oghma identifies siphon, original distribution design and dual victory conditions. Oghma identifies Bane as the siphon operator, notes finite compatible sink capacity, and explains that the safeguard must actually be disengaged after shutdown and safe disposal. Plaza safety notice identifies joint delegate briefing, procession markers and voluntary neutral refuge.
 
 Reveals K09, K11, K13, K26. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-44. Actors: NPC-aletheia.
 
@@ -36,7 +37,8 @@ Duplicate deposited 09:45 describes siphon, four systems and distribution; survi
 
 Reveals K09, K10, K11, K13. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: EVT-06. Actors: NPC-embassy.
 
-## CL-24: Vesper warning
+<a id="cl-24-vesper-warning"></a>
+## CL-24: Selûne warning
 Location LOC-TE-06; 15:20–18:00; 10 min.
 
 Deity names anchors, stored energy and permanence after safeguard disengages. The explanation explicitly distinguishes operator death from stored energy removal and names source isolation, safe disposition, and safeguard release as separate requirements.
@@ -46,7 +48,7 @@ Reveals K10, K12, K26, K27. Public-facing sign, copy, counter, perimeter or witn
 ## CL-28: Historic distribution register
 Location LOC-TE-04; 06:00–18:00; 15 min.
 
-Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Justicar to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose. Escort appendix identifies actual safe-route briefing and separate responsibilities.
+Records anchor functions, compatible sinks, cosmic animals and safe shutdown preserving final state. Operating diagram/failsafe insert: numerical inlet stages, capacity, built-in outlets and emergency disconnect/release procedure; see finale/energy-mechanics.md. Same handling time. Original distribution charter permits Tyr to suspend unsafe operator delegation after documented misuse; see finale/authority.md. Existing scene time and facts unchanged. The cosmic-animal entry identifies Kevin by name as a compatible consumer of exposed divine residue, not an unlimited sink; safe capacity requires the actual calibrated test or documented setup in Phase6A. It explicitly labels Life, Form, Power, Rule and the original redistribution purpose. Escort appendix identifies actual safe-route briefing and separate responsibilities.
 
 Reveals K10, K11, K13, K16, K26, K27. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-lawyer.
 
@@ -92,7 +94,8 @@ Case study: suppression permits execution but restoration may remain active. The
 
 Reveals K28. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: NPC-lawyer.
 
-## CL-71: Mortis offer
+<a id="cl-71-mortis-offer"></a>
+## CL-71: Kelemvor offer
 Location LOC-TE-03; 15:15–18:00; 10 min.
 
 Ask deity about Phoenix negotiation; precise mechanics Phase 4.
@@ -137,7 +140,7 @@ Reveals K16. Public-facing sign, copy, counter, perimeter or witnessed scene; no
 ## CL-96: Former pilgrim donation record
 Location LOC-TE-02; 06:00–18:00; 10 min.
 
-Witness account documents Larry rescuing Fortuna and her blessing.
+Witness account documents Larry rescuing Tymora and her blessing.
 
 Reveals K03. Public-facing sign, copy, counter, perimeter or witnessed scene; no restricted interior. Events: none. Actors: none.
 

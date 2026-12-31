@@ -38,7 +38,7 @@ At the end of a scene, ask: **What actually changed? What later event or opportu
 | Attack a protected NPC | Describe actual defenses and telegraphs; use normal actions and consequences. Do not invent immunity. |
 | Ignore the festival or a quest | Events proceed according to actual conditions. There are independent clues; no required side quest. |
 | Prevent Kevin's panic | Honor prevention; do not force a later rampage. |
-| Kill Malachar | His Life anchor might restore him; the [finale](../finale/tabletop.md) still needs shutdown, safety and release. |
+| Kill Bane | His Life anchor might restore him; the [finale](../finale/tabletop.md) still needs shutdown, safety and release. |
 | Invent an alternative solution | If the plan is credible and genuinely safe, let it work. Use a check only for uncertain outcomes. |
 | Decline an offered title or reset | Respect the decision. No forced replacement title or reset. |
 
