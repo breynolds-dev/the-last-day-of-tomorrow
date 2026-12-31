@@ -2,6 +2,8 @@
 
 **Pantheon migration:** [current names and avatar scope](faerun-pantheon.md). Prior journal synchronization counts below are historical production evidence under the original names; the new names are not yet synchronized. Public compendium then private journal batches require explicit owner approval.
 
+**Conversion verification (2026-12-30):** 140 changed files; 31 changed JSON records checked for unchanged structural/numerical values and stable IDs, no new unresolved relative file links. Optional DM index 518 canonical rows and 43 aliases, with current deity names and seven legacy NPC lookup aliases. Full Node 24.24.0 regression suite including SRD Python unit tests rerun: 58/58 passed. An initial historical route note mismatch was resolved by exact seven-name-only normalization in its comparison; route fixtures, numerical results, timestamps and clue access are unchanged. This is editorial/technical verification only, not human playtesting or graphical map completion. Archivist and affected media remain pending.
+
 Production inventory only; not a gameplay ledger. This is a point-in-time baseline from the existing repo and 166 visible Archivist journals. No source identities changed. The [writing standard](module-writing-standard.md) and [roadmap](module-expansion-roadmap.md) govern completion. An entry assigned to a phase remains open until authored, checked and synchronized. Shared physical scenes have an owning module chapter; related short entries remain navigation/quick references. The pilot establishes this pattern. Other overlaps must be confirmed by each phase before drafting rather than blindly duplicating linked content.
 
 ## Baseline coverage
